@@ -8,26 +8,21 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "category": {
     "name": "虚拟网游",
     "major": "游戏",
     "count": 1,
     "total_heat": 47000,
     "trend": {
-      "new_count": 1,
+      "new_count": 0,
       "dropped_count": 0,
-      "new_books": [
-        {
-          "title": "网游之全服公敌",
-          "book_id": 221137
-        }
-      ],
+      "new_books": [],
       "dropped_books": [],
       "top_risers": [],
       "top_fallers": [],
       "heat_leaders": [],
-      "summary": "「虚拟网游」新上榜 《网游之全服公敌》。",
+      "summary": "「虚拟网游」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
@@ -55,7 +50,7 @@
         "updated_at": "2023-01-31 17:46:06",
         "rank_change": 0,
         "heat_change": 0,
-        "is_new": true,
+        "is_new": false,
         "boards_count": 1,
         "stale_update": true,
         "category": "虚拟网游"

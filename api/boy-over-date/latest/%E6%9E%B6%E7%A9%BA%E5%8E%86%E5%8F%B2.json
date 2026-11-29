@@ -8,7 +8,7 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "category": {
     "name": "架空历史",
     "major": "历史",
@@ -20,31 +20,9 @@
       "new_books": [],
       "dropped_books": [],
       "top_risers": [],
-      "top_fallers": [
-        {
-          "title": "天命纨绔",
-          "book_id": 9839805,
-          "rank_change": -1
-        }
-      ],
-      "heat_leaders": [
-        {
-          "title": "寒门枭士",
-          "book_id": 215169,
-          "heat_change": -7000
-        },
-        {
-          "title": "逍遥四公子",
-          "book_id": 1809361,
-          "heat_change": 4000
-        },
-        {
-          "title": "天命纨绔",
-          "book_id": 9839805,
-          "heat_change": -3000
-        }
-      ],
-      "summary": "「架空历史」《天命纨绔》下滑1位；《寒门枭士》热度-7000。",
+      "top_fallers": [],
+      "heat_leaders": [],
+      "summary": "「架空历史」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
@@ -71,7 +49,7 @@
         "latest_chapter": " 第2996章  往后余生，逍遥无拘",
         "updated_at": "2026-10-23 07:02:23",
         "rank_change": 0,
-        "heat_change": 4000,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 4,
         "stale_update": true,
@@ -100,7 +78,7 @@
         "latest_chapter": " 第1634章  番外——十年后",
         "updated_at": "2025-03-03 00:03:29",
         "rank_change": 0,
-        "heat_change": -2000,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 3,
         "stale_update": true,
@@ -157,8 +135,8 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3280/9839805_360x480.jpg?time=1772734262",
         "latest_chapter": " 第962章  后记+完本感言",
         "updated_at": "2026-11-08 00:07:18",
-        "rank_change": -1,
-        "heat_change": -3000,
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
         "stale_update": true,
@@ -187,7 +165,7 @@
         "latest_chapter": " 第2138章  盛世如愿",
         "updated_at": "2024-03-26 00:48:15",
         "rank_change": 0,
-        "heat_change": -7000,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
         "stale_update": true,

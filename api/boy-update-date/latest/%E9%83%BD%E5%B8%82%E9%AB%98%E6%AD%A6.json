@@ -8,7 +8,7 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "category": {
     "name": "都市高武",
     "major": "都市",
@@ -16,36 +16,13 @@
     "total_heat": 2,
     "trend": {
       "new_count": 0,
-      "dropped_count": 1,
+      "dropped_count": 0,
       "new_books": [],
-      "dropped_books": [
-        {
-          "title": "神武天下之睚眦",
-          "book_id": 1977738,
-          "intro": "讲述了温羽凡从幸福崩塌到绝境重生的故事。原本拥有温馨家庭的他，在儿子生日当晚遭遇楼体坍塌，妻儿离世，自己重伤瘫痪，陷入绝望。\n濒死之际，他被　“造神系统”　选中，成为　“神种”　获得力量，从瘫痪中站起"
-        }
-      ],
-      "top_risers": [
-        {
-          "title": "五年挡灾无人问，恐怖上门你是谁！？",
-          "book_id": 13755225,
-          "rank_change": 2
-        }
-      ],
+      "dropped_books": [],
+      "top_risers": [],
       "top_fallers": [],
-      "heat_leaders": [
-        {
-          "title": "五年挡灾无人问，恐怖上门你是谁！？",
-          "book_id": 13755225,
-          "heat_change": -2
-        },
-        {
-          "title": "高武严父，永远比儿子高五个境界",
-          "book_id": 12565608,
-          "heat_change": -1
-        }
-      ],
-      "summary": "「都市高武」《神武天下之睚眦》 掉出榜单；《五年挡灾无人问，恐怖上门你是谁！？》上升2位领涨；《五年挡灾无人问，恐怖上门你是谁！？》热度-2。",
+      "heat_leaders": [],
+      "summary": "「都市高武」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
@@ -62,17 +39,17 @@
         "minor_id": 219,
         "minor_url": "https://www.qimao.com/shuku/a-203-219-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "38.24万字",
-        "word_count": 382400,
+        "word_count_text": "38.89万字",
+        "word_count": 388900,
         "heat": 2,
         "platform_trend": "rise",
         "badge": "",
         "intro": "为妻苏婉儿挡尽阴邪，换来一句离婚，殊不知离婚过后，恐怖复苏，她哭疯了，后悔了，可那个替她扛灾五年的男人，如今已是一尊镇世真龙，高不可攀！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4586/13755225_360x480.jpg?time=1792067354",
-        "latest_chapter": " 第185章  全都出来了",
-        "updated_at": "2026-11-27 23:51:03",
-        "rank_change": 2,
-        "heat_change": -2,
+        "latest_chapter": " 第188章  人和鬼是不一样的",
+        "updated_at": "2026-11-28 16:12:03",
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,
@@ -91,17 +68,17 @@
         "minor_id": 219,
         "minor_url": "https://www.qimao.com/shuku/a-203-219-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "97.42万字",
-        "word_count": 974200,
+        "word_count_text": "98.04万字",
+        "word_count": 980400,
         "heat": 0,
         "platform_trend": "",
         "badge": "",
         "intro": "处在高武世界底层已久的王怀安意外觉醒了【望父成龙】的系统，并且获得了【自己永远比儿子高五个境界】的系统加持，\n从此以后，王怀安开始了培养儿子王腾的培养计划。\n向着儿子疯狂的砸资源，儿子越强，他越强！\n本来觉得自己老爹没用的王腾，突然有一天觉得父亲已经成为了不可逾越的高山。\n若干年后。\n王腾：“我爹王怀安有大帝之资！”\n王怀安：“倒反天罡！\n面对万族妖兽，阴鬼邪神，王怀安一人一剑，斩灭一切，镇守人族，独抗万族之敌，\n站在武道尽头道：“谁敢伤吾孩儿，便斩碎一切！”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4189/12565608_360x480.jpg?time=1782178975",
-        "latest_chapter": " 第469章  丹成！！（四更！）",
-        "updated_at": "2026-11-28 00:07:08",
+        "latest_chapter": " 第472章  五行丹！（七更！）",
+        "updated_at": "2026-11-29 00:07:08",
         "rank_change": 0,
-        "heat_change": -1,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
