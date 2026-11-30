@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "categories": [
     {
       "name": "都市高武",
@@ -57,6 +57,11 @@
       "url": "api/categories/latest/%E6%9C%AB%E4%B8%96%E5%8D%B1%E6%9C%BA.json"
     },
     {
+      "name": "热血校园",
+      "major": "都市",
+      "url": "api/categories/latest/%E7%83%AD%E8%A1%80%E6%A0%A1%E5%9B%AD.json"
+    },
+    {
       "name": "衍生同人",
       "major": "N次元",
       "url": "api/categories/latest/%E8%A1%8D%E7%94%9F%E5%90%8C%E4%BA%BA.json"
@@ -65,11 +70,6 @@
       "name": "奇门秘术",
       "major": "奇闻异事",
       "url": "api/categories/latest/%E5%A5%87%E9%97%A8%E7%A7%98%E6%9C%AF.json"
-    },
-    {
-      "name": "热血校园",
-      "major": "都市",
-      "url": "api/categories/latest/%E7%83%AD%E8%A1%80%E6%A0%A1%E5%9B%AD.json"
     },
     {
       "name": "异世大陆",
@@ -82,6 +82,11 @@
       "url": "api/categories/latest/%E8%99%9A%E6%8B%9F%E7%BD%91%E6%B8%B8.json"
     },
     {
+      "name": "穿越历史",
+      "major": "历史",
+      "url": "api/categories/latest/%E7%A9%BF%E8%B6%8A%E5%8E%86%E5%8F%B2.json"
+    },
+    {
       "name": "恐怖灵异",
       "major": "奇闻异事",
       "url": "api/categories/latest/%E6%81%90%E6%80%96%E7%81%B5%E5%BC%82.json"
@@ -90,11 +95,6 @@
       "name": "现代军事",
       "major": "军事",
       "url": "api/categories/latest/%E7%8E%B0%E4%BB%A3%E5%86%9B%E4%BA%8B.json"
-    },
-    {
-      "name": "穿越历史",
-      "major": "历史",
-      "url": "api/categories/latest/%E7%A9%BF%E8%B6%8A%E5%8E%86%E5%8F%B2.json"
     },
     {
       "name": "总裁豪门",
@@ -145,11 +145,6 @@
       "name": "娱乐明星",
       "major": "现代言情",
       "url": "api/categories/latest/%E5%A8%B1%E4%B9%90%E6%98%8E%E6%98%9F.json"
-    },
-    {
-      "name": "异世幻想",
-      "major": "幻想言情",
-      "url": "api/categories/latest/%E5%BC%82%E4%B8%96%E5%B9%BB%E6%83%B3.json"
     },
     {
       "name": "现实故事",

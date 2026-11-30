@@ -1,0 +1,221 @@
+{
+  "date": "2026-11-30",
+  "board": "girl-new-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 2,
+    "dropped_count": 2,
+    "avg_heat": 61650,
+    "total_heat": 1233000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "总裁豪门",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "深吻，太太要离婚，陆总失控越界",
+            "book_id": 13546641,
+            "rank_change": 3
+          },
+          {
+            "title": "只是生理性喜欢，陆总怎么沦陷了",
+            "book_id": 13424436,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "霍总别跪了，你老婆在参加国宴",
+            "book_id": 13614846,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "婚前不熟，婚后失控",
+            "book_id": 13300485,
+            "heat_change": -29000
+          },
+          {
+            "title": "谢总，夫人已改嫁，让你跪远点",
+            "book_id": 13156719,
+            "heat_change": -12000
+          },
+          {
+            "title": "婚尽，周总却对前妻念念不忘了",
+            "book_id": 13484496,
+            "heat_change": 3000
+          }
+        ],
+        "summary": "「总裁豪门」《深吻，太太要离婚，陆总失控越界》上升3位领涨；《霍总别跪了，你老婆在参加国宴》下滑1位；《婚前不熟，婚后失控》热度-29000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "宫闱宅斗",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "崽崽下山，一家倒霉蛋都被我盘活了",
+            "book_id": 13440642
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "夺凤命？重生嫡女屠尽渣渣满门",
+            "book_id": 13600971,
+            "intro": "姜昭宁天生凤凰命，出生时却被恶意掉包。\n郡王之女一朝沦落成山野村姑。\n前世她满心欢喜回京城认祖归宗，却遭养母算计，被村里的无赖破了身子，当场被捉奸在床、身败名裂！\n回到王府后爹不疼娘不爱，全家将她视为"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "禁庭春",
+            "book_id": 13278996,
+            "rank_change": 1
+          },
+          {
+            "title": "嫡女又茶又媚，勾权臣，谋上位",
+            "book_id": 13408986,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "夺妻色",
+            "book_id": 13378512,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "枕边奴",
+            "book_id": 13537935,
+            "heat_change": 13000
+          },
+          {
+            "title": "禁庭春",
+            "book_id": 13278996,
+            "heat_change": 11000
+          },
+          {
+            "title": "镇远侯家的寡嫂杀疯了",
+            "book_id": 13449312,
+            "heat_change": 4000
+          }
+        ],
+        "summary": "「宫闱宅斗」新上榜 《崽崽下山，一家倒霉蛋都被我盘活了》；《夺凤命？重生嫡女屠尽渣渣满门》 掉出榜单；《禁庭春》上升1位领涨；《夺妻色》下滑1位；《枕边奴》热度+13000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "年代重生",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "八零：带崽上门，周团长他蓄谋已久",
+            "book_id": 13222098
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "七零：娇软知青闪婚冷面糙汉",
+            "book_id": 13162113,
+            "intro": "一场车祸，现代毕业生姜若兰穿越七零，成为命运坎坷的同名女知青。\n原主暂定结婚，避开下乡吃苦。\n谁料领证前夕，遭继妹和未婚夫双双背叛。\n逃不开下乡的命运，姜若兰远赴他乡。\n命运兜转，她遇到糙汉周建平，阴"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "八零媳妇太勾人，裴教授每天都在破防",
+            "book_id": 13716891,
+            "rank_change": 1
+          },
+          {
+            "title": "六零随军：大小姐她美貌动人",
+            "book_id": 13776792,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "八零媳妇太勾人，裴教授每天都在破防",
+            "book_id": 13716891,
+            "heat_change": 2000
+          }
+        ],
+        "summary": "「年代重生」新上榜 《八零：带崽上门，周团长他蓄谋已久》；《七零：娇软知青闪婚冷面糙汉》 掉出榜单；《八零媳妇太勾人，裴教授每天都在破防》上升1位领涨；《八零媳妇太勾人，裴教授每天都在破防》热度+2000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "种田经商",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "白捡七个崽，我摆摊成了全京首富",
+            "book_id": 13540389,
+            "heat_change": 1000
+          }
+        ],
+        "summary": "「种田经商」《白捡七个崽，我摆摊成了全京首富》热度+1000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古代情缘",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "地狱归，驭百鬼，王妃回京后杀疯了",
+            "book_id": 13123449,
+            "heat_change": -1000
+          }
+        ],
+        "summary": "「古代情缘」《地狱归，驭百鬼，王妃回京后杀疯了》热度-1000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "玄幻仙侠",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "四岁姑奶奶，叼奶瓶带全族飞升啦",
+            "book_id": 13172136,
+            "heat_change": -3000
+          }
+        ],
+        "summary": "「玄幻仙侠」《四岁姑奶奶，叼奶瓶带全族飞升啦》热度-3000。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

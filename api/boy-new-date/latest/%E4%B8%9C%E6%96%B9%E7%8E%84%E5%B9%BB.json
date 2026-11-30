@@ -8,26 +8,43 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "category": {
     "name": "东方玄幻",
     "major": "玄幻奇幻",
-    "count": 1,
-    "total_heat": 16000,
+    "count": 2,
+    "total_heat": 38000,
     "trend": {
-      "new_count": 0,
+      "new_count": 1,
       "dropped_count": 0,
-      "new_books": [],
+      "new_books": [
+        {
+          "title": "说好的纨绔，怎么正魔两道全是他红颜",
+          "book_id": 13427316
+        }
+      ],
       "dropped_books": [],
-      "top_risers": [],
+      "top_risers": [
+        {
+          "title": "纯阳剑仙：我的老婆是女帝",
+          "book_id": 13560672,
+          "rank_change": 3
+        }
+      ],
       "top_fallers": [],
-      "heat_leaders": [],
-      "summary": "「东方玄幻」榜单结构稳定，无明显变动。",
+      "heat_leaders": [
+        {
+          "title": "纯阳剑仙：我的老婆是女帝",
+          "book_id": 13560672,
+          "heat_change": 3000
+        }
+      ],
+      "summary": "「东方玄幻」新上榜 《说好的纨绔，怎么正魔两道全是他红颜》；《纯阳剑仙：我的老婆是女帝》上升3位领涨；《纯阳剑仙：我的老婆是女帝》热度+3000。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 13,
+        "rank": 10,
         "title": "纯阳剑仙：我的老婆是女帝",
         "book_id": 13560672,
         "url": "https://www.qimao.com/shuku/13560672/",
@@ -39,19 +56,48 @@
         "minor_id": 37,
         "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "24.39万字",
-        "word_count": 243900,
-        "heat": 16000,
-        "platform_trend": "rise",
+        "word_count_text": "24.76万字",
+        "word_count": 247600,
+        "heat": 19000,
+        "platform_trend": "drop",
         "badge": "",
         "intro": "在一个月黑风高的夜晚，两名身中剧毒的绝色女帝先后钻进林烬屋子，让林烬帮她们解毒。\n林烬费尽全身精力帮她们解毒之后，她们竟都让林烬帮忙镇压对方。\n林烬很懵逼，有没有搞错？我废柴一个，哪能镇压你们这两个威震万界的绝世大佬啊？\n两名女帝各自赐予林烬惊天动地的大帝传承，让林烬迅速修炼变强。\n多年后，林烬终于修到至强，脚踏乾坤，登临万界之巅。\n两名女帝再次要求，让林烬帮忙镇压对方。\n林烬冷笑，反手就将两名女帝霸道地拥入怀中。\n帮你们镇压对方？开玩笑呢！\n俗话说，家和才能万事兴，我连诸天万界都能执掌，还掌握不了你们？\n来来来，都乖乖给为夫生孩子，生他个十个八个的，都给为夫好好相处！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4521/13560672_360x480.jpg?time=1790210139",
-        "latest_chapter": " 第113章  赚大了！",
-        "updated_at": "2026-11-29 00:26:02",
-        "rank_change": 0,
-        "heat_change": 0,
+        "latest_chapter": " 第115章  在剑道一途，成就会不凡！",
+        "updated_at": "2026-11-30 00:18:02",
+        "rank_change": 3,
+        "heat_change": 3000,
         "is_new": false,
         "boards_count": 1,
+        "stale_update": false,
+        "category": "东方玄幻"
+      },
+      {
+        "rank": 11,
+        "title": "说好的纨绔，怎么正魔两道全是他红颜",
+        "book_id": 13427316,
+        "url": "https://www.qimao.com/shuku/13427316/",
+        "author": "月光大妖怪",
+        "author_url": "https://www.qimao.com/zuozhe/%E6%9C%88%E5%85%89%E5%A4%A7%E5%A6%96%E6%80%AA_14/",
+        "major": "玄幻奇幻",
+        "minor": "东方玄幻",
+        "major_id": 202,
+        "minor_id": 37,
+        "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
+        "status": "连载中",
+        "word_count_text": "47.92万字",
+        "word_count": 479200,
+        "heat": 19000,
+        "platform_trend": "rise",
+        "badge": "飙升17名",
+        "intro": "【穿越游戏+游戏系统+多女主+纨绔+江湖】\n穿成纨绔反派，开局就差点玷污正道仙子！\n什么？她大哥还是未来剑神？\n为求活命，我被迫上演浪子回头、为爱痴狂的戏码！\n天天送花，日日表白，眼看就要把冰山仙子暖化，让她忘了我的黑历史！\n谁知，我当初为表忠心拒之门外的魔教妖女，竟乔装成她，骗我爬上神女峰！\n悬崖之上，面对魔女“你跳我就放了她”的致命考验，我心一横，纵身一跃！\n这一跳，跳得正道仙子泪崩表白，跳得魔教妖女心神摇曳！\n可我万万没想到，启动秘境传送时，本想拉着仙子私奔，却抓错了人，和那媚眼如丝的魔女一起掉了进去！\n看着怀里笑得花枝乱颤的妖女，我人麻了：救命！拉错人了啊！",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4476/13427316_360x480.jpg?time=1791623614",
+        "latest_chapter": " 第133章  你眼瞎啊（七千六百字）",
+        "updated_at": "2026-11-30 00:25:03",
+        "rank_change": 0,
+        "heat_change": 0,
+        "is_new": true,
+        "boards_count": 2,
         "stale_update": false,
         "category": "东方玄幻"
       }

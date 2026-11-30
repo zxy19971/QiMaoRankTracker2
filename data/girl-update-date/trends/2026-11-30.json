@@ -1,0 +1,277 @@
+{
+  "date": "2026-11-30",
+  "board": "girl-update-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 3,
+    "dropped_count": 3,
+    "avg_heat": 1,
+    "total_heat": 29,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "宫闱宅斗",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "凰命错",
+            "book_id": 13123386,
+            "intro": "【双重生+玄学甜爽+换府改命对照组】\n前世，爹娘和离，顾令窈因“荣华富贵命”随母改嫁入侯府。\n母亲为了讨好侯府，调换了她与继姐的命格。侯府因此荣光，继父升爵，继兄从龙之功，继姐成了皇后。\n可她却被百鬼"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "枕边奴",
+            "book_id": 13537935,
+            "rank_change": 2
+          },
+          {
+            "title": "皇叔借点功德，王妃把符画猛了",
+            "book_id": 1803283,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "母凭女贵",
+            "book_id": 12800205,
+            "rank_change": -1
+          },
+          {
+            "title": "禁庭春",
+            "book_id": 13278996,
+            "rank_change": -1
+          },
+          {
+            "title": "侯爷绝嗣？好孕丫鬟又又又是喜脉",
+            "book_id": 12583887,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "皇叔借点功德，王妃把符画猛了",
+            "book_id": 1803283,
+            "heat_change": 2
+          },
+          {
+            "title": "枕边奴",
+            "book_id": 13537935,
+            "heat_change": -2
+          },
+          {
+            "title": "禁庭春",
+            "book_id": 13278996,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「宫闱宅斗」《凰命错》 掉出榜单；《枕边奴》上升2位领涨；《母凭女贵》下滑1位；《皇叔借点功德，王妃把符画猛了》热度+2。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "总裁豪门",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "离婚后她惊艳了世界",
+            "book_id": 222767
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "夫人反差太大，司总沦陷了！",
+            "book_id": 13030701,
+            "intro": "宋云薇穿书了。\n穿了一本不正经的书。\n欲求不满的丈夫，自带魅魔buff的妹妹，无趣且保守的她。\n最后妹妹鸠占鹊巢，成了丈夫司烬寒的掌心宠，两人成天缠绵悱恻，共赴巫山云雨。\n而她因为想争宠，被打入地狱人"
+          }
+        ],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "她玩火",
+            "book_id": 12264417,
+            "rank_change": -4
+          },
+          {
+            "title": "霍二爷，新婚请克制！",
+            "book_id": 10373634,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "她玩火",
+            "book_id": 12264417,
+            "heat_change": 6
+          },
+          {
+            "title": "霍二爷，新婚请克制！",
+            "book_id": 10373634,
+            "heat_change": -2
+          }
+        ],
+        "summary": "「总裁豪门」新上榜 《离婚后她惊艳了世界》；《夫人反差太大，司总沦陷了！》 掉出榜单；《她玩火》下滑4位；《她玩火》热度+6。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古代情缘",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "王妃她是引渡人",
+            "book_id": 12507633,
+            "rank_change": 3
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "新婚夜流放，飒爽太子妃种出西北大仓！",
+            "book_id": 13463133,
+            "rank_change": -4
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "王妃她是引渡人",
+            "book_id": 12507633,
+            "heat_change": 3
+          }
+        ],
+        "summary": "「古代情缘」《王妃她是引渡人》上升3位领涨；《新婚夜流放，飒爽太子妃种出西北大仓！》下滑4位；《王妃她是引渡人》热度+3。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "年代重生",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "领证日换嫁首长，随军后我连生两胎",
+            "book_id": 11835048,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "带着空间去下乡，生财暴富撩糙汉！",
+            "book_id": 13470801,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "带着空间去下乡，生财暴富撩糙汉！",
+            "book_id": 13470801,
+            "heat_change": 2
+          },
+          {
+            "title": "领证日换嫁首长，随军后我连生两胎",
+            "book_id": 11835048,
+            "heat_change": 2
+          }
+        ],
+        "summary": "「年代重生」《领证日换嫁首长，随军后我连生两胎》上升2位领涨；《带着空间去下乡，生财暴富撩糙汉！》下滑2位；《带着空间去下乡，生财暴富撩糙汉！》热度+2。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "娱乐明星",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "影帝被鬼索命，五岁幼崽拿剑劈瓜",
+            "book_id": 13758519
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「娱乐明星」新上榜 《影帝被鬼索命，五岁幼崽拿剑劈瓜》。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "玄幻仙侠",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "夺我神兽？废物二小姐不装了",
+            "book_id": 12905865
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「玄幻仙侠」新上榜 《夺我神兽？废物二小姐不装了》。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "现实故事",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "展翼",
+            "book_id": 13734264,
+            "rank_change": 6
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "展翼",
+            "book_id": 13734264,
+            "heat_change": -5
+          }
+        ],
+        "summary": "「现实故事」《展翼》上升6位领涨；《展翼》热度-5。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市奇幻",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "家有玄妻，百邪不侵！",
+            "book_id": 11820759,
+            "rank_change": -4
+          }
+        ],
+        "heat_leaders": [],
+        "summary": "「都市奇幻」《家有玄妻，百邪不侵！》下滑4位。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

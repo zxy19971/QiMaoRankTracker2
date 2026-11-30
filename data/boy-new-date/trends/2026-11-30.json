@@ -1,0 +1,339 @@
+{
+  "date": "2026-11-30",
+  "board": "boy-new-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 3,
+    "dropped_count": 3,
+    "avg_heat": 24950,
+    "total_heat": 499000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "都市高武",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "都市之极品修仙",
+            "book_id": 13525731
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "都荒岛求生了，一群绿茶还想让我当舔狗",
+            "book_id": 13241454,
+            "rank_change": -8
+          },
+          {
+            "title": "都市大猛仙",
+            "book_id": 12947607,
+            "rank_change": -3
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "我医武双绝，体内有尊神农鼎",
+            "book_id": 13674141,
+            "heat_change": 13000
+          },
+          {
+            "title": "都荒岛求生了，一群绿茶还想让我当舔狗",
+            "book_id": 13241454,
+            "heat_change": -7000
+          }
+        ],
+        "summary": "「都市高武」新上榜 《都市之极品修仙》；《都荒岛求生了，一群绿茶还想让我当舔狗》下滑8位；《我医武双绝，体内有尊神农鼎》热度+13000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "架空历史",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "开局一首洛神赋，郡主把我招进府",
+            "book_id": 13749162,
+            "intro": "【文抄公+不圣母+朝堂+温馨日常+战场】\n曹宣穿越到大夏，靠着一首洛神赋，成为王府赘婿。\n可这赘婿不好当，郡主只给名分不给同房。\n于是曹宣掏出了一堆“祖传手艺”：唐诗宋词、煤火灶、曲辕犁、马蹄铁、高炉"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "边关第一杀神",
+            "book_id": 13428687,
+            "rank_change": 2
+          },
+          {
+            "title": "犯上家奴，替假世子成亲后问鼎武圣！",
+            "book_id": 13307478,
+            "rank_change": 1
+          },
+          {
+            "title": "大乾第一好圣孙",
+            "book_id": 13619796,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "本侍卫只想躺平，皇后娘娘求我君临天下",
+            "book_id": 13695813,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "边关第一杀神",
+            "book_id": 13428687,
+            "heat_change": 10000
+          },
+          {
+            "title": "犯上家奴，替假世子成亲后问鼎武圣！",
+            "book_id": 13307478,
+            "heat_change": 2000
+          },
+          {
+            "title": "大乾第一好圣孙",
+            "book_id": 13619796,
+            "heat_change": 2000
+          }
+        ],
+        "summary": "「架空历史」《开局一首洛神赋，郡主把我招进府》 掉出榜单；《边关第一杀神》上升2位领涨；《本侍卫只想躺平，皇后娘娘求我君临天下》下滑2位；《边关第一杀神》热度+10000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市生活",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "穿越70：娶美女知青，狩猎兴安岭",
+            "book_id": 13399662,
+            "rank_change": -2
+          },
+          {
+            "title": "高冷校花香香软软，凭啥还舔你啊",
+            "book_id": 13220790,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "高高在上不给碰，我换亲你哭什么",
+            "book_id": 13938639,
+            "heat_change": 16000
+          },
+          {
+            "title": "高冷校花香香软软，凭啥还舔你啊",
+            "book_id": 13220790,
+            "heat_change": -5000
+          },
+          {
+            "title": "穿越70：娶美女知青，狩猎兴安岭",
+            "book_id": 13399662,
+            "heat_change": 1000
+          }
+        ],
+        "summary": "「都市生活」《穿越70：娶美女知青，狩猎兴安岭》下滑2位；《高高在上不给碰，我换亲你哭什么》热度+16000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古典仙侠",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "大道仙炉",
+            "book_id": 13309743,
+            "rank_change": -2
+          },
+          {
+            "title": "长生隐仙",
+            "book_id": 13425288,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "大道仙炉",
+            "book_id": 13309743,
+            "heat_change": -6000
+          }
+        ],
+        "summary": "「古典仙侠」《大道仙炉》下滑2位；《大道仙炉》热度-6000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "东方玄幻",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "说好的纨绔，怎么正魔两道全是他红颜",
+            "book_id": 13427316
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "纯阳剑仙：我的老婆是女帝",
+            "book_id": 13560672,
+            "rank_change": 3
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "纯阳剑仙：我的老婆是女帝",
+            "book_id": 13560672,
+            "heat_change": 3000
+          }
+        ],
+        "summary": "「东方玄幻」新上榜 《说好的纨绔，怎么正魔两道全是他红颜》；《纯阳剑仙：我的老婆是女帝》上升3位领涨；《纯阳剑仙：我的老婆是女帝》热度+3000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "幻想修真",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "凡人：让你看守废书楼，你却偷偷成仙了",
+            "book_id": 13437552,
+            "intro": "林砚本是云天宗的杂役弟子， 却因外门长老篡改他晋升外门弟子的名额意外获得一支破旧粗笔，自此以后，一位融合百家所长的妖孽天才就此诞生。\n\n　　丹道学识繁杂？\n\n　　我林砚有一笔可将单方药理烂熟于心！\n\n"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "废丹房老头，被仙子逼婚了",
+            "book_id": 13608798,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "废丹房老头，被仙子逼婚了",
+            "book_id": 13608798,
+            "heat_change": 8000
+          }
+        ],
+        "summary": "「幻想修真」《凡人：让你看守废书楼，你却偷偷成仙了》 掉出榜单；《废丹房老头，被仙子逼婚了》上升2位领涨；《废丹房老头，被仙子逼婚了》热度+8000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "乡村生活",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "重生70：断亲入赘，三枪轰出万元户",
+            "book_id": 13780857,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "重生70：断亲入赘，三枪轰出万元户",
+            "book_id": 13780857,
+            "heat_change": -2000
+          }
+        ],
+        "summary": "「乡村生活」《重生70：断亲入赘，三枪轰出万元户》下滑1位；《重生70：断亲入赘，三枪轰出万元户》热度-2000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "末世危机",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "缆车求生：我能升级一切",
+            "book_id": 13279389,
+            "heat_change": 2000
+          }
+        ],
+        "summary": "「末世危机」《缆车求生：我能升级一切》热度+2000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "热血校园",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "开局回收返利：校花竟是假名媛",
+            "book_id": 13445313
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「热血校园」新上榜 《开局回收返利：校花竟是假名媛》。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高手",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "野妻似刀",
+            "book_id": 14094483,
+            "intro": "我命由我不由天！今天你瞧不上我，明天你高攀不起！\n来自农村的大专生陈峰，凭借超高的情商，智商和护体神功，登顶事业巅峰，成为一代人杰。"
+          }
+        ],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "医武狂龙：美女总裁非我不嫁",
+            "book_id": 13716609,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [],
+        "summary": "「都市高手」《野妻似刀》 掉出榜单；《医武狂龙：美女总裁非我不嫁》下滑1位。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

@@ -8,12 +8,12 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-11-25",
+  "date": "2026-11-30",
   "category": {
     "name": "穿越历史",
     "major": "历史",
     "count": 1,
-    "total_heat": 48000,
+    "total_heat": 51000,
     "trend": {
       "new_count": 1,
       "dropped_count": 0,
@@ -32,7 +32,7 @@
     },
     "books": [
       {
-        "rank": 18,
+        "rank": 20,
         "title": "我的岳父是崇祯",
         "book_id": 215732,
         "url": "https://www.qimao.com/shuku/215732/",
@@ -46,7 +46,7 @@
         "status": "已完结",
         "word_count_text": "195.82万字",
         "word_count": 1958200,
-        "heat": 48000,
+        "heat": 51000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "一个现代军校生周世显重生大明，成为大明最后一个驸马。\n凭一己之力建立了一支近代铁军，保江山，驱鞑虏。\n饮马天山之巅，垂钓贝加尔湖，所到之处，皆为汉土。",

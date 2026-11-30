@@ -1,0 +1,327 @@
+{
+  "date": "2026-11-30",
+  "board": "boy-update-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 2,
+    "dropped_count": 2,
+    "avg_heat": 1,
+    "total_heat": 22,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "东方玄幻",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "九脉被夺，我以魔种证无敌！",
+            "book_id": 9571465,
+            "intro": "开局绝美仙子教我修魔。\n得元阴！\n收魔种！\n证无敌！\n天眼蜕变，重瞳镇万古！\n神骨蜕变，至尊骨力压诸天！\n霸体蜕变，苍天霸体破碎苍穹！\n…………\n拿了我的，吃了我的，都给我千倍万倍还回来！"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "太初仙鼎",
+            "book_id": 13499934,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "吞天混沌经",
+            "book_id": 1780785,
+            "rank_change": -1
+          },
+          {
+            "title": "有帝族背景还开挂，我无敌了！",
+            "book_id": 1924831,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "有帝族背景还开挂，我无敌了！",
+            "book_id": 1924831,
+            "heat_change": 1
+          },
+          {
+            "title": "吞天神体",
+            "book_id": 1880008,
+            "heat_change": 1
+          },
+          {
+            "title": "太初仙鼎",
+            "book_id": 13499934,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「东方玄幻」《九脉被夺，我以魔种证无敌！》 掉出榜单；《太初仙鼎》上升1位领涨；《吞天混沌经》下滑1位；《有帝族背景还开挂，我无敌了！》热度+1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高武",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "都市大猛仙",
+            "book_id": 12947607
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "高武严父，永远比儿子高五个境界",
+            "book_id": 12565608,
+            "rank_change": 5
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "五年挡灾无人问，恐怖上门你是谁！？",
+            "book_id": 13755225,
+            "rank_change": -5
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "高武严父，永远比儿子高五个境界",
+            "book_id": 12565608,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「都市高武」新上榜 《都市大猛仙》；《高武严父，永远比儿子高五个境界》上升5位领涨；《五年挡灾无人问，恐怖上门你是谁！？》下滑5位；《高武严父，永远比儿子高五个境界》热度+1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "穿越历史",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "我率秦军三百万，为秦续命万万年",
+            "book_id": 9464730,
+            "rank_change": 5
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "我率秦军三百万，为秦续命万万年",
+            "book_id": 9464730,
+            "heat_change": 1
+          },
+          {
+            "title": "外卖送到大唐，开局三倍吕布战力",
+            "book_id": 13266141,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「穿越历史」《我率秦军三百万，为秦续命万万年》上升5位领涨；《我率秦军三百万，为秦续命万万年》热度+1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "架空历史",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "让你当个纨绔，你咋毒谋天下",
+            "book_id": 13400022
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "太监凶猛",
+            "book_id": 11674809,
+            "rank_change": 4
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "太监凶猛",
+            "book_id": 11674809,
+            "heat_change": -3
+          }
+        ],
+        "summary": "「架空历史」新上榜 《让你当个纨绔，你咋毒谋天下》；《太监凶猛》上升4位领涨；《太监凶猛》热度-3。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高手",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "SSSSSSSSSSSSS级镇狱狂龙",
+            "book_id": 2038385,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "SSSSSSSSSSSSS级镇狱狂龙",
+            "book_id": 2038385,
+            "heat_change": 1
+          },
+          {
+            "title": "美女总裁，请上车",
+            "book_id": 2091347,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「都市高手」《SSSSSSSSSSSSS级镇狱狂龙》下滑1位；《SSSSSSSSSSSSS级镇狱狂龙》热度+1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "现代军事",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "四次入伍，我被军区拉进黑名单！",
+            "book_id": 12179937,
+            "intro": "林毅，偷鸡摸狗霍霍猪的“军营钉子户”，终于第三次戴上大红花，光荣退伍！\n战友们哭得稀里哗啦——终于送走这个让全连破防的男人了！\n六年，整整六年！\n你知道班长们是怎么过的吗？\n偷过炊事班的鸡，吓跑过养殖"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "三百斤入伍，首长让我当女军医？",
+            "book_id": 13346439,
+            "rank_change": 3
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "三百斤入伍，首长让我当女军医？",
+            "book_id": 13346439,
+            "heat_change": 3
+          }
+        ],
+        "summary": "「现代军事」《四次入伍，我被军区拉进黑名单！》 掉出榜单；《三百斤入伍，首长让我当女军医？》上升3位领涨；《三百斤入伍，首长让我当女军医？》热度+3。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "商战职场",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "野性攀登",
+            "book_id": 13408218,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "野性攀登",
+            "book_id": 13408218,
+            "heat_change": 2
+          }
+        ],
+        "summary": "「商战职场」《野性攀登》下滑2位；《野性攀登》热度+2。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "奇门秘术",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "天黑请点灯",
+            "book_id": 1982358,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "天黑请点灯",
+            "book_id": 1982358,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「奇门秘术」《天黑请点灯》下滑1位；《天黑请点灯》热度+1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "幻想修真",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "乾坤造化诀",
+            "book_id": 12897039,
+            "rank_change": -5
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "乾坤造化诀",
+            "book_id": 12897039,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「幻想修真」《乾坤造化诀》下滑5位；《乾坤造化诀》热度+1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "恐怖灵异",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "恐怖复苏：离婚后，我不替她挡灾了",
+            "book_id": 12418653,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「恐怖灵异」《恐怖复苏：离婚后，我不替她挡灾了》上升1位领涨。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

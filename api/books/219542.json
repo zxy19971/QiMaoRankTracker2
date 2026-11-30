@@ -11,13 +11,13 @@
     {
       "board": "boy-over-date",
       "board_name": "男生完结日榜",
-      "rank": 13,
+      "rank": 11,
       "heat": 73000
     },
     {
       "board": "boy-collect-date",
       "board_name": "男生收藏日榜",
-      "rank": 16,
+      "rank": 15,
       "heat": 0
     },
     {
@@ -28,24 +28,6 @@
     }
   ],
   "history": [
-    {
-      "d": "2026-08-31",
-      "b": "boy-collect-date",
-      "r": 17,
-      "h": 0
-    },
-    {
-      "d": "2026-08-31",
-      "b": "boy-over-date",
-      "r": 13,
-      "h": 73000
-    },
-    {
-      "d": "2026-08-31",
-      "b": "boy-over-month",
-      "r": 18,
-      "h": 2339000
-    },
     {
       "d": "2026-09-01",
       "b": "boy-collect-date",
@@ -1650,6 +1632,24 @@
     },
     {
       "d": "2026-11-29",
+      "b": "boy-over-month",
+      "r": 20,
+      "h": 2069000
+    },
+    {
+      "d": "2026-11-30",
+      "b": "boy-collect-date",
+      "r": 15,
+      "h": 0
+    },
+    {
+      "d": "2026-11-30",
+      "b": "boy-over-date",
+      "r": 11,
+      "h": 73000
+    },
+    {
+      "d": "2026-11-30",
       "b": "boy-over-month",
       "r": 20,
       "h": 2069000
