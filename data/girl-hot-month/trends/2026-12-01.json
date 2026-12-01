@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-01",
+  "board": "girl-hot-month",
+  "stats": {
+    "total_books": 20,
+    "new_count": 3,
+    "dropped_count": 3,
+    "avg_heat": 11659450,
+    "total_heat": 233189000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "总裁豪门",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 2,
+        "new_books": [
+          {
+            "title": "离婚当天，和京圈太子爷闪婚了",
+            "book_id": 12718566
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "盛总，太太让您签的是去父留子协议",
+            "book_id": 9903723,
+            "intro": "闻舒婚姻里唯二的秘密，一是、盛家看不上她这个媳妇，全家骗盛徵州在婚前签了个他不知情的离婚协议。\n他们的婚姻仅能维持七年。\n二是……她背着盛徵州偷生了个女儿。\n七年婚姻，盛徵州从不知他还有个五岁孩子。\n"
+          },
+          {
+            "title": "唯她是图",
+            "book_id": 12860100,
+            "intro": "原书名《暗恋姜医生的第十年，她离婚了》\n【女非男c，前夫追妻火葬场+男主暗恋又争又抢】\n姜知一直觉得，和季予彻的这段婚姻，开始得有多热烈真挚，结束得就有多惨烈可笑。\n而过程，便如钝刀割肉。\n从抽皮剥骨"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "夫人反差太大，司总沦陷了！",
+            "book_id": 13030701,
+            "rank_change": 5
+          },
+          {
+            "title": "她玩火",
+            "book_id": 12264417,
+            "rank_change": 4
+          },
+          {
+            "title": "离婚后她惊艳了世界",
+            "book_id": 222767,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "第五年重逢，驰先生再度失控",
+            "book_id": 2072940,
+            "rank_change": -1
+          },
+          {
+            "title": "霍二爷，新婚请克制！",
+            "book_id": 10373634,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "夫人反差太大，司总沦陷了！",
+            "book_id": 13030701,
+            "heat_change": 4542000
+          },
+          {
+            "title": "封总，太太想跟你离婚很久了",
+            "book_id": 1879266,
+            "heat_change": -2859000
+          },
+          {
+            "title": "离婚后她惊艳了世界",
+            "book_id": 222767,
+            "heat_change": -1618000
+          }
+        ],
+        "summary": "「总裁豪门」新上榜 《离婚当天，和京圈太子爷闪婚了》；《盛总，太太让您签的是去父留子协议》、《唯她是图》 掉出榜单；《夫人反差太大，司总沦陷了！》上升5位领涨；《第五年重逢，驰先生再度失控》下滑1位；《夫人反差太大，司总沦陷了！》热度+4542000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "宫闱宅斗",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "凤池生春",
+            "book_id": 1830569,
+            "rank_change": -3
+          },
+          {
+            "title": "抢我婚约嫁太子？我携孕肚嫁皇帝",
+            "book_id": 2048050,
+            "rank_change": -2
+          },
+          {
+            "title": "皇叔借点功德，王妃把符画猛了",
+            "book_id": 1803283,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "凤池生春",
+            "book_id": 1830569,
+            "heat_change": -4226000
+          },
+          {
+            "title": "朱门春闺",
+            "book_id": 2085985,
+            "heat_change": -3999000
+          },
+          {
+            "title": "皇叔借点功德，王妃把符画猛了",
+            "book_id": 1803283,
+            "heat_change": -2995000
+          }
+        ],
+        "summary": "「宫闱宅斗」《凤池生春》下滑3位；《凤池生春》热度-4226000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "年代重生",
+      "trend": {
+        "new_count": 2,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "领证日换嫁首长，随军后我连生两胎",
+            "book_id": 11835048
+          },
+          {
+            "title": "飒美小神医虐渣忙，随军误撩首长被疯宠",
+            "book_id": 2086561
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "错嫁随军：新婚夜冷面军少沦陷了",
+            "book_id": 12792057,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "错嫁随军：新婚夜冷面军少沦陷了",
+            "book_id": 12792057,
+            "heat_change": -2907000
+          }
+        ],
+        "summary": "「年代重生」新上榜 《领证日换嫁首长，随军后我连生两胎》、《飒美小神医虐渣忙，随军误撩首长被疯宠》；《错嫁随军：新婚夜冷面军少沦陷了》下滑1位；《错嫁随军：新婚夜冷面军少沦陷了》热度-2907000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古代情缘",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "嫡姐惨死？她抬棺杀疯京城！",
+            "book_id": 13021647,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "嫡姐惨死？她抬棺杀疯京城！",
+            "book_id": 13021647,
+            "heat_change": -1234000
+          }
+        ],
+        "summary": "「古代情缘」《嫡姐惨死？她抬棺杀疯京城！》下滑2位；《嫡姐惨死？她抬棺杀疯京城！》热度-1234000。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

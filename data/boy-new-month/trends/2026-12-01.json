@@ -1,0 +1,381 @@
+{
+  "date": "2026-12-01",
+  "board": "boy-new-month",
+  "stats": {
+    "total_books": 20,
+    "new_count": 8,
+    "dropped_count": 8,
+    "avg_heat": 436200,
+    "total_heat": 8724000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "古典仙侠",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "长生隐仙",
+            "book_id": 13425288,
+            "rank_change": 9
+          },
+          {
+            "title": "奇葫仙缘",
+            "book_id": 13123122,
+            "rank_change": 7
+          },
+          {
+            "title": "大道仙炉",
+            "book_id": 13309743,
+            "rank_change": 4
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "大道仙炉",
+            "book_id": 13309743,
+            "heat_change": 777000
+          },
+          {
+            "title": "长生隐仙",
+            "book_id": 13425288,
+            "heat_change": 291000
+          },
+          {
+            "title": "奇葫仙缘",
+            "book_id": 13123122,
+            "heat_change": 290000
+          }
+        ],
+        "summary": "「古典仙侠」《长生隐仙》上升9位领涨；《大道仙炉》热度+777000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市生活",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "高高在上不给碰，我换亲你哭什么",
+            "book_id": 13938639
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "你捧你的干弟弟，我离我的婚",
+            "book_id": 13458249,
+            "intro": "【无绿帽+无重生+无系统+追夫火葬场+多女主】\n沈砚和总裁老婆姜澜结婚三年，为了支持妻子事业，他选择照顾家庭。\n从校园到婚姻，沈砚一直以为自己有一段完美的婚姻\n可自从妻子公司来了个练习生后，一切都变了"
+          }
+        ],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "穿越70：娶美女知青，狩猎兴安岭",
+            "book_id": 13399662,
+            "rank_change": -5
+          },
+          {
+            "title": "高冷校花香香软软，凭啥还舔你啊",
+            "book_id": 13220790,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "高冷校花香香软软，凭啥还舔你啊",
+            "book_id": 13220790,
+            "heat_change": 257000
+          },
+          {
+            "title": "穿越70：娶美女知青，狩猎兴安岭",
+            "book_id": 13399662,
+            "heat_change": 136000
+          }
+        ],
+        "summary": "「都市生活」新上榜 《高高在上不给碰，我换亲你哭什么》；《你捧你的干弟弟，我离我的婚》 掉出榜单；《穿越70：娶美女知青，狩猎兴安岭》下滑5位；《高冷校花香香软软，凭啥还舔你啊》热度+257000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高武",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 2,
+        "new_books": [
+          {
+            "title": "我医武双绝，体内有尊神农鼎",
+            "book_id": 13674141
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "都市之极品修仙",
+            "book_id": 13525731,
+            "intro": "陈山河遭女友背叛，意外获得修仙传承，本以为自己能跟小说里面的主角一样被极品美女环绕，暮然回首，自己怎么就成了她们的后爹？！"
+          },
+          {
+            "title": "高武老祖，永远比孙子高一个境界",
+            "book_id": 13163631,
+            "intro": "穿越高武世界七十载，顾守渊碌碌一生，一事无成。\n就在他一只脚踏进棺材，觉得自己要死的时候，系统来了！\n【高武老祖系统，开启成功！】\n【系统作用：宿主与血脉孙辈顾青深度绑定，无论孙辈修为提升至何等境界，"
+          }
+        ],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "都荒岛求生了，一群绿茶还想让我当舔狗",
+            "book_id": 13241454,
+            "rank_change": -7
+          },
+          {
+            "title": "都市大猛仙",
+            "book_id": 12947607,
+            "rank_change": -3
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "都市大猛仙",
+            "book_id": 12947607,
+            "heat_change": 49000
+          },
+          {
+            "title": "都荒岛求生了，一群绿茶还想让我当舔狗",
+            "book_id": 13241454,
+            "heat_change": 26000
+          }
+        ],
+        "summary": "「都市高武」新上榜 《我医武双绝，体内有尊神农鼎》；《都市之极品修仙》、《高武老祖，永远比孙子高一个境界》 掉出榜单；《都荒岛求生了，一群绿茶还想让我当舔狗》下滑7位；《都市大猛仙》热度+49000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "幻想修真",
+      "trend": {
+        "new_count": 3,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "废丹房老头，被仙子逼婚了",
+            "book_id": 13608798
+          },
+          {
+            "title": "凡人：让你看守废书楼，你却偷偷成仙了",
+            "book_id": 13437552
+          },
+          {
+            "title": "成仙",
+            "book_id": 13343910
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「幻想修真」新上榜 《废丹房老头，被仙子逼婚了》、《凡人：让你看守废书楼，你却偷偷成仙了》、《成仙》。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "架空历史",
+      "trend": {
+        "new_count": 2,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "边关第一杀神",
+            "book_id": 13428687
+          },
+          {
+            "title": "本侍卫只想躺平，皇后娘娘求我君临天下",
+            "book_id": 13695813
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "犯上家奴，替假世子成亲后问鼎武圣！",
+            "book_id": 13307478,
+            "intro": "身为侯府小厮，李玄不小心撞破女扮男装的公子，以为死路一条，万万没想到，唯一的活路是帮假公子去跟将门之女洞房！\n更让他没想到的是，洞房之后将门之女食髓知味，居然要求他做出......\n为了在侯府更好的活"
+          }
+        ],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「架空历史」新上榜 《边关第一杀神》、《本侍卫只想躺平，皇后娘娘求我君临天下》；《犯上家奴，替假世子成亲后问鼎武圣！》 掉出榜单。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "奇门秘术",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "一身吞鬼术，杀遍世间敌！",
+            "book_id": 12678867,
+            "intro": "南方人好拜神，拜神之地名为神堂，立堂口的大师傅称为坐馆。\n十五岁那年，我被杀爷收为徒弟。\n杀爷传我吞鬼之法。\n此后三十年，我吞鬼修道，与天下邪修斗法，终成玄门最强坐馆。"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "厌术神匠",
+            "book_id": 13342959,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "厌术神匠",
+            "book_id": 13342959,
+            "heat_change": 253000
+          }
+        ],
+        "summary": "「奇门秘术」《一身吞鬼术，杀遍世间敌！》 掉出榜单；《厌术神匠》上升1位领涨；《厌术神匠》热度+253000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "衍生同人",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "四合院：杀禽抢房，战天斗地！",
+            "book_id": 13418244,
+            "rank_change": -10
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "四合院：杀禽抢房，战天斗地！",
+            "book_id": 13418244,
+            "heat_change": 30000
+          }
+        ],
+        "summary": "「衍生同人」《四合院：杀禽抢房，战天斗地！》下滑10位；《四合院：杀禽抢房，战天斗地！》热度+30000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "乡村生活",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 2,
+        "new_books": [
+          {
+            "title": "重生70：断亲入赘，三枪轰出万元户",
+            "book_id": 13780857
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "重生1976：开局救下高干千金",
+            "book_id": 13462677,
+            "intro": "人活一世，太多无奈、太多遗憾。\n萧贺重回1976年爹自杀当天，面对残废老爹、堵门债主、如母嫂子，他毅然决然拿起了猎枪，救下了本该惨死熊口、香消玉殒的高干千金温书。\n从此，人生走上另一条路。\n老天既然让"
+          },
+          {
+            "title": "重生八零：我靠狩猎养活全家",
+            "book_id": 13295337,
+            "intro": "王峥嵘一睁眼，重回一九八零，嫂子舍身焐活他这日。\n泼皮上门讨债，堂伯算计妹妹，家徒四壁食不果腹。\n前世他害得寡嫂林秀莲改嫁，养妹王林晚含恨而亡。\n这一世痛改前非，凭父辈狩猎本事，携神犬大黄进山搏命。\n"
+          }
+        ],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「乡村生活」新上榜 《重生70：断亲入赘，三枪轰出万元户》；《重生1976：开局救下高干千金》、《重生八零：我靠狩猎养活全家》 掉出榜单。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "王朝争霸",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "铸神朝",
+            "book_id": 13527720,
+            "rank_change": -6
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "铸神朝",
+            "book_id": 13527720,
+            "heat_change": 118000
+          }
+        ],
+        "summary": "「王朝争霸」《铸神朝》下滑6位；《铸神朝》热度+118000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "东方玄幻",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "说好的纨绔，怎么正魔两道全是他红颜",
+            "book_id": 13427316,
+            "rank_change": -11
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "说好的纨绔，怎么正魔两道全是他红颜",
+            "book_id": 13427316,
+            "heat_change": 63000
+          }
+        ],
+        "summary": "「东方玄幻」《说好的纨绔，怎么正魔两道全是他红颜》下滑11位；《说好的纨绔，怎么正魔两道全是他红颜》热度+63000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "末世危机",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "缆车求生：我能升级一切",
+            "book_id": 13279389,
+            "rank_change": -10
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "缆车求生：我能升级一切",
+            "book_id": 13279389,
+            "heat_change": 84000
+          }
+        ],
+        "summary": "「末世危机」《缆车求生：我能升级一切》下滑10位；《缆车求生：我能升级一切》热度+84000。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

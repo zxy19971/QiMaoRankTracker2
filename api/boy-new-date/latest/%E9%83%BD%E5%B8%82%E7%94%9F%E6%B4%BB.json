@@ -8,24 +8,25 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "category": {
     "name": "都市生活",
     "major": "都市",
     "count": 3,
-    "total_heat": 113000,
+    "total_heat": 102000,
     "trend": {
       "new_count": 0,
       "dropped_count": 0,
       "new_books": [],
       "dropped_books": [],
-      "top_risers": [],
-      "top_fallers": [
+      "top_risers": [
         {
           "title": "穿越70：娶美女知青，狩猎兴安岭",
           "book_id": 13399662,
-          "rank_change": -2
-        },
+          "rank_change": 1
+        }
+      ],
+      "top_fallers": [
         {
           "title": "高冷校花香香软软，凭啥还舔你啊",
           "book_id": 13220790,
@@ -36,20 +37,20 @@
         {
           "title": "高高在上不给碰，我换亲你哭什么",
           "book_id": 13938639,
-          "heat_change": 16000
+          "heat_change": -7000
         },
         {
           "title": "高冷校花香香软软，凭啥还舔你啊",
           "book_id": 13220790,
-          "heat_change": -5000
+          "heat_change": -6000
         },
         {
           "title": "穿越70：娶美女知青，狩猎兴安岭",
           "book_id": 13399662,
-          "heat_change": 1000
+          "heat_change": 2000
         }
       ],
-      "summary": "「都市生活」《穿越70：娶美女知青，狩猎兴安岭》下滑2位；《高高在上不给碰，我换亲你哭什么》热度+16000。",
+      "summary": "「都市生活」《穿越70：娶美女知青，狩猎兴安岭》上升1位领涨；《高冷校花香香软软，凭啥还舔你啊》下滑1位；《高高在上不给碰，我换亲你哭什么》热度-7000。",
       "ai_source": "rule"
     },
     "books": [
@@ -66,24 +67,24 @@
         "minor_id": 223,
         "minor_url": "https://www.qimao.com/shuku/a-203-223-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "21.77万字",
-        "word_count": 217700,
-        "heat": 61000,
+        "word_count_text": "22.18万字",
+        "word_count": 221800,
+        "heat": 54000,
         "platform_trend": "drop",
         "badge": "",
         "intro": "卖掉老婆，换来小姨子？\n全村人等着看林诚的笑话！\n彩礼被贪、外债压身、饥荒肆虐，林诚开局就是地狱模式！\n这一世，他要带着小媳妇，在饥荒年里靠赶海杀疯了！\n大青蟹、大黄鱼、极品鲍鱼堆满仓！\n当全村人饿得两眼发绿时，林诚家却飘出了红烧肉的香气，前妻一家肠子都悔青了……",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4647/13938639_360x480.jpg?time=1793239938",
-        "latest_chapter": " 第105章  火爆开业",
-        "updated_at": "2026-11-30 07:02:07",
+        "latest_chapter": " 第107章  回家！",
+        "updated_at": "2026-11-30 22:50:04",
         "rank_change": 0,
-        "heat_change": 16000,
+        "heat_change": -7000,
         "is_new": false,
-        "boards_count": 1,
+        "boards_count": 2,
         "stale_update": false,
         "category": "都市生活"
       },
       {
-        "rank": 4,
+        "rank": 5,
         "title": "高冷校花香香软软，凭啥还舔你啊",
         "book_id": 13220790,
         "url": "https://www.qimao.com/shuku/13220790/",
@@ -95,24 +96,24 @@
         "minor_id": 223,
         "minor_url": "https://www.qimao.com/shuku/a-203-223-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "48.25万字",
-        "word_count": 482500,
-        "heat": 34000,
+        "word_count_text": "48.77万字",
+        "word_count": 487700,
+        "heat": 28000,
         "platform_trend": "drop",
         "badge": "",
         "intro": "【救赎+单女主+重生无系统+清冷校花反差病娇】\n“苏泽，我现在只想好好学习拿奖学金，不想谈恋爱，我们还是先做普通朋友好吗？”\n看着班花林婉儿那副高高在上的嘴脸，重生归来的苏泽冷笑一声。\n“大姐你没事吧？要胸没胸要腿没腿，保不齐微do过多少次的网红脸，我有病啊跟你表白？”\n在全校吃瓜群众震惊的目光中，苏泽转身，一把将怀里的99朵红玫瑰，强行塞进了路过的冰山校花夏知微怀里。\n“好汉留步！花给你了！”\n上一世，苏泽是把尊严踩在脚底的超级舔狗，一路卷成科学家却落得个猝死的下场。\n重活一世，去他妈的白月光，去他妈的内卷！老子要放飞自我，摆烂享受人生！\n习惯了被无限偏爱的林婉儿懵了。\n三个月后，她实在受不了没有苏泽这个免费提款机的日子，红着眼眶在雨中堵住他：“苏泽，我发现我其实是喜欢你的，我们和好吧……”\n可此时的苏泽，哪里还有空搭理她？\n曾经柔弱的清冷系花夏知微，此刻却将苏泽的双手缚在床头柜上。\n女孩绝美的脸蛋泛着迷离的红晕，嗓音娇软却不失偏执：“苏泽同学，你送了我玫瑰，又在柜子里抱过我，那你就是我一个人的了。”\n“再敢碰别的女人，我就关你一辈子哦。”\n苏泽却一脸笑嘻嘻道：老婆你好香~",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4407/13220790_360x480.jpg?time=1787129675",
-        "latest_chapter": " 第211章  声东击西",
-        "updated_at": "2026-11-29 00:02:20",
+        "latest_chapter": " 第213章  送检",
+        "updated_at": "2026-12-01 16:59:03",
         "rank_change": -1,
-        "heat_change": -5000,
+        "heat_change": -6000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
         "category": "都市生活"
       },
       {
-        "rank": 13,
+        "rank": 12,
         "title": "穿越70：娶美女知青，狩猎兴安岭",
         "book_id": 13399662,
         "url": "https://www.qimao.com/shuku/13399662/",
@@ -124,17 +125,17 @@
         "minor_id": 223,
         "minor_url": "https://www.qimao.com/shuku/a-203-223-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "40.27万字",
-        "word_count": 402700,
-        "heat": 18000,
-        "platform_trend": "drop",
+        "word_count_text": "40.76万字",
+        "word_count": 407600,
+        "heat": 20000,
+        "platform_trend": "rise",
         "badge": "",
         "intro": "【年代赶山+单女主+天道酬勤+日常种田+杀伐果断】\n一朝梦醒，徐长乐回到了缺衣少食的七十年代。\n开局连口棒子面都喝不上，老叔却领着个成分不好、肩不能扛手不能提的绝美知青塞给他当媳妇。\n村里人都在看笑话，连饭都吃不饱，还娶个城里娇气包，怕不是要双双饿死在风雪天？\n面对饥荒与极品村民的刁难，徐长乐看着眼前浮现的【属性加点面板】，默默抄起墙角的猎枪，一头扎进了尚未禁枪的兴安岭。\n没有任务，没有商城，只要努力就有收获！\n射击熟练度+1，陷阱熟练度+1，体质加点，精神加点！\n当别人还在冰天雪地里为了半个窝窝头抢破头时，徐长乐的院子里已经挂满了飞龙、野猪和傻狍子。\n他搂着怀里水润漂亮的知青娇妻，看着堆满粮仓的兽肉和山货，一不小心，竟成了整座大山最野的王！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4467/13399662_360x480.jpg?time=1788804008",
-        "latest_chapter": " 第163章  再看把眼珠子抠出来",
-        "updated_at": "2026-11-29 17:06:03",
-        "rank_change": -2,
-        "heat_change": 1000,
+        "latest_chapter": " 第165章  奔马射鹿",
+        "updated_at": "2026-11-30 18:26:03",
+        "rank_change": 1,
+        "heat_change": 2000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,

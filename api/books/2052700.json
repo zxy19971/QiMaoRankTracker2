@@ -9,31 +9,19 @@
   "word_count_text": "201.22万字",
   "latest": [
     {
-      "board": "boy-over-month",
-      "board_name": "男生完结月榜",
-      "rank": 5,
-      "heat": 4846000
-    },
-    {
       "board": "boy-over-date",
       "board_name": "男生完结日榜",
       "rank": 7,
-      "heat": 107000
+      "heat": 108000
+    },
+    {
+      "board": "boy-over-month",
+      "board_name": "男生完结月榜",
+      "rank": 7,
+      "heat": 3723000
     }
   ],
   "history": [
-    {
-      "d": "2026-09-01",
-      "b": "boy-over-date",
-      "r": 2,
-      "h": 172000
-    },
-    {
-      "d": "2026-09-01",
-      "b": "boy-over-month",
-      "r": 2,
-      "h": 7044000
-    },
     {
       "d": "2026-09-02",
       "b": "boy-over-date",
@@ -1107,6 +1095,18 @@
       "b": "boy-over-month",
       "r": 5,
       "h": 4846000
+    },
+    {
+      "d": "2026-12-01",
+      "b": "boy-over-date",
+      "r": 7,
+      "h": 108000
+    },
+    {
+      "d": "2026-12-01",
+      "b": "boy-over-month",
+      "r": 7,
+      "h": 3723000
     }
   ]
 }

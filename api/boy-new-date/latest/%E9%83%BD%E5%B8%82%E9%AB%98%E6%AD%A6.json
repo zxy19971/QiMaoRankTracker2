@@ -8,48 +8,54 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "category": {
     "name": "都市高武",
     "major": "都市",
     "count": 4,
-    "total_heat": 117000,
+    "total_heat": 123000,
     "trend": {
-      "new_count": 1,
+      "new_count": 0,
       "dropped_count": 0,
-      "new_books": [
+      "new_books": [],
+      "dropped_books": [],
+      "top_risers": [
         {
           "title": "都市之极品修仙",
-          "book_id": 13525731
-        }
-      ],
-      "dropped_books": [],
-      "top_risers": [],
-      "top_fallers": [
-        {
-          "title": "都荒岛求生了，一群绿茶还想让我当舔狗",
-          "book_id": 13241454,
-          "rank_change": -8
+          "book_id": 13525731,
+          "rank_change": 5
         },
         {
           "title": "都市大猛仙",
           "book_id": 12947607,
-          "rank_change": -3
+          "rank_change": 1
+        }
+      ],
+      "top_fallers": [
+        {
+          "title": "都荒岛求生了，一群绿茶还想让我当舔狗",
+          "book_id": 13241454,
+          "rank_change": -2
         }
       ],
       "heat_leaders": [
         {
           "title": "我医武双绝，体内有尊神农鼎",
           "book_id": 13674141,
-          "heat_change": 13000
+          "heat_change": 4000
+        },
+        {
+          "title": "都市之极品修仙",
+          "book_id": 13525731,
+          "heat_change": 4000
         },
         {
           "title": "都荒岛求生了，一群绿茶还想让我当舔狗",
           "book_id": 13241454,
-          "heat_change": -7000
+          "heat_change": -2000
         }
       ],
-      "summary": "「都市高武」新上榜 《都市之极品修仙》；《都荒岛求生了，一群绿茶还想让我当舔狗》下滑8位；《我医武双绝，体内有尊神农鼎》热度+13000。",
+      "summary": "「都市高武」《都市之极品修仙》上升5位领涨；《都荒岛求生了，一群绿茶还想让我当舔狗》下滑2位；《我医武双绝，体内有尊神农鼎》热度+4000。",
       "ai_source": "rule"
     },
     "books": [
@@ -66,24 +72,24 @@
         "minor_id": 219,
         "minor_url": "https://www.qimao.com/shuku/a-203-219-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "22.68万字",
-        "word_count": 226800,
-        "heat": 72000,
+        "word_count_text": "23.09万字",
+        "word_count": 230900,
+        "heat": 76000,
         "platform_trend": "rise",
-        "badge": "",
+        "badge": "蝉联榜首",
         "intro": "半月前，我是修罗杀神，令暗黑界闻风丧胆。\n半月后，我医武双绝，体内封印上古神农鼎，本想低调做个业务员，却引无数女神竞折腰。\n神农鼎出，万毒化引，生死人肉白骨，古医世家跪地称祖。\n神农鼎落，杀气吞天，碾碎万千强者，古武宗门俯首称臣。\n直到神农鼎第九层解封，我才发现，鼎中封印的不止是神药……",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4559/13674141_360x480.jpg?time=1791784506",
-        "latest_chapter": " 第108章  苏鸿茵喜欢你，我也喜欢你！",
-        "updated_at": "2026-11-30 09:29:02",
+        "latest_chapter": " 第110章  修罗出手，恐怖绝伦！",
+        "updated_at": "2026-12-01 09:06:02",
         "rank_change": 0,
-        "heat_change": 13000,
+        "heat_change": 4000,
         "is_new": false,
-        "boards_count": 1,
+        "boards_count": 2,
         "stale_update": false,
         "category": "都市高武"
       },
       {
-        "rank": 14,
+        "rank": 9,
         "title": "都市之极品修仙",
         "book_id": 13525731,
         "url": "https://www.qimao.com/shuku/13525731/",
@@ -95,53 +101,24 @@
         "minor_id": 219,
         "minor_url": "https://www.qimao.com/shuku/a-203-219-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "45.48万字",
-        "word_count": 454800,
-        "heat": 17000,
+        "word_count_text": "46.19万字",
+        "word_count": 461900,
+        "heat": 21000,
         "platform_trend": "rise",
-        "badge": "飙升45名",
+        "badge": "",
         "intro": "陈山河遭女友背叛，意外获得修仙传承，本以为自己能跟小说里面的主角一样被极品美女环绕，暮然回首，自己怎么就成了她们的后爹？！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4509/13525731_360x480.jpg?time=1789983868",
-        "latest_chapter": " 第208章  我要离开这座城市了",
-        "updated_at": "2026-11-30 00:12:14",
-        "rank_change": 0,
-        "heat_change": 0,
-        "is_new": true,
-        "boards_count": 2,
-        "stale_update": false,
-        "category": "都市高武"
-      },
-      {
-        "rank": 16,
-        "title": "都荒岛求生了，一群绿茶还想让我当舔狗",
-        "book_id": 13241454,
-        "url": "https://www.qimao.com/shuku/13241454/",
-        "author": "武渣",
-        "author_url": "https://www.qimao.com/zuozhe/%E6%AD%A6%E6%B8%A3_14/",
-        "major": "都市",
-        "minor": "都市高武",
-        "major_id": 203,
-        "minor_id": 219,
-        "minor_url": "https://www.qimao.com/shuku/a-203-219-a-a-a-a-click-1/",
-        "status": "连载中",
-        "word_count_text": "47.65万字",
-        "word_count": 476500,
-        "heat": 15000,
-        "platform_trend": "drop",
-        "badge": "",
-        "intro": "豪华游轮意外失事，凌风和十九个极品美女流落到与世隔绝的荒岛。\n富家千金名媛、娱乐圈顶流，影后、千万粉丝网红、商界女精英……\n一场海难撕碎了往日的体面，物资紧缺，危机四伏。\n这群习惯了众星捧月的女人，张口就要凌风任劳任怨，出力卖命当免费劳动力，把他当成召之即来挥之即去的工具人。\n不愿乖乖顺从，就集体投票把他逐出营地。\n绝境之中，凌风觉醒荒岛求生系统！\n他退守隐秘石洞庇护所，烤肉喷香，蔬果俱全，小日子过得吃香喝辣，温饱无忧。\n反观另一边，女人们守着寥寥无几的沉船物资坐吃山空，娇生惯养不堪荒野折磨，饿到饥肠辘辘远远嗅到丛林里飘来的烤肉味，瞬间红了眼。\n之前把他一脚踢开，如今看着凌风过得风生水起，又想画饼哄骗，妄图让他回头继续当舔狗？\n凌风冷笑置之。\n荒岛生存，实力为王，想蹭吃蹭喝？抱歉，概不伺候！",
-        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4414/13241454_360x480.jpg?time=1787536194",
-        "latest_chapter": " 第231章  凌风牌秘制煎鱼，拿捏了所有女人的胃",
-        "updated_at": "2026-11-29 23:57:04",
-        "rank_change": -8,
-        "heat_change": -7000,
+        "latest_chapter": " 第211章  不见面，不谅解",
+        "updated_at": "2026-11-30 23:39:04",
+        "rank_change": 5,
+        "heat_change": 4000,
         "is_new": false,
-        "boards_count": 2,
+        "boards_count": 1,
         "stale_update": false,
         "category": "都市高武"
       },
       {
-        "rank": 18,
+        "rank": 17,
         "title": "都市大猛仙",
         "book_id": 12947607,
         "url": "https://www.qimao.com/shuku/12947607/",
@@ -153,19 +130,48 @@
         "minor_id": 219,
         "minor_url": "https://www.qimao.com/shuku/a-203-219-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "47.34万字",
-        "word_count": 473400,
+        "word_count_text": "48.22万字",
+        "word_count": 482200,
         "heat": 13000,
-        "platform_trend": "drop",
+        "platform_trend": "rise",
         "badge": "",
         "intro": "陆玄，虽然因为太穷被女友甩了，可他却天赋异禀，自从觉醒了家族传承，修炼了阴阳秘术之后，身上散发出了更令异性着迷的气息……从此，他医武同修，无论是医术、修为、还是身为男人……他都勇猛无敌，总有美女慕名而来！他从小县城一路崛起，开启了无敌热血路，重现上古医道荣光！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4316/12947607_360x480.jpg?time=1785232542",
-        "latest_chapter": " 第160章  叫爸爸",
-        "updated_at": "2026-11-29 17:29:03",
-        "rank_change": -3,
+        "latest_chapter": " 第162章  征服的欲望",
+        "updated_at": "2026-12-01 16:51:04",
+        "rank_change": 1,
         "heat_change": 0,
         "is_new": false,
         "boards_count": 3,
+        "stale_update": false,
+        "category": "都市高武"
+      },
+      {
+        "rank": 18,
+        "title": "都荒岛求生了，一群绿茶还想让我当舔狗",
+        "book_id": 13241454,
+        "url": "https://www.qimao.com/shuku/13241454/",
+        "author": "武渣",
+        "author_url": "https://www.qimao.com/zuozhe/%E6%AD%A6%E6%B8%A3_14/",
+        "major": "都市",
+        "minor": "都市高武",
+        "major_id": 203,
+        "minor_id": 219,
+        "minor_url": "https://www.qimao.com/shuku/a-203-219-a-a-a-a-click-1/",
+        "status": "连载中",
+        "word_count_text": "48.26万字",
+        "word_count": 482600,
+        "heat": 13000,
+        "platform_trend": "drop",
+        "badge": "",
+        "intro": "豪华游轮意外失事，凌风和十九个极品美女流落到与世隔绝的荒岛。\n富家千金名媛、娱乐圈顶流，影后、千万粉丝网红、商界女精英……\n一场海难撕碎了往日的体面，物资紧缺，危机四伏。\n这群习惯了众星捧月的女人，张口就要凌风任劳任怨，出力卖命当免费劳动力，把他当成召之即来挥之即去的工具人。\n不愿乖乖顺从，就集体投票把他逐出营地。\n绝境之中，凌风觉醒荒岛求生系统！\n他退守隐秘石洞庇护所，烤肉喷香，蔬果俱全，小日子过得吃香喝辣，温饱无忧。\n反观另一边，女人们守着寥寥无几的沉船物资坐吃山空，娇生惯养不堪荒野折磨，饿到饥肠辘辘远远嗅到丛林里飘来的烤肉味，瞬间红了眼。\n之前把他一脚踢开，如今看着凌风过得风生水起，又想画饼哄骗，妄图让他回头继续当舔狗？\n凌风冷笑置之。\n荒岛生存，实力为王，想蹭吃蹭喝？抱歉，概不伺候！",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4414/13241454_360x480.jpg?time=1787536194",
+        "latest_chapter": " 第234章  众人齐心搭石炕",
+        "updated_at": "2026-11-30 23:14:04",
+        "rank_change": -2,
+        "heat_change": -2000,
+        "is_new": false,
+        "boards_count": 2,
         "stale_update": false,
         "category": "都市高武"
       }

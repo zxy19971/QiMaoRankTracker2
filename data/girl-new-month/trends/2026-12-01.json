@@ -1,0 +1,298 @@
+{
+  "date": "2026-12-01",
+  "board": "girl-new-month",
+  "stats": {
+    "total_books": 20,
+    "new_count": 5,
+    "dropped_count": 5,
+    "avg_heat": 1741900,
+    "total_heat": 34838000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "总裁豪门",
+      "trend": {
+        "new_count": 2,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "婚尽，周总却对前妻念念不忘了",
+            "book_id": 13484496
+          },
+          {
+            "title": "霍总别跪了，你老婆在参加国宴",
+            "book_id": 13614846
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "京潮暗涌",
+            "book_id": 12788373,
+            "intro": "纪昭霖对南茉的恨，用爱伪装了十四年。\n在南茉感到最幸福的时刻，再被他狠狠踹开。\n分开后，南茉被爱丁堡的雨淋了三年。\n再回京都，却是参加他的婚礼。\n她红了眼，笃定他不爱他的未婚妻，只因他看向未婚妻的眼睛"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "作精妹宝提分手，阴湿太子爷他失控了",
+            "book_id": 13192890,
+            "rank_change": 5
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "只是生理性喜欢，陆总怎么沦陷了",
+            "book_id": 13424436,
+            "rank_change": -7
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "夫人反差太大，司总沦陷了！",
+            "book_id": 13030701,
+            "heat_change": 4542000
+          },
+          {
+            "title": "婚前不熟，婚后失控",
+            "book_id": 13300485,
+            "heat_change": 2676000
+          },
+          {
+            "title": "谢总，夫人已改嫁，让你跪远点",
+            "book_id": 13156719,
+            "heat_change": 1690000
+          }
+        ],
+        "summary": "「总裁豪门」新上榜 《婚尽，周总却对前妻念念不忘了》、《霍总别跪了，你老婆在参加国宴》；《京潮暗涌》 掉出榜单；《作精妹宝提分手，阴湿太子爷他失控了》上升5位领涨；《只是生理性喜欢，陆总怎么沦陷了》下滑7位；《夫人反差太大，司总沦陷了！》热度+4542000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "年代重生",
+      "trend": {
+        "new_count": 3,
+        "dropped_count": 3,
+        "new_books": [
+          {
+            "title": "八零媳妇太勾人，裴教授每天都在破防",
+            "book_id": 13716891
+          },
+          {
+            "title": "六零随军：大小姐她美貌动人",
+            "book_id": 13776792
+          },
+          {
+            "title": "重生辣妻夺灵泉，改嫁军官宠上天",
+            "book_id": 13599126
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "闪婚禁欲首长，带龙凤胎随军赢麻了",
+            "book_id": 13198989,
+            "intro": "【年代+先婚后爱+带崽+重生虐渣+爽文】\n林月桥重生了，回到渣男逼她把铁饭碗让给小三的那天。\n上辈子，渣男用假结婚证骗她做牛做马，和小三珠胎暗结，却倒打一耙污蔑她作风不检点。\n最终，她父母惨死异乡，一"
+          },
+          {
+            "title": "八零：带崽上门，周团长他蓄谋已久",
+            "book_id": 13222098,
+            "intro": "因反抗家里的催婚无果后，宋熹微索性直接逃婚。\n然而，刚离家就被一小团子给“讹”上了。\n三岁多的小团子，软萌可爱，却非要说自己是她的儿子。\n宋熹微被气笑了，她洁身自爱二十年，连男同志的手都没牵过，怎么可"
+          },
+          {
+            "title": "带崽签字离婚后，知青教授他疯了",
+            "book_id": 13266312,
+            "intro": "【七零重生+空间+追妻火葬场+女强爽文+1V1】\n凉千夏穿了，穿在一个丈夫失踪六年，育有一对龙凤胎的同名恋爱脑女人身上。\n消踪五年的渣夫传出另娶有娃，父母上京想给她讨要公道，却病死在床。\n开局就是死局"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "七零：娇软知青闪婚冷面糙汉",
+            "book_id": 13162113,
+            "rank_change": 2
+          },
+          {
+            "title": "带着空间去下乡，生财暴富撩糙汉！",
+            "book_id": 13470801,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "七零：娇软知青闪婚冷面糙汉",
+            "book_id": 13162113,
+            "heat_change": 424000
+          },
+          {
+            "title": "带着空间去下乡，生财暴富撩糙汉！",
+            "book_id": 13470801,
+            "heat_change": 312000
+          }
+        ],
+        "summary": "「年代重生」新上榜 《八零媳妇太勾人，裴教授每天都在破防》、《六零随军：大小姐她美貌动人》、《重生辣妻夺灵泉，改嫁军官宠上天》；《闪婚禁欲首长，带龙凤胎随军赢麻了》、《八零：带崽上门，周团长他蓄谋已久》、《带崽签字离婚后，知青教授他疯了》 掉出榜单；《七零：娇软知青闪婚冷面糙汉》上升2位领涨；《七零：娇软知青闪婚冷面糙汉》热度+424000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "宫闱宅斗",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "皇后令",
+            "book_id": 13424982,
+            "rank_change": 12
+          },
+          {
+            "title": "枕边奴",
+            "book_id": 13537935,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "夺妻色",
+            "book_id": 13378512,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "皇后令",
+            "book_id": 13424982,
+            "heat_change": 2105000
+          },
+          {
+            "title": "枕边奴",
+            "book_id": 13537935,
+            "heat_change": 827000
+          },
+          {
+            "title": "夺妻色",
+            "book_id": 13378512,
+            "heat_change": 554000
+          }
+        ],
+        "summary": "「宫闱宅斗」《皇后令》上升12位领涨；《夺妻色》下滑1位；《皇后令》热度+2105000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古代情缘",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "新婚夜流放，飒爽太子妃种出西北大仓！",
+            "book_id": 13463133,
+            "intro": "【替嫁流放+打脸爽文+基建+双向救赎】\n沈婉宁拿着证据去公司的路上，被车撞飞了，一睁眼，成了书中的炮灰太子妃，刚醒来就发现自己竟然被渣爹和姨娘算计，替代残废太子，新婚夜还强了短命太子！\n沈婉宁气不过，"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "夺妻欢",
+            "book_id": 13263660,
+            "rank_change": 8
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "地狱归，驭百鬼，王妃回京后杀疯了",
+            "book_id": 13123449,
+            "heat_change": 773000
+          },
+          {
+            "title": "夺妻欢",
+            "book_id": 13263660,
+            "heat_change": 650000
+          }
+        ],
+        "summary": "「古代情缘」《新婚夜流放，飒爽太子妃种出西北大仓！》 掉出榜单；《夺妻欢》上升8位领涨；《地狱归，驭百鬼，王妃回京后杀疯了》热度+773000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "玄幻仙侠",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "四岁姑奶奶，叼奶瓶带全族飞升啦",
+            "book_id": 13172136,
+            "rank_change": 3
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "四岁姑奶奶，叼奶瓶带全族飞升啦",
+            "book_id": 13172136,
+            "heat_change": 777000
+          }
+        ],
+        "summary": "「玄幻仙侠」《四岁姑奶奶，叼奶瓶带全族飞升啦》上升3位领涨；《四岁姑奶奶，叼奶瓶带全族飞升啦》热度+777000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "种田经商",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "流民医女：开荒把残夫养成战神",
+            "book_id": 13157514,
+            "rank_change": -6
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "流民医女：开荒把残夫养成战神",
+            "book_id": 13157514,
+            "heat_change": 117000
+          }
+        ],
+        "summary": "「种田经商」《流民医女：开荒把残夫养成战神》下滑6位；《流民医女：开荒把残夫养成战神》热度+117000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "职场情缘",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "南音无尽夏",
+            "book_id": 13913373,
+            "rank_change": -8
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "南音无尽夏",
+            "book_id": 13913373,
+            "heat_change": 250000
+          }
+        ],
+        "summary": "「职场情缘」《南音无尽夏》下滑8位；《南音无尽夏》热度+250000。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

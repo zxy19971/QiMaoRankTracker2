@@ -12,7 +12,13 @@
       "board": "girl-over-date",
       "board_name": "女生完结日榜",
       "rank": 10,
-      "heat": 113000
+      "heat": 110000
+    },
+    {
+      "board": "girl-over-month",
+      "board_name": "女生完结月榜",
+      "rank": 16,
+      "heat": 2324000
     }
   ],
   "history": [
@@ -201,6 +207,18 @@
       "b": "girl-over-date",
       "r": 10,
       "h": 113000
+    },
+    {
+      "d": "2026-12-01",
+      "b": "girl-over-date",
+      "r": 10,
+      "h": 110000
+    },
+    {
+      "d": "2026-12-01",
+      "b": "girl-over-month",
+      "r": 16,
+      "h": 2324000
     }
   ]
 }

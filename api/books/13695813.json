@@ -6,13 +6,19 @@
   "intro": "沈重穿越古代，本想做个冷宫小侍卫混日子，没想皇后仗着自己修为高强行和自己生孩子！贵妃娘娘为了拉拢自己也愿意以身相许……",
   "minor": "架空历史",
   "status": "连载中",
-  "word_count_text": "35.38万字",
+  "word_count_text": "36.88万字",
   "latest": [
+    {
+      "board": "boy-new-month",
+      "board_name": "男生新书月榜",
+      "rank": 13,
+      "heat": 308000
+    },
     {
       "board": "boy-new-date",
       "board_name": "男生新书日榜",
-      "rank": 19,
-      "heat": 12000
+      "rank": 20,
+      "heat": 10000
     }
   ],
   "history": [
@@ -93,6 +99,18 @@
       "b": "boy-new-date",
       "r": 19,
       "h": 12000
+    },
+    {
+      "d": "2026-12-01",
+      "b": "boy-new-date",
+      "r": 20,
+      "h": 10000
+    },
+    {
+      "d": "2026-12-01",
+      "b": "boy-new-month",
+      "r": 13,
+      "h": 308000
     }
   ]
 }

@@ -8,28 +8,22 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "category": {
     "name": "幻想修真",
     "major": "武侠仙侠",
     "count": 1,
-    "total_heat": 31000,
+    "total_heat": 42000,
     "trend": {
       "new_count": 0,
-      "dropped_count": 1,
+      "dropped_count": 0,
       "new_books": [],
-      "dropped_books": [
-        {
-          "title": "凡人：让你看守废书楼，你却偷偷成仙了",
-          "book_id": 13437552,
-          "intro": "林砚本是云天宗的杂役弟子， 却因外门长老篡改他晋升外门弟子的名额意外获得一支破旧粗笔，自此以后，一位融合百家所长的妖孽天才就此诞生。\n\n　　丹道学识繁杂？\n\n　　我林砚有一笔可将单方药理烂熟于心！\n\n"
-        }
-      ],
+      "dropped_books": [],
       "top_risers": [
         {
           "title": "废丹房老头，被仙子逼婚了",
           "book_id": 13608798,
-          "rank_change": 2
+          "rank_change": 1
         }
       ],
       "top_fallers": [],
@@ -37,15 +31,15 @@
         {
           "title": "废丹房老头，被仙子逼婚了",
           "book_id": 13608798,
-          "heat_change": 8000
+          "heat_change": 11000
         }
       ],
-      "summary": "「幻想修真」《凡人：让你看守废书楼，你却偷偷成仙了》 掉出榜单；《废丹房老头，被仙子逼婚了》上升2位领涨；《废丹房老头，被仙子逼婚了》热度+8000。",
+      "summary": "「幻想修真」《废丹房老头，被仙子逼婚了》上升1位领涨；《废丹房老头，被仙子逼婚了》热度+11000。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 5,
+        "rank": 4,
         "title": "废丹房老头，被仙子逼婚了",
         "book_id": 13608798,
         "url": "https://www.qimao.com/shuku/13608798/",
@@ -57,19 +51,19 @@
         "minor_id": 225,
         "minor_url": "https://www.qimao.com/shuku/a-205-225-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "31.86万字",
-        "word_count": 318600,
-        "heat": 31000,
+        "word_count_text": "32.58万字",
+        "word_count": 325800,
+        "heat": 42000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "【凡人流】　【传统玄幻】　【多女主】　【扮猪吃虎】【杀伐果断】\n玄天宗废丹峰杂役李凡，身怀废品五灵根，年入古稀行将就木之时，竟被宗门仙子沈婉凝逼婚！\n可成婚当晚，便被仙子做了炉鼎，濒死之时，竟唤醒了造化仙鼎。\n造化仙鼎可变废为宝！\n废丹顷刻便极品灵丹！\n不仅如此，兵器，符箓，甚至功法，都可晋升！\n而且，只要和女修双修，造化仙鼎可晋升的品阶便越高，功能越多！\n只要双修，就变强！\n自此，李凡于微末崛起，踏上长生路，艳遇不断。\n李凡：这仙好啊，这仙，得修！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4537/13608798_360x480.jpg?time=1791364816",
-        "latest_chapter": " 第127章  一人一剑灭妖窟，天南城的消息！",
-        "updated_at": "2026-11-30 01:50:04",
-        "rank_change": 2,
-        "heat_change": 8000,
+        "latest_chapter": " 第130章  给芊芊筑基丹，李凡闭关冲金丹！",
+        "updated_at": "2026-12-01 01:47:03",
+        "rank_change": 1,
+        "heat_change": 11000,
         "is_new": false,
-        "boards_count": 1,
+        "boards_count": 2,
         "stale_update": false,
         "category": "幻想修真"
       }

@@ -12,28 +12,28 @@
       "board": "boy-over-date",
       "board_name": "男生完结日榜",
       "rank": 3,
-      "heat": 266000
+      "heat": 277000
     },
     {
       "board": "boy-over-month",
       "board_name": "男生完结月榜",
-      "rank": 8,
-      "heat": 4654000
+      "rank": 3,
+      "heat": 7704000
     },
     {
       "board": "boy-hot-date",
       "board_name": "男生大热日榜",
       "rank": 12,
-      "heat": 266000
+      "heat": 277000
+    },
+    {
+      "board": "boy-hot-month",
+      "board_name": "男生大热月榜",
+      "rank": 13,
+      "heat": 7704000
     }
   ],
   "history": [
-    {
-      "d": "2026-09-01",
-      "b": "boy-update-date",
-      "r": 2,
-      "h": 0
-    },
     {
       "d": "2026-09-02",
       "b": "boy-update-date",
@@ -849,6 +849,30 @@
       "b": "boy-over-month",
       "r": 8,
       "h": 4654000
+    },
+    {
+      "d": "2026-12-01",
+      "b": "boy-hot-date",
+      "r": 12,
+      "h": 277000
+    },
+    {
+      "d": "2026-12-01",
+      "b": "boy-hot-month",
+      "r": 13,
+      "h": 7704000
+    },
+    {
+      "d": "2026-12-01",
+      "b": "boy-over-date",
+      "r": 3,
+      "h": 277000
+    },
+    {
+      "d": "2026-12-01",
+      "b": "boy-over-month",
+      "r": 3,
+      "h": 7704000
     }
   ]
 }

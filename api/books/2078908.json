@@ -3,16 +3,22 @@
   "title": "我在都市修了个野仙",
   "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/907/2718192_360x480.jpg?time=1770139124",
   "author": "大温柔",
-  "intro": "林子东遭女友背叛，侥幸得到修仙传承，他幻想中的修仙是小说中那般神挡杀神佛挡杀佛，逍遥世间，怎么到了自己这里全是美人关？",
+  "intro": "（新书：都市纯阳野仙，欢迎小伙伴们的支持）林子东遭女友背叛，侥幸得到修仙传承，他幻想中的修仙是小说中那般神挡杀神佛挡杀佛，逍遥世间，怎么到了自己这里全是美人关？",
   "minor": "都市高武",
-  "status": "连载中",
-  "word_count_text": "303.99万字",
+  "status": "已完结",
+  "word_count_text": "309.56万字",
   "latest": [
     {
-      "board": "boy-update-date",
-      "board_name": "男生更新日榜",
+      "board": "boy-over-date",
+      "board_name": "男生完结日榜",
+      "rank": 17,
+      "heat": 54000
+    },
+    {
+      "board": "boy-over-month",
+      "board_name": "男生完结月榜",
       "rank": 18,
-      "heat": 0
+      "heat": 1749000
     }
   ],
   "history": [
@@ -327,6 +333,18 @@
       "b": "boy-update-date",
       "r": 18,
       "h": 0
+    },
+    {
+      "d": "2026-12-01",
+      "b": "boy-over-date",
+      "r": 17,
+      "h": 54000
+    },
+    {
+      "d": "2026-12-01",
+      "b": "boy-over-month",
+      "r": 18,
+      "h": 1749000
     }
   ]
 }

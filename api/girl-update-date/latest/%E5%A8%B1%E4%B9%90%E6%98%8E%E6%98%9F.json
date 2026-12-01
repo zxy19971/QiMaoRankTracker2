@@ -8,60 +8,44 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "category": {
     "name": "娱乐明星",
     "major": "现代言情",
-    "count": 2,
-    "total_heat": 0,
+    "count": 1,
+    "total_heat": 1,
     "trend": {
-      "new_count": 1,
-      "dropped_count": 0,
-      "new_books": [
+      "new_count": 0,
+      "dropped_count": 1,
+      "new_books": [],
+      "dropped_books": [
         {
-          "title": "影帝被鬼索命，五岁幼崽拿剑劈瓜",
-          "book_id": 13758519
+          "title": "全网黑上恋综后，我爆红了",
+          "book_id": 12265578,
+          "intro": "【娱乐圈+恋综直播+嘴替女主+黑红逆袭+甜宠爽文】\n十八线女明星宋尔尔被公司塞进恋综当炮灰，节目组想拿她祭天，前任想踩她洗白，黑粉等着看她翻车。\n结果直播第一天，宋尔尔彻底不装了。\n男嘉宾问她理想型，"
         }
       ],
-      "dropped_books": [],
-      "top_risers": [],
+      "top_risers": [
+        {
+          "title": "影帝被鬼索命，五岁幼崽拿剑劈瓜",
+          "book_id": 13758519,
+          "rank_change": 1
+        }
+      ],
       "top_fallers": [],
-      "heat_leaders": [],
-      "summary": "「娱乐明星」新上榜 《影帝被鬼索命，五岁幼崽拿剑劈瓜》。",
+      "heat_leaders": [
+        {
+          "title": "影帝被鬼索命，五岁幼崽拿剑劈瓜",
+          "book_id": 13758519,
+          "heat_change": 1
+        }
+      ],
+      "summary": "「娱乐明星」《全网黑上恋综后，我爆红了》 掉出榜单；《影帝被鬼索命，五岁幼崽拿剑劈瓜》上升1位领涨；《影帝被鬼索命，五岁幼崽拿剑劈瓜》热度+1。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 1,
-        "title": "全网黑上恋综后，我爆红了",
-        "book_id": 12265578,
-        "url": "https://www.qimao.com/shuku/12265578/",
-        "author": "青史上",
-        "author_url": "https://www.qimao.com/zuozhe/%E9%9D%92%E5%8F%B2%E4%B8%8A_14/",
-        "major": "现代言情",
-        "minor": "娱乐明星",
-        "major_id": 1,
-        "minor_id": 13,
-        "minor_url": "https://www.qimao.com/shuku/a-1-13-a-a-a-a-click-1/",
-        "status": "已完结",
-        "word_count_text": "75.43万字",
-        "word_count": 754300,
-        "heat": 0,
-        "platform_trend": "",
-        "badge": "蝉联榜首",
-        "intro": "【娱乐圈+恋综直播+嘴替女主+黑红逆袭+甜宠爽文】\n十八线女明星宋尔尔被公司塞进恋综当炮灰，节目组想拿她祭天，前任想踩她洗白，黑粉等着看她翻车。\n结果直播第一天，宋尔尔彻底不装了。\n男嘉宾问她理想型，她认真回答：“活的，男的，不借钱的。”\n主持人让她评价前任，她微笑：“他像二维码，不扫不知道多恶心。”\n全网原本准备开骂，结果越看越上头：姐，你别退圈了，互联网不能没有你！\n从万人嫌到全网亲友团，宋尔尔靠一张嘴癫翻恋综，也顺手把那个高冷影帝拐回了家。",
-        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4089/12265578_360x480.jpg?time=1793589222",
-        "latest_chapter": " 第362章  顾南舟的独白4",
-        "updated_at": "2026-11-01 23:53:05",
-        "rank_change": 0,
-        "heat_change": 0,
-        "is_new": false,
-        "boards_count": 1,
-        "stale_update": true,
-        "category": "娱乐明星"
-      },
-      {
-        "rank": 4,
+        "rank": 3,
         "title": "影帝被鬼索命，五岁幼崽拿剑劈瓜",
         "book_id": 13758519,
         "url": "https://www.qimao.com/shuku/13758519/",
@@ -73,18 +57,18 @@
         "minor_id": 13,
         "minor_url": "https://www.qimao.com/shuku/a-1-13-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "35.54万字",
-        "word_count": 355400,
-        "heat": 0,
-        "platform_trend": "",
+        "word_count_text": "36.22万字",
+        "word_count": 362200,
+        "heat": 1,
+        "platform_trend": "rise",
         "badge": "",
         "intro": "坏消息：前双料影帝顾寒洲糊透了，要去灵异娃综送死。\n好消息：他有个五岁半的亲闺女。\n更坏的消息：闺女连十以内的加减法都不会算。\n大家等着看父女俩在古宅被吓哭，画风却完全跑偏。\n（房梁女鬼欲索命）\n初一拔出金光闪闪的千年法器，一剑劈开大西瓜。\n女鬼：尊重一下我的职业好吗？！\n（流量小花放婴灵）\n初一徒手将恶鬼捏成核桃大小，塞进废弃奶粉罐。\n小花：这剧本不对啊！\n（千年鬼王放大招）\n初一气呼呼甩出五雷符，踩在鬼王头上。\n“你弄坏了我一千八百八的新裙子！赔钱！”\n鬼王：你礼貌吗？\n别人上娃综九死一生，初一上娃综进货进到手软。\n后来玄学界泰斗排队登门求教。\n顾寒洲无奈鞠躬：“各位爷行行好，我闺女正为幼儿园算术题哭呢！”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4587/13758519_360x480.jpg?time=1792403995",
-        "latest_chapter": " 第131章  考场重地，严禁玩火！",
-        "updated_at": "2026-11-30 00:54:03",
-        "rank_change": 0,
-        "heat_change": 0,
-        "is_new": true,
+        "latest_chapter": " 第133章  坏蛋还想留级？开除学籍！",
+        "updated_at": "2026-12-01 01:19:04",
+        "rank_change": 1,
+        "heat_change": 1,
+        "is_new": false,
         "boards_count": 1,
         "stale_update": false,
         "category": "娱乐明星"

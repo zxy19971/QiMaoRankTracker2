@@ -8,26 +8,38 @@
     "period": "month",
     "period_name": "月榜"
   },
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "category": {
     "name": "王朝争霸",
     "major": "玄幻奇幻",
     "count": 1,
-    "total_heat": 171000,
+    "total_heat": 289000,
     "trend": {
       "new_count": 0,
       "dropped_count": 0,
       "new_books": [],
       "dropped_books": [],
       "top_risers": [],
-      "top_fallers": [],
-      "heat_leaders": [],
-      "summary": "「王朝争霸」榜单结构稳定，无明显变动。",
+      "top_fallers": [
+        {
+          "title": "铸神朝",
+          "book_id": 13527720,
+          "rank_change": -6
+        }
+      ],
+      "heat_leaders": [
+        {
+          "title": "铸神朝",
+          "book_id": 13527720,
+          "heat_change": 118000
+        }
+      ],
+      "summary": "「王朝争霸」《铸神朝》下滑6位；《铸神朝》热度+118000。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 9,
+        "rank": 15,
         "title": "铸神朝",
         "book_id": 13527720,
         "url": "https://www.qimao.com/shuku/13527720/",
@@ -39,17 +51,17 @@
         "minor_id": 218,
         "minor_url": "https://www.qimao.com/shuku/a-202-218-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "48.47万字",
-        "word_count": 484700,
-        "heat": 171000,
+        "word_count_text": "49.72万字",
+        "word_count": 497200,
+        "heat": 289000,
         "platform_trend": "rise",
-        "badge": "飙升74名",
+        "badge": "",
         "intro": "前一世，镇北侯方瑾年被小公主和她的青梅竹马联手污蔑造反，家破人亡。\n这一世，重生在与小公主洞房花烛之夜，那么，先阉了她的青梅竹马。\n然后，造反。\n他要建立最大最强的——神朝。",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4510/13527720_360x480.jpg?time=1789977110",
-        "latest_chapter": " 第213章  新王登基",
-        "updated_at": "2026-11-29 13:57:04",
-        "rank_change": 0,
-        "heat_change": 0,
+        "latest_chapter": " 第219章  终于有人反了",
+        "updated_at": "2026-12-01 14:57:04",
+        "rank_change": -6,
+        "heat_change": 118000,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,
