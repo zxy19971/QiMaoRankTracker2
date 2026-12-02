@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-03",
+  "board": "girl-new-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 2,
+    "dropped_count": 2,
+    "avg_heat": 66300,
+    "total_heat": 1326000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "宫闱宅斗",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "冷宫三年无所出，胖皇后死遁杀疯了",
+            "book_id": 13597167
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "镇远侯家的寡嫂杀疯了",
+            "book_id": 13449312,
+            "rank_change": 7
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "枕边奴",
+            "book_id": 13537935,
+            "rank_change": -2
+          },
+          {
+            "title": "皇后令",
+            "book_id": 13424982,
+            "rank_change": -1
+          },
+          {
+            "title": "夺妻色",
+            "book_id": 13378512,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "镇远侯家的寡嫂杀疯了",
+            "book_id": 13449312,
+            "heat_change": 80000
+          },
+          {
+            "title": "夺妻色",
+            "book_id": 13378512,
+            "heat_change": 7000
+          },
+          {
+            "title": "禁庭春",
+            "book_id": 13278996,
+            "heat_change": 4000
+          }
+        ],
+        "summary": "「宫闱宅斗」新上榜 《冷宫三年无所出，胖皇后死遁杀疯了》；《镇远侯家的寡嫂杀疯了》上升7位领涨；《枕边奴》下滑2位；《镇远侯家的寡嫂杀疯了》热度+80000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "总裁豪门",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 2,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "霍先生等她离婚很久了",
+            "book_id": 13779519,
+            "intro": "【清醒决绝多身份女主vs嘴硬心软鉴宝收藏家男主】\n【前夫追妻火葬场/男主暗恋蓄谋已久/二婚/双洁】\n苏瓷嫁给周寒声三年，做了三年全职太太。\n他却当众贬低她：“一个没上过班的家庭主妇而已，配叫爱人？”\n"
+          },
+          {
+            "title": "只是生理性喜欢，陆总怎么沦陷了",
+            "book_id": 13424436,
+            "intro": "宴书意和陆淮联姻三年，\n床上激情缠绵，床下只谈工作，是最默契的合作对象。\n随着陆淮的初恋回国，宴书意又意外查出怀孕，这层最稳固的联姻关系变得岌岌可危。\n身为豪门世族从小严苛培养的继承人，宴书意分析利弊"
+          }
+        ],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "婚前不熟，婚后失控",
+            "book_id": 13300485,
+            "rank_change": -1
+          },
+          {
+            "title": "谢总，夫人已改嫁，让你跪远点",
+            "book_id": 13156719,
+            "rank_change": -1
+          },
+          {
+            "title": "婚尽，周总却对前妻念念不忘了",
+            "book_id": 13484496,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "婚前不熟，婚后失控",
+            "book_id": 13300485,
+            "heat_change": -11000
+          },
+          {
+            "title": "夫人反差太大，司总沦陷了！",
+            "book_id": 13030701,
+            "heat_change": -4000
+          },
+          {
+            "title": "霍总别跪了，你老婆在参加国宴",
+            "book_id": 13614846,
+            "heat_change": -2000
+          }
+        ],
+        "summary": "「总裁豪门」《霍先生等她离婚很久了》、《只是生理性喜欢，陆总怎么沦陷了》 掉出榜单；《婚前不熟，婚后失控》下滑1位；《婚前不熟，婚后失控》热度-11000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "年代重生",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "六零随军：大小姐她美貌动人",
+            "book_id": 13776792,
+            "rank_change": 4
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "六零随军：大小姐她美貌动人",
+            "book_id": 13776792,
+            "heat_change": 17000
+          },
+          {
+            "title": "八零媳妇太勾人，裴教授每天都在破防",
+            "book_id": 13716891,
+            "heat_change": 6000
+          }
+        ],
+        "summary": "「年代重生」《六零随军：大小姐她美貌动人》上升4位领涨；《六零随军：大小姐她美貌动人》热度+17000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古代情缘",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "世子妃掐指一算，全京城百无禁忌",
+            "book_id": 13539387
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "地狱归，驭百鬼，王妃回京后杀疯了",
+            "book_id": 13123449,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [],
+        "summary": "「古代情缘」新上榜 《世子妃掐指一算，全京城百无禁忌》；《地狱归，驭百鬼，王妃回京后杀疯了》下滑1位。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "种田经商",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "白捡七个崽，我摆摊成了全京首富",
+            "book_id": 13540389,
+            "rank_change": -5
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "白捡七个崽，我摆摊成了全京首富",
+            "book_id": 13540389,
+            "heat_change": -10000
+          }
+        ],
+        "summary": "「种田经商」《白捡七个崽，我摆摊成了全京首富》下滑5位；《白捡七个崽，我摆摊成了全京首富》热度-10000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "玄幻仙侠",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "四岁姑奶奶，叼奶瓶带全族飞升啦",
+            "book_id": 13172136,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "四岁姑奶奶，叼奶瓶带全族飞升啦",
+            "book_id": 13172136,
+            "heat_change": -2000
+          }
+        ],
+        "summary": "「玄幻仙侠」《四岁姑奶奶，叼奶瓶带全族飞升啦》下滑2位；《四岁姑奶奶，叼奶瓶带全族飞升啦》热度-2000。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

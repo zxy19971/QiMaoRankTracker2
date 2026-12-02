@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-03",
+  "board": "girl-update-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 2,
+    "dropped_count": 2,
+    "avg_heat": 1,
+    "total_heat": 27,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "宫闱宅斗",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "禁庭春",
+            "book_id": 13278996,
+            "rank_change": 2
+          },
+          {
+            "title": "侯爷绝嗣？好孕丫鬟又又又是喜脉",
+            "book_id": 12583887,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "凰宫梦",
+            "book_id": 1836527,
+            "rank_change": -1
+          },
+          {
+            "title": "母凭女贵",
+            "book_id": 12800205,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "禁庭春",
+            "book_id": 13278996,
+            "heat_change": 2
+          },
+          {
+            "title": "皇叔借点功德，王妃把符画猛了",
+            "book_id": 1803283,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「宫闱宅斗」《禁庭春》上升2位领涨；《凰宫梦》下滑1位；《禁庭春》热度+2。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "总裁豪门",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "渣夫逼我假离婚？真离另嫁他悔疯！",
+            "book_id": 13071267
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "离婚后她惊艳了世界",
+            "book_id": 222767,
+            "intro": "隐婚三年，他突然提出离婚，苏婳忍痛一笑，拿钱走人，从此踏上开挂之路，修宝，鉴宝，轻松玩转古玩界。\n离婚后的某霸总，看着电视里艳惊四座的前妻，悔不当初。\n他化身妻奴，满世界追着她跑，“老婆，心给你，命给"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "她玩火",
+            "book_id": 12264417,
+            "rank_change": 3
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "她玩火",
+            "book_id": 12264417,
+            "heat_change": 2
+          },
+          {
+            "title": "霍二爷，新婚请克制！",
+            "book_id": 10373634,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「总裁豪门」新上榜 《渣夫逼我假离婚？真离另嫁他悔疯！》；《离婚后她惊艳了世界》 掉出榜单；《她玩火》上升3位领涨；《她玩火》热度+2。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古代情缘",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "折婢骨",
+            "book_id": 12107619,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "新婚夜流放，飒爽太子妃种出西北大仓！",
+            "book_id": 13463133,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "新婚夜流放，飒爽太子妃种出西北大仓！",
+            "book_id": 13463133,
+            "heat_change": 2
+          }
+        ],
+        "summary": "「古代情缘」《折婢骨》上升1位领涨；《新婚夜流放，飒爽太子妃种出西北大仓！》下滑2位；《新婚夜流放，飒爽太子妃种出西北大仓！》热度+2。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "年代重生",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "领证日换嫁首长，随军后我连生两胎",
+            "book_id": 11835048,
+            "rank_change": -1
+          },
+          {
+            "title": "凝脂美人在七零：随军海岛甜翻天",
+            "book_id": 13686789,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "带着空间去下乡，生财暴富撩糙汉！",
+            "book_id": 13470801,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「年代重生」《领证日换嫁首长，随军后我连生两胎》下滑1位；《带着空间去下乡，生财暴富撩糙汉！》热度-1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "玄幻仙侠",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "夺我神兽？废物二小姐不装了",
+            "book_id": 12905865
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「玄幻仙侠」新上榜 《夺我神兽？废物二小姐不装了》。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "现实故事",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "展翼",
+            "book_id": 13734264,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "展翼",
+            "book_id": 13734264,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「现实故事」《展翼》下滑2位；《展翼》热度+1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "权谋天下",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "登凰台",
+            "book_id": 2042969,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "登凰台",
+            "book_id": 2042969,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「权谋天下」《登凰台》下滑1位；《登凰台》热度+1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "娱乐明星",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "影帝被鬼索命，五岁幼崽拿剑劈瓜",
+            "book_id": 13758519,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「娱乐明星」《影帝被鬼索命，五岁幼崽拿剑劈瓜》热度-1。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

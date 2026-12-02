@@ -8,12 +8,12 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "category": {
     "name": "古典仙侠",
     "major": "武侠仙侠",
     "count": 2,
-    "total_heat": 38000,
+    "total_heat": 34000,
     "trend": {
       "new_count": 0,
       "dropped_count": 0,
@@ -24,27 +24,32 @@
         {
           "title": "大道仙炉",
           "book_id": 13309743,
-          "rank_change": -1
+          "rank_change": -5
         },
         {
           "title": "长生隐仙",
           "book_id": 13425288,
-          "rank_change": -1
+          "rank_change": -2
         }
       ],
       "heat_leaders": [
         {
           "title": "大道仙炉",
           "book_id": 13309743,
-          "heat_change": -2000
+          "heat_change": -3000
+        },
+        {
+          "title": "长生隐仙",
+          "book_id": 13425288,
+          "heat_change": -1000
         }
       ],
-      "summary": "「古典仙侠」《大道仙炉》下滑1位；《大道仙炉》热度-2000。",
+      "summary": "「古典仙侠」《大道仙炉》下滑5位；《大道仙炉》热度-3000。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 7,
+        "rank": 12,
         "title": "大道仙炉",
         "book_id": 13309743,
         "url": "https://www.qimao.com/shuku/13309743/",
@@ -56,24 +61,24 @@
         "minor_id": 52,
         "minor_url": "https://www.qimao.com/shuku/a-205-52-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "42.27万字",
-        "word_count": 422700,
-        "heat": 23000,
+        "word_count_text": "42.7万字",
+        "word_count": 427000,
+        "heat": 20000,
         "platform_trend": "drop",
         "badge": "",
         "intro": "一朝穿成苍云宗杂役，随时都会被杀，偏遇上疯批师姐　，甩锅杀人不眨眼……\n李元最大的梦想，是早日晋升正式弟子　，像人一样活着，奈何资质平庸，缺乏资源。\n偶然发现神秘小黑罐，废丹放进去，转眼变成极品丹药……\n一夜突破，拿捏师姐，修法炼丹　，问道长生　，从此踏上一条无敌仙路！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4437/13309743_360x480.jpg?time=1794896092",
-        "latest_chapter": " 第199章  梦神幽现身，剑斩化神！",
-        "updated_at": "2026-11-30 23:28:03",
-        "rank_change": -1,
-        "heat_change": -2000,
+        "latest_chapter": " 第201章  箓催天，单手撼秘术！",
+        "updated_at": "2026-12-02 22:43:03",
+        "rank_change": -5,
+        "heat_change": -3000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
         "category": "古典仙侠"
       },
       {
-        "rank": 16,
+        "rank": 18,
         "title": "长生隐仙",
         "book_id": 13425288,
         "url": "https://www.qimao.com/shuku/13425288/",
@@ -85,17 +90,17 @@
         "minor_id": 52,
         "minor_url": "https://www.qimao.com/shuku/a-205-52-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "35.44万字",
-        "word_count": 354400,
-        "heat": 15000,
+        "word_count_text": "35.85万字",
+        "word_count": 358500,
+        "heat": 14000,
         "platform_trend": "drop",
         "badge": "",
         "intro": "【凡人修仙】【长生流】【无系统】【苟道无敌】【有血有肉】【忍无可忍，则无需再忍】\n永生者林奇，本打算静静苟过万年。\n直到一名凡人老者，赠他一碗热面，一袭书生袍，轻声道一句：“留下吧。”\n他死了。那是林奇第一次落泪。\n漫长岁月里他渐渐懂得：永生是蛰伏苟存，生命却是激情和不屈。\n悠悠万载，始终是当年那一碗热面，让他未曾冷漠成一块顽石，心底长存那一丝，属于人类的温热。",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4476/13425288_360x480.jpg?time=1792569254",
-        "latest_chapter": " 第167章  想好了",
-        "updated_at": "2026-12-01 11:13:03",
-        "rank_change": -1,
-        "heat_change": 0,
+        "latest_chapter": " 第169章  虫母的快乐新生活",
+        "updated_at": "2026-12-02 10:19:04",
+        "rank_change": -2,
+        "heat_change": -1000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,

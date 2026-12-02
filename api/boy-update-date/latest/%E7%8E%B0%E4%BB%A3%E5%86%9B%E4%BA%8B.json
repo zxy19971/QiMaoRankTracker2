@@ -8,7 +8,7 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "category": {
     "name": "现代军事",
     "major": "军事",
@@ -24,22 +24,16 @@
         {
           "title": "三百斤入伍，首长让我当女军医？",
           "book_id": 13346439,
-          "rank_change": -2
+          "rank_change": -1
         }
       ],
-      "heat_leaders": [
-        {
-          "title": "三百斤入伍，首长让我当女军医？",
-          "book_id": 13346439,
-          "heat_change": -2
-        }
-      ],
-      "summary": "「现代军事」《三百斤入伍，首长让我当女军医？》下滑2位；《三百斤入伍，首长让我当女军医？》热度-2。",
+      "heat_leaders": [],
+      "summary": "「现代军事」《三百斤入伍，首长让我当女军医？》下滑1位。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 5,
+        "rank": 6,
         "title": "三百斤入伍，首长让我当女军医？",
         "book_id": 13346439,
         "url": "https://www.qimao.com/shuku/13346439/",
@@ -60,8 +54,8 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4449/13346439_360x480.jpg?time=1791973917",
         "latest_chapter": " 第260章  往后还有更远的路，谁也别掉队",
         "updated_at": "2026-11-30 10:01:05",
-        "rank_change": -2,
-        "heat_change": -2,
+        "rank_change": -1,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,

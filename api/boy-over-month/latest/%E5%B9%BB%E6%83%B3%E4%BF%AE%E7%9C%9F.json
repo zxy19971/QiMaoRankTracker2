@@ -8,7 +8,7 @@
     "period": "month",
     "period_name": "月榜"
   },
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "category": {
     "name": "幻想修真",
     "major": "武侠仙侠",
@@ -20,21 +20,9 @@
       "new_books": [],
       "dropped_books": [],
       "top_risers": [],
-      "top_fallers": [
-        {
-          "title": "师叔，你的法宝太不正经了",
-          "book_id": 1867139,
-          "rank_change": -1
-        }
-      ],
-      "heat_leaders": [
-        {
-          "title": "师叔，你的法宝太不正经了",
-          "book_id": 1867139,
-          "heat_change": 738000
-        }
-      ],
-      "summary": "「幻想修真」《师叔，你的法宝太不正经了》下滑1位；《师叔，你的法宝太不正经了》热度+738000。",
+      "top_fallers": [],
+      "heat_leaders": [],
+      "summary": "「幻想修真」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
@@ -60,8 +48,8 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/598/1793590_360x480.jpg?time=1747289297",
         "latest_chapter": " 第2171章  周岁又周年（全剧终）",
         "updated_at": "2026-11-03 21:21:19",
-        "rank_change": -1,
-        "heat_change": 738000,
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
         "stale_update": true,

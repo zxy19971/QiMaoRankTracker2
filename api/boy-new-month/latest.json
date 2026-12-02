@@ -8,7 +8,7 @@
     "period": "month",
     "period_name": "月榜"
   },
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "types": [
     {
       "name": "全部",
@@ -45,10 +45,6 @@
     {
       "name": "乡村生活",
       "url": "api/boy-new-month/latest/%E4%B9%A1%E6%9D%91%E7%94%9F%E6%B4%BB.json"
-    },
-    {
-      "name": "王朝争霸",
-      "url": "api/boy-new-month/latest/%E7%8E%8B%E6%9C%9D%E4%BA%89%E9%9C%B8.json"
     },
     {
       "name": "东方玄幻",

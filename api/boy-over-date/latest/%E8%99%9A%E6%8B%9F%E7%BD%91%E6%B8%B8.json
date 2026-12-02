@@ -8,7 +8,7 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "category": {
     "name": "虚拟网游",
     "major": "游戏",
@@ -20,21 +20,9 @@
       "new_books": [],
       "dropped_books": [],
       "top_risers": [],
-      "top_fallers": [
-        {
-          "title": "网游之全服公敌",
-          "book_id": 221137,
-          "rank_change": -1
-        }
-      ],
-      "heat_leaders": [
-        {
-          "title": "网游之全服公敌",
-          "book_id": 221137,
-          "heat_change": 1000
-        }
-      ],
-      "summary": "「虚拟网游」《网游之全服公敌》下滑1位；《网游之全服公敌》热度+1000。",
+      "top_fallers": [],
+      "heat_leaders": [],
+      "summary": "「虚拟网游」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
@@ -54,14 +42,14 @@
         "word_count_text": "174.8万字",
         "word_count": 1748000,
         "heat": 52000,
-        "platform_trend": "rise",
+        "platform_trend": "drop",
         "badge": "",
         "intro": "这是一个难度极其离谱的游戏，如果你没足够的能耐，村都别想出去！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/80/239096_1644457932_360x480.jpg",
         "latest_chapter": " 第763章  江天帝的故事（大结局）",
         "updated_at": "2023-01-31 17:46:06",
-        "rank_change": -1,
-        "heat_change": 1000,
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 1,
         "stale_update": true,

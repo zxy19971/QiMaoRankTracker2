@@ -8,31 +8,38 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "category": {
     "name": "权谋天下",
     "major": "古代言情",
     "count": 1,
-    "total_heat": 0,
+    "total_heat": 1,
     "trend": {
-      "new_count": 1,
+      "new_count": 0,
       "dropped_count": 0,
-      "new_books": [
-        {
-          "title": "登凰台",
-          "book_id": 2042969
-        }
-      ],
+      "new_books": [],
       "dropped_books": [],
       "top_risers": [],
-      "top_fallers": [],
-      "heat_leaders": [],
-      "summary": "「权谋天下」新上榜 《登凰台》。",
+      "top_fallers": [
+        {
+          "title": "登凰台",
+          "book_id": 2042969,
+          "rank_change": -1
+        }
+      ],
+      "heat_leaders": [
+        {
+          "title": "登凰台",
+          "book_id": 2042969,
+          "heat_change": 1
+        }
+      ],
+      "summary": "「权谋天下」《登凰台》下滑1位；《登凰台》热度+1。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 5,
+        "rank": 6,
         "title": "登凰台",
         "book_id": 2042969,
         "url": "https://www.qimao.com/shuku/2042969/",
@@ -46,16 +53,16 @@
         "status": "连载中",
         "word_count_text": "32.77万字",
         "word_count": 327700,
-        "heat": 0,
-        "platform_trend": "",
-        "badge": "最新上榜",
+        "heat": 1,
+        "platform_trend": "drop",
+        "badge": "",
         "intro": "【背负家国仇恨的女将军VS阴湿疯批权臣，青梅竹马+久别重逢+复仇+权谋+双强】\n裴清晏和云铮年少相识，是长安城所有人眼中的金童玉女，可一朝变故，青梅竹马成了此生宿敌，二人一个长安，一个边关，立誓不复相见。\n五年后，边关战乱，裴清晏从战功赫赫的女将军成了阶下囚命悬一线，而曾经意气风发的云铮成了阴湿疯批人人畏惧的权臣。\n二人狱中重逢，一个带着利用之心多番试探；一个碍于情势不敢透露半分感情……",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/850/2548786_360x480.jpg?time=1754363845",
         "latest_chapter": " 第175章  后记",
         "updated_at": "2026-11-30 22:21:05",
-        "rank_change": 0,
-        "heat_change": 0,
-        "is_new": true,
+        "rank_change": -1,
+        "heat_change": 1,
+        "is_new": false,
         "boards_count": 1,
         "stale_update": false,
         "category": "权谋天下"

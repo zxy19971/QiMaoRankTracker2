@@ -8,8 +8,8 @@
     "period": "month",
     "period_name": "月榜"
   },
-  "date": "2026-12-01",
-  "prev_date": "2026-11-30",
+  "date": "2026-12-03",
+  "prev_date": "2026-12-01",
   "books": [
     {
       "rank": 1,
@@ -34,7 +34,7 @@
       "latest_chapter": " 第2996章  往后余生，逍遥无拘",
       "updated_at": "2026-10-23 07:02:23",
       "rank_change": 0,
-      "heat_change": -4591000,
+      "heat_change": 0,
       "is_new": false,
       "boards_count": 4,
       "stale_update": true,
@@ -63,7 +63,7 @@
       "latest_chapter": " 第3863章  另一个世界（大结局）",
       "updated_at": "2026-04-22 00:17:41",
       "rank_change": 0,
-      "heat_change": -1664000,
+      "heat_change": 0,
       "is_new": false,
       "boards_count": 4,
       "stale_update": true,
@@ -91,8 +91,8 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/71/212005_360x480.jpg?time=1638353695",
       "latest_chapter": " 第3704章  前路在何方？（大结局）",
       "updated_at": "2026-10-01 20:51:29",
-      "rank_change": 5,
-      "heat_change": 3050000,
+      "rank_change": 0,
+      "heat_change": 0,
       "is_new": false,
       "boards_count": 4,
       "stale_update": true,
@@ -120,8 +120,8 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/598/1793590_360x480.jpg?time=1747289297",
       "latest_chapter": " 第2171章  周岁又周年（全剧终）",
       "updated_at": "2026-11-03 21:21:19",
-      "rank_change": -1,
-      "heat_change": 738000,
+      "rank_change": 0,
+      "heat_change": 0,
       "is_new": false,
       "boards_count": 2,
       "stale_update": true,
@@ -149,8 +149,8 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/810/2429111_360x480.jpg?time=1757065054",
       "latest_chapter": " 第1045章  他是神（大结局）",
       "updated_at": "2026-11-06 00:27:08",
-      "rank_change": -1,
-      "heat_change": 226000,
+      "rank_change": 0,
+      "heat_change": 0,
       "is_new": false,
       "boards_count": 2,
       "stale_update": true,
@@ -180,7 +180,7 @@
       "updated_at": "2026-10-31 16:27:31",
       "rank_change": 0,
       "heat_change": 0,
-      "is_new": true,
+      "is_new": false,
       "boards_count": 3,
       "stale_update": true,
       "category": "东方玄幻"
@@ -207,8 +207,8 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/860/2577837_360x480.jpg?time=1756131016",
       "latest_chapter": " 第962章  混成圣宫，仙福永享（大结局）",
       "updated_at": "2026-04-02 18:35:10",
-      "rank_change": -2,
-      "heat_change": -1123000,
+      "rank_change": 0,
+      "heat_change": 0,
       "is_new": false,
       "boards_count": 2,
       "stale_update": true,
@@ -236,8 +236,8 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/464/1391957_360x480.jpg?time=1734693379",
       "latest_chapter": " 第2753章  前往上苍之上（大结局）",
       "updated_at": "2026-08-31 16:32:19",
-      "rank_change": -2,
-      "heat_change": -1398000,
+      "rank_change": 0,
+      "heat_change": 0,
       "is_new": false,
       "boards_count": 2,
       "stale_update": true,
@@ -265,8 +265,8 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/72/214711_360x480.jpg?time=1638353151",
       "latest_chapter": " 第6329章  至尊神位，万世之主！",
       "updated_at": "2026-10-31 21:36:37",
-      "rank_change": -2,
-      "heat_change": -1824000,
+      "rank_change": 0,
+      "heat_change": 0,
       "is_new": false,
       "boards_count": 2,
       "stale_update": true,
@@ -294,8 +294,8 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/596/1786901_360x480.jpg?time=1741945783",
       "latest_chapter": " 第1257章  番外三：星辰大海",
       "updated_at": "2026-03-31 22:07:15",
-      "rank_change": -1,
-      "heat_change": -1300000,
+      "rank_change": 0,
+      "heat_change": 0,
       "is_new": false,
       "boards_count": 2,
       "stale_update": true,
@@ -323,8 +323,8 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/463/1386980_360x480.jpg?time=1697014079",
       "latest_chapter": " 第1634章  番外——十年后",
       "updated_at": "2025-03-03 00:03:29",
-      "rank_change": 2,
-      "heat_change": -274000,
+      "rank_change": 0,
+      "heat_change": 0,
       "is_new": false,
       "boards_count": 3,
       "stale_update": true,
@@ -352,8 +352,8 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3280/9839805_360x480.jpg?time=1772734262",
       "latest_chapter": " 第962章  后记+完本感言",
       "updated_at": "2026-11-08 00:07:18",
-      "rank_change": -2,
-      "heat_change": -859000,
+      "rank_change": 0,
+      "heat_change": 0,
       "is_new": false,
       "boards_count": 2,
       "stale_update": true,
@@ -376,14 +376,14 @@
       "word_count": 6646200,
       "heat": 2382000,
       "platform_trend": "drop",
-      "badge": "最新上榜",
+      "badge": "",
       "intro": "“秦玄，我要你助我修行！”\n“要多久？”\n“不会很久，三百年就行！”\n女帝自上界降临，要与下界少年秦玄双修。\n少年秦玄虽极力反抗，终沦为女帝炉鼎整整三百年！\n绝望之际，女帝以星辰为骨，混沌为肉，为秦玄重塑无敌之身，自此少年鱼飞龙门，鲸吞天地！\n“我有一尊炼神鼎，可炼妖、炼仙，熔炼乾坤万物！”",
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/554/1661549_360x480.jpg?time=1741244455",
       "latest_chapter": " 第3247章  飞升仙界（终章）",
       "updated_at": "2026-11-30 02:32:23",
       "rank_change": 0,
       "heat_change": 0,
-      "is_new": true,
+      "is_new": false,
       "boards_count": 2,
       "stale_update": false,
       "category": "东方玄幻"
@@ -410,8 +410,8 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/173/517384_360x480.jpg?time=1701050600",
       "latest_chapter": " 第2590章  圆满。",
       "updated_at": "2025-12-15 11:18:20",
-      "rank_change": -3,
-      "heat_change": -1012000,
+      "rank_change": 0,
+      "heat_change": 0,
       "is_new": false,
       "boards_count": 2,
       "stale_update": true,
@@ -439,8 +439,8 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/77/230791_360x480.jpg?time=1638497797",
       "latest_chapter": " 第2210章  星耀终结",
       "updated_at": "2024-08-28 22:04:25",
-      "rank_change": 5,
-      "heat_change": 139000,
+      "rank_change": 0,
+      "heat_change": 0,
       "is_new": false,
       "boards_count": 3,
       "stale_update": true,
@@ -468,8 +468,8 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/69/204271_360x480.jpg?time=1638355449",
       "latest_chapter": " 第1179章  或许我可以给你答案（全书完）",
       "updated_at": "2021-10-12 11:14:06",
-      "rank_change": 3,
-      "heat_change": -73000,
+      "rank_change": 0,
+      "heat_change": 0,
       "is_new": false,
       "boards_count": 3,
       "stale_update": true,
@@ -497,8 +497,8 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/522/1565527_360x480.jpg?time=1747072818",
       "latest_chapter": " 第2448章  终战:时空圆满",
       "updated_at": "2026-10-01 00:02:31",
-      "rank_change": -3,
-      "heat_change": -905000,
+      "rank_change": 0,
+      "heat_change": 0,
       "is_new": false,
       "boards_count": 2,
       "stale_update": true,
@@ -521,14 +521,14 @@
       "word_count": 3095600,
       "heat": 1749000,
       "platform_trend": "drop",
-      "badge": "最新上榜",
+      "badge": "",
       "intro": "（新书：都市纯阳野仙，欢迎小伙伴们的支持）林子东遭女友背叛，侥幸得到修仙传承，他幻想中的修仙是小说中那般神挡杀神佛挡杀佛，逍遥世间，怎么到了自己这里全是美人关？",
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/907/2718192_360x480.jpg?time=1770139124",
       "latest_chapter": " 第1491章  大婚（大结局）",
       "updated_at": "2026-11-30 06:12:12",
       "rank_change": 0,
       "heat_change": 0,
-      "is_new": true,
+      "is_new": false,
       "boards_count": 2,
       "stale_update": false,
       "category": "都市高武"
@@ -555,8 +555,8 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/822/2463092_360x480.jpg?time=1761124724",
       "latest_chapter": " 第1074章  仙人也折腰(终)",
       "updated_at": "2026-09-06 08:21:09",
-      "rank_change": -2,
-      "heat_change": -481000,
+      "rank_change": 0,
+      "heat_change": 0,
       "is_new": false,
       "boards_count": 2,
       "stale_update": true,
@@ -586,7 +586,7 @@
       "updated_at": "2023-02-18 08:11:26",
       "rank_change": 0,
       "heat_change": 0,
-      "is_new": true,
+      "is_new": false,
       "boards_count": 2,
       "stale_update": true,
       "category": "热血校园"
@@ -599,56 +599,14 @@
       "count": 6,
       "total_heat": 30099000,
       "trend": {
-        "new_count": 2,
+        "new_count": 0,
         "dropped_count": 0,
-        "new_books": [
-          {
-            "title": "极道剑尊",
-            "book_id": 219040
-          },
-          {
-            "title": "炼神鼎",
-            "book_id": 1850695
-          }
-        ],
+        "new_books": [],
         "dropped_books": [],
-        "top_risers": [
-          {
-            "title": "葬天神帝",
-            "book_id": 213697,
-            "rank_change": 5
-          }
-        ],
-        "top_fallers": [
-          {
-            "title": "玲珑塔",
-            "book_id": 1754203,
-            "rank_change": -2
-          },
-          {
-            "title": "武逆九千界",
-            "book_id": 215086,
-            "rank_change": -2
-          }
-        ],
-        "heat_leaders": [
-          {
-            "title": "葬天神帝",
-            "book_id": 213697,
-            "heat_change": 3050000
-          },
-          {
-            "title": "武逆九千界",
-            "book_id": 215086,
-            "heat_change": -1824000
-          },
-          {
-            "title": "荒古武神",
-            "book_id": 216404,
-            "heat_change": -1664000
-          }
-        ],
-        "summary": "「东方玄幻」新上榜 《极道剑尊》、《炼神鼎》；《葬天神帝》上升5位领涨；《玲珑塔》下滑2位；《葬天神帝》热度+3050000。",
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「东方玄幻」榜单结构稳定，无明显变动。",
         "ai_source": "rule"
       },
       "books": [
@@ -675,7 +633,7 @@
           "latest_chapter": " 第3863章  另一个世界（大结局）",
           "updated_at": "2026-04-22 00:17:41",
           "rank_change": 0,
-          "heat_change": -1664000,
+          "heat_change": 0,
           "is_new": false,
           "boards_count": 4,
           "stale_update": true,
@@ -703,8 +661,8 @@
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/71/212005_360x480.jpg?time=1638353695",
           "latest_chapter": " 第3704章  前路在何方？（大结局）",
           "updated_at": "2026-10-01 20:51:29",
-          "rank_change": 5,
-          "heat_change": 3050000,
+          "rank_change": 0,
+          "heat_change": 0,
           "is_new": false,
           "boards_count": 4,
           "stale_update": true,
@@ -734,7 +692,7 @@
           "updated_at": "2026-10-31 16:27:31",
           "rank_change": 0,
           "heat_change": 0,
-          "is_new": true,
+          "is_new": false,
           "boards_count": 3,
           "stale_update": true,
           "category": "东方玄幻"
@@ -761,8 +719,8 @@
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/464/1391957_360x480.jpg?time=1734693379",
           "latest_chapter": " 第2753章  前往上苍之上（大结局）",
           "updated_at": "2026-08-31 16:32:19",
-          "rank_change": -2,
-          "heat_change": -1398000,
+          "rank_change": 0,
+          "heat_change": 0,
           "is_new": false,
           "boards_count": 2,
           "stale_update": true,
@@ -790,8 +748,8 @@
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/72/214711_360x480.jpg?time=1638353151",
           "latest_chapter": " 第6329章  至尊神位，万世之主！",
           "updated_at": "2026-10-31 21:36:37",
-          "rank_change": -2,
-          "heat_change": -1824000,
+          "rank_change": 0,
+          "heat_change": 0,
           "is_new": false,
           "boards_count": 2,
           "stale_update": true,
@@ -814,14 +772,14 @@
           "word_count": 6646200,
           "heat": 2382000,
           "platform_trend": "drop",
-          "badge": "最新上榜",
+          "badge": "",
           "intro": "“秦玄，我要你助我修行！”\n“要多久？”\n“不会很久，三百年就行！”\n女帝自上界降临，要与下界少年秦玄双修。\n少年秦玄虽极力反抗，终沦为女帝炉鼎整整三百年！\n绝望之际，女帝以星辰为骨，混沌为肉，为秦玄重塑无敌之身，自此少年鱼飞龙门，鲸吞天地！\n“我有一尊炼神鼎，可炼妖、炼仙，熔炼乾坤万物！”",
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/554/1661549_360x480.jpg?time=1741244455",
           "latest_chapter": " 第3247章  飞升仙界（终章）",
           "updated_at": "2026-11-30 02:32:23",
           "rank_change": 0,
           "heat_change": 0,
-          "is_new": true,
+          "is_new": false,
           "boards_count": 2,
           "stale_update": false,
           "category": "东方玄幻"
@@ -838,43 +796,10 @@
         "dropped_count": 0,
         "new_books": [],
         "dropped_books": [],
-        "top_risers": [
-          {
-            "title": "无敌六皇子",
-            "book_id": 1747899,
-            "rank_change": 2
-          }
-        ],
-        "top_fallers": [
-          {
-            "title": "天命纨绔",
-            "book_id": 9839805,
-            "rank_change": -2
-          },
-          {
-            "title": "打到北极圈了，你让我继承皇位？",
-            "book_id": 1864493,
-            "rank_change": -1
-          }
-        ],
-        "heat_leaders": [
-          {
-            "title": "逍遥四公子",
-            "book_id": 1809361,
-            "heat_change": -4591000
-          },
-          {
-            "title": "打到北极圈了，你让我继承皇位？",
-            "book_id": 1864493,
-            "heat_change": -1300000
-          },
-          {
-            "title": "天命纨绔",
-            "book_id": 9839805,
-            "heat_change": -859000
-          }
-        ],
-        "summary": "「架空历史」《无敌六皇子》上升2位领涨；《天命纨绔》下滑2位；《逍遥四公子》热度-4591000。",
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「架空历史」榜单结构稳定，无明显变动。",
         "ai_source": "rule"
       },
       "books": [
@@ -901,7 +826,7 @@
           "latest_chapter": " 第2996章  往后余生，逍遥无拘",
           "updated_at": "2026-10-23 07:02:23",
           "rank_change": 0,
-          "heat_change": -4591000,
+          "heat_change": 0,
           "is_new": false,
           "boards_count": 4,
           "stale_update": true,
@@ -929,8 +854,8 @@
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/596/1786901_360x480.jpg?time=1741945783",
           "latest_chapter": " 第1257章  番外三：星辰大海",
           "updated_at": "2026-03-31 22:07:15",
-          "rank_change": -1,
-          "heat_change": -1300000,
+          "rank_change": 0,
+          "heat_change": 0,
           "is_new": false,
           "boards_count": 2,
           "stale_update": true,
@@ -958,8 +883,8 @@
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/463/1386980_360x480.jpg?time=1697014079",
           "latest_chapter": " 第1634章  番外——十年后",
           "updated_at": "2025-03-03 00:03:29",
-          "rank_change": 2,
-          "heat_change": -274000,
+          "rank_change": 0,
+          "heat_change": 0,
           "is_new": false,
           "boards_count": 3,
           "stale_update": true,
@@ -987,8 +912,8 @@
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3280/9839805_360x480.jpg?time=1772734262",
           "latest_chapter": " 第962章  后记+完本感言",
           "updated_at": "2026-11-08 00:07:18",
-          "rank_change": -2,
-          "heat_change": -859000,
+          "rank_change": 0,
+          "heat_change": 0,
           "is_new": false,
           "boards_count": 2,
           "stale_update": true,
@@ -1002,51 +927,14 @@
       "count": 4,
       "total_heat": 9560000,
       "trend": {
-        "new_count": 1,
+        "new_count": 0,
         "dropped_count": 0,
-        "new_books": [
-          {
-            "title": "我在都市修了个野仙",
-            "book_id": 2078908
-          }
-        ],
+        "new_books": [],
         "dropped_books": [],
         "top_risers": [],
-        "top_fallers": [
-          {
-            "title": "镇天神医",
-            "book_id": 1675640,
-            "rank_change": -3
-          },
-          {
-            "title": "警报！龙国出现SSS级修仙者！",
-            "book_id": 1812053,
-            "rank_change": -3
-          },
-          {
-            "title": "小司机的美女总裁老婆",
-            "book_id": 2052700,
-            "rank_change": -2
-          }
-        ],
-        "heat_leaders": [
-          {
-            "title": "小司机的美女总裁老婆",
-            "book_id": 2052700,
-            "heat_change": -1123000
-          },
-          {
-            "title": "镇天神医",
-            "book_id": 1675640,
-            "heat_change": -1012000
-          },
-          {
-            "title": "警报！龙国出现SSS级修仙者！",
-            "book_id": 1812053,
-            "heat_change": -905000
-          }
-        ],
-        "summary": "「都市高武」新上榜 《我在都市修了个野仙》；《镇天神医》下滑3位；《小司机的美女总裁老婆》热度-1123000。",
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「都市高武」榜单结构稳定，无明显变动。",
         "ai_source": "rule"
       },
       "books": [
@@ -1072,8 +960,8 @@
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/860/2577837_360x480.jpg?time=1756131016",
           "latest_chapter": " 第962章  混成圣宫，仙福永享（大结局）",
           "updated_at": "2026-04-02 18:35:10",
-          "rank_change": -2,
-          "heat_change": -1123000,
+          "rank_change": 0,
+          "heat_change": 0,
           "is_new": false,
           "boards_count": 2,
           "stale_update": true,
@@ -1101,8 +989,8 @@
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/173/517384_360x480.jpg?time=1701050600",
           "latest_chapter": " 第2590章  圆满。",
           "updated_at": "2025-12-15 11:18:20",
-          "rank_change": -3,
-          "heat_change": -1012000,
+          "rank_change": 0,
+          "heat_change": 0,
           "is_new": false,
           "boards_count": 2,
           "stale_update": true,
@@ -1130,8 +1018,8 @@
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/522/1565527_360x480.jpg?time=1747072818",
           "latest_chapter": " 第2448章  终战:时空圆满",
           "updated_at": "2026-10-01 00:02:31",
-          "rank_change": -3,
-          "heat_change": -905000,
+          "rank_change": 0,
+          "heat_change": 0,
           "is_new": false,
           "boards_count": 2,
           "stale_update": true,
@@ -1154,14 +1042,14 @@
           "word_count": 3095600,
           "heat": 1749000,
           "platform_trend": "drop",
-          "badge": "最新上榜",
+          "badge": "",
           "intro": "（新书：都市纯阳野仙，欢迎小伙伴们的支持）林子东遭女友背叛，侥幸得到修仙传承，他幻想中的修仙是小说中那般神挡杀神佛挡杀佛，逍遥世间，怎么到了自己这里全是美人关？",
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/907/2718192_360x480.jpg?time=1770139124",
           "latest_chapter": " 第1491章  大婚（大结局）",
           "updated_at": "2026-11-30 06:12:12",
           "rank_change": 0,
           "heat_change": 0,
-          "is_new": true,
+          "is_new": false,
           "boards_count": 2,
           "stale_update": false,
           "category": "都市高武"
@@ -1179,21 +1067,9 @@
         "new_books": [],
         "dropped_books": [],
         "top_risers": [],
-        "top_fallers": [
-          {
-            "title": "师叔，你的法宝太不正经了",
-            "book_id": 1867139,
-            "rank_change": -1
-          }
-        ],
-        "heat_leaders": [
-          {
-            "title": "师叔，你的法宝太不正经了",
-            "book_id": 1867139,
-            "heat_change": 738000
-          }
-        ],
-        "summary": "「幻想修真」《师叔，你的法宝太不正经了》下滑1位；《师叔，你的法宝太不正经了》热度+738000。",
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「幻想修真」榜单结构稳定，无明显变动。",
         "ai_source": "rule"
       },
       "books": [
@@ -1219,8 +1095,8 @@
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/598/1793590_360x480.jpg?time=1747289297",
           "latest_chapter": " 第2171章  周岁又周年（全剧终）",
           "updated_at": "2026-11-03 21:21:19",
-          "rank_change": -1,
-          "heat_change": 738000,
+          "rank_change": 0,
+          "heat_change": 0,
           "is_new": false,
           "boards_count": 2,
           "stale_update": true,
@@ -1239,21 +1115,9 @@
         "new_books": [],
         "dropped_books": [],
         "top_risers": [],
-        "top_fallers": [
-          {
-            "title": "男人野性",
-            "book_id": 2023697,
-            "rank_change": -1
-          }
-        ],
-        "heat_leaders": [
-          {
-            "title": "男人野性",
-            "book_id": 2023697,
-            "heat_change": 226000
-          }
-        ],
-        "summary": "「商战职场」《男人野性》下滑1位；《男人野性》热度+226000。",
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「商战职场」榜单结构稳定，无明显变动。",
         "ai_source": "rule"
       },
       "books": [
@@ -1279,8 +1143,8 @@
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/810/2429111_360x480.jpg?time=1757065054",
           "latest_chapter": " 第1045章  他是神（大结局）",
           "updated_at": "2026-11-06 00:27:08",
-          "rank_change": -1,
-          "heat_change": 226000,
+          "rank_change": 0,
+          "heat_change": 0,
           "is_new": false,
           "boards_count": 2,
           "stale_update": true,
@@ -1298,22 +1162,10 @@
         "dropped_count": 0,
         "new_books": [],
         "dropped_books": [],
-        "top_risers": [
-          {
-            "title": "全球灾变之末日游戏",
-            "book_id": 219542,
-            "rank_change": 5
-          }
-        ],
+        "top_risers": [],
         "top_fallers": [],
-        "heat_leaders": [
-          {
-            "title": "全球灾变之末日游戏",
-            "book_id": 219542,
-            "heat_change": 139000
-          }
-        ],
-        "summary": "「末世危机」《全球灾变之末日游戏》上升5位领涨；《全球灾变之末日游戏》热度+139000。",
+        "heat_leaders": [],
+        "summary": "「末世危机」榜单结构稳定，无明显变动。",
         "ai_source": "rule"
       },
       "books": [
@@ -1339,8 +1191,8 @@
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/77/230791_360x480.jpg?time=1638497797",
           "latest_chapter": " 第2210章  星耀终结",
           "updated_at": "2024-08-28 22:04:25",
-          "rank_change": 5,
-          "heat_change": 139000,
+          "rank_change": 0,
+          "heat_change": 0,
           "is_new": false,
           "boards_count": 3,
           "stale_update": true,
@@ -1355,31 +1207,13 @@
       "total_heat": 2017000,
       "trend": {
         "new_count": 0,
-        "dropped_count": 1,
+        "dropped_count": 0,
         "new_books": [],
-        "dropped_books": [
-          {
-            "title": "山野诡闻笔记",
-            "book_id": 214783,
-            "intro": "山村乡野，诡事异闻。\n捞尸、上身、喝符水、扎纸人、五仙庙、问米过阴、阴山走蛟……\n我行走在人群和俗世之外，经历一件件常人难以窥见的隐秘诡异之事！\n现在，讲给你听。"
-          }
-        ],
-        "top_risers": [
-          {
-            "title": "民间诡闻实录",
-            "book_id": 197091,
-            "rank_change": 3
-          }
-        ],
+        "dropped_books": [],
+        "top_risers": [],
         "top_fallers": [],
-        "heat_leaders": [
-          {
-            "title": "民间诡闻实录",
-            "book_id": 197091,
-            "heat_change": -73000
-          }
-        ],
-        "summary": "「奇门秘术」《山野诡闻笔记》 掉出榜单；《民间诡闻实录》上升3位领涨；《民间诡闻实录》热度-73000。",
+        "heat_leaders": [],
+        "summary": "「奇门秘术」榜单结构稳定，无明显变动。",
         "ai_source": "rule"
       },
       "books": [
@@ -1405,8 +1239,8 @@
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/69/204271_360x480.jpg?time=1638355449",
           "latest_chapter": " 第1179章  或许我可以给你答案（全书完）",
           "updated_at": "2021-10-12 11:14:06",
-          "rank_change": 3,
-          "heat_change": -73000,
+          "rank_change": 0,
+          "heat_change": 0,
           "is_new": false,
           "boards_count": 3,
           "stale_update": true,
@@ -1425,21 +1259,9 @@
         "new_books": [],
         "dropped_books": [],
         "top_risers": [],
-        "top_fallers": [
-          {
-            "title": "刚抽中SSS级天赋，你跟我说游戏停服",
-            "book_id": 2027749,
-            "rank_change": -2
-          }
-        ],
-        "heat_leaders": [
-          {
-            "title": "刚抽中SSS级天赋，你跟我说游戏停服",
-            "book_id": 2027749,
-            "heat_change": -481000
-          }
-        ],
-        "summary": "「异世大陆」《刚抽中SSS级天赋，你跟我说游戏停服》下滑2位；《刚抽中SSS级天赋，你跟我说游戏停服》热度-481000。",
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「异世大陆」榜单结构稳定，无明显变动。",
         "ai_source": "rule"
       },
       "books": [
@@ -1465,8 +1287,8 @@
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/822/2463092_360x480.jpg?time=1761124724",
           "latest_chapter": " 第1074章  仙人也折腰(终)",
           "updated_at": "2026-09-06 08:21:09",
-          "rank_change": -2,
-          "heat_change": -481000,
+          "rank_change": 0,
+          "heat_change": 0,
           "is_new": false,
           "boards_count": 2,
           "stale_update": true,
@@ -1480,25 +1302,14 @@
       "count": 1,
       "total_heat": 1544000,
       "trend": {
-        "new_count": 1,
-        "dropped_count": 1,
-        "new_books": [
-          {
-            "title": "我和软萌女友的恋爱日常",
-            "book_id": 214789
-          }
-        ],
-        "dropped_books": [
-          {
-            "title": "重生2000：从追求青涩校花同桌开始",
-            "book_id": 1758273,
-            "intro": "【重生+青梅校花+恋爱日常+狗粮+赚钱】身患绝症的陈凡重生2000年，再次见到了自己的白月光校花同桌苏若初。\n前世，两人的爱情相敬如宾，举案齐眉，女友却因为一场车祸意外身亡。陈凡抱憾终身。\n这一世，陈"
-          }
-        ],
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
         "top_risers": [],
         "top_fallers": [],
         "heat_leaders": [],
-        "summary": "「热血校园」新上榜 《我和软萌女友的恋爱日常》；《重生2000：从追求青涩校花同桌开始》 掉出榜单。",
+        "summary": "「热血校园」榜单结构稳定，无明显变动。",
         "ai_source": "rule"
       },
       "books": [
@@ -1526,7 +1337,7 @@
           "updated_at": "2023-02-18 08:11:26",
           "rank_change": 0,
           "heat_change": 0,
-          "is_new": true,
+          "is_new": false,
           "boards_count": 2,
           "stale_update": true,
           "category": "热血校园"
@@ -1536,8 +1347,8 @@
   ],
   "stats": {
     "total_books": 20,
-    "new_count": 4,
-    "dropped_count": 4,
+    "new_count": 0,
+    "dropped_count": 0,
     "avg_heat": 3993850,
     "total_heat": 79877000,
     "first_day": false

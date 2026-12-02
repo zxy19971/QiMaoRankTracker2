@@ -8,30 +8,21 @@
     "period": "month",
     "period_name": "月榜"
   },
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "category": {
     "name": "古代情缘",
     "major": "古代言情",
     "count": 2,
     "total_heat": 4230000,
     "trend": {
-      "new_count": 2,
+      "new_count": 0,
       "dropped_count": 0,
-      "new_books": [
-        {
-          "title": "为奴三年后，整个侯府跪求我原谅",
-          "book_id": 1872563
-        },
-        {
-          "title": "老祖宗如此多娇，王爷乖乖折腰",
-          "book_id": 11593215
-        }
-      ],
+      "new_books": [],
       "dropped_books": [],
       "top_risers": [],
       "top_fallers": [],
       "heat_leaders": [],
-      "summary": "「古代情缘」新上榜 《为奴三年后，整个侯府跪求我原谅》、《老祖宗如此多娇，王爷乖乖折腰》。",
+      "summary": "「古代情缘」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
@@ -59,7 +50,7 @@
         "updated_at": "2025-11-21 21:47:11",
         "rank_change": 0,
         "heat_change": 0,
-        "is_new": true,
+        "is_new": false,
         "boards_count": 1,
         "stale_update": true,
         "category": "古代情缘"
@@ -88,7 +79,7 @@
         "updated_at": "2026-10-15 22:02:06",
         "rank_change": 0,
         "heat_change": 0,
-        "is_new": true,
+        "is_new": false,
         "boards_count": 1,
         "stale_update": true,
         "category": "古代情缘"

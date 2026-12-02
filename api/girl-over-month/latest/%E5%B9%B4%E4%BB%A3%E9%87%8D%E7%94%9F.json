@@ -8,42 +8,21 @@
     "period": "month",
     "period_name": "月榜"
   },
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "category": {
     "name": "年代重生",
     "major": "现代言情",
     "count": 3,
     "total_heat": 8282000,
     "trend": {
-      "new_count": 2,
+      "new_count": 0,
       "dropped_count": 0,
-      "new_books": [
-        {
-          "title": "骗婚三年？我转身搬空家产嫁你上司！",
-          "book_id": 9912513
-        },
-        {
-          "title": "小娇媳要随军，禁欲指挥官心慌慌",
-          "book_id": 1952077
-        }
-      ],
+      "new_books": [],
       "dropped_books": [],
-      "top_risers": [
-        {
-          "title": "大院来了个带空间的小萌宝",
-          "book_id": 10152036,
-          "rank_change": 6
-        }
-      ],
+      "top_risers": [],
       "top_fallers": [],
-      "heat_leaders": [
-        {
-          "title": "大院来了个带空间的小萌宝",
-          "book_id": 10152036,
-          "heat_change": 242000
-        }
-      ],
-      "summary": "「年代重生」新上榜 《骗婚三年？我转身搬空家产嫁你上司！》、《小娇媳要随军，禁欲指挥官心慌慌》；《大院来了个带空间的小萌宝》上升6位领涨；《大院来了个带空间的小萌宝》热度+242000。",
+      "heat_leaders": [],
+      "summary": "「年代重生」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
@@ -71,7 +50,7 @@
         "updated_at": "2026-10-22 15:32:05",
         "rank_change": 0,
         "heat_change": 0,
-        "is_new": true,
+        "is_new": false,
         "boards_count": 2,
         "stale_update": true,
         "category": "年代重生"
@@ -89,8 +68,8 @@
         "minor_id": 278,
         "minor_url": "https://www.qimao.com/shuku/a-1-278-a-a-a-a-click-1/",
         "status": "已完结",
-        "word_count_text": "108.25万字",
-        "word_count": 1082500,
+        "word_count_text": "108.26万字",
+        "word_count": 1082600,
         "heat": 2733000,
         "platform_trend": "rise",
         "badge": "",
@@ -98,8 +77,8 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3385/10152036_360x480.jpg?time=1776388181",
         "latest_chapter": " 第505章  番外终章",
         "updated_at": "2026-11-20 03:36:07",
-        "rank_change": 6,
-        "heat_change": 242000,
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
         "stale_update": true,
@@ -129,7 +108,7 @@
         "updated_at": "2026-01-30 22:39:12",
         "rank_change": 0,
         "heat_change": 0,
-        "is_new": true,
+        "is_new": false,
         "boards_count": 2,
         "stale_update": true,
         "category": "年代重生"

@@ -8,54 +8,39 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "category": {
     "name": "都市高武",
     "major": "都市",
-    "count": 3,
-    "total_heat": 6,
+    "count": 2,
+    "total_heat": 2,
     "trend": {
       "new_count": 0,
-      "dropped_count": 0,
+      "dropped_count": 1,
       "new_books": [],
-      "dropped_books": [],
+      "dropped_books": [
+        {
+          "title": "五年挡灾无人问，恐怖上门你是谁！？",
+          "book_id": 13755225,
+          "intro": "为妻苏婉儿挡尽阴邪，换来一句离婚，殊不知离婚过后，恐怖复苏，她哭疯了，后悔了，可那个替她扛灾五年的男人，如今已是一尊镇世真龙，高不可攀！"
+        }
+      ],
       "top_risers": [
         {
           "title": "都市大猛仙",
           "book_id": 12947607,
-          "rank_change": 1
+          "rank_change": 2
         }
       ],
-      "top_fallers": [
-        {
-          "title": "五年挡灾无人问，恐怖上门你是谁！？",
-          "book_id": 13755225,
-          "rank_change": -4
-        },
-        {
-          "title": "高武严父，永远比儿子高五个境界",
-          "book_id": 12565608,
-          "rank_change": -2
-        }
-      ],
+      "top_fallers": [],
       "heat_leaders": [
-        {
-          "title": "五年挡灾无人问，恐怖上门你是谁！？",
-          "book_id": 13755225,
-          "heat_change": 3
-        },
         {
           "title": "都市大猛仙",
           "book_id": 12947607,
-          "heat_change": -2
-        },
-        {
-          "title": "高武严父，永远比儿子高五个境界",
-          "book_id": 12565608,
-          "heat_change": -1
+          "heat_change": 1
         }
       ],
-      "summary": "「都市高武」《都市大猛仙》上升1位领涨；《五年挡灾无人问，恐怖上门你是谁！？》下滑4位；《五年挡灾无人问，恐怖上门你是谁！？》热度+3。",
+      "summary": "「都市高武」《五年挡灾无人问，恐怖上门你是谁！？》 掉出榜单；《都市大猛仙》上升2位领涨；《都市大猛仙》热度+1。",
       "ai_source": "rule"
     },
     "books": [
@@ -72,24 +57,24 @@
         "minor_id": 219,
         "minor_url": "https://www.qimao.com/shuku/a-203-219-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "99.27万字",
-        "word_count": 992700,
+        "word_count_text": "99.88万字",
+        "word_count": 998800,
         "heat": 0,
         "platform_trend": "",
         "badge": "",
         "intro": "处在高武世界底层已久的王怀安意外觉醒了【望父成龙】的系统，并且获得了【自己永远比儿子高五个境界】的系统加持，\n从此以后，王怀安开始了培养儿子王腾的培养计划。\n向着儿子疯狂的砸资源，儿子越强，他越强！\n本来觉得自己老爹没用的王腾，突然有一天觉得父亲已经成为了不可逾越的高山。\n若干年后。\n王腾：“我爹王怀安有大帝之资！”\n王怀安：“倒反天罡！\n面对万族妖兽，阴鬼邪神，王怀安一人一剑，斩灭一切，镇守人族，独抗万族之敌，\n站在武道尽头道：“谁敢伤吾孩儿，便斩碎一切！”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4189/12565608_360x480.jpg?time=1782178975",
-        "latest_chapter": " 第478章  超品战机！",
-        "updated_at": "2026-12-01 00:07:06",
-        "rank_change": -2,
-        "heat_change": -1,
+        "latest_chapter": " 第481章  魏莱危机！！",
+        "updated_at": "2026-12-02 00:11:11",
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 3,
         "stale_update": false,
         "category": "都市高武"
       },
       {
-        "rank": 18,
+        "rank": 16,
         "title": "都市大猛仙",
         "book_id": 12947607,
         "url": "https://www.qimao.com/shuku/12947607/",
@@ -101,48 +86,19 @@
         "minor_id": 219,
         "minor_url": "https://www.qimao.com/shuku/a-203-219-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "48.22万字",
-        "word_count": 482200,
-        "heat": 1,
+        "word_count_text": "48.66万字",
+        "word_count": 486600,
+        "heat": 2,
         "platform_trend": "rise",
         "badge": "",
         "intro": "陆玄，虽然因为太穷被女友甩了，可他却天赋异禀，自从觉醒了家族传承，修炼了阴阳秘术之后，身上散发出了更令异性着迷的气息……从此，他医武同修，无论是医术、修为、还是身为男人……他都勇猛无敌，总有美女慕名而来！他从小县城一路崛起，开启了无敌热血路，重现上古医道荣光！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4316/12947607_360x480.jpg?time=1785232542",
-        "latest_chapter": " 第162章  征服的欲望",
-        "updated_at": "2026-12-01 16:51:04",
-        "rank_change": 1,
-        "heat_change": -2,
+        "latest_chapter": " 第163章  你能来我家吗？",
+        "updated_at": "2026-12-02 15:23:03",
+        "rank_change": 2,
+        "heat_change": 1,
         "is_new": false,
         "boards_count": 3,
-        "stale_update": false,
-        "category": "都市高武"
-      },
-      {
-        "rank": 19,
-        "title": "五年挡灾无人问，恐怖上门你是谁！？",
-        "book_id": 13755225,
-        "url": "https://www.qimao.com/shuku/13755225/",
-        "author": "碗里夹",
-        "author_url": "https://www.qimao.com/zuozhe/%E7%A2%97%E9%87%8C%E5%A4%B9_14/",
-        "major": "都市",
-        "minor": "都市高武",
-        "major_id": 203,
-        "minor_id": 219,
-        "minor_url": "https://www.qimao.com/shuku/a-203-219-a-a-a-a-click-1/",
-        "status": "连载中",
-        "word_count_text": "40.82万字",
-        "word_count": 408200,
-        "heat": 5,
-        "platform_trend": "drop",
-        "badge": "",
-        "intro": "为妻苏婉儿挡尽阴邪，换来一句离婚，殊不知离婚过后，恐怖复苏，她哭疯了，后悔了，可那个替她扛灾五年的男人，如今已是一尊镇世真龙，高不可攀！",
-        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4586/13755225_360x480.jpg?time=1792067354",
-        "latest_chapter": " 第197章  名字不是我的",
-        "updated_at": "2026-11-30 21:57:04",
-        "rank_change": -4,
-        "heat_change": 3,
-        "is_new": false,
-        "boards_count": 1,
         "stale_update": false,
         "category": "都市高武"
       }

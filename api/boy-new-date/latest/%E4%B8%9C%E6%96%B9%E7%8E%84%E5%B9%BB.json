@@ -8,49 +8,53 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "category": {
     "name": "东方玄幻",
     "major": "玄幻奇幻",
-    "count": 2,
-    "total_heat": 38000,
+    "count": 3,
+    "total_heat": 50000,
     "trend": {
-      "new_count": 0,
+      "new_count": 1,
       "dropped_count": 0,
-      "new_books": [],
-      "dropped_books": [],
-      "top_risers": [
+      "new_books": [
         {
-          "title": "说好的纨绔，怎么正魔两道全是他红颜",
-          "book_id": 13427316,
-          "rank_change": 1
+          "title": "凡人修仙：功法不对劲？这是好事啊！",
+          "book_id": 13735752
         }
       ],
+      "dropped_books": [],
+      "top_risers": [],
       "top_fallers": [
         {
           "title": "纯阳剑仙：我的老婆是女帝",
           "book_id": 13560672,
-          "rank_change": -3
+          "rank_change": -4
+        },
+        {
+          "title": "说好的纨绔，怎么正魔两道全是他红颜",
+          "book_id": 13427316,
+          "rank_change": -1
         }
       ],
       "heat_leaders": [
         {
-          "title": "说好的纨绔，怎么正魔两道全是他红颜",
-          "book_id": 13427316,
-          "heat_change": 1000
-        },
-        {
           "title": "纯阳剑仙：我的老婆是女帝",
           "book_id": 13560672,
-          "heat_change": -1000
+          "heat_change": -3000
+        },
+        {
+          "title": "说好的纨绔，怎么正魔两道全是他红颜",
+          "book_id": 13427316,
+          "heat_change": 2000
         }
       ],
-      "summary": "「东方玄幻」《说好的纨绔，怎么正魔两道全是他红颜》上升1位领涨；《纯阳剑仙：我的老婆是女帝》下滑3位；《说好的纨绔，怎么正魔两道全是他红颜》热度+1000。",
+      "summary": "「东方玄幻」新上榜 《凡人修仙：功法不对劲？这是好事啊！》；《纯阳剑仙：我的老婆是女帝》下滑4位；《纯阳剑仙：我的老婆是女帝》热度-3000。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 10,
+        "rank": 11,
         "title": "说好的纨绔，怎么正魔两道全是他红颜",
         "book_id": 13427316,
         "url": "https://www.qimao.com/shuku/13427316/",
@@ -62,24 +66,24 @@
         "minor_id": 37,
         "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "48.67万字",
-        "word_count": 486700,
-        "heat": 20000,
+        "word_count_text": "50.28万字",
+        "word_count": 502800,
+        "heat": 22000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "【穿越游戏+游戏系统+多女主+纨绔+江湖】\n穿成纨绔反派，开局就差点玷污正道仙子！\n什么？她大哥还是未来剑神？\n为求活命，我被迫上演浪子回头、为爱痴狂的戏码！\n天天送花，日日表白，眼看就要把冰山仙子暖化，让她忘了我的黑历史！\n谁知，我当初为表忠心拒之门外的魔教妖女，竟乔装成她，骗我爬上神女峰！\n悬崖之上，面对魔女“你跳我就放了她”的致命考验，我心一横，纵身一跃！\n这一跳，跳得正道仙子泪崩表白，跳得魔教妖女心神摇曳！\n可我万万没想到，启动秘境传送时，本想拉着仙子私奔，却抓错了人，和那媚眼如丝的魔女一起掉了进去！\n看着怀里笑得花枝乱颤的妖女，我人麻了：救命！拉错人了啊！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4476/13427316_360x480.jpg?time=1791623614",
-        "latest_chapter": " 第134章  你的名字（七千五百字）",
-        "updated_at": "2026-12-01 00:29:04",
-        "rank_change": 1,
-        "heat_change": 1000,
+        "latest_chapter": " 第136章  怎么还有遁地本事（七千四百字）",
+        "updated_at": "2026-12-02 23:57:03",
+        "rank_change": -1,
+        "heat_change": 2000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
         "category": "东方玄幻"
       },
       {
-        "rank": 13,
+        "rank": 17,
         "title": "纯阳剑仙：我的老婆是女帝",
         "book_id": 13560672,
         "url": "https://www.qimao.com/shuku/13560672/",
@@ -91,18 +95,47 @@
         "minor_id": 37,
         "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "25.11万字",
-        "word_count": 251100,
-        "heat": 18000,
+        "word_count_text": "25.95万字",
+        "word_count": 259500,
+        "heat": 15000,
         "platform_trend": "drop",
         "badge": "",
         "intro": "在一个月黑风高的夜晚，两名身中剧毒的绝色女帝先后钻进林烬屋子，让林烬帮她们解毒。\n林烬费尽全身精力帮她们解毒之后，她们竟都让林烬帮忙镇压对方。\n林烬很懵逼，有没有搞错？我废柴一个，哪能镇压你们这两个威震万界的绝世大佬啊？\n两名女帝各自赐予林烬惊天动地的大帝传承，让林烬迅速修炼变强。\n多年后，林烬终于修到至强，脚踏乾坤，登临万界之巅。\n两名女帝再次要求，让林烬帮忙镇压对方。\n林烬冷笑，反手就将两名女帝霸道地拥入怀中。\n帮你们镇压对方？开玩笑呢！\n俗话说，家和才能万事兴，我连诸天万界都能执掌，还掌握不了你们？\n来来来，都乖乖给为夫生孩子，生他个十个八个的，都给为夫好好相处！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4521/13560672_360x480.jpg?time=1790210139",
-        "latest_chapter": " 第117章  林烬VS齐天！",
-        "updated_at": "2026-12-01 00:02:17",
-        "rank_change": -3,
-        "heat_change": -1000,
+        "latest_chapter": " 第121章  苍雪鸢：我来履行承诺！",
+        "updated_at": "2026-12-02 21:41:03",
+        "rank_change": -4,
+        "heat_change": -3000,
         "is_new": false,
+        "boards_count": 1,
+        "stale_update": false,
+        "category": "东方玄幻"
+      },
+      {
+        "rank": 19,
+        "title": "凡人修仙：功法不对劲？这是好事啊！",
+        "book_id": 13735752,
+        "url": "https://www.qimao.com/shuku/13735752/",
+        "author": "一头胖龙猫",
+        "author_url": "https://www.qimao.com/zuozhe/%E4%B8%80%E5%A4%B4%E8%83%96%E9%BE%99%E7%8C%AB_14/",
+        "major": "玄幻奇幻",
+        "minor": "东方玄幻",
+        "major_id": 202,
+        "minor_id": 37,
+        "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
+        "status": "连载中",
+        "word_count_text": "40.03万字",
+        "word_count": 400300,
+        "heat": 13000,
+        "platform_trend": "rise",
+        "badge": "飙升58名",
+        "intro": "【功法不对劲】+【这是好事啊！】+【凡人逆袭修仙爽文】+【搞笑】\n五行杂灵根的郭祥，天煞孤星，被县里当成祭品烧死，青梅竹马的妹妹却被冷月宗仙人一眼看中带走。\n为活命，他被迫修炼龟甲诀。可这功法越练越不对劲：\n虚空一炼，灵气运转快十倍！\n虚空百炼，木桶药泥尽数吞尽，先天境巅峰指日可成！\n当他将这“不对劲”的修炼方式，用在所有功法上时：\n御剑术炼万次，一剑破万法！\n炼丹术炼十万次，废丹化极品！\n阵法炼百万次，一念成阵，仙神皆困！\n郭祥从此打破五灵根桎梏，从替死鬼一路炼到强者巅峰……",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4579/13735752_360x480.jpg?time=1791897326",
+        "latest_chapter": " 第195章  我哪有资格知道",
+        "updated_at": "2026-12-02 22:12:05",
+        "rank_change": 0,
+        "heat_change": 0,
+        "is_new": true,
         "boards_count": 1,
         "stale_update": false,
         "category": "东方玄幻"

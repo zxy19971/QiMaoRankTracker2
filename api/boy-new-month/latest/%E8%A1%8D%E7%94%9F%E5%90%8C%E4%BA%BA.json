@@ -8,7 +8,7 @@
     "period": "month",
     "period_name": "月榜"
   },
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "category": {
     "name": "衍生同人",
     "major": "N次元",
@@ -20,21 +20,9 @@
       "new_books": [],
       "dropped_books": [],
       "top_risers": [],
-      "top_fallers": [
-        {
-          "title": "四合院：杀禽抢房，战天斗地！",
-          "book_id": 13418244,
-          "rank_change": -10
-        }
-      ],
-      "heat_leaders": [
-        {
-          "title": "四合院：杀禽抢房，战天斗地！",
-          "book_id": 13418244,
-          "heat_change": 30000
-        }
-      ],
-      "summary": "「衍生同人」《四合院：杀禽抢房，战天斗地！》下滑10位；《四合院：杀禽抢房，战天斗地！》热度+30000。",
+      "top_fallers": [],
+      "heat_leaders": [],
+      "summary": "「衍生同人」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
@@ -51,17 +39,17 @@
         "minor_id": 239,
         "minor_url": "https://www.qimao.com/shuku/a-207-239-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "34.29万字",
-        "word_count": 342900,
+        "word_count_text": "34.7万字",
+        "word_count": 347000,
         "heat": 304000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "社畜何雨峰接管了傻柱堂哥的身体，回到了那个火红的年代。\n回到四合院时觉醒了大地主系统，一间房子一次奖励，妥妥的爽文系统！\n禽兽们总是惦记别人家房子，现在被何雨峰惦记上也很合理吧？\n“人，我得打，房子，我也要，谁赞成，谁反对？”\n面对一众禽兽，何雨峰双手插兜不知道什么是收敛。\n大地主系统：“讲话了，宿主你别光打，要不嘎几个试试呢？”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4473/13418244_360x480.jpg?time=1788942846",
-        "latest_chapter": " 第169章  看上冉老师了？",
-        "updated_at": "2026-12-01 10:02:05",
-        "rank_change": -10,
-        "heat_change": 30000,
+        "latest_chapter": " 第171章  这买卖不亏",
+        "updated_at": "2026-12-02 10:02:04",
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,

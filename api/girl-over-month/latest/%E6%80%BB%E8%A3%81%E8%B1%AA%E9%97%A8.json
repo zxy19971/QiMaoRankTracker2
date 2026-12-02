@@ -8,7 +8,7 @@
     "period": "month",
     "period_name": "月榜"
   },
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "category": {
     "name": "总裁豪门",
     "major": "现代言情",
@@ -16,82 +16,13 @@
     "total_heat": 30886000,
     "trend": {
       "new_count": 0,
-      "dropped_count": 5,
+      "dropped_count": 0,
       "new_books": [],
-      "dropped_books": [
-        {
-          "title": "盛总，太太让您签的是去父留子协议",
-          "book_id": 9903723,
-          "intro": "闻舒婚姻里唯二的秘密，一是、盛家看不上她这个媳妇，全家骗盛徵州在婚前签了个他不知情的离婚协议。\n他们的婚姻仅能维持七年。\n二是……她背着盛徵州偷生了个女儿。\n七年婚姻，盛徵州从不知他还有个五岁孩子。\n"
-        },
-        {
-          "title": "嫌我不孕？另嫁京圈首富一胎又一胎",
-          "book_id": 2093961,
-          "intro": "【渣男火葬场+男二上位+先虐后爽】\n努力备孕三年，江婉音终于怀孕，却发现自己和丈夫陆煜承居然没有婚姻关系。\n她想找陆煜承问清楚，却看到他带着另一个女人去产检，为了让孩子不成为私生子，他和那个女人领了证"
-        },
-        {
-          "title": "分居三年，高冷商总跪地求不离",
-          "book_id": 13034412,
-          "intro": "三年前，因为那个丢失的孩子，温楹给了商濯池一刀，斩断了青梅竹马的情分。\n三年后，她一脸平静的回国，温柔的唤他“二哥”，只为离婚。\n世人都说商濯池是天生的商人，冷漠矜贵，是没有感情的机器，他的人生从不行"
-        },
-        {
-          "title": "消失十五年，孩子妈穿回来了！",
-          "book_id": 1843770,
-          "intro": "飞机失事后，林禾身穿至十五后。\n小奶狗老公成了儒雅魅力老男人，荷尔蒙侵略气息拉满。\n三个小团子学业称霸，但其他方面问题多多！\n大儿子阴郁冷漠，二女儿纨绔恋爱脑，小儿子打架斗殴家常便饭……\n除了林禾，剩"
-        },
-        {
-          "title": "皑如山上雪",
-          "book_id": 2053898,
-          "intro": "【短剧《皑如山上雪》原著，原书名《他的小撩精》】\n【真人有声剧《他的小撩精》已上架喜马拉雅，欢迎收听】\n那一夜，她哭肿了眼，也抓伤了孟淮津的背……\n男人小心翼翼把人搂到怀里，亲吻她的眼泪，声音浑厚磁性"
-        }
-      ],
-      "top_risers": [
-        {
-          "title": "形婚两年不同房，改嫁大佬被宠坏",
-          "book_id": 11539740,
-          "rank_change": 9
-        },
-        {
-          "title": "婚后上瘾",
-          "book_id": 1994117,
-          "rank_change": 4
-        },
-        {
-          "title": "六年后，我携四个幼崽炸翻前夫家",
-          "book_id": 1658048,
-          "rank_change": 2
-        }
-      ],
-      "top_fallers": [
-        {
-          "title": "八年冷淡你提离婚，我签字你疯什么",
-          "book_id": 2067317,
-          "rank_change": -5
-        },
-        {
-          "title": "惯坏她",
-          "book_id": 10034568,
-          "rank_change": -3
-        }
-      ],
-      "heat_leaders": [
-        {
-          "title": "八年冷淡你提离婚，我签字你疯什么",
-          "book_id": 2067317,
-          "heat_change": -1968000
-        },
-        {
-          "title": "形婚两年不同房，改嫁大佬被宠坏",
-          "book_id": 11539740,
-          "heat_change": 1776000
-        },
-        {
-          "title": "第五年重逢，驰先生再度失控",
-          "book_id": 2072940,
-          "heat_change": -1088000
-        }
-      ],
-      "summary": "「总裁豪门」《盛总，太太让您签的是去父留子协议》、《嫌我不孕？另嫁京圈首富一胎又一胎》、《分居三年，高冷商总跪地求不离》 掉出榜单；《形婚两年不同房，改嫁大佬被宠坏》上升9位领涨；《八年冷淡你提离婚，我签字你疯什么》下滑5位；《八年冷淡你提离婚，我签字你疯什么》热度-1968000。",
+      "dropped_books": [],
+      "top_risers": [],
+      "top_fallers": [],
+      "heat_leaders": [],
+      "summary": "「总裁豪门」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
@@ -118,7 +49,7 @@
         "latest_chapter": " 第418章  大结局",
         "updated_at": "2026-06-12 06:02:04",
         "rank_change": 0,
-        "heat_change": -1088000,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 4,
         "stale_update": true,
@@ -146,10 +77,10 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/92/275615_1659923211_360x480.jpg",
         "latest_chapter": " 第3020章  我都能给你",
         "updated_at": "2026-02-13 22:05:28",
-        "rank_change": 2,
-        "heat_change": -224000,
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
-        "boards_count": 3,
+        "boards_count": 2,
         "stale_update": true,
         "category": "总裁豪门"
       },
@@ -175,8 +106,8 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/772/2315755_360x480.jpg?time=1768286147",
         "latest_chapter": " 第633章  全剧终✿ヽ(°▽°)ノ✿",
         "updated_at": "2026-03-05 07:01:09",
-        "rank_change": 4,
-        "heat_change": 53000,
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
         "stale_update": true,
@@ -204,8 +135,8 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3847/11539740_360x480.jpg?time=1792518363",
         "latest_chapter": " 第474章  十分感谢",
         "updated_at": "2026-11-05 00:02:08",
-        "rank_change": 9,
-        "heat_change": 1776000,
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
         "stale_update": true,
@@ -233,8 +164,8 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/410/1229482_360x480.jpg?time=1683772413",
         "latest_chapter": " 第1284章  番外：大婚（完）",
         "updated_at": "2025-02-07 02:05:33",
-        "rank_change": 1,
-        "heat_change": -309000,
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 3,
         "stale_update": true,
@@ -262,8 +193,8 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/888/2661763_360x480.jpg?time=1767668788",
         "latest_chapter": " 第657章  人间幸福，不过如此",
         "updated_at": "2026-09-28 19:41:06",
-        "rank_change": -5,
-        "heat_change": -1968000,
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
         "stale_update": true,
@@ -291,8 +222,8 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3345/10034568_360x480.jpg?time=1776046465",
         "latest_chapter": " 第290章  冰山会为你哗然（完）",
         "updated_at": "2026-07-01 08:01:07",
-        "rank_change": -3,
-        "heat_change": -779000,
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
         "stale_update": true,

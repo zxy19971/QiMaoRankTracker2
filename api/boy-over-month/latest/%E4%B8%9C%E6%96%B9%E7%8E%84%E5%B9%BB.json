@@ -8,63 +8,21 @@
     "period": "month",
     "period_name": "月榜"
   },
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "category": {
     "name": "东方玄幻",
     "major": "玄幻奇幻",
     "count": 6,
     "total_heat": 30099000,
     "trend": {
-      "new_count": 2,
+      "new_count": 0,
       "dropped_count": 0,
-      "new_books": [
-        {
-          "title": "极道剑尊",
-          "book_id": 219040
-        },
-        {
-          "title": "炼神鼎",
-          "book_id": 1850695
-        }
-      ],
+      "new_books": [],
       "dropped_books": [],
-      "top_risers": [
-        {
-          "title": "葬天神帝",
-          "book_id": 213697,
-          "rank_change": 5
-        }
-      ],
-      "top_fallers": [
-        {
-          "title": "玲珑塔",
-          "book_id": 1754203,
-          "rank_change": -2
-        },
-        {
-          "title": "武逆九千界",
-          "book_id": 215086,
-          "rank_change": -2
-        }
-      ],
-      "heat_leaders": [
-        {
-          "title": "葬天神帝",
-          "book_id": 213697,
-          "heat_change": 3050000
-        },
-        {
-          "title": "武逆九千界",
-          "book_id": 215086,
-          "heat_change": -1824000
-        },
-        {
-          "title": "荒古武神",
-          "book_id": 216404,
-          "heat_change": -1664000
-        }
-      ],
-      "summary": "「东方玄幻」新上榜 《极道剑尊》、《炼神鼎》；《葬天神帝》上升5位领涨；《玲珑塔》下滑2位；《葬天神帝》热度+3050000。",
+      "top_risers": [],
+      "top_fallers": [],
+      "heat_leaders": [],
+      "summary": "「东方玄幻」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
@@ -91,7 +49,7 @@
         "latest_chapter": " 第3863章  另一个世界（大结局）",
         "updated_at": "2026-04-22 00:17:41",
         "rank_change": 0,
-        "heat_change": -1664000,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 4,
         "stale_update": true,
@@ -119,8 +77,8 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/71/212005_360x480.jpg?time=1638353695",
         "latest_chapter": " 第3704章  前路在何方？（大结局）",
         "updated_at": "2026-10-01 20:51:29",
-        "rank_change": 5,
-        "heat_change": 3050000,
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 4,
         "stale_update": true,
@@ -150,7 +108,7 @@
         "updated_at": "2026-10-31 16:27:31",
         "rank_change": 0,
         "heat_change": 0,
-        "is_new": true,
+        "is_new": false,
         "boards_count": 3,
         "stale_update": true,
         "category": "东方玄幻"
@@ -177,8 +135,8 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/464/1391957_360x480.jpg?time=1734693379",
         "latest_chapter": " 第2753章  前往上苍之上（大结局）",
         "updated_at": "2026-08-31 16:32:19",
-        "rank_change": -2,
-        "heat_change": -1398000,
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
         "stale_update": true,
@@ -206,8 +164,8 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/72/214711_360x480.jpg?time=1638353151",
         "latest_chapter": " 第6329章  至尊神位，万世之主！",
         "updated_at": "2026-10-31 21:36:37",
-        "rank_change": -2,
-        "heat_change": -1824000,
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
         "stale_update": true,
@@ -230,14 +188,14 @@
         "word_count": 6646200,
         "heat": 2382000,
         "platform_trend": "drop",
-        "badge": "最新上榜",
+        "badge": "",
         "intro": "“秦玄，我要你助我修行！”\n“要多久？”\n“不会很久，三百年就行！”\n女帝自上界降临，要与下界少年秦玄双修。\n少年秦玄虽极力反抗，终沦为女帝炉鼎整整三百年！\n绝望之际，女帝以星辰为骨，混沌为肉，为秦玄重塑无敌之身，自此少年鱼飞龙门，鲸吞天地！\n“我有一尊炼神鼎，可炼妖、炼仙，熔炼乾坤万物！”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/554/1661549_360x480.jpg?time=1741244455",
         "latest_chapter": " 第3247章  飞升仙界（终章）",
         "updated_at": "2026-11-30 02:32:23",
         "rank_change": 0,
         "heat_change": 0,
-        "is_new": true,
+        "is_new": false,
         "boards_count": 2,
         "stale_update": false,
         "category": "东方玄幻"

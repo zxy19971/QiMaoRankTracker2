@@ -8,32 +8,37 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "category": {
     "name": "古代情缘",
     "major": "古代言情",
-    "count": 1,
-    "total_heat": 24000,
+    "count": 2,
+    "total_heat": 44000,
     "trend": {
-      "new_count": 0,
+      "new_count": 1,
       "dropped_count": 0,
-      "new_books": [],
+      "new_books": [
+        {
+          "title": "世子妃掐指一算，全京城百无禁忌",
+          "book_id": 13539387
+        }
+      ],
       "dropped_books": [],
-      "top_risers": [
+      "top_risers": [],
+      "top_fallers": [
         {
           "title": "地狱归，驭百鬼，王妃回京后杀疯了",
           "book_id": 13123449,
-          "rank_change": 1
+          "rank_change": -1
         }
       ],
-      "top_fallers": [],
       "heat_leaders": [],
-      "summary": "「古代情缘」《地狱归，驭百鬼，王妃回京后杀疯了》上升1位领涨。",
+      "summary": "「古代情缘」新上榜 《世子妃掐指一算，全京城百无禁忌》；《地狱归，驭百鬼，王妃回京后杀疯了》下滑1位。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 14,
+        "rank": 15,
         "title": "地狱归，驭百鬼，王妃回京后杀疯了",
         "book_id": 13123449,
         "url": "https://www.qimao.com/shuku/13123449/",
@@ -45,19 +50,48 @@
         "minor_id": 216,
         "minor_url": "https://www.qimao.com/shuku/a-2-216-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "48.42万字",
-        "word_count": 484200,
+        "word_count_text": "48.82万字",
+        "word_count": 488200,
         "heat": 24000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "江黎在大婚日被未婚夫送来保护她的暗卫灌毒酒，被舅舅一家剥了脸皮，最后九根镇魂钉将她钉死在梨树下。\n\n　　阴差阳错之下，体内尘封的玄医灵脉被打通，可她的肉身被毁，魂魄进入了镇西侯府大小姐江离的身体。\n\n　　从此世间再无郡主江黎，只有侯府嫡女江离。\n\n　　江离的仇，她来报。\n\n　　只是她惊觉，长公主无法安息的夭折麟儿、皇后寝宫夜半呜咽的屏风、太子身后阴魂不散的无头厉鬼，一桩桩血海冤孽，幕后推手竟然全是残害她并夺走她容貌的舅舅一家人。\n\n　　换一张皮囊，怀满腔仇火，她驱使阴鬼步步布局。\n\n　　要让这群敲骨吸髓的恶人，加倍偿还剥皮钉魂之痛！\n\n　　……\n\n　　世人只知摄政王梁昼沉大权在握，杀伐果断。\n\n　　可无人知道入夜后，他将侯府大小姐按在榻上，吻上她眼尾的一点泪痣，白日里清冷疏离的眸子染着欲色的暗沉，动作越发放肆。\n\n　　“阿黎，求求你看看我，好不好？”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4375/13123449_360x480.jpg?time=1787731531",
-        "latest_chapter": " 第222章  小郡王的死，恐怕不是意外",
-        "updated_at": "2026-12-01 02:02:03",
-        "rank_change": 1,
+        "latest_chapter": " 第224章  她真的很想爹爹",
+        "updated_at": "2026-12-02 02:02:03",
+        "rank_change": -1,
         "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
+        "stale_update": false,
+        "category": "古代情缘"
+      },
+      {
+        "rank": 20,
+        "title": "世子妃掐指一算，全京城百无禁忌",
+        "book_id": 13539387,
+        "url": "https://www.qimao.com/shuku/13539387/",
+        "author": "骑着猫的小鱼干",
+        "author_url": "https://www.qimao.com/zuozhe/%E9%AA%91%E7%9D%80%E7%8C%AB%E7%9A%84%E5%B0%8F%E9%B1%BC%E5%B9%B2_14/",
+        "major": "古代言情",
+        "minor": "古代情缘",
+        "major_id": 2,
+        "minor_id": 216,
+        "minor_url": "https://www.qimao.com/shuku/a-2-216-a-a-a-a-click-1/",
+        "status": "连载中",
+        "word_count_text": "30.52万字",
+        "word_count": 305200,
+        "heat": 20000,
+        "platform_trend": "rise",
+        "badge": "",
+        "intro": "玄学打脸，双强1v1，先婚后爱\n符沅沅重生了。\n曾经满京无人敢惹的玄门天骄，重生在六十年后一个出生就被姨娘抱错的小可怜后代身上。\n睁眼被逼和一只鸟拜堂，新郎还躺在棺材里？\n符沅沅抬手掀了对方棺材板，想让她当寡妇被人笑话，没门，都给我活！\n家人无情，只偏宠假嫡女？\n直接摘了符家牌匾再把人通通逐出族去！\n曾经的竹马一边伪装深情一边纳妾？\n“不好意思，你的小妾好像不是人。”\n靠着一手玄术，符沅沅将整个京城世家搅得天翻地覆。\n不曾想，六十年前跟在她屁股后头为非作歹的小豆芽们通通摇身一变，成了各方大佬，一个个哭着争着要给她当靠山。\n就连传说中的活死人丈夫，似乎也来历非凡？\n谁来告诉她，为什么说好的活死人不止活蹦乱跳，看她的眼神越来越古怪，甚至……还越来越黏人了？\n*\n谢北妄将人压在身下，谢北妄薄唇轻轻落在她的耳畔，低声呢喃，\n“祖宗，疼我，可好？”",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4514/13539387_360x480.jpg?time=1790239004",
+        "latest_chapter": " 第142章  祝他一路走好",
+        "updated_at": "2026-12-02 08:10:04",
+        "rank_change": 0,
+        "heat_change": 0,
+        "is_new": true,
+        "boards_count": 1,
         "stale_update": false,
         "category": "古代情缘"
       }

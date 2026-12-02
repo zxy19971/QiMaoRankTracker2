@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T17:49:11",
-  "date": "2026-12-01",
+  "generated_at": "2026-12-03T00:40:38",
+  "date": "2026-12-03",
   "authors": [
     {
       "author": "化十",
@@ -47,11 +47,22 @@
       ]
     },
     {
+      "author": "骑着猫的小鱼干",
+      "author_url": "https://www.qimao.com/zuozhe/%E9%AA%91%E7%9D%80%E7%8C%AB%E7%9A%84%E5%B0%8F%E9%B1%BC%E5%B9%B2_14/",
+      "books": 2,
+      "boards": 4,
+      "total_heat": 2891000,
+      "titles": [
+        "大佬归来，假千金她不装了",
+        "世子妃掐指一算，全京城百无禁忌"
+      ]
+    },
+    {
       "author": "莫小弃",
       "author_url": "https://www.qimao.com/zuozhe/%E8%8E%AB%E5%B0%8F%E5%BC%83_14/",
       "books": 2,
       "boards": 2,
-      "total_heat": 2203000,
+      "total_heat": 2283000,
       "titles": [
         "为奴三年后，整个侯府跪求我原谅",
         "镇远侯家的寡嫂杀疯了"
@@ -62,7 +73,7 @@
       "author_url": "https://www.qimao.com/zuozhe/%E7%BD%97%E6%A8%B5%E6%A3%AE_14/",
       "books": 2,
       "boards": 4,
-      "total_heat": 2017001,
+      "total_heat": 2017002,
       "titles": [
         "民间诡闻实录",
         "天黑请点灯"
@@ -103,7 +114,7 @@
       "author": "明婳",
       "author_url": "https://www.qimao.com/zuozhe/%E6%98%8E%E5%A9%B3_14/",
       "books": 1,
-      "boards": 4,
+      "boards": 3,
       "total_heat": 20372000,
       "titles": [
         "离婚后她惊艳了世界"
@@ -297,16 +308,6 @@
       "total_heat": 7871000,
       "titles": [
         "边军悍卒"
-      ]
-    },
-    {
-      "author": "我爱弹棉花",
-      "author_url": "https://www.qimao.com/zuozhe/%E6%88%91%E7%88%B1%E5%BC%B9%E6%A3%89%E8%8A%B1_14/",
-      "books": 1,
-      "boards": 4,
-      "total_heat": 7704000,
-      "titles": [
-        "葬天神帝"
       ]
     }
   ]
