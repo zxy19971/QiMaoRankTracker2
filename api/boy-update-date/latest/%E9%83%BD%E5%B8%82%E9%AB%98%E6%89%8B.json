@@ -8,33 +8,27 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "category": {
     "name": "都市高手",
     "major": "都市",
     "count": 2,
-    "total_heat": 1,
+    "total_heat": 0,
     "trend": {
       "new_count": 0,
       "dropped_count": 0,
       "new_books": [],
       "dropped_books": [],
-      "top_risers": [
-        {
-          "title": "SSSSSSSSSSSSS级镇狱狂龙",
-          "book_id": 2038385,
-          "rank_change": 1
-        }
-      ],
+      "top_risers": [],
       "top_fallers": [],
       "heat_leaders": [
         {
           "title": "SSSSSSSSSSSSS级镇狱狂龙",
           "book_id": 2038385,
-          "heat_change": 1
+          "heat_change": -1
         }
       ],
-      "summary": "「都市高手」《SSSSSSSSSSSSS级镇狱狂龙》上升1位领涨；《SSSSSSSSSSSSS级镇狱狂龙》热度+1。",
+      "summary": "「都市高手」《SSSSSSSSSSSSS级镇狱狂龙》热度-1。",
       "ai_source": "rule"
     },
     "books": [
@@ -51,17 +45,17 @@
         "minor_id": 220,
         "minor_url": "https://www.qimao.com/shuku/a-203-220-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "384.61万字",
-        "word_count": 3846100,
-        "heat": 1,
-        "platform_trend": "rise",
+        "word_count_text": "385.31万字",
+        "word_count": 3853100,
+        "heat": 0,
+        "platform_trend": "",
         "badge": "",
         "intro": "【红果爆火短剧《SSSSS级镇狱狂龙》原著】【爆爽预警！！！】【圣母心慎点！！！】【脑子寄存处！！！】豪门少爷楚凌霄被初恋女友设计入狱，家人意外惨死，家业被女友一家掠夺侵占！出狱后，楚凌霄为家人报仇，夺回家业，最后却发现，这一切的主谋竟然是……",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/844/2530155_360x480.jpg?time=1758768998",
-        "latest_chapter": " 第1664章  帮我解决一个人",
-        "updated_at": "2026-12-02 07:02:14",
-        "rank_change": 1,
-        "heat_change": 1,
+        "latest_chapter": " 第1667章  给你一把钥匙",
+        "updated_at": "2026-12-03 07:02:14",
+        "rank_change": 0,
+        "heat_change": -1,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,
@@ -80,15 +74,15 @@
         "minor_id": 220,
         "minor_url": "https://www.qimao.com/shuku/a-203-220-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "401.22万字",
-        "word_count": 4012200,
+        "word_count_text": "403.5万字",
+        "word_count": 4035000,
         "heat": 0,
         "platform_trend": "",
         "badge": "",
         "intro": "“大嫂，老大看着呢！”\n“当他是死人！”\n……\n“总裁姐姐，我不是司机。”\n“现在，是我的专属司机！”\n……\n最开始，叶辰只想老老实实在夜总会，当一名服务员赚钱还债，奈何这世界的女人太癫，那他只好更加癫一点。",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/916/2747768_360x480.jpg?time=1790776185",
-        "latest_chapter": " 第1466章  直接跑路了！",
-        "updated_at": "2026-12-02 00:21:13",
+        "latest_chapter": " 第1474章  是谁干的？",
+        "updated_at": "2026-12-04 00:21:13",
         "rank_change": 0,
         "heat_change": 0,
         "is_new": false,

@@ -1,0 +1,297 @@
+{
+  "date": "2026-12-04",
+  "board": "boy-new-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 2,
+    "dropped_count": 2,
+    "avg_heat": 30500,
+    "total_heat": 610000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "都市高武",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "都市之极品修仙",
+            "book_id": 13525731,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "都市大猛仙",
+            "book_id": 12947607,
+            "heat_change": 16000
+          },
+          {
+            "title": "诡异降临：离婚后无我镇命，她全家慌了",
+            "book_id": 13734438,
+            "heat_change": -11000
+          },
+          {
+            "title": "我医武双绝，体内有尊神农鼎",
+            "book_id": 13674141,
+            "heat_change": -4000
+          }
+        ],
+        "summary": "「都市高武」《都市之极品修仙》下滑1位；《都市大猛仙》热度+16000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "架空历史",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "开局发配边疆，我杀敌爆经验，君临天下",
+            "book_id": 13719996,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "犯上家奴，替假世子成亲后问鼎武圣！",
+            "book_id": 13307478,
+            "rank_change": -7
+          },
+          {
+            "title": "大乾第一好圣孙",
+            "book_id": 13619796,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "犯上家奴，替假世子成亲后问鼎武圣！",
+            "book_id": 13307478,
+            "heat_change": -8000
+          },
+          {
+            "title": "边关第一杀神",
+            "book_id": 13428687,
+            "heat_change": 4000
+          },
+          {
+            "title": "大乾第一好圣孙",
+            "book_id": 13619796,
+            "heat_change": -2000
+          }
+        ],
+        "summary": "「架空历史」《开局发配边疆，我杀敌爆经验，君临天下》上升1位领涨；《犯上家奴，替假世子成亲后问鼎武圣！》下滑7位；《犯上家奴，替假世子成亲后问鼎武圣！》热度-8000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市生活",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "穿越70：娶美女知青，狩猎兴安岭",
+            "book_id": 13399662,
+            "rank_change": 3
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "高冷校花香香软软，凭啥还舔你啊",
+            "book_id": 13220790,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "穿越70：娶美女知青，狩猎兴安岭",
+            "book_id": 13399662,
+            "heat_change": 2000
+          },
+          {
+            "title": "高高在上不给碰，我换亲你哭什么",
+            "book_id": 13938639,
+            "heat_change": 1000
+          },
+          {
+            "title": "高冷校花香香软软，凭啥还舔你啊",
+            "book_id": 13220790,
+            "heat_change": -1000
+          }
+        ],
+        "summary": "「都市生活」《穿越70：娶美女知青，狩猎兴安岭》上升3位领涨；《高冷校花香香软软，凭啥还舔你啊》下滑1位；《穿越70：娶美女知青，狩猎兴安岭》热度+2000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "乡村生活",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "重回80：村霸赶海，顶美娇娘暴力宠",
+            "book_id": 13659135
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "重生70：断亲入赘，三枪轰出万元户",
+            "book_id": 13780857,
+            "rank_change": 8
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "重生70：断亲入赘，三枪轰出万元户",
+            "book_id": 13780857,
+            "heat_change": 20000
+          }
+        ],
+        "summary": "「乡村生活」新上榜 《重回80：村霸赶海，顶美娇娘暴力宠》；《重生70：断亲入赘，三枪轰出万元户》上升8位领涨；《重生70：断亲入赘，三枪轰出万元户》热度+20000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "东方玄幻",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "说好的纨绔，怎么正魔两道全是他红颜",
+            "book_id": 13427316,
+            "intro": "【穿越游戏+游戏系统+多女主+纨绔+江湖】\n穿成纨绔反派，开局就差点玷污正道仙子！\n什么？她大哥还是未来剑神？\n为求活命，我被迫上演浪子回头、为爱痴狂的戏码！\n天天送花，日日表白，眼看就要把冰山仙子暖"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "纯阳剑仙：我的老婆是女帝",
+            "book_id": 13560672,
+            "rank_change": 2
+          },
+          {
+            "title": "凡人修仙：功法不对劲？这是好事啊！",
+            "book_id": 13735752,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "纯阳剑仙：我的老婆是女帝",
+            "book_id": 13560672,
+            "heat_change": 2000
+          },
+          {
+            "title": "凡人修仙：功法不对劲？这是好事啊！",
+            "book_id": 13735752,
+            "heat_change": 2000
+          }
+        ],
+        "summary": "「东方玄幻」《说好的纨绔，怎么正魔两道全是他红颜》 掉出榜单；《纯阳剑仙：我的老婆是女帝》上升2位领涨；《纯阳剑仙：我的老婆是女帝》热度+2000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古典仙侠",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "大道仙炉",
+            "book_id": 13309743,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "大道仙炉",
+            "book_id": 13309743,
+            "heat_change": -2000
+          }
+        ],
+        "summary": "「古典仙侠」《大道仙炉》下滑2位；《大道仙炉》热度-2000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "幻想修真",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "废丹房老头，被仙子逼婚了",
+            "book_id": 13608798,
+            "heat_change": 3000
+          }
+        ],
+        "summary": "「幻想修真」《废丹房老头，被仙子逼婚了》热度+3000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "热血校园",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "开局回收返利：校花竟是假名媛",
+            "book_id": 13445313,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「热血校园」《开局回收返利：校花竟是假名媛》上升1位领涨。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "虚拟网游",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "网游：双面间谍，从冒充原住民开始",
+            "book_id": 13735158
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「虚拟网游」新上榜 《网游：双面间谍，从冒充原住民开始》。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

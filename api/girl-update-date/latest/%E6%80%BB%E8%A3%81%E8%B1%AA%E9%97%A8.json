@@ -8,54 +8,53 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "category": {
     "name": "总裁豪门",
     "major": "现代言情",
     "count": 3,
-    "total_heat": 8,
+    "total_heat": 7,
     "trend": {
-      "new_count": 1,
-      "dropped_count": 1,
-      "new_books": [
-        {
-          "title": "渣夫逼我假离婚？真离另嫁他悔疯！",
-          "book_id": 13071267
-        }
-      ],
-      "dropped_books": [
-        {
-          "title": "离婚后她惊艳了世界",
-          "book_id": 222767,
-          "intro": "隐婚三年，他突然提出离婚，苏婳忍痛一笑，拿钱走人，从此踏上开挂之路，修宝，鉴宝，轻松玩转古玩界。\n离婚后的某霸总，看着电视里艳惊四座的前妻，悔不当初。\n他化身妻奴，满世界追着她跑，“老婆，心给你，命给"
-        }
-      ],
+      "new_count": 0,
+      "dropped_count": 0,
+      "new_books": [],
+      "dropped_books": [],
       "top_risers": [
         {
           "title": "她玩火",
           "book_id": 12264417,
           "rank_change": 3
+        },
+        {
+          "title": "渣夫逼我假离婚？真离另嫁他悔疯！",
+          "book_id": 13071267,
+          "rank_change": 3
+        },
+        {
+          "title": "霍二爷，新婚请克制！",
+          "book_id": 10373634,
+          "rank_change": 1
         }
       ],
       "top_fallers": [],
       "heat_leaders": [
         {
-          "title": "她玩火",
-          "book_id": 12264417,
-          "heat_change": 2
+          "title": "渣夫逼我假离婚？真离另嫁他悔疯！",
+          "book_id": 13071267,
+          "heat_change": -2
         },
         {
           "title": "霍二爷，新婚请克制！",
           "book_id": 10373634,
-          "heat_change": -1
+          "heat_change": 1
         }
       ],
-      "summary": "「总裁豪门」新上榜 《渣夫逼我假离婚？真离另嫁他悔疯！》；《离婚后她惊艳了世界》 掉出榜单；《她玩火》上升3位领涨；《她玩火》热度+2。",
+      "summary": "「总裁豪门」《她玩火》上升3位领涨；《渣夫逼我假离婚？真离另嫁他悔疯！》热度-2。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 8,
+        "rank": 7,
         "title": "霍二爷，新婚请克制！",
         "book_id": 10373634,
         "url": "https://www.qimao.com/shuku/10373634/",
@@ -67,24 +66,24 @@
         "minor_id": 8,
         "minor_url": "https://www.qimao.com/shuku/a-1-8-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "138.39万字",
-        "word_count": 1383900,
-        "heat": 0,
-        "platform_trend": "",
+        "word_count_text": "138.82万字",
+        "word_count": 1388200,
+        "heat": 1,
+        "platform_trend": "rise",
         "badge": "",
         "intro": "原书名《都说霍二爷不行？其实会哄不会停》\n恢复听力那天，阮念念得知自己被绿，甩了渣男贱女几巴掌后，转头就答应替逃婚的姐姐嫁给那位传闻中阴戾狠辣的霍二爷。\n人人都说，霍凛重病缠身、性情暴戾，嫁过去就是守活寡。\n可新婚夜，男人掐着她的细腰按在落地窗前，“听说你觉得我不行？”\n之后的三天阮念念颤着腿软成春水才知传言误人……\n后来的宴会上，渣男红着眼纠缠求复合。\n霍凛慢条斯理地将几片药片扔进嘴里，齿间碾磨得嘎巴作响，“阿耀，找把刀来，老子现在犯病了，杀人不犯法！”\n——众人皆惧他疯魔，唯她知晓这滔天戾气下，是只为她沸腾的灼热爱意。\n【狠戾偏执占有欲爆棚男主×外柔内刚反撩达人女主，双强互撩，顶级暧昧拉扯】",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3458/10373634_360x480.jpg?time=1778484086",
-        "latest_chapter": " 第543章  回香江了，也不跟二哥打声招呼？",
-        "updated_at": "2026-12-02 23:41:06",
-        "rank_change": 0,
-        "heat_change": -1,
+        "latest_chapter": " 第545章  一起去Y国！",
+        "updated_at": "2026-12-03 23:21:06",
+        "rank_change": 1,
+        "heat_change": 1,
         "is_new": false,
         "boards_count": 3,
         "stale_update": false,
         "category": "总裁豪门"
       },
       {
-        "rank": 12,
+        "rank": 9,
         "title": "她玩火",
         "book_id": 12264417,
         "url": "https://www.qimao.com/shuku/12264417/",
@@ -96,24 +95,24 @@
         "minor_id": 8,
         "minor_url": "https://www.qimao.com/shuku/a-1-8-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "104.94万字",
-        "word_count": 1049400,
+        "word_count_text": "105.55万字",
+        "word_count": 1055500,
         "heat": 3,
         "platform_trend": "rise",
         "badge": "",
         "intro": "「生理性喜欢+见色起意」\n所有人都知道，童喻是霍放的秘密情人，她在锁骨处纹了他的名字，很显眼。\n只有霍放知道，这个女人是在利用他。\n这天，童喻被人抵在休息室的门板上，对方掐着她的腰，欲行不轨。\n“你当真敢动我？”童喻看着眼前担大的男人。\n“为什么不敢？”\n“我是霍二少的女人，你不怕他弄死你？”\n男人笑了，“所以，我动我自己的女人，不行？”\n。\n开始，他说：“童喻，我们说好，只是玩玩，不走心的。你别爱上我。”\n后来，童喻身边有了亲密对象。\n他又说：“童喻，回来爱我，好不好？”\n。\n霍放原本只是想跟童喻玩一阵子。\n后来，他想和她玩一辈子。",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4089/12264417_360x480.jpg?time=1782701378",
-        "latest_chapter": " 第514章  是他辜负了我",
-        "updated_at": "2026-12-02 08:01:11",
+        "latest_chapter": " 第517章  想跟你生孩子了",
+        "updated_at": "2026-12-03 08:02:07",
         "rank_change": 3,
-        "heat_change": 2,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 3,
         "stale_update": false,
         "category": "总裁豪门"
       },
       {
-        "rank": 17,
+        "rank": 14,
         "title": "渣夫逼我假离婚？真离另嫁他悔疯！",
         "book_id": 13071267,
         "url": "https://www.qimao.com/shuku/13071267/",
@@ -125,18 +124,18 @@
         "minor_id": 8,
         "minor_url": "https://www.qimao.com/shuku/a-1-8-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "59.47万字",
-        "word_count": 594700,
-        "heat": 5,
+        "word_count_text": "60.29万字",
+        "word_count": 602900,
+        "heat": 3,
         "platform_trend": "rise",
         "badge": "",
         "intro": "小三挺孕肚上门逼宫那天，阮棠枝才知道结婚三年的竹马出轨了！\n保镖压着她跪在季朝霖面前，被他掐着脖颈签下离婚协议。\n“假离婚而已，孩子不能是私生子，等复婚记你名下，反正你也生不了。”\n“离婚期间我不碰你，但不会让你空窗。”\n十几个男人被推进别墅：“按你喜好挑的，随便玩玩！”\n他笃定她有情感洁癖，宁死不会让人碰。\n可他不知小三早点了催情香，别墅内外布满摄像头和狗仔。\n翌日热搜爆了！\n画面里阮棠枝跨坐在男人腿上，扯着他的领带，吻得又凶又急！\n…\n一夜荒唐，她才知自己招惹的竟是傅家掌权人傅司珩。\n传闻他性情暴戾还绝嗣，嫁他不如嫁阎王，至少不用守活寡！\n她想逃，却被男人如厉鬼般缠上，囚着她要名分！\n阮棠枝揉着酸软的腰，看他解着衬衫扣子再次逼近，寒毛直竖：是谁造谣他不行的？\n后来渣夫悔疯，跪着求复合，“都出轨过，扯平了！我断干净，你的宝宝我当亲生的养，复婚…”\n“撬墙角？你也配！”傅司珩拎着没出鞘的唐刀靠在门框上，笑得渗人。\n不死也得砍半残，不争不抢没老婆！\n阮棠枝笑着吻住男人：“季朝霖，我挑男人的眼光是不行，但你挑男人的眼光真不赖，有颜有钱还超会伺候人！”\n傅司珩暗爽：没白日夜伺候这小没良心的！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4358/13071267_360x480.jpg?time=1787504035",
-        "latest_chapter": " 第252章  大结局上",
-        "updated_at": "2026-12-02 21:56:04",
-        "rank_change": 0,
-        "heat_change": 0,
-        "is_new": true,
+        "latest_chapter": " 第253章  大结局中",
+        "updated_at": "2026-12-04 00:16:05",
+        "rank_change": 3,
+        "heat_change": -2,
+        "is_new": false,
         "boards_count": 1,
         "stale_update": false,
         "category": "总裁豪门"

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T00:40:38",
-  "date": "2026-12-03",
+  "generated_at": "2026-12-04T04:57:13",
+  "date": "2026-12-04",
   "books": [
     {
       "book_id": 1809361,
@@ -221,6 +221,26 @@
       "total_heat": 34505000
     },
     {
+      "book_id": 219040,
+      "title": "极道剑尊",
+      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/77/229983_360x480.jpg?time=1716793734",
+      "author": "二十七杯酒",
+      "minor": "东方玄幻",
+      "boards_count": 3,
+      "boards": [
+        "boy-hot-date",
+        "boy-over-date",
+        "boy-over-month"
+      ],
+      "board_names": [
+        "男生大热日榜",
+        "男生完结日榜",
+        "男生完结月榜"
+      ],
+      "best_rank": 2,
+      "total_heat": 5220000
+    },
+    {
       "book_id": 197091,
       "title": "民间诡闻实录",
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/69/204271_360x480.jpg?time=1638355449",
@@ -321,26 +341,6 @@
       "total_heat": 14950000
     },
     {
-      "book_id": 219040,
-      "title": "极道剑尊",
-      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/77/229983_360x480.jpg?time=1716793734",
-      "author": "二十七杯酒",
-      "minor": "东方玄幻",
-      "boards_count": 3,
-      "boards": [
-        "boy-hot-date",
-        "boy-over-date",
-        "boy-over-month"
-      ],
-      "board_names": [
-        "男生大热日榜",
-        "男生完结日榜",
-        "男生完结月榜"
-      ],
-      "best_rank": 4,
-      "total_heat": 5220000
-    },
-    {
       "book_id": 12947607,
       "title": "都市大猛仙",
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4316/12947607_360x480.jpg?time=1785232542",
@@ -401,6 +401,46 @@
       "total_heat": 1073000
     },
     {
+      "book_id": 1655967,
+      "title": "吞噬九重天",
+      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/91/272776_360x480.jpg?time=1689643974",
+      "author": "屠刀成佛",
+      "minor": "东方玄幻",
+      "boards_count": 3,
+      "boards": [
+        "boy-hot-date",
+        "boy-hot-month",
+        "boy-update-date"
+      ],
+      "board_names": [
+        "男生大热日榜",
+        "男生大热月榜",
+        "男生更新日榜"
+      ],
+      "best_rank": 7,
+      "total_heat": 7591000
+    },
+    {
+      "book_id": 13780857,
+      "title": "重生70：断亲入赘，三枪轰出万元户",
+      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4594/13780857_360x480.jpg?time=1795138019",
+      "author": "鹤历",
+      "minor": "乡村生活",
+      "boards_count": 3,
+      "boards": [
+        "boy-new-date",
+        "boy-new-month",
+        "boy-update-date"
+      ],
+      "board_names": [
+        "男生新书日榜",
+        "男生新书月榜",
+        "男生更新日榜"
+      ],
+      "best_rank": 7,
+      "total_heat": 289000
+    },
+    {
       "book_id": 1747899,
       "title": "无敌六皇子",
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/463/1386980_360x480.jpg?time=1697014079",
@@ -421,26 +461,6 @@
       "total_heat": 2709000
     },
     {
-      "book_id": 1655967,
-      "title": "吞噬九重天",
-      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/91/272776_360x480.jpg?time=1689643974",
-      "author": "屠刀成佛",
-      "minor": "东方玄幻",
-      "boards_count": 3,
-      "boards": [
-        "boy-hot-date",
-        "boy-hot-month",
-        "boy-update-date"
-      ],
-      "board_names": [
-        "男生大热日榜",
-        "男生大热月榜",
-        "男生更新日榜"
-      ],
-      "best_rank": 8,
-      "total_heat": 7591000
-    },
-    {
       "book_id": 10373634,
       "title": "霍二爷，新婚请克制！",
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3458/10373634_360x480.jpg?time=1778484086",
@@ -457,7 +477,7 @@
         "女生大热月榜",
         "女生更新日榜"
       ],
-      "best_rank": 8,
+      "best_rank": 7,
       "total_heat": 6506000
     },
     {
@@ -481,46 +501,6 @@
       "total_heat": 9274000
     },
     {
-      "book_id": 12565608,
-      "title": "高武严父，永远比儿子高五个境界",
-      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4189/12565608_360x480.jpg?time=1782178975",
-      "author": "邯郸财阀",
-      "minor": "都市高武",
-      "boards_count": 3,
-      "boards": [
-        "boy-hot-date",
-        "boy-hot-month",
-        "boy-update-date"
-      ],
-      "board_names": [
-        "男生大热日榜",
-        "男生大热月榜",
-        "男生更新日榜"
-      ],
-      "best_rank": 10,
-      "total_heat": 6574000
-    },
-    {
-      "book_id": 11835048,
-      "title": "领证日换嫁首长，随军后我连生两胎",
-      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3946/11835048_360x480.jpg?time=1776935963",
-      "author": "钱小二",
-      "minor": "年代重生",
-      "boards_count": 3,
-      "boards": [
-        "girl-hot-date",
-        "girl-hot-month",
-        "girl-update-date"
-      ],
-      "board_names": [
-        "女生大热日榜",
-        "女生大热月榜",
-        "女生更新日榜"
-      ],
-      "best_rank": 11,
-      "total_heat": 8791000
-    },
-    {
       "book_id": 12264417,
       "title": "她玩火",
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4089/12264417_360x480.jpg?time=1782701378",
@@ -537,7 +517,7 @@
         "女生大热月榜",
         "女生更新日榜"
       ],
-      "best_rank": 12,
+      "best_rank": 9,
       "total_heat": 5726000
     },
     {
@@ -561,26 +541,6 @@
       "total_heat": 2871000
     },
     {
-      "book_id": 219542,
-      "title": "全球灾变之末日游戏",
-      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/77/230791_360x480.jpg?time=1638497797",
-      "author": "我爱吃猫片",
-      "minor": "末世危机",
-      "boards_count": 3,
-      "boards": [
-        "boy-over-date",
-        "boy-over-month",
-        "boy-collect-date"
-      ],
-      "board_names": [
-        "男生完结日榜",
-        "男生完结月榜",
-        "男生收藏日榜"
-      ],
-      "best_rank": 14,
-      "total_heat": 2208000
-    },
-    {
       "book_id": 1710753,
       "title": "舔狗反派只想苟，女主不按套路走！",
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/421/1260130_360x480.jpg?time=1685672538",
@@ -601,24 +561,24 @@
       "total_heat": 7552000
     },
     {
-      "book_id": 13780857,
-      "title": "重生70：断亲入赘，三枪轰出万元户",
-      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4594/13780857_360x480.jpg?time=1795138019",
-      "author": "鹤历",
-      "minor": "乡村生活",
+      "book_id": 219542,
+      "title": "全球灾变之末日游戏",
+      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/77/230791_360x480.jpg?time=1638497797",
+      "author": "我爱吃猫片",
+      "minor": "末世危机",
       "boards_count": 3,
       "boards": [
-        "boy-new-date",
-        "boy-new-month",
-        "boy-update-date"
+        "boy-over-date",
+        "boy-over-month",
+        "boy-collect-date"
       ],
       "board_names": [
-        "男生新书日榜",
-        "男生新书月榜",
-        "男生更新日榜"
+        "男生完结日榜",
+        "男生完结月榜",
+        "男生收藏日榜"
       ],
       "best_rank": 15,
-      "total_heat": 289000
+      "total_heat": 2208000
     },
     {
       "book_id": 13309743,
@@ -747,6 +707,24 @@
       "total_heat": 810000
     },
     {
+      "book_id": 13424982,
+      "title": "皇后令",
+      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4475/13424982_360x480.jpg?time=1793005339",
+      "author": "沙子",
+      "minor": "宫闱宅斗",
+      "boards_count": 2,
+      "boards": [
+        "girl-new-date",
+        "girl-new-month"
+      ],
+      "board_names": [
+        "女生新书日榜",
+        "女生新书月榜"
+      ],
+      "best_rank": 3,
+      "total_heat": 2295000
+    },
+    {
       "book_id": 13300485,
       "title": "婚前不熟，婚后失控",
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4434/13300485_360x480.jpg?time=1788225254",
@@ -837,24 +815,6 @@
       "total_heat": 14598000
     },
     {
-      "book_id": 13424982,
-      "title": "皇后令",
-      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4475/13424982_360x480.jpg?time=1793005339",
-      "author": "沙子",
-      "minor": "宫闱宅斗",
-      "boards_count": 2,
-      "boards": [
-        "girl-new-date",
-        "girl-new-month"
-      ],
-      "board_names": [
-        "女生新书日榜",
-        "女生新书月榜"
-      ],
-      "best_rank": 4,
-      "total_heat": 2295000
-    },
-    {
       "book_id": 13278996,
       "title": "禁庭春",
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4427/13278996_360x480.jpg?time=1787722151",
@@ -870,7 +830,7 @@
         "女生更新日榜"
       ],
       "best_rank": 4,
-      "total_heat": 50000
+      "total_heat": 54000
     },
     {
       "book_id": 2028957,
@@ -981,24 +941,6 @@
       "total_heat": 10861000
     },
     {
-      "book_id": 214789,
-      "title": "我和软萌女友的恋爱日常",
-      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/71/210523_360x480.jpg?time=1638353914",
-      "author": "佛系和尚",
-      "minor": "热血校园",
-      "boards_count": 2,
-      "boards": [
-        "boy-over-month",
-        "boy-collect-date"
-      ],
-      "board_names": [
-        "男生完结月榜",
-        "男生收藏日榜"
-      ],
-      "best_rank": 6,
-      "total_heat": 1544000
-    },
-    {
       "book_id": 1726987,
       "title": "大佬十代单传，我为他一胎生四宝",
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/440/1319050_360x480.jpg?time=1706144634",
@@ -1017,11 +959,11 @@
       "total_heat": 10808000
     },
     {
-      "book_id": 13484496,
-      "title": "婚尽，周总却对前妻念念不忘了",
-      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4495/13484496_360x480.jpg?time=1793087216",
-      "author": "墨香轻语",
-      "minor": "总裁豪门",
+      "book_id": 13776792,
+      "title": "六零随军：大小姐她美貌动人",
+      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4593/13776792_360x480.jpg?time=1792247918",
+      "author": "仙女请发财",
+      "minor": "年代重生",
       "boards_count": 2,
       "boards": [
         "girl-new-date",
@@ -1032,7 +974,7 @@
         "女生新书月榜"
       ],
       "best_rank": 6,
-      "total_heat": 528000
+      "total_heat": 487000
     },
     {
       "book_id": 10024089,
@@ -1089,11 +1031,11 @@
       "total_heat": 10231000
     },
     {
-      "book_id": 2052700,
-      "title": "小司机的美女总裁老婆",
-      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/860/2577837_360x480.jpg?time=1756131016",
-      "author": "最爱老板娘",
-      "minor": "都市高武",
+      "book_id": 11556534,
+      "title": "让你当炉做鼎，你炼阴阳证大道？",
+      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3853/11556534_360x480.jpg?time=1783684018",
+      "author": "茶巨",
+      "minor": "东方玄幻",
       "boards_count": 2,
       "boards": [
         "boy-over-date",
@@ -1104,7 +1046,7 @@
         "男生完结月榜"
       ],
       "best_rank": 7,
-      "total_heat": 3723000
+      "total_heat": 4227000
     },
     {
       "book_id": 13378512,
@@ -1197,11 +1139,11 @@
       "total_heat": 424000
     },
     {
-      "book_id": 1754203,
-      "title": "玲珑塔",
-      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/464/1391957_360x480.jpg?time=1734693379",
-      "author": "一丝凉意",
-      "minor": "东方玄幻",
+      "book_id": 2052700,
+      "title": "小司机的美女总裁老婆",
+      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/860/2577837_360x480.jpg?time=1756131016",
+      "author": "最爱老板娘",
+      "minor": "都市高武",
       "boards_count": 2,
       "boards": [
         "boy-over-date",
@@ -1212,14 +1154,14 @@
         "男生完结月榜"
       ],
       "best_rank": 8,
-      "total_heat": 3330000
+      "total_heat": 3723000
     },
     {
-      "book_id": 13716891,
-      "title": "八零媳妇太勾人，裴教授每天都在破防",
-      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4573/13716891_360x480.jpg?time=1792767790",
-      "author": "小白蛇",
-      "minor": "年代重生",
+      "book_id": 13484496,
+      "title": "婚尽，周总却对前妻念念不忘了",
+      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4495/13484496_360x480.jpg?time=1793087216",
+      "author": "墨香轻语",
+      "minor": "总裁豪门",
       "boards_count": 2,
       "boards": [
         "girl-new-date",
@@ -1230,7 +1172,7 @@
         "女生新书月榜"
       ],
       "best_rank": 8,
-      "total_heat": 579000
+      "total_heat": 528000
     },
     {
       "book_id": 11539740,
@@ -1251,11 +1193,47 @@
       "total_heat": 4378000
     },
     {
-      "book_id": 13307478,
-      "title": "犯上家奴，替假世子成亲后问鼎武圣！",
-      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4436/13307478_360x480.jpg?time=1794470727",
-      "author": "劝妇从良",
-      "minor": "架空历史",
+      "book_id": 1754203,
+      "title": "玲珑塔",
+      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/464/1391957_360x480.jpg?time=1734693379",
+      "author": "一丝凉意",
+      "minor": "东方玄幻",
+      "boards_count": 2,
+      "boards": [
+        "boy-over-date",
+        "boy-over-month"
+      ],
+      "board_names": [
+        "男生完结日榜",
+        "男生完结月榜"
+      ],
+      "best_rank": 9,
+      "total_heat": 3330000
+    },
+    {
+      "book_id": 12565608,
+      "title": "高武严父，永远比儿子高五个境界",
+      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4189/12565608_360x480.jpg?time=1782178975",
+      "author": "邯郸财阀",
+      "minor": "都市高武",
+      "boards_count": 2,
+      "boards": [
+        "boy-hot-month",
+        "boy-update-date"
+      ],
+      "board_names": [
+        "男生大热月榜",
+        "男生更新日榜"
+      ],
+      "best_rank": 10,
+      "total_heat": 6574000
+    },
+    {
+      "book_id": 13399662,
+      "title": "穿越70：娶美女知青，狩猎兴安岭",
+      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4467/13399662_360x480.jpg?time=1788804008",
+      "author": "番茄吃猫不吃鱼",
+      "minor": "都市生活",
       "boards_count": 2,
       "boards": [
         "boy-new-date",
@@ -1265,8 +1243,8 @@
         "男生新书日榜",
         "男生新书月榜"
       ],
-      "best_rank": 9,
-      "total_heat": 249000
+      "best_rank": 10,
+      "total_heat": 337000
     },
     {
       "book_id": 1850695,
@@ -1283,7 +1261,7 @@
         "男生完结日榜",
         "男生完结月榜"
       ],
-      "best_rank": 9,
+      "best_rank": 10,
       "total_heat": 2382000
     },
     {
@@ -1301,26 +1279,26 @@
         "男生完结日榜",
         "男生完结月榜"
       ],
-      "best_rank": 9,
+      "best_rank": 10,
       "total_heat": 2899000
     },
     {
-      "book_id": 1864493,
-      "title": "打到北极圈了，你让我继承皇位？",
-      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/596/1786901_360x480.jpg?time=1741945783",
-      "author": "橡皮泥",
-      "minor": "架空历史",
+      "book_id": 13716891,
+      "title": "八零媳妇太勾人，裴教授每天都在破防",
+      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4573/13716891_360x480.jpg?time=1792767790",
+      "author": "小白蛇",
+      "minor": "年代重生",
       "boards_count": 2,
       "boards": [
-        "boy-over-date",
-        "boy-over-month"
+        "girl-new-date",
+        "girl-new-month"
       ],
       "board_names": [
-        "男生完结日榜",
-        "男生完结月榜"
+        "女生新书日榜",
+        "女生新书月榜"
       ],
       "best_rank": 10,
-      "total_heat": 2738000
+      "total_heat": 579000
     },
     {
       "book_id": 1952077,
@@ -1359,22 +1337,22 @@
       "total_heat": 3433000
     },
     {
-      "book_id": 13427316,
-      "title": "说好的纨绔，怎么正魔两道全是他红颜",
-      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4476/13427316_360x480.jpg?time=1791623614",
-      "author": "月光大妖怪",
-      "minor": "东方玄幻",
+      "book_id": 1864493,
+      "title": "打到北极圈了，你让我继承皇位？",
+      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/596/1786901_360x480.jpg?time=1741945783",
+      "author": "橡皮泥",
+      "minor": "架空历史",
       "boards_count": 2,
       "boards": [
-        "boy-new-date",
-        "boy-new-month"
+        "boy-over-date",
+        "boy-over-month"
       ],
       "board_names": [
-        "男生新书日榜",
-        "男生新书月榜"
+        "男生完结日榜",
+        "男生完结月榜"
       ],
       "best_rank": 11,
-      "total_heat": 265000
+      "total_heat": 2738000
     },
     {
       "book_id": 2048050,
@@ -1395,22 +1373,22 @@
       "total_heat": 7284000
     },
     {
-      "book_id": 13776792,
-      "title": "六零随军：大小姐她美貌动人",
-      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4593/13776792_360x480.jpg?time=1792247918",
-      "author": "仙女请发财",
+      "book_id": 11835048,
+      "title": "领证日换嫁首长，随军后我连生两胎",
+      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3946/11835048_360x480.jpg?time=1776935963",
+      "author": "钱小二",
       "minor": "年代重生",
       "boards_count": 2,
       "boards": [
-        "girl-new-date",
-        "girl-new-month"
+        "girl-hot-date",
+        "girl-hot-month"
       ],
       "board_names": [
-        "女生新书日榜",
-        "女生新书月榜"
+        "女生大热日榜",
+        "女生大热月榜"
       ],
       "best_rank": 11,
-      "total_heat": 487000
+      "total_heat": 8791000
     },
     {
       "book_id": 9912513,
@@ -1449,24 +1427,6 @@
       "total_heat": 7871000
     },
     {
-      "book_id": 13399662,
-      "title": "穿越70：娶美女知青，狩猎兴安岭",
-      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4467/13399662_360x480.jpg?time=1788804008",
-      "author": "番茄吃猫不吃鱼",
-      "minor": "都市生活",
-      "boards_count": 2,
-      "boards": [
-        "boy-new-date",
-        "boy-new-month"
-      ],
-      "board_names": [
-        "男生新书日榜",
-        "男生新书月榜"
-      ],
-      "best_rank": 12,
-      "total_heat": 337000
-    },
-    {
       "book_id": 9839805,
       "title": "天命纨绔",
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3280/9839805_360x480.jpg?time=1772734262",
@@ -1481,31 +1441,13 @@
         "男生完结日榜",
         "男生完结月榜"
       ],
-      "best_rank": 12,
+      "best_rank": 13,
       "total_heat": 2449000
-    },
-    {
-      "book_id": 13614846,
-      "title": "霍总别跪了，你老婆在参加国宴",
-      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4539/13614846_360x480.jpg?time=1791863978",
-      "author": "栖禾依",
-      "minor": "总裁豪门",
-      "boards_count": 2,
-      "boards": [
-        "girl-new-date",
-        "girl-new-month"
-      ],
-      "board_names": [
-        "女生新书日榜",
-        "女生新书月榜"
-      ],
-      "best_rank": 12,
-      "total_heat": 474000
     },
     {
       "book_id": 13021647,
       "title": "嫡姐惨死？她抬棺杀疯京城！",
-      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4341/13021647_360x480.jpg?time=1793985815",
+      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4341/13021647_360x480.jpg?time=1796284311",
       "author": "青黛",
       "minor": "古代情缘",
       "boards_count": 2,
@@ -1539,24 +1481,6 @@
       "total_heat": 2849000
     },
     {
-      "book_id": 1675640,
-      "title": "镇天神医",
-      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/173/517384_360x480.jpg?time=1701050600",
-      "author": "五杯咖啡",
-      "minor": "都市高武",
-      "boards_count": 2,
-      "boards": [
-        "boy-over-date",
-        "boy-over-month"
-      ],
-      "board_names": [
-        "男生完结日榜",
-        "男生完结月榜"
-      ],
-      "best_rank": 14,
-      "total_heat": 2213000
-    },
-    {
       "book_id": 2086561,
       "title": "飒美小神医虐渣忙，随军误撩首长被疯宠",
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/914/2741722_360x480.jpg?time=1766338615",
@@ -1575,10 +1499,28 @@
       "total_heat": 7047000
     },
     {
-      "book_id": 2078908,
-      "title": "我在都市修了个野仙",
-      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/907/2718192_360x480.jpg?time=1770139124",
-      "author": "大温柔",
+      "book_id": 13614846,
+      "title": "霍总别跪了，你老婆在参加国宴",
+      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4539/13614846_360x480.jpg?time=1791863978",
+      "author": "栖禾依",
+      "minor": "总裁豪门",
+      "boards_count": 2,
+      "boards": [
+        "girl-new-date",
+        "girl-new-month"
+      ],
+      "board_names": [
+        "女生新书日榜",
+        "女生新书月榜"
+      ],
+      "best_rank": 14,
+      "total_heat": 474000
+    },
+    {
+      "book_id": 1675640,
+      "title": "镇天神医",
+      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/173/517384_360x480.jpg?time=1701050600",
+      "author": "五杯咖啡",
       "minor": "都市高武",
       "boards_count": 2,
       "boards": [
@@ -1590,7 +1532,7 @@
         "男生完结月榜"
       ],
       "best_rank": 15,
-      "total_heat": 1749000
+      "total_heat": 2213000
     },
     {
       "book_id": 1803136,
@@ -1629,11 +1571,11 @@
       "total_heat": 7372000
     },
     {
-      "book_id": 13279389,
-      "title": "缆车求生：我能升级一切",
-      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4427/13279389_360x480.jpg?time=1787737302",
-      "author": "夏彧骁",
-      "minor": "末世危机",
+      "book_id": 13307478,
+      "title": "犯上家奴，替假世子成亲后问鼎武圣！",
+      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4436/13307478_360x480.jpg?time=1794470727",
+      "author": "劝妇从良",
+      "minor": "架空历史",
       "boards_count": 2,
       "boards": [
         "boy-new-date",
@@ -1644,13 +1586,31 @@
         "男生新书月榜"
       ],
       "best_rank": 16,
-      "total_heat": 256000
+      "total_heat": 249000
     },
     {
-      "book_id": 1812053,
-      "title": "警报！龙国出现SSS级修仙者！",
-      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/522/1565527_360x480.jpg?time=1747072818",
-      "author": "紫枫",
+      "book_id": 12670524,
+      "title": "快老死了，圣女上门赐仙缘",
+      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4224/12670524_360x480.jpg?time=1789529043",
+      "author": "嚣张农民",
+      "minor": "古典仙侠",
+      "boards_count": 2,
+      "boards": [
+        "boy-hot-date",
+        "boy-hot-month"
+      ],
+      "board_names": [
+        "男生大热日榜",
+        "男生大热月榜"
+      ],
+      "best_rank": 17,
+      "total_heat": 6515000
+    },
+    {
+      "book_id": 2078908,
+      "title": "我在都市修了个野仙",
+      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/907/2718192_360x480.jpg?time=1770139124",
+      "author": "大温柔",
       "minor": "都市高武",
       "boards_count": 2,
       "boards": [
@@ -1662,7 +1622,43 @@
         "男生完结月榜"
       ],
       "best_rank": 17,
-      "total_heat": 1875000
+      "total_heat": 1749000
+    },
+    {
+      "book_id": 10034568,
+      "title": "惯坏她",
+      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3345/10034568_360x480.jpg?time=1776046465",
+      "author": "再寻再寻",
+      "minor": "总裁豪门",
+      "boards_count": 2,
+      "boards": [
+        "girl-over-date",
+        "girl-over-month"
+      ],
+      "board_names": [
+        "女生完结日榜",
+        "女生完结月榜"
+      ],
+      "best_rank": 17,
+      "total_heat": 2133000
+    },
+    {
+      "book_id": 1872563,
+      "title": "为奴三年后，整个侯府跪求我原谅",
+      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/607/1818563_360x480.jpg?time=1742967343",
+      "author": "莫小弃",
+      "minor": "古代情缘",
+      "boards_count": 2,
+      "boards": [
+        "girl-over-date",
+        "girl-over-month"
+      ],
+      "board_names": [
+        "女生完结日榜",
+        "女生完结月榜"
+      ],
+      "best_rank": 17,
+      "total_heat": 2153000
     },
     {
       "book_id": 1968910,
@@ -1679,7 +1675,7 @@
         "女生大热日榜",
         "女生大热月榜"
       ],
-      "best_rank": 17,
+      "best_rank": 18,
       "total_heat": 5332000
     },
     {
@@ -1697,62 +1693,8 @@
         "女生完结日榜",
         "女生完结月榜"
       ],
-      "best_rank": 17,
+      "best_rank": 18,
       "total_heat": 1983000
-    },
-    {
-      "book_id": 12670524,
-      "title": "快老死了，圣女上门赐仙缘",
-      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4224/12670524_360x480.jpg?time=1789529043",
-      "author": "嚣张农民",
-      "minor": "古典仙侠",
-      "boards_count": 2,
-      "boards": [
-        "boy-hot-date",
-        "boy-hot-month"
-      ],
-      "board_names": [
-        "男生大热日榜",
-        "男生大热月榜"
-      ],
-      "best_rank": 18,
-      "total_heat": 6515000
-    },
-    {
-      "book_id": 10034568,
-      "title": "惯坏她",
-      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3345/10034568_360x480.jpg?time=1776046465",
-      "author": "再寻再寻",
-      "minor": "总裁豪门",
-      "boards_count": 2,
-      "boards": [
-        "girl-over-date",
-        "girl-over-month"
-      ],
-      "board_names": [
-        "女生完结日榜",
-        "女生完结月榜"
-      ],
-      "best_rank": 18,
-      "total_heat": 2133000
-    },
-    {
-      "book_id": 2027749,
-      "title": "刚抽中SSS级天赋，你跟我说游戏停服",
-      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/822/2463092_360x480.jpg?time=1761124724",
-      "author": "吃猫的鱼仔",
-      "minor": "异世大陆",
-      "boards_count": 2,
-      "boards": [
-        "boy-over-date",
-        "boy-over-month"
-      ],
-      "board_names": [
-        "男生完结日榜",
-        "男生完结月榜"
-      ],
-      "best_rank": 19,
-      "total_heat": 1706000
     }
   ]
 }

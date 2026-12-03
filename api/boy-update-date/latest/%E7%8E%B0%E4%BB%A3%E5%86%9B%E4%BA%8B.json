@@ -8,27 +8,27 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "category": {
     "name": "现代军事",
     "major": "军事",
     "count": 1,
-    "total_heat": 1,
+    "total_heat": 0,
     "trend": {
       "new_count": 0,
       "dropped_count": 0,
       "new_books": [],
       "dropped_books": [],
       "top_risers": [],
-      "top_fallers": [
+      "top_fallers": [],
+      "heat_leaders": [
         {
           "title": "三百斤入伍，首长让我当女军医？",
           "book_id": 13346439,
-          "rank_change": -1
+          "heat_change": -1
         }
       ],
-      "heat_leaders": [],
-      "summary": "「现代军事」《三百斤入伍，首长让我当女军医？》下滑1位。",
+      "summary": "「现代军事」《三百斤入伍，首长让我当女军医？》热度-1。",
       "ai_source": "rule"
     },
     "books": [
@@ -47,18 +47,18 @@
         "status": "已完结",
         "word_count_text": "59.5万字",
         "word_count": 595000,
-        "heat": 1,
-        "platform_trend": "drop",
+        "heat": 0,
+        "platform_trend": "",
         "badge": "",
         "intro": "为了满足爷爷遗愿，三百多斤的陆轩假意参军。\n本想体检就会直接被刷下来。\n结果万万没想到，老军医爷爷不仅诈病，甚至还安排了司令老战友，将陆轩破格录取了！\n将近半吨的陆轩被迫参军入伍，正发愁时，好在系统觉醒。\n“用脂肪可以兑换能力？那还等什么，换！”\n陆轩一边用脂肪兑换能力，同时持续胡吃海塞增加体重。\n当三个月新兵训练期结束。\n陆轩上称。\n嚯，四百一十斤，高高的！\n军区首长震惊。\n“卧槽？一定是训练量还不够，从今天开始，新兵训练五公里改五十公里！”\n“引体向上一千个！”\n“俯卧撑两千个，我不信他还瘦不下来！”\n又三个月过去，陆轩再次上称。\n嚯，四百八十斤，胖了七十！\n全军：？？？？\n自此，陆轩声名鹊起。\n但却没人知道，重达半吨的陆轩已悄悄掌握了所有的军事技能！\n肉身堪比空天母舰，是全球步兵的巅峰，是兵王中的兵王！\n陆轩：“从今天开始，叫我超级特重兵军医！”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4449/13346439_360x480.jpg?time=1791973917",
         "latest_chapter": " 第260章  往后还有更远的路，谁也别掉队",
         "updated_at": "2026-11-30 10:01:05",
-        "rank_change": -1,
-        "heat_change": 0,
+        "rank_change": 0,
+        "heat_change": -1,
         "is_new": false,
         "boards_count": 1,
-        "stale_update": false,
+        "stale_update": true,
         "category": "现代军事"
       }
     ]

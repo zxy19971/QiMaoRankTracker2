@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-04",
+  "board": "girl-new-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 1,
+    "dropped_count": 1,
+    "avg_heat": 68700,
+    "total_heat": 1374000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "宫闱宅斗",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "皇后令",
+            "book_id": 13424982,
+            "rank_change": 1
+          },
+          {
+            "title": "禁庭春",
+            "book_id": 13278996,
+            "rank_change": 1
+          },
+          {
+            "title": "冷宫三年无所出，胖皇后死遁杀疯了",
+            "book_id": 13597167,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "枕边奴",
+            "book_id": 13537935,
+            "rank_change": -2
+          },
+          {
+            "title": "嫡女又茶又媚，勾权臣，谋上位",
+            "book_id": 13408986,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "镇远侯家的寡嫂杀疯了",
+            "book_id": 13449312,
+            "heat_change": 22000
+          },
+          {
+            "title": "冷宫三年无所出，胖皇后死遁杀疯了",
+            "book_id": 13597167,
+            "heat_change": 7000
+          },
+          {
+            "title": "枕边奴",
+            "book_id": 13537935,
+            "heat_change": -6000
+          }
+        ],
+        "summary": "「宫闱宅斗」《皇后令》上升1位领涨；《枕边奴》下滑2位；《镇远侯家的寡嫂杀疯了》热度+22000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "总裁豪门",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "婚尽，周总却对前妻念念不忘了",
+            "book_id": 13484496,
+            "rank_change": -2
+          },
+          {
+            "title": "霍总别跪了，你老婆在参加国宴",
+            "book_id": 13614846,
+            "rank_change": -2
+          },
+          {
+            "title": "婚前不熟，婚后失控",
+            "book_id": 13300485,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "婚前不熟，婚后失控",
+            "book_id": 13300485,
+            "heat_change": -8000
+          },
+          {
+            "title": "谢总，夫人已改嫁，让你跪远点",
+            "book_id": 13156719,
+            "heat_change": 2000
+          },
+          {
+            "title": "婚尽，周总却对前妻念念不忘了",
+            "book_id": 13484496,
+            "heat_change": -2000
+          }
+        ],
+        "summary": "「总裁豪门」《婚尽，周总却对前妻念念不忘了》下滑2位；《婚前不熟，婚后失控》热度-8000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "年代重生",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "六零随军：大小姐她美貌动人",
+            "book_id": 13776792,
+            "rank_change": 5
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "八零媳妇太勾人，裴教授每天都在破防",
+            "book_id": 13716891,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "六零随军：大小姐她美貌动人",
+            "book_id": 13776792,
+            "heat_change": 23000
+          },
+          {
+            "title": "八零媳妇太勾人，裴教授每天都在破防",
+            "book_id": 13716891,
+            "heat_change": -12000
+          }
+        ],
+        "summary": "「年代重生」《六零随军：大小姐她美貌动人》上升5位领涨；《八零媳妇太勾人，裴教授每天都在破防》下滑2位；《六零随军：大小姐她美貌动人》热度+23000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古代情缘",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "给白月光腾位置，侯爷他悔疯了",
+            "book_id": 13397169
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "世子妃掐指一算，全京城百无禁忌",
+            "book_id": 13539387,
+            "rank_change": 7
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "地狱归，驭百鬼，王妃回京后杀疯了",
+            "book_id": 13123449,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "世子妃掐指一算，全京城百无禁忌",
+            "book_id": 13539387,
+            "heat_change": 13000
+          },
+          {
+            "title": "地狱归，驭百鬼，王妃回京后杀疯了",
+            "book_id": 13123449,
+            "heat_change": 2000
+          }
+        ],
+        "summary": "「古代情缘」新上榜 《给白月光腾位置，侯爷他悔疯了》；《世子妃掐指一算，全京城百无禁忌》上升7位领涨；《地狱归，驭百鬼，王妃回京后杀疯了》下滑1位；《世子妃掐指一算，全京城百无禁忌》热度+13000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "玄幻仙侠",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「玄幻仙侠」榜单结构稳定，无明显变动。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

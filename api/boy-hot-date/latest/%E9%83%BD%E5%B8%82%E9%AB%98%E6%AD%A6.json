@@ -8,38 +8,33 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "category": {
     "name": "都市高武",
     "major": "都市",
-    "count": 2,
-    "total_heat": 1370000,
+    "count": 1,
+    "total_heat": 1200000,
     "trend": {
       "new_count": 0,
-      "dropped_count": 0,
+      "dropped_count": 1,
       "new_books": [],
-      "dropped_books": [],
-      "top_risers": [],
-      "top_fallers": [
+      "dropped_books": [
         {
           "title": "高武严父，永远比儿子高五个境界",
           "book_id": 12565608,
-          "rank_change": -1
+          "intro": "处在高武世界底层已久的王怀安意外觉醒了【望父成龙】的系统，并且获得了【自己永远比儿子高五个境界】的系统加持，\n从此以后，王怀安开始了培养儿子王腾的培养计划。\n向着儿子疯狂的砸资源，儿子越强，他越强！\n"
         }
       ],
+      "top_risers": [],
+      "top_fallers": [],
       "heat_leaders": [
         {
           "title": "盖世神医",
           "book_id": 195958,
-          "heat_change": -26000
-        },
-        {
-          "title": "高武严父，永远比儿子高五个境界",
-          "book_id": 12565608,
-          "heat_change": -25000
+          "heat_change": 49000
         }
       ],
-      "summary": "「都市高武」《高武严父，永远比儿子高五个境界》下滑1位；《盖世神医》热度-26000。",
+      "summary": "「都市高武」《高武严父，永远比儿子高五个境界》 掉出榜单；《盖世神医》热度+49000。",
       "ai_source": "rule"
     },
     "books": [
@@ -56,46 +51,17 @@
         "minor_id": 219,
         "minor_url": "https://www.qimao.com/shuku/a-203-219-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "945.27万字",
-        "word_count": 9452700,
-        "heat": 1151000,
-        "platform_trend": "drop",
+        "word_count_text": "945.68万字",
+        "word_count": 9456800,
+        "heat": 1200000,
+        "platform_trend": "rise",
         "badge": "蝉联榜首",
         "intro": "任你权势滔天，任你富可敌国，在我面前不要嚣张。\n我是叶秋，能救你的命，也能要你的命！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/68/203050_360x480.jpg?time=1607394498",
-        "latest_chapter": " 第4610章  魔王出世（下）",
-        "updated_at": "2026-12-02 23:57:32",
+        "latest_chapter": " 第4612章  抵达终点",
+        "updated_at": "2026-12-03 23:41:33",
         "rank_change": 0,
-        "heat_change": -26000,
-        "is_new": false,
-        "boards_count": 3,
-        "stale_update": false,
-        "category": "都市高武"
-      },
-      {
-        "rank": 19,
-        "title": "高武严父，永远比儿子高五个境界",
-        "book_id": 12565608,
-        "url": "https://www.qimao.com/shuku/12565608/",
-        "author": "邯郸财阀",
-        "author_url": "https://www.qimao.com/zuozhe/%E9%82%AF%E9%83%B8%E8%B4%A2%E9%98%80_14/",
-        "major": "都市",
-        "minor": "都市高武",
-        "major_id": 203,
-        "minor_id": 219,
-        "minor_url": "https://www.qimao.com/shuku/a-203-219-a-a-a-a-click-1/",
-        "status": "连载中",
-        "word_count_text": "99.88万字",
-        "word_count": 998800,
-        "heat": 219000,
-        "platform_trend": "drop",
-        "badge": "",
-        "intro": "处在高武世界底层已久的王怀安意外觉醒了【望父成龙】的系统，并且获得了【自己永远比儿子高五个境界】的系统加持，\n从此以后，王怀安开始了培养儿子王腾的培养计划。\n向着儿子疯狂的砸资源，儿子越强，他越强！\n本来觉得自己老爹没用的王腾，突然有一天觉得父亲已经成为了不可逾越的高山。\n若干年后。\n王腾：“我爹王怀安有大帝之资！”\n王怀安：“倒反天罡！\n面对万族妖兽，阴鬼邪神，王怀安一人一剑，斩灭一切，镇守人族，独抗万族之敌，\n站在武道尽头道：“谁敢伤吾孩儿，便斩碎一切！”",
-        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4189/12565608_360x480.jpg?time=1782178975",
-        "latest_chapter": " 第481章  魏莱危机！！",
-        "updated_at": "2026-12-02 00:11:11",
-        "rank_change": -1,
-        "heat_change": -25000,
+        "heat_change": 49000,
         "is_new": false,
         "boards_count": 3,
         "stale_update": false,

@@ -8,7 +8,7 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "category": {
     "name": "玄幻仙侠",
     "major": "幻想言情",
@@ -20,21 +20,9 @@
       "new_books": [],
       "dropped_books": [],
       "top_risers": [],
-      "top_fallers": [
-        {
-          "title": "四岁姑奶奶，叼奶瓶带全族飞升啦",
-          "book_id": 13172136,
-          "rank_change": -2
-        }
-      ],
-      "heat_leaders": [
-        {
-          "title": "四岁姑奶奶，叼奶瓶带全族飞升啦",
-          "book_id": 13172136,
-          "heat_change": -2000
-        }
-      ],
-      "summary": "「玄幻仙侠」《四岁姑奶奶，叼奶瓶带全族飞升啦》下滑2位；《四岁姑奶奶，叼奶瓶带全族飞升啦》热度-2000。",
+      "top_fallers": [],
+      "heat_leaders": [],
+      "summary": "「玄幻仙侠」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
@@ -60,8 +48,8 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4391/13172136_360x480.jpg?time=1788767311",
         "latest_chapter": " 第214章  蛋蛋小弟大婚",
         "updated_at": "2026-12-02 23:29:03",
-        "rank_change": -2,
-        "heat_change": -2000,
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,

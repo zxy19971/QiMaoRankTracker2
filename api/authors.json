@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T00:40:38",
-  "date": "2026-12-03",
+  "generated_at": "2026-12-04T04:57:13",
+  "date": "2026-12-04",
   "authors": [
     {
       "author": "化十",
@@ -51,7 +51,7 @@
       "author_url": "https://www.qimao.com/zuozhe/%E9%AA%91%E7%9D%80%E7%8C%AB%E7%9A%84%E5%B0%8F%E9%B1%BC%E5%B9%B2_14/",
       "books": 2,
       "boards": 4,
-      "total_heat": 2891000,
+      "total_heat": 2904000,
       "titles": [
         "大佬归来，假千金她不装了",
         "世子妃掐指一算，全京城百无禁忌"
@@ -61,8 +61,8 @@
       "author": "莫小弃",
       "author_url": "https://www.qimao.com/zuozhe/%E8%8E%AB%E5%B0%8F%E5%BC%83_14/",
       "books": 2,
-      "boards": 2,
-      "total_heat": 2283000,
+      "boards": 3,
+      "total_heat": 2305000,
       "titles": [
         "为奴三年后，整个侯府跪求我原谅",
         "镇远侯家的寡嫂杀疯了"
@@ -73,18 +73,29 @@
       "author_url": "https://www.qimao.com/zuozhe/%E7%BD%97%E6%A8%B5%E6%A3%AE_14/",
       "books": 2,
       "boards": 4,
-      "total_heat": 2017002,
+      "total_heat": 2017000,
       "titles": [
         "民间诡闻实录",
         "天黑请点灯"
       ]
     },
     {
+      "author": "淮阴小侯",
+      "author_url": "https://www.qimao.com/zuozhe/%E6%B7%AE%E9%98%B4%E5%B0%8F%E4%BE%AF_14/",
+      "books": 2,
+      "boards": 2,
+      "total_heat": 13000,
+      "titles": [
+        "极品戒指",
+        "网游：双面间谍，从冒充原住民开始"
+      ]
+    },
+    {
       "author": "佛系和尚",
       "author_url": "https://www.qimao.com/zuozhe/%E4%BD%9B%E7%B3%BB%E5%92%8C%E5%B0%9A_14/",
       "books": 2,
-      "boards": 2,
-      "total_heat": 1544000,
+      "boards": 1,
+      "total_heat": 0,
       "titles": [
         "最强学霸系统",
         "我和软萌女友的恋爱日常"
@@ -274,7 +285,7 @@
       "author": "钱小二",
       "author_url": "https://www.qimao.com/zuozhe/%E9%92%B1%E5%B0%8F%E4%BA%8C_14/",
       "books": 1,
-      "boards": 3,
+      "boards": 2,
       "total_heat": 8791000,
       "titles": [
         "领证日换嫁首长，随军后我连生两胎"
@@ -298,16 +309,6 @@
       "total_heat": 8162000,
       "titles": [
         "凰宫梦"
-      ]
-    },
-    {
-      "author": "木有金箍",
-      "author_url": "https://www.qimao.com/zuozhe/%E6%9C%A8%E6%9C%89%E9%87%91%E7%AE%8D_14/",
-      "books": 1,
-      "boards": 2,
-      "total_heat": 7871000,
-      "titles": [
-        "边军悍卒"
       ]
     }
   ]
