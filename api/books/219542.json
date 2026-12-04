@@ -9,16 +9,16 @@
   "word_count_text": "502.3万字",
   "latest": [
     {
-      "board": "boy-over-date",
-      "board_name": "男生完结日榜",
-      "rank": 15,
-      "heat": 68000
-    },
-    {
       "board": "boy-collect-date",
       "board_name": "男生收藏日榜",
       "rank": 15,
       "heat": 0
+    },
+    {
+      "board": "boy-over-date",
+      "board_name": "男生完结日榜",
+      "rank": 16,
+      "heat": 67000
     },
     {
       "board": "boy-over-month",
@@ -1627,8 +1627,8 @@
     {
       "d": "2026-12-04",
       "b": "boy-over-date",
-      "r": 15,
-      "h": 68000
+      "r": 16,
+      "h": 67000
     },
     {
       "d": "2026-12-04",

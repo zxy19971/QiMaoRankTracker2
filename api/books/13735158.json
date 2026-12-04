@@ -11,16 +11,16 @@
     {
       "board": "boy-new-date",
       "board_name": "男生新书日榜",
-      "rank": 20,
-      "heat": 13000
+      "rank": 17,
+      "heat": 15000
     }
   ],
   "history": [
     {
       "d": "2026-12-04",
       "b": "boy-new-date",
-      "r": 20,
-      "h": 13000
+      "r": 17,
+      "h": 15000
     }
   ]
 }

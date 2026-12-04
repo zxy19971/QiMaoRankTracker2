@@ -19,7 +19,13 @@
       "dropped_count": 0,
       "new_books": [],
       "dropped_books": [],
-      "top_risers": [],
+      "top_risers": [
+        {
+          "title": "网游之全服公敌",
+          "book_id": 221137,
+          "rank_change": 1
+        }
+      ],
       "top_fallers": [],
       "heat_leaders": [
         {
@@ -28,12 +34,12 @@
           "heat_change": 1000
         }
       ],
-      "summary": "「虚拟网游」《网游之全服公敌》热度+1000。",
+      "summary": "「虚拟网游」《网游之全服公敌》上升1位领涨；《网游之全服公敌》热度+1000。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 20,
+        "rank": 19,
         "title": "网游之全服公敌",
         "book_id": 221137,
         "url": "https://www.qimao.com/shuku/221137/",
@@ -54,7 +60,7 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/80/239096_1644457932_360x480.jpg",
         "latest_chapter": " 第763章  江天帝的故事（大结局）",
         "updated_at": "2023-01-31 17:46:06",
-        "rank_change": 0,
+        "rank_change": 1,
         "heat_change": 1000,
         "is_new": false,
         "boards_count": 1,

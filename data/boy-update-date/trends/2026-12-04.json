@@ -3,10 +3,10 @@
   "board": "boy-update-date",
   "stats": {
     "total_books": 20,
-    "new_count": 0,
-    "dropped_count": 0,
-    "avg_heat": 0,
-    "total_heat": 16,
+    "new_count": 2,
+    "dropped_count": 2,
+    "avg_heat": 1,
+    "total_heat": 20,
     "first_day": false
   },
   "categories": [
@@ -14,13 +14,24 @@
       "name": "东方玄幻",
       "trend": {
         "new_count": 0,
-        "dropped_count": 0,
+        "dropped_count": 2,
         "new_books": [],
-        "dropped_books": [],
+        "dropped_books": [
+          {
+            "title": "太初仙鼎",
+            "book_id": 13499934,
+            "intro": "本书原名：《人在魔宗，我用仙鼎铸长生》\n杨林穿越修真界。\n成了碧阳魔宗外门一个看管药院的弟子。\n身在魔宗，朝不保夕。\n灵根低劣，仙途渺茫。\n先是被姐妹花强行采补。\n又被药院管事勒索威胁……\n幸运的是，"
+          },
+          {
+            "title": "缝尸，淬骨，葬众生！",
+            "book_id": 13835889,
+            "intro": "乱世清河县，妖魔横行。卑贱缝尸人林川身怀【缝尸簿】，缝合尸骸便可得钱财与武道本事。海蛟帮恶徒闯入家中加害小苑，林川手刃凶徒，解锁簿册隐藏奖励。缝亡者残躯，纳武道传承，他凭一手缝尸术，在妖祸、帮派厮杀里"
+          }
+        ],
         "top_risers": [
           {
-            "title": "吞噬九重天",
-            "book_id": 1655967,
+            "title": "有帝族背景还开挂，我无敌了！",
+            "book_id": 1924831,
             "rank_change": 1
           },
           {
@@ -31,29 +42,85 @@
         ],
         "top_fallers": [
           {
-            "title": "缝尸，淬骨，葬众生！",
-            "book_id": 13835889,
-            "rank_change": -2
+            "title": "吞天混沌经",
+            "book_id": 1780785,
+            "rank_change": -1
           }
         ],
         "heat_leaders": [
           {
             "title": "吞天混沌经",
             "book_id": 1780785,
-            "heat_change": -3
+            "heat_change": -2
           },
           {
-            "title": "缝尸，淬骨，葬众生！",
-            "book_id": 13835889,
-            "heat_change": -3
+            "title": "吞天神体",
+            "book_id": 1880008,
+            "heat_change": -1
           },
           {
-            "title": "有帝族背景还开挂，我无敌了！",
-            "book_id": 1924831,
+            "title": "鸿蒙霸体诀",
+            "book_id": 1655407,
             "heat_change": -1
           }
         ],
-        "summary": "「东方玄幻」《吞噬九重天》上升1位领涨；《缝尸，淬骨，葬众生！》下滑2位；《吞天混沌经》热度-3。",
+        "summary": "「东方玄幻」《太初仙鼎》、《缝尸，淬骨，葬众生！》 掉出榜单；《有帝族背景还开挂，我无敌了！》上升1位领涨；《吞天混沌经》下滑1位；《吞天混沌经》热度-2。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "幻想修真",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "九转仙葫",
+            "book_id": 12212670
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "乾坤造化诀",
+            "book_id": 12897039,
+            "rank_change": -3
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "乾坤造化诀",
+            "book_id": 12897039,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「幻想修真」新上榜 《九转仙葫》；《乾坤造化诀》下滑3位；《乾坤造化诀》热度+1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "架空历史",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "我贱民仵作，从摸尸登道武圣！",
+            "book_id": 13979733
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "太监凶猛",
+            "book_id": 11674809,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「架空历史」新上榜 《我贱民仵作，从摸尸登道武圣！》；《太监凶猛》热度-1。",
         "ai_source": "rule"
       }
     },
@@ -68,16 +135,10 @@
           {
             "title": "外卖送到大唐，开局三倍吕布战力",
             "book_id": 13266141,
-            "rank_change": 1
+            "rank_change": 2
           }
         ],
-        "top_fallers": [
-          {
-            "title": "我率秦军三百万，为秦续命万万年",
-            "book_id": 9464730,
-            "rank_change": -2
-          }
-        ],
+        "top_fallers": [],
         "heat_leaders": [
           {
             "title": "外卖送到大唐，开局三倍吕布战力",
@@ -85,7 +146,27 @@
             "heat_change": -1
           }
         ],
-        "summary": "「穿越历史」《外卖送到大唐，开局三倍吕布战力》上升1位领涨；《我率秦军三百万，为秦续命万万年》下滑2位；《外卖送到大唐，开局三倍吕布战力》热度-1。",
+        "summary": "「穿越历史」《外卖送到大唐，开局三倍吕布战力》上升2位领涨；《外卖送到大唐，开局三倍吕布战力》热度-1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高武",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "都市大猛仙",
+            "book_id": 12947607,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「都市高武」《都市大猛仙》上升2位领涨。",
         "ai_source": "rule"
       }
     },
@@ -97,35 +178,15 @@
         "new_books": [],
         "dropped_books": [],
         "top_risers": [],
-        "top_fallers": [],
-        "heat_leaders": [
+        "top_fallers": [
           {
             "title": "SSSSSSSSSSSSS级镇狱狂龙",
             "book_id": 2038385,
-            "heat_change": -1
+            "rank_change": -1
           }
         ],
-        "summary": "「都市高手」《SSSSSSSSSSSSS级镇狱狂龙》热度-1。",
-        "ai_source": "rule"
-      }
-    },
-    {
-      "name": "都市高武",
-      "trend": {
-        "new_count": 0,
-        "dropped_count": 0,
-        "new_books": [],
-        "dropped_books": [],
-        "top_risers": [],
-        "top_fallers": [],
-        "heat_leaders": [
-          {
-            "title": "都市大猛仙",
-            "book_id": 12947607,
-            "heat_change": -2
-          }
-        ],
-        "summary": "「都市高武」《都市大猛仙》热度-2。",
+        "heat_leaders": [],
+        "summary": "「都市高手」《SSSSSSSSSSSSS级镇狱狂龙》下滑1位。",
         "ai_source": "rule"
       }
     },
@@ -140,7 +201,7 @@
           {
             "title": "重生70：断亲入赘，三枪轰出万元户",
             "book_id": 13780857,
-            "rank_change": 5
+            "rank_change": 7
           }
         ],
         "top_fallers": [],
@@ -148,10 +209,10 @@
           {
             "title": "重生70：断亲入赘，三枪轰出万元户",
             "book_id": 13780857,
-            "heat_change": 4
+            "heat_change": 1
           }
         ],
-        "summary": "「乡村生活」《重生70：断亲入赘，三枪轰出万元户》上升5位领涨；《重生70：断亲入赘，三枪轰出万元户》热度+4。",
+        "summary": "「乡村生活」《重生70：断亲入赘，三枪轰出万元户》上升7位领涨；《重生70：断亲入赘，三枪轰出万元户》热度+1。",
         "ai_source": "rule"
       }
     },
@@ -167,63 +228,31 @@
           {
             "title": "野性攀登",
             "book_id": 13408218,
-            "rank_change": -2
-          }
-        ],
-        "heat_leaders": [
-          {
-            "title": "野性攀登",
-            "book_id": 13408218,
-            "heat_change": 1
-          }
-        ],
-        "summary": "「商战职场」《野性攀登》下滑2位；《野性攀登》热度+1。",
-        "ai_source": "rule"
-      }
-    },
-    {
-      "name": "幻想修真",
-      "trend": {
-        "new_count": 0,
-        "dropped_count": 0,
-        "new_books": [],
-        "dropped_books": [],
-        "top_risers": [],
-        "top_fallers": [
-          {
-            "title": "乾坤造化诀",
-            "book_id": 12897039,
             "rank_change": -1
           }
         ],
         "heat_leaders": [],
-        "summary": "「幻想修真」《乾坤造化诀》下滑1位。",
+        "summary": "「商战职场」《野性攀登》下滑1位。",
         "ai_source": "rule"
       }
     },
     {
-      "name": "架空历史",
+      "name": "现代军事",
       "trend": {
         "new_count": 0,
         "dropped_count": 0,
         "new_books": [],
         "dropped_books": [],
-        "top_risers": [],
-        "top_fallers": [
+        "top_risers": [
           {
-            "title": "太监凶猛",
-            "book_id": 11674809,
-            "rank_change": -1
+            "title": "三百斤入伍，首长让我当女军医？",
+            "book_id": 13346439,
+            "rank_change": 1
           }
         ],
-        "heat_leaders": [
-          {
-            "title": "太监凶猛",
-            "book_id": 11674809,
-            "heat_change": -1
-          }
-        ],
-        "summary": "「架空历史」《太监凶猛》下滑1位；《太监凶猛》热度-1。",
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「现代军事」《三百斤入伍，首长让我当女军医？》上升1位领涨。",
         "ai_source": "rule"
       }
     },
@@ -258,26 +287,6 @@
         "top_fallers": [],
         "heat_leaders": [],
         "summary": "「恐怖灵异」榜单结构稳定，无明显变动。",
-        "ai_source": "rule"
-      }
-    },
-    {
-      "name": "现代军事",
-      "trend": {
-        "new_count": 0,
-        "dropped_count": 0,
-        "new_books": [],
-        "dropped_books": [],
-        "top_risers": [],
-        "top_fallers": [],
-        "heat_leaders": [
-          {
-            "title": "三百斤入伍，首长让我当女军医？",
-            "book_id": 13346439,
-            "heat_change": -1
-          }
-        ],
-        "summary": "「现代军事」《三百斤入伍，首长让我当女军医？》热度-1。",
         "ai_source": "rule"
       }
     }

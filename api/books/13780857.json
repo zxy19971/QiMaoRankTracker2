@@ -12,19 +12,19 @@
       "board": "boy-new-date",
       "board_name": "男生新书日榜",
       "rank": 7,
-      "heat": 38000
+      "heat": 44000
+    },
+    {
+      "board": "boy-update-date",
+      "board_name": "男生更新日榜",
+      "rank": 13,
+      "heat": 2
     },
     {
       "board": "boy-new-month",
       "board_name": "男生新书月榜",
       "rank": 15,
       "heat": 289000
-    },
-    {
-      "board": "boy-update-date",
-      "board_name": "男生更新日榜",
-      "rank": 15,
-      "heat": 5
     }
   ],
   "history": [
@@ -122,7 +122,7 @@
       "d": "2026-12-04",
       "b": "boy-new-date",
       "r": 7,
-      "h": 38000
+      "h": 44000
     },
     {
       "d": "2026-12-04",
@@ -133,8 +133,8 @@
     {
       "d": "2026-12-04",
       "b": "boy-update-date",
-      "r": 15,
-      "h": 5
+      "r": 13,
+      "h": 2
     }
   ]
 }

@@ -9,16 +9,16 @@
   "word_count_text": "122.04万字",
   "latest": [
     {
-      "board": "boy-hot-date",
-      "board_name": "男生大热日榜",
-      "rank": 17,
-      "heat": 237000
-    },
-    {
       "board": "boy-hot-month",
       "board_name": "男生大热月榜",
       "rank": 18,
       "heat": 6515000
+    },
+    {
+      "board": "boy-hot-date",
+      "board_name": "男生大热日榜",
+      "rank": 19,
+      "heat": 236000
     }
   ],
   "history": [
@@ -757,8 +757,8 @@
     {
       "d": "2026-12-04",
       "b": "boy-hot-date",
-      "r": 17,
-      "h": 237000
+      "r": 19,
+      "h": 236000
     },
     {
       "d": "2026-12-04",

@@ -3,26 +3,35 @@
   "board": "girl-update-date",
   "stats": {
     "total_books": 20,
-    "new_count": 3,
-    "dropped_count": 3,
+    "new_count": 4,
+    "dropped_count": 4,
     "avg_heat": 1,
-    "total_heat": 36,
+    "total_heat": 29,
     "first_day": false
   },
   "categories": [
     {
       "name": "宫闱宅斗",
       "trend": {
-        "new_count": 1,
+        "new_count": 2,
         "dropped_count": 0,
         "new_books": [
           {
             "title": "守寡后重生，冷戾夫君被我驯服了",
             "book_id": 13904949
+          },
+          {
+            "title": "玉鸾诏",
+            "book_id": 13497288
           }
         ],
         "dropped_books": [],
         "top_risers": [
+          {
+            "title": "枕边奴",
+            "book_id": 13537935,
+            "rank_change": 2
+          },
           {
             "title": "芙蓉帐下",
             "book_id": 13507191,
@@ -42,37 +51,42 @@
             "heat_change": -2
           },
           {
+            "title": "枕边奴",
+            "book_id": 13537935,
+            "heat_change": 2
+          },
+          {
             "title": "凰宫梦",
             "book_id": 1836527,
             "heat_change": -1
-          },
-          {
-            "title": "母凭女贵",
-            "book_id": 12800205,
-            "heat_change": -1
           }
         ],
-        "summary": "「宫闱宅斗」新上榜 《守寡后重生，冷戾夫君被我驯服了》；《芙蓉帐下》上升1位领涨；《禁庭春》热度-2。",
+        "summary": "「宫闱宅斗」新上榜 《守寡后重生，冷戾夫君被我驯服了》、《玉鸾诏》；《枕边奴》上升2位领涨；《禁庭春》热度-2。",
         "ai_source": "rule"
       }
     },
     {
       "name": "总裁豪门",
       "trend": {
-        "new_count": 0,
+        "new_count": 1,
         "dropped_count": 0,
-        "new_books": [],
+        "new_books": [
+          {
+            "title": "离婚后她惊艳了世界",
+            "book_id": 222767
+          }
+        ],
         "dropped_books": [],
         "top_risers": [
           {
             "title": "她玩火",
             "book_id": 12264417,
-            "rank_change": 3
+            "rank_change": 4
           },
           {
             "title": "渣夫逼我假离婚？真离另嫁他悔疯！",
             "book_id": 13071267,
-            "rank_change": 3
+            "rank_change": 4
           },
           {
             "title": "霍二爷，新婚请克制！",
@@ -85,15 +99,15 @@
           {
             "title": "渣夫逼我假离婚？真离另嫁他悔疯！",
             "book_id": 13071267,
-            "heat_change": -2
+            "heat_change": -4
           },
           {
-            "title": "霍二爷，新婚请克制！",
-            "book_id": 10373634,
-            "heat_change": 1
+            "title": "她玩火",
+            "book_id": 12264417,
+            "heat_change": -2
           }
         ],
-        "summary": "「总裁豪门」《她玩火》上升3位领涨；《渣夫逼我假离婚？真离另嫁他悔疯！》热度-2。",
+        "summary": "「总裁豪门」新上榜 《离婚后她惊艳了世界》；《她玩火》上升4位领涨；《渣夫逼我假离婚？真离另嫁他悔疯！》热度-4。",
         "ai_source": "rule"
       }
     },
@@ -105,43 +119,21 @@
         "new_books": [],
         "dropped_books": [],
         "top_risers": [],
-        "top_fallers": [],
-        "heat_leaders": [
+        "top_fallers": [
           {
             "title": "新婚夜流放，飒爽太子妃种出西北大仓！",
             "book_id": 13463133,
-            "heat_change": -2
-          },
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
           {
             "title": "折婢骨",
             "book_id": 12107619,
             "heat_change": -1
           }
         ],
-        "summary": "「古代情缘」《新婚夜流放，飒爽太子妃种出西北大仓！》热度-2。",
-        "ai_source": "rule"
-      }
-    },
-    {
-      "name": "现代悬疑",
-      "trend": {
-        "new_count": 2,
-        "dropped_count": 0,
-        "new_books": [
-          {
-            "title": "能听见祂心声，我成了警局团宠",
-            "book_id": 14003166
-          },
-          {
-            "title": "天定阴缘，开棺赐福",
-            "book_id": 13478442
-          }
-        ],
-        "dropped_books": [],
-        "top_risers": [],
-        "top_fallers": [],
-        "heat_leaders": [],
-        "summary": "「现代悬疑」新上榜 《能听见祂心声，我成了警局团宠》、《天定阴缘，开棺赐福》。",
+        "summary": "「古代情缘」《新婚夜流放，飒爽太子妃种出西北大仓！》下滑2位；《折婢骨》热度-1。",
         "ai_source": "rule"
       }
     },
@@ -149,88 +141,55 @@
       "name": "年代重生",
       "trend": {
         "new_count": 0,
-        "dropped_count": 2,
+        "dropped_count": 1,
         "new_books": [],
         "dropped_books": [
           {
             "title": "领证日换嫁首长，随军后我连生两胎",
             "book_id": 11835048,
             "intro": "【军婚+年代+重生+空间+甜宠+爽文】\n苏悦重生了，重生在和渣男领证当天。\n上辈子，苏家被人算计，下放前爷爷为保全她，让她嫁给了早有婚约的陆淮之。\n可陆淮之伪善薄情，喜欢自己的寡嫂林晚，婚后逼她将工作"
-          },
-          {
-            "title": "凝脂美人在七零：随军海岛甜翻天",
-            "book_id": 13686789,
-            "intro": "【扮猪吃虎明艳美人VS桀骜不驯老狐狸】\n【架空年代+年龄差+追妻火葬场+囤货+美食赶海+发家致富】\n苏珍妮一睁眼，发现自己穿书了\n原书里，继妹偷走原身的贴身玉佩后，李代桃僵随军海岛，幸福一生\n原身被恶"
           }
         ],
         "top_risers": [
           {
-            "title": "带着空间去下乡，生财暴富撩糙汉！",
-            "book_id": 13470801,
+            "title": "凝脂美人在七零：随军海岛甜翻天",
+            "book_id": 13686789,
             "rank_change": 1
           }
         ],
         "top_fallers": [],
         "heat_leaders": [
+          {
+            "title": "凝脂美人在七零：随军海岛甜翻天",
+            "book_id": 13686789,
+            "heat_change": 2
+          },
           {
             "title": "带着空间去下乡，生财暴富撩糙汉！",
             "book_id": 13470801,
             "heat_change": 1
           }
         ],
-        "summary": "「年代重生」《领证日换嫁首长，随军后我连生两胎》、《凝脂美人在七零：随军海岛甜翻天》 掉出榜单；《带着空间去下乡，生财暴富撩糙汉！》上升1位领涨；《带着空间去下乡，生财暴富撩糙汉！》热度+1。",
+        "summary": "「年代重生」《领证日换嫁首长，随军后我连生两胎》 掉出榜单；《凝脂美人在七零：随军海岛甜翻天》上升1位领涨；《凝脂美人在七零：随军海岛甜翻天》热度+2。",
         "ai_source": "rule"
       }
     },
     {
-      "name": "玄幻仙侠",
+      "name": "异世幻想",
       "trend": {
-        "new_count": 0,
+        "new_count": 1,
         "dropped_count": 0,
-        "new_books": [],
+        "new_books": [
+          {
+            "title": "兽世万人迷：大佬们为占她一胎抢疯了",
+            "book_id": 12828771
+          }
+        ],
         "dropped_books": [],
-        "top_risers": [
-          {
-            "title": "夺我神兽？废物二小姐不装了",
-            "book_id": 12905865,
-            "rank_change": 1
-          }
-        ],
+        "top_risers": [],
         "top_fallers": [],
-        "heat_leaders": [
-          {
-            "title": "夺我神兽？废物二小姐不装了",
-            "book_id": 12905865,
-            "heat_change": -5
-          }
-        ],
-        "summary": "「玄幻仙侠」《夺我神兽？废物二小姐不装了》上升1位领涨；《夺我神兽？废物二小姐不装了》热度-5。",
-        "ai_source": "rule"
-      }
-    },
-    {
-      "name": "现实故事",
-      "trend": {
-        "new_count": 0,
-        "dropped_count": 0,
-        "new_books": [],
-        "dropped_books": [],
-        "top_risers": [
-          {
-            "title": "展翼",
-            "book_id": 13734264,
-            "rank_change": 1
-          }
-        ],
-        "top_fallers": [],
-        "heat_leaders": [
-          {
-            "title": "展翼",
-            "book_id": 13734264,
-            "heat_change": -1
-          }
-        ],
-        "summary": "「现实故事」《展翼》上升1位领涨；《展翼》热度-1。",
+        "heat_leaders": [],
+        "summary": "「异世幻想」新上榜 《兽世万人迷：大佬们为占她一胎抢疯了》。",
         "ai_source": "rule"
       }
     },

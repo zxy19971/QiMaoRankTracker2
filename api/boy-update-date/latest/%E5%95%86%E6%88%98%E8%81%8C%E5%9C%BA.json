@@ -13,7 +13,7 @@
     "name": "商战职场",
     "major": "都市",
     "count": 1,
-    "total_heat": 2,
+    "total_heat": 1,
     "trend": {
       "new_count": 0,
       "dropped_count": 0,
@@ -24,22 +24,16 @@
         {
           "title": "野性攀登",
           "book_id": 13408218,
-          "rank_change": -2
+          "rank_change": -1
         }
       ],
-      "heat_leaders": [
-        {
-          "title": "野性攀登",
-          "book_id": 13408218,
-          "heat_change": 1
-        }
-      ],
-      "summary": "「商战职场」《野性攀登》下滑2位；《野性攀登》热度+1。",
+      "heat_leaders": [],
+      "summary": "「商战职场」《野性攀登》下滑1位。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 17,
+        "rank": 16,
         "title": "野性攀登",
         "book_id": 13408218,
         "url": "https://www.qimao.com/shuku/13408218/",
@@ -53,15 +47,15 @@
         "status": "连载中",
         "word_count_text": "70.25万字",
         "word_count": 702500,
-        "heat": 2,
-        "platform_trend": "drop",
+        "heat": 1,
+        "platform_trend": "rise",
         "badge": "",
         "intro": "地产公司小职员陈爽，为凑巨额彩礼，夜跑代驾，被身份不凡的美女强征，被人误会有背景，从此踏上逆袭之路，上司极品老婆，温柔女领导，娇媚女下属，刁蛮小魔女，各路美女被命运安排，和陈爽走到一起\n被心爱女友背叛，陈爽彻底激发野性，和众美女携手，野性攀峰……",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4470/13408218_360x480.jpg?time=1792546689",
         "latest_chapter": " 第317章  陈爽压服白婉茹",
         "updated_at": "2026-12-04 04:02:03",
-        "rank_change": -2,
-        "heat_change": 1,
+        "rank_change": -1,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,

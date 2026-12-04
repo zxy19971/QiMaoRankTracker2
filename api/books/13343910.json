@@ -9,6 +9,12 @@
   "word_count_text": "41.09万字",
   "latest": [
     {
+      "board": "boy-new-date",
+      "board_name": "男生新书日榜",
+      "rank": 12,
+      "heat": 18000
+    },
+    {
       "board": "boy-new-month",
       "board_name": "男生新书月榜",
       "rank": 18,
@@ -99,6 +105,12 @@
       "b": "boy-new-month",
       "r": 19,
       "h": 252000
+    },
+    {
+      "d": "2026-12-04",
+      "b": "boy-new-date",
+      "r": 12,
+      "h": 18000
     },
     {
       "d": "2026-12-04",

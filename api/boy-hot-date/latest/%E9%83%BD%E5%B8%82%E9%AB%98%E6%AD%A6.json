@@ -13,7 +13,7 @@
     "name": "都市高武",
     "major": "都市",
     "count": 1,
-    "total_heat": 1200000,
+    "total_heat": 1202000,
     "trend": {
       "new_count": 0,
       "dropped_count": 1,
@@ -31,10 +31,10 @@
         {
           "title": "盖世神医",
           "book_id": 195958,
-          "heat_change": 49000
+          "heat_change": 51000
         }
       ],
-      "summary": "「都市高武」《高武严父，永远比儿子高五个境界》 掉出榜单；《盖世神医》热度+49000。",
+      "summary": "「都市高武」《高武严父，永远比儿子高五个境界》 掉出榜单；《盖世神医》热度+51000。",
       "ai_source": "rule"
     },
     "books": [
@@ -53,7 +53,7 @@
         "status": "连载中",
         "word_count_text": "945.68万字",
         "word_count": 9456800,
-        "heat": 1200000,
+        "heat": 1202000,
         "platform_trend": "rise",
         "badge": "蝉联榜首",
         "intro": "任你权势滔天，任你富可敌国，在我面前不要嚣张。\n我是叶秋，能救你的命，也能要你的命！",
@@ -61,7 +61,7 @@
         "latest_chapter": " 第4612章  抵达终点",
         "updated_at": "2026-12-03 23:41:33",
         "rank_change": 0,
-        "heat_change": 49000,
+        "heat_change": 51000,
         "is_new": false,
         "boards_count": 3,
         "stale_update": false,

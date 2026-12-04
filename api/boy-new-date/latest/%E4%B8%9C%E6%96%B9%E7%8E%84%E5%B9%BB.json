@@ -27,13 +27,13 @@
       ],
       "top_risers": [
         {
-          "title": "纯阳剑仙：我的老婆是女帝",
-          "book_id": 13560672,
-          "rank_change": 2
-        },
-        {
           "title": "凡人修仙：功法不对劲？这是好事啊！",
           "book_id": 13735752,
+          "rank_change": 3
+        },
+        {
+          "title": "纯阳剑仙：我的老婆是女帝",
+          "book_id": 13560672,
           "rank_change": 2
         }
       ],
@@ -50,7 +50,7 @@
           "heat_change": 2000
         }
       ],
-      "summary": "「东方玄幻」《说好的纨绔，怎么正魔两道全是他红颜》 掉出榜单；《纯阳剑仙：我的老婆是女帝》上升2位领涨；《纯阳剑仙：我的老婆是女帝》热度+2000。",
+      "summary": "「东方玄幻」《说好的纨绔，怎么正魔两道全是他红颜》 掉出榜单；《凡人修仙：功法不对劲？这是好事啊！》上升3位领涨；《纯阳剑仙：我的老婆是女帝》热度+2000。",
       "ai_source": "rule"
     },
     "books": [
@@ -67,8 +67,8 @@
         "minor_id": 37,
         "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "26.36万字",
-        "word_count": 263600,
+        "word_count_text": "26.35万字",
+        "word_count": 263500,
         "heat": 17000,
         "platform_trend": "rise",
         "badge": "",
@@ -84,7 +84,7 @@
         "category": "东方玄幻"
       },
       {
-        "rank": 17,
+        "rank": 16,
         "title": "凡人修仙：功法不对劲？这是好事啊！",
         "book_id": 13735752,
         "url": "https://www.qimao.com/shuku/13735752/",
@@ -96,16 +96,16 @@
         "minor_id": 37,
         "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "40.83万字",
-        "word_count": 408300,
+        "word_count_text": "41.66万字",
+        "word_count": 416600,
         "heat": 15000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "【功法不对劲】+【这是好事啊！】+【凡人逆袭修仙爽文】+【搞笑】\n五行杂灵根的郭祥，天煞孤星，被县里当成祭品烧死，青梅竹马的妹妹却被冷月宗仙人一眼看中带走。\n为活命，他被迫修炼龟甲诀。可这功法越练越不对劲：\n虚空一炼，灵气运转快十倍！\n虚空百炼，木桶药泥尽数吞尽，先天境巅峰指日可成！\n当他将这“不对劲”的修炼方式，用在所有功法上时：\n御剑术炼万次，一剑破万法！\n炼丹术炼十万次，废丹化极品！\n阵法炼百万次，一念成阵，仙神皆困！\n郭祥从此打破五灵根桎梏，从替死鬼一路炼到强者巅峰……",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4579/13735752_360x480.jpg?time=1791897326",
-        "latest_chapter": " 第199章  背水一战",
-        "updated_at": "2026-12-03 17:52:05",
-        "rank_change": 2,
+        "latest_chapter": " 第203章  引爆法宝",
+        "updated_at": "2026-12-04 16:42:03",
+        "rank_change": 3,
         "heat_change": 2000,
         "is_new": false,
         "boards_count": 1,
