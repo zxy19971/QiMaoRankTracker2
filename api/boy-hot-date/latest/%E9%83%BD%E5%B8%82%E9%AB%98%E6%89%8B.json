@@ -8,12 +8,12 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "category": {
     "name": "都市高手",
     "major": "都市",
     "count": 4,
-    "total_heat": 1289000,
+    "total_heat": 1278000,
     "trend": {
       "new_count": 0,
       "dropped_count": 0,
@@ -21,30 +21,36 @@
       "dropped_books": [],
       "top_risers": [
         {
-          "title": "傲世潜龙",
-          "book_id": 207105,
-          "rank_change": 2
+          "title": "真龙下山，我体内有头绝世凶兽",
+          "book_id": 13335867,
+          "rank_change": 1
         }
       ],
-      "top_fallers": [],
+      "top_fallers": [
+        {
+          "title": "舔狗反派只想苟，女主不按套路走！",
+          "book_id": 1710753,
+          "rank_change": -1
+        }
+      ],
       "heat_leaders": [
         {
           "title": "傲世潜龙",
           "book_id": 207105,
-          "heat_change": 26000
-        },
-        {
-          "title": "真龙下山，我体内有头绝世凶兽",
-          "book_id": 13335867,
-          "heat_change": 11000
+          "heat_change": -8000
         },
         {
           "title": "警报！真龙出狱！",
           "book_id": 1834789,
-          "heat_change": -4000
+          "heat_change": 5000
+        },
+        {
+          "title": "舔狗反派只想苟，女主不按套路走！",
+          "book_id": 1710753,
+          "heat_change": -5000
         }
       ],
-      "summary": "「都市高手」《傲世潜龙》上升2位领涨；《傲世潜龙》热度+26000。",
+      "summary": "「都市高手」《真龙下山，我体内有头绝世凶兽》上升1位领涨；《舔狗反派只想苟，女主不按套路走！》下滑1位；《傲世潜龙》热度-8000。",
       "ai_source": "rule"
     },
     "books": [
@@ -61,17 +67,17 @@
         "minor_id": 220,
         "minor_url": "https://www.qimao.com/shuku/a-203-220-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "408.84万字",
-        "word_count": 4088400,
-        "heat": 552000,
-        "platform_trend": "drop",
+        "word_count_text": "409.26万字",
+        "word_count": 4092600,
+        "heat": 557000,
+        "platform_trend": "rise",
         "badge": "",
         "intro": "叶楚替兄长顶罪入狱，机缘巧合拜药皇为师，习逆天医术，三年后王者归来。面对无耻的家人，叶楚直接断绝关系，对给他关爱的妻子，叶楚拼命守护。且看叶楚如何在滚滚红尘中，闯出一条通天路。\n【短剧《警报！叶楚出狱》原著！】",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/544/1631939_360x480.jpg?time=1747031009",
-        "latest_chapter": " 第1986章  求证",
-        "updated_at": "2026-12-03 21:17:15",
+        "latest_chapter": " 第1988章  前往太虚寰宇",
+        "updated_at": "2026-12-04 21:27:15",
         "rank_change": 0,
-        "heat_change": -4000,
+        "heat_change": 5000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
@@ -90,24 +96,24 @@
         "minor_id": 220,
         "minor_url": "https://www.qimao.com/shuku/a-203-220-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "840.35万字",
-        "word_count": 8403500,
-        "heat": 271000,
-        "platform_trend": "rise",
+        "word_count_text": "840.55万字",
+        "word_count": 8405500,
+        "heat": 263000,
+        "platform_trend": "drop",
         "badge": "",
         "intro": "藏锋慰忠骨，出鞘镇山河！回归都市，王东当起夜班司机，自此他的人生如鱼得水……",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/69/205225_360x480.jpg?time=1638355115",
-        "latest_chapter": " 第4122章  好好活着",
-        "updated_at": "2026-12-03 20:31:30",
-        "rank_change": 2,
-        "heat_change": 26000,
+        "latest_chapter": " 第4123章  时间不多",
+        "updated_at": "2026-12-04 18:31:28",
+        "rank_change": 0,
+        "heat_change": -8000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
         "category": "都市高手"
       },
       {
-        "rank": 17,
+        "rank": 18,
         "title": "舔狗反派只想苟，女主不按套路走！",
         "book_id": 1710753,
         "url": "https://www.qimao.com/shuku/1710753/",
@@ -119,24 +125,24 @@
         "minor_id": 220,
         "minor_url": "https://www.qimao.com/shuku/a-203-220-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "663.98万字",
-        "word_count": 6639800,
-        "heat": 239000,
+        "word_count_text": "664.4万字",
+        "word_count": 6644000,
+        "heat": 234000,
         "platform_trend": "drop",
         "badge": "",
         "intro": "一次车祸，让我穿越到了都市爽文里当反派。\n只要苟到大结局，就能带着丰厚的报酬回到现实世界给母亲治病。\n但是！女主怎么不去围着主角转啊？天天当我一个反派的跟屁虫，是嫌我死的不够快吗？\n既然天命归我，那老子干脆和主角一决高下！\n谁是主角，还特么说不定呢！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/421/1260130_360x480.jpg?time=1685672538",
-        "latest_chapter": " 第2813章  陆总的一记妙手",
-        "updated_at": "2026-12-03 21:17:22",
-        "rank_change": 0,
-        "heat_change": -3000,
+        "latest_chapter": " 第2815章  危机与裂痕",
+        "updated_at": "2026-12-04 21:17:22",
+        "rank_change": -1,
+        "heat_change": -5000,
         "is_new": false,
         "boards_count": 3,
         "stale_update": false,
         "category": "都市高手"
       },
       {
-        "rank": 20,
+        "rank": 19,
         "title": "真龙下山，我体内有头绝世凶兽",
         "book_id": 13335867,
         "url": "https://www.qimao.com/shuku/13335867/",
@@ -150,15 +156,15 @@
         "status": "连载中",
         "word_count_text": "64.59万字",
         "word_count": 645900,
-        "heat": 227000,
+        "heat": 224000,
         "platform_trend": "drop",
         "badge": "",
         "intro": "五年前，秦家满门被屠，二少秦天侥幸生还，拜入蓬莱仙山习得医武通神。\n五年后，他携祖龙血脉强势归来，却发现爷爷被欺、祖宅被夺，嫂子苏晚晴含辛茹苦。\n为查灭门真相，他脚踏江城，医术震神医，武力压群雄，更与冰山总裁林梦溪立下婚约。\n真龙出世，风云涌动！\n他誓要血债血偿，重铸秦家辉煌！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4446/13335867_360x480.jpg?time=1788172753",
         "latest_chapter": " 第281章  同学聚会",
         "updated_at": "2026-12-04 12:02:09",
-        "rank_change": 0,
-        "heat_change": 11000,
+        "rank_change": 1,
+        "heat_change": -3000,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,

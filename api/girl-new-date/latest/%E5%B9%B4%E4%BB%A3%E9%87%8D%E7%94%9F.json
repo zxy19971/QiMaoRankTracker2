@@ -8,43 +8,43 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "category": {
     "name": "年代重生",
     "major": "现代言情",
     "count": 3,
-    "total_heat": 108000,
+    "total_heat": 99000,
     "trend": {
       "new_count": 0,
       "dropped_count": 0,
       "new_books": [],
       "dropped_books": [],
-      "top_risers": [
+      "top_risers": [],
+      "top_fallers": [
         {
           "title": "六零随军：大小姐她美貌动人",
           "book_id": 13776792,
-          "rank_change": 2
-        }
-      ],
-      "top_fallers": [],
-      "heat_leaders": [
-        {
-          "title": "八零媳妇太勾人，裴教授每天都在破防",
-          "book_id": 13716891,
-          "heat_change": -14000
-        },
-        {
-          "title": "六零随军：大小姐她美貌动人",
-          "book_id": 13776792,
-          "heat_change": 1000
+          "rank_change": -4
         },
         {
           "title": "八零：带崽上门，周团长他蓄谋已久",
           "book_id": 13222098,
+          "rank_change": -1
+        }
+      ],
+      "heat_leaders": [
+        {
+          "title": "六零随军：大小姐她美貌动人",
+          "book_id": 13776792,
+          "heat_change": -10000
+        },
+        {
+          "title": "八零媳妇太勾人，裴教授每天都在破防",
+          "book_id": 13716891,
           "heat_change": 1000
         }
       ],
-      "summary": "「年代重生」《六零随军：大小姐她美貌动人》上升2位领涨；《八零媳妇太勾人，裴教授每天都在破防》热度-14000。",
+      "summary": "「年代重生」《六零随军：大小姐她美貌动人》下滑4位；《六零随军：大小姐她美貌动人》热度-10000。",
       "ai_source": "rule"
     },
     "books": [
@@ -61,24 +61,24 @@
         "minor_id": 278,
         "minor_url": "https://www.qimao.com/shuku/a-1-278-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "21.71万字",
-        "word_count": 217100,
-        "heat": 44000,
-        "platform_trend": "drop",
+        "word_count_text": "22.12万字",
+        "word_count": 221200,
+        "heat": 45000,
+        "platform_trend": "rise",
         "badge": "",
         "intro": "裴桢一直坚定的认为，沈玉姝此女爱慕虚荣、攀附权势，不是好女人。\n但他还坚定认为，睡了他就是他的人，想和其他男人在一起，除非他死。\n沈玉姝：“知道我不是好女人，你也要娶？”\n裴桢：“权势随你用，我只有一个要求。”\n沈玉姝：“什么？”\n裴桢：“和我结婚后，必须履行夫妻义务，一周七次。”\n沈玉姝：“……”\n当初是谁骂她是女妖精，让她拿钱滚出京北？\n高冷之花逐渐发疯，恨她太美太勾人，更恨明月高悬不独照我。",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4573/13716891_360x480.jpg?time=1792767790",
-        "latest_chapter": " 第102章  还有哪个男人比他配？",
-        "updated_at": "2026-12-04 08:02:07",
+        "latest_chapter": " 第104章  欺负他的人，凭什么被旁人欺负？",
+        "updated_at": "2026-12-05 08:02:09",
         "rank_change": 0,
-        "heat_change": -14000,
+        "heat_change": 1000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
         "category": "年代重生"
       },
       {
-        "rank": 9,
+        "rank": 13,
         "title": "六零随军：大小姐她美貌动人",
         "book_id": 13776792,
         "url": "https://www.qimao.com/shuku/13776792/",
@@ -90,24 +90,24 @@
         "minor_id": 278,
         "minor_url": "https://www.qimao.com/shuku/a-1-278-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "21.58万字",
-        "word_count": 215800,
-        "heat": 41000,
+        "word_count_text": "21.99万字",
+        "word_count": 219900,
+        "heat": 31000,
         "platform_trend": "drop",
         "badge": "",
         "intro": "娇软端庄美腻大小姐VS粗野痞帅糙汉军官\n温漾为求庇护千里奔赴海岛履行婚约，没成想娃娃亲对象被重生女截胡了。\n正打算无功而返，谁曾想娃娃亲的死对头对她一见钟情，又争又抢。\n“结婚吗？老子不抽烟不喝酒工作上进婚姻忠诚，唯一的缺点就是太疼媳妇。”\n原以为只是一场交易，他图她身子，她谋他庇护。\n谁知婚后他还真将她宠上了天，在这风雨飘摇的年代，护她一世周全，予她一生幸福。\n就是这糙汉，糙了点，也粗了点，她有些吃不消。",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4593/13776792_360x480.jpg?time=1792247918",
-        "latest_chapter": " 第100章  你是想要我的命",
-        "updated_at": "2026-12-04 00:18:03",
-        "rank_change": 2,
-        "heat_change": 1000,
+        "latest_chapter": " 第102章  长得娇滴滴的，一看就吃不了苦头",
+        "updated_at": "2026-12-05 00:02:14",
+        "rank_change": -4,
+        "heat_change": -10000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
         "category": "年代重生"
       },
       {
-        "rank": 18,
+        "rank": 19,
         "title": "八零：带崽上门，周团长他蓄谋已久",
         "book_id": 13222098,
         "url": "https://www.qimao.com/shuku/13222098/",
@@ -119,17 +119,17 @@
         "minor_id": 278,
         "minor_url": "https://www.qimao.com/shuku/a-1-278-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "42.96万字",
-        "word_count": 429600,
+        "word_count_text": "43.36万字",
+        "word_count": 433600,
         "heat": 23000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "因反抗家里的催婚无果后，宋熹微索性直接逃婚。\n然而，刚离家就被一小团子给“讹”上了。\n三岁多的小团子，软萌可爱，却非要说自己是她的儿子。\n宋熹微被气笑了，她洁身自爱二十年，连男同志的手都没牵过，怎么可能会有孩子。\n可笑着笑着，天就塌了！\n原来一切都是真的，小团子不仅是她的好大儿，就连爹也是个不一般的人物…\n——\n京都大院太子爷周思远心里一直藏着个小姑娘。\n他等啊等，盼啊盼，终于熬到小姑娘长大了。\n可还不待他表明心意，小姑娘就带回来了个男子，两人郎才女貌，一下子成了大院里最般配的一对。\n无法斩断对小姑娘的心思，他毅然决然地远赴了西北。\n原以为此生都不会再与小姑娘有任何交集了。\n可某个平常的早上，小姑娘就突然带着个小团子找上门了……",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4408/13222098_360x480.jpg?time=1787190972",
-        "latest_chapter": " 第209章  这个，她也好想知道……",
-        "updated_at": "2026-12-04 00:09:04",
-        "rank_change": 0,
-        "heat_change": 1000,
+        "latest_chapter": " 第211章  诺，还你，自己来取",
+        "updated_at": "2026-12-05 00:03:06",
+        "rank_change": -1,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,

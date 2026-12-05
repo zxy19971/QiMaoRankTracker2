@@ -8,12 +8,12 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "category": {
     "name": "古典仙侠",
     "major": "武侠仙侠",
     "count": 2,
-    "total_heat": 42000,
+    "total_heat": 44000,
     "trend": {
       "new_count": 0,
       "dropped_count": 0,
@@ -21,31 +21,20 @@
       "dropped_books": [],
       "top_risers": [
         {
-          "title": "长生隐仙",
-          "book_id": 13425288,
-          "rank_change": 9
-        }
-      ],
-      "top_fallers": [
-        {
           "title": "大道仙炉",
           "book_id": 13309743,
-          "rank_change": -2
+          "rank_change": 1
         }
       ],
+      "top_fallers": [],
       "heat_leaders": [
         {
           "title": "长生隐仙",
           "book_id": 13425288,
-          "heat_change": 11000
-        },
-        {
-          "title": "大道仙炉",
-          "book_id": 13309743,
-          "heat_change": -3000
+          "heat_change": 2000
         }
       ],
-      "summary": "「古典仙侠」《长生隐仙》上升9位领涨；《大道仙炉》下滑2位；《长生隐仙》热度+11000。",
+      "summary": "「古典仙侠」《大道仙炉》上升1位领涨；《长生隐仙》热度+2000。",
       "ai_source": "rule"
     },
     "books": [
@@ -64,22 +53,22 @@
         "status": "连载中",
         "word_count_text": "37.08万字",
         "word_count": 370800,
-        "heat": 25000,
+        "heat": 27000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "【凡人修仙】【长生流】【无系统】【苟道无敌】【有血有肉】【忍无可忍，则无需再忍】\n永生者林奇，本打算静静苟过万年。\n直到一名凡人老者，赠他一碗热面，一袭书生袍，轻声道一句：“留下吧。”\n他死了。那是林奇第一次落泪。\n漫长岁月里他渐渐懂得：永生是蛰伏苟存，生命却是激情和不屈。\n悠悠万载，始终是当年那一碗热面，让他未曾冷漠成一块顽石，心底长存那一丝，属于人类的温热。",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4476/13425288_360x480.jpg?time=1792569254",
         "latest_chapter": " 第175章  认祖归宗",
         "updated_at": "2026-12-04 10:59:03",
-        "rank_change": 9,
-        "heat_change": 11000,
+        "rank_change": 0,
+        "heat_change": 2000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
         "category": "古典仙侠"
       },
       {
-        "rank": 14,
+        "rank": 13,
         "title": "大道仙炉",
         "book_id": 13309743,
         "url": "https://www.qimao.com/shuku/13309743/",
@@ -100,8 +89,8 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4437/13309743_360x480.jpg?time=1794896092",
         "latest_chapter": " 第203章  窃天命，夺秘术！",
         "updated_at": "2026-12-03 22:57:04",
-        "rank_change": -2,
-        "heat_change": -3000,
+        "rank_change": 1,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,

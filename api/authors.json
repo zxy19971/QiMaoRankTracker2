@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T18:36:17",
-  "date": "2026-12-04",
+  "generated_at": "2026-12-05T10:50:52",
+  "date": "2026-12-05",
   "authors": [
     {
       "author": "化十",
@@ -47,11 +47,22 @@
       ]
     },
     {
+      "author": "乐希",
+      "author_url": "https://www.qimao.com/zuozhe/%E4%B9%90%E5%B8%8C_14/",
+      "books": 2,
+      "boards": 3,
+      "total_heat": 4002000,
+      "titles": [
+        "去父留子后才知，前夫爱的人竟是我",
+        "谢总，夫人已改嫁，让你跪远点"
+      ]
+    },
+    {
       "author": "骑着猫的小鱼干",
       "author_url": "https://www.qimao.com/zuozhe/%E9%AA%91%E7%9D%80%E7%8C%AB%E7%9A%84%E5%B0%8F%E9%B1%BC%E5%B9%B2_14/",
       "books": 2,
       "boards": 4,
-      "total_heat": 2911000,
+      "total_heat": 2904000,
       "titles": [
         "大佬归来，假千金她不装了",
         "世子妃掐指一算，全京城百无禁忌"
@@ -299,16 +310,6 @@
       "total_heat": 8569000,
       "titles": [
         "大周第一武夫"
-      ]
-    },
-    {
-      "author": "蓝九九",
-      "author_url": "https://www.qimao.com/zuozhe/%E8%93%9D%E4%B9%9D%E4%B9%9D_14/",
-      "books": 1,
-      "boards": 3,
-      "total_heat": 8162000,
-      "titles": [
-        "凰宫梦"
       ]
     }
   ]

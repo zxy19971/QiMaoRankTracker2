@@ -8,7 +8,7 @@
     "period": "month",
     "period_name": "月榜"
   },
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "category": {
     "name": "年代重生",
     "major": "现代言情",
@@ -51,7 +51,7 @@
         "rank_change": 0,
         "heat_change": 0,
         "is_new": false,
-        "boards_count": 2,
+        "boards_count": 1,
         "stale_update": true,
         "category": "年代重生"
       },

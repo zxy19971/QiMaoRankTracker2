@@ -8,42 +8,21 @@
     "period": "month",
     "period_name": "月榜"
   },
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "category": {
     "name": "东方玄幻",
     "major": "玄幻奇幻",
     "count": 7,
     "total_heat": 34326000,
     "trend": {
-      "new_count": 1,
+      "new_count": 0,
       "dropped_count": 0,
-      "new_books": [
-        {
-          "title": "让你当炉做鼎，你炼阴阳证大道？",
-          "book_id": 11556534
-        }
-      ],
+      "new_books": [],
       "dropped_books": [],
       "top_risers": [],
-      "top_fallers": [
-        {
-          "title": "玲珑塔",
-          "book_id": 1754203,
-          "rank_change": -1
-        },
-        {
-          "title": "武逆九千界",
-          "book_id": 215086,
-          "rank_change": -1
-        },
-        {
-          "title": "炼神鼎",
-          "book_id": 1850695,
-          "rank_change": -1
-        }
-      ],
+      "top_fallers": [],
       "heat_leaders": [],
-      "summary": "「东方玄幻」新上榜 《让你当炉做鼎，你炼阴阳证大道？》；《玲珑塔》下滑1位。",
+      "summary": "「东方玄幻」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
@@ -158,9 +137,9 @@
         "updated_at": "2026-12-02 00:02:28",
         "rank_change": 0,
         "heat_change": 0,
-        "is_new": true,
+        "is_new": false,
         "boards_count": 2,
-        "stale_update": false,
+        "stale_update": true,
         "category": "东方玄幻"
       },
       {
@@ -185,7 +164,7 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/464/1391957_360x480.jpg?time=1734693379",
         "latest_chapter": " 第2753章  前往上苍之上（大结局）",
         "updated_at": "2026-08-31 16:32:19",
-        "rank_change": -1,
+        "rank_change": 0,
         "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
@@ -214,7 +193,7 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/72/214711_360x480.jpg?time=1638353151",
         "latest_chapter": " 第6329章  至尊神位，万世之主！",
         "updated_at": "2026-10-31 21:36:37",
-        "rank_change": -1,
+        "rank_change": 0,
         "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
@@ -243,7 +222,7 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/554/1661549_360x480.jpg?time=1741244455",
         "latest_chapter": " 第3247章  飞升仙界（终章）",
         "updated_at": "2026-11-30 02:32:23",
-        "rank_change": -1,
+        "rank_change": 0,
         "heat_change": 0,
         "is_new": false,
         "boards_count": 2,

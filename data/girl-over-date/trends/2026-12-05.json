@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-05",
+  "board": "girl-over-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 3,
+    "dropped_count": 3,
+    "avg_heat": 135450,
+    "total_heat": 2709000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "总裁豪门",
+      "trend": {
+        "new_count": 2,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "分手六年，贺律师又沦陷了",
+            "book_id": 2094083
+          },
+          {
+            "title": "去父留子后才知，前夫爱的人竟是我",
+            "book_id": 1979346
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "惯坏她",
+            "book_id": 10034568,
+            "intro": "清醒小白花+年上爹系大佬\n/先婚后爱/上位者低头/蓄谋已久/\n恋爱六年，快结婚时，男友一句“我爸不会让你这种背景进门”，虞妍就被分手了。\n虞妍心底讽刺，她知道，贺凡的白月光回来了，她该让位了。\n失魂落"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "大佬归来，假千金她不装了",
+            "book_id": 1699328,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "八年冷淡你提离婚，我签字你疯什么",
+            "book_id": 2067317,
+            "rank_change": -4
+          },
+          {
+            "title": "形婚两年不同房，改嫁大佬被宠坏",
+            "book_id": 11539740,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "他的瘾",
+            "book_id": 1814440,
+            "heat_change": 17000
+          },
+          {
+            "title": "大佬归来，假千金她不装了",
+            "book_id": 1699328,
+            "heat_change": 10000
+          },
+          {
+            "title": "婚后上瘾",
+            "book_id": 1994117,
+            "heat_change": -6000
+          }
+        ],
+        "summary": "「总裁豪门」新上榜 《分手六年，贺律师又沦陷了》、《去父留子后才知，前夫爱的人竟是我》；《惯坏她》 掉出榜单；《大佬归来，假千金她不装了》上升2位领涨；《八年冷淡你提离婚，我签字你疯什么》下滑4位；《他的瘾》热度+17000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "宫闱宅斗",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "第一凤女",
+            "book_id": 1803136,
+            "rank_change": -4
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "凤池生春",
+            "book_id": 1830569,
+            "heat_change": -5000
+          },
+          {
+            "title": "解春衫",
+            "book_id": 2065888,
+            "heat_change": -4000
+          },
+          {
+            "title": "第一凤女",
+            "book_id": 1803136,
+            "heat_change": -4000
+          }
+        ],
+        "summary": "「宫闱宅斗」《第一凤女》下滑4位；《凤池生春》热度-5000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "年代重生",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "七零，易孕娇妻被绝嗣京少宠哭了",
+            "book_id": 1866390
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "骗婚三年？我转身搬空家产嫁你上司！",
+            "book_id": 9912513,
+            "intro": "闻溪因为熬夜工作猝死穿越成为70年代被渣男骗婚的胖姑娘。\n渣夫攀高枝和领导女儿在军区双宿双飞！\n闻溪却背着个“不下蛋的鸡”的骂名，在宋家当牛做马做保姆。\n欺负她父母被下放成分不好？\n闻溪直接暴怒开干，"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "大院来了个带空间的小萌宝",
+            "book_id": 10152036,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "小娇媳要随军，禁欲指挥官心慌慌",
+            "book_id": 1952077,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "小娇媳要随军，禁欲指挥官心慌慌",
+            "book_id": 1952077,
+            "heat_change": -4000
+          },
+          {
+            "title": "大院来了个带空间的小萌宝",
+            "book_id": 10152036,
+            "heat_change": -3000
+          }
+        ],
+        "summary": "「年代重生」新上榜 《七零，易孕娇妻被绝嗣京少宠哭了》；《骗婚三年？我转身搬空家产嫁你上司！》 掉出榜单；《大院来了个带空间的小萌宝》上升1位领涨；《小娇媳要随军，禁欲指挥官心慌慌》下滑2位；《小娇媳要随军，禁欲指挥官心慌慌》热度-4000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "玄幻仙侠",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "第一瞳术师",
+            "book_id": 215243,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "第一瞳术师",
+            "book_id": 215243,
+            "heat_change": 2000
+          }
+        ],
+        "summary": "「玄幻仙侠」《第一瞳术师》上升1位领涨；《第一瞳术师》热度+2000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市奇幻",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "阴当",
+            "book_id": 1979356,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "阴当",
+            "book_id": 1979356,
+            "heat_change": 1000
+          }
+        ],
+        "summary": "「都市奇幻」《阴当》下滑1位；《阴当》热度+1000。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

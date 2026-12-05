@@ -8,37 +8,43 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "category": {
     "name": "幻想修真",
     "major": "武侠仙侠",
     "count": 2,
-    "total_heat": 67000,
+    "total_heat": 70000,
     "trend": {
-      "new_count": 1,
+      "new_count": 0,
       "dropped_count": 0,
-      "new_books": [
+      "new_books": [],
+      "dropped_books": [],
+      "top_risers": [
         {
           "title": "成仙",
-          "book_id": 13343910
-        }
-      ],
-      "dropped_books": [],
-      "top_risers": [],
-      "top_fallers": [],
-      "heat_leaders": [
+          "book_id": 13343910,
+          "rank_change": 2
+        },
         {
           "title": "废丹房老头，被仙子逼婚了",
           "book_id": 13608798,
+          "rank_change": 1
+        }
+      ],
+      "top_fallers": [],
+      "heat_leaders": [
+        {
+          "title": "成仙",
+          "book_id": 13343910,
           "heat_change": 3000
         }
       ],
-      "summary": "「幻想修真」新上榜 《成仙》；《废丹房老头，被仙子逼婚了》热度+3000。",
+      "summary": "「幻想修真」《成仙》上升2位领涨；《成仙》热度+3000。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 4,
+        "rank": 3,
         "title": "废丹房老头，被仙子逼婚了",
         "book_id": 13608798,
         "url": "https://www.qimao.com/shuku/13608798/",
@@ -50,24 +56,24 @@
         "minor_id": 225,
         "minor_url": "https://www.qimao.com/shuku/a-205-225-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "34.75万字",
-        "word_count": 347500,
+        "word_count_text": "35.29万字",
+        "word_count": 352900,
         "heat": 49000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "【凡人流】　【传统玄幻】　【多女主】　【扮猪吃虎】【杀伐果断】\n玄天宗废丹峰杂役李凡，身怀废品五灵根，年入古稀行将就木之时，竟被宗门仙子沈婉凝逼婚！\n可成婚当晚，便被仙子做了炉鼎，濒死之时，竟唤醒了造化仙鼎。\n造化仙鼎可变废为宝！\n废丹顷刻便极品灵丹！\n不仅如此，兵器，符箓，甚至功法，都可晋升！\n而且，只要和女修结缘，造化仙鼎可晋升的品阶便越高，功能越多！\n只要双修，就变强！\n自此，李凡于微末崛起，踏上长生路，奇遇不断。\n李凡：这仙好啊，这仙，得修！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4537/13608798_360x480.jpg?time=1791364816",
-        "latest_chapter": " 第139章  叶倾仙：他死，我不独活……",
-        "updated_at": "2026-12-04 01:25:03",
-        "rank_change": 0,
-        "heat_change": 3000,
+        "latest_chapter": " 第141章  李凡：巧了，在下也是魔修！",
+        "updated_at": "2026-12-05 00:32:04",
+        "rank_change": 1,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
         "category": "幻想修真"
       },
       {
-        "rank": 12,
+        "rank": 10,
         "title": "成仙",
         "book_id": 13343910,
         "url": "https://www.qimao.com/shuku/13343910/",
@@ -79,18 +85,18 @@
         "minor_id": 225,
         "minor_url": "https://www.qimao.com/shuku/a-205-225-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "41.09万字",
-        "word_count": 410900,
-        "heat": 18000,
+        "word_count_text": "41.5万字",
+        "word_count": 415000,
+        "heat": 21000,
         "platform_trend": "rise",
-        "badge": "飙升11名",
+        "badge": "",
         "intro": "【凡人流】【无系统】凡人皇朝大衍太子萧澈，天生浊灵锁脉，八年时间倾尽国库之财换不来一缕灵气入体，满朝文武跪请废储。\n父皇以帝王颜面换来仙门举荐帖，送他入青阳宗求仙。\n仙门不收废人，他成了无人问津的伙房杂役。\n直到那半块清浊玉染血——\n缠锁灵根的先天浊气，开始寸寸崩解。\n世人皆以灵根定天命，断言他此生止步凡人！\n他偏要以这身浊骨，亲手叩开仙门！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4448/13343910_360x480.jpg?time=1793100390",
-        "latest_chapter": " 第193章  秘境出口，启！",
-        "updated_at": "2026-12-03 23:38:04",
-        "rank_change": 0,
-        "heat_change": 0,
-        "is_new": true,
+        "latest_chapter": " 第195章  沈万川入套，哑口无言！",
+        "updated_at": "2026-12-05 00:07:07",
+        "rank_change": 2,
+        "heat_change": 3000,
+        "is_new": false,
         "boards_count": 2,
         "stale_update": false,
         "category": "幻想修真"

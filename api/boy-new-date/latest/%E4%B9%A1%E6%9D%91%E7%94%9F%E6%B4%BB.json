@@ -8,43 +8,44 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "category": {
     "name": "乡村生活",
     "major": "都市",
     "count": 2,
-    "total_heat": 69000,
+    "total_heat": 65000,
     "trend": {
-      "new_count": 1,
+      "new_count": 0,
       "dropped_count": 0,
-      "new_books": [
-        {
-          "title": "重回80：村霸赶海，顶美娇娘暴力宠",
-          "book_id": 13659135
-        }
-      ],
+      "new_books": [],
       "dropped_books": [],
       "top_risers": [
         {
           "title": "重生70：断亲入赘，三枪轰出万元户",
           "book_id": 13780857,
-          "rank_change": 8
+          "rank_change": 1
         }
       ],
-      "top_fallers": [],
+      "top_fallers": [
+        {
+          "title": "重回80：村霸赶海，顶美娇娘暴力宠",
+          "book_id": 13659135,
+          "rank_change": -1
+        }
+      ],
       "heat_leaders": [
         {
-          "title": "重生70：断亲入赘，三枪轰出万元户",
-          "book_id": 13780857,
-          "heat_change": 26000
+          "title": "重回80：村霸赶海，顶美娇娘暴力宠",
+          "book_id": 13659135,
+          "heat_change": -4000
         }
       ],
-      "summary": "「乡村生活」新上榜 《重回80：村霸赶海，顶美娇娘暴力宠》；《重生70：断亲入赘，三枪轰出万元户》上升8位领涨；《重生70：断亲入赘，三枪轰出万元户》热度+26000。",
+      "summary": "「乡村生活」《重生70：断亲入赘，三枪轰出万元户》上升1位领涨；《重回80：村霸赶海，顶美娇娘暴力宠》下滑1位；《重回80：村霸赶海，顶美娇娘暴力宠》热度-4000。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 7,
+        "rank": 6,
         "title": "重生70：断亲入赘，三枪轰出万元户",
         "book_id": 13780857,
         "url": "https://www.qimao.com/shuku/13780857/",
@@ -56,24 +57,24 @@
         "minor_id": 48,
         "minor_url": "https://www.qimao.com/shuku/a-203-48-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "32.68万字",
-        "word_count": 326800,
+        "word_count_text": "33.3万字",
+        "word_count": 333000,
         "heat": 44000,
-        "platform_trend": "rise",
+        "platform_trend": "drop",
         "badge": "",
         "intro": "“叔，你要儿子不要？只要你开金口，我给您入赘当儿子！”\n\n噗通！1977年寒冬，李定国单膝跪地，直接敲开了同村绝户陈家的门。\n\n重活一世，李定国彻底看透了。大哥结婚花200，二哥花300多，到他这里，区区40块彩礼，父母一毛不拔！\n\n全家人拿他当免费劳动力吸血，想PUA他当一辈子血包，冻死在外面！\n\n去他妈的亲情！这一世，他李定国只为自己活！\n\n既然你们不让我娶，老子就倒插门！\n\n掀桌子，砸碗筷，大闹一场！断亲！分家！\n\n\n回村猎艳，赶山猎兽！野猪狍子黑瞎子，枪响就倒！\n护娇妻，养岳父，绝户变豪门，炮响就服！\n\n整个深山成了他的粮仓，陈若仪成了他宠上天的娇妻。\n\n看着那个曾经被全家看不起的窝囊废，如今成了陈家顶天立地的男儿。李家人彻底红了眼，却连他家一块肉都分不到！\n\n从此，靠山屯多了一个规矩：\n惹谁都可以，千万别惹陈家那个带枪的上门女婿！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4594/13780857_360x480.jpg?time=1795138019",
-        "latest_chapter": " 第158章  往死里揍",
-        "updated_at": "2026-12-03 23:38:03",
-        "rank_change": 8,
-        "heat_change": 26000,
+        "latest_chapter": " 第161章  叛国罪？",
+        "updated_at": "2026-12-04 23:52:03",
+        "rank_change": 1,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 3,
         "stale_update": false,
         "category": "乡村生活"
       },
       {
-        "rank": 10,
+        "rank": 11,
         "title": "重回80：村霸赶海，顶美娇娘暴力宠",
         "book_id": 13659135,
         "url": "https://www.qimao.com/shuku/13659135/",
@@ -85,18 +86,18 @@
         "minor_id": 48,
         "minor_url": "https://www.qimao.com/shuku/a-203-48-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "33.42万字",
-        "word_count": 334200,
-        "heat": 25000,
-        "platform_trend": "rise",
+        "word_count_text": "34.03万字",
+        "word_count": 340300,
+        "heat": 21000,
+        "platform_trend": "drop",
         "badge": "",
         "intro": "【穿越年代+雷达赶海+纯爽致富路+老婆孩子热炕头】\n秦浩穿越八十年代小渔村！因原主恶习满盈不着家，还欠下高利贷，眼睁睁的看着妻女被高利贷找上门带走！\n但是.....既然他来了，那就摒弃恶习重新挺直腰杆做男人，无能原主滚一边，妻女他来守！\n带着雷达下深海，每条情报值万金！\n别人不敢去的死人滩他敢去，别人不敢闯的暗礁区他敢闯！\n雷达一开，汹涌海潮如履平地！\n青蟹、海参、大鲍鱼，龙虾、海胆、大黄鱼。\n资源匮乏的年代，全村人还在为找每月50元的工作到处求人，秦浩家几天就成了万元户，顿顿大鱼大肉，油水直冒。\n原主欠下的债，他千倍万倍的还了回去，漂亮老婆和女儿被他宠上天，疼爱他的爸妈到处显摆，让那些瞧不起他的人，全都嫉妒发狂！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4554/13659135_360x480.jpg?time=1794905930",
-        "latest_chapter": " 第161章  频繁上鱼，烦人精哥怒了一下",
-        "updated_at": "2026-12-04 00:12:15",
-        "rank_change": 0,
-        "heat_change": 0,
-        "is_new": true,
+        "latest_chapter": " 第164章  一个喜欢脑补的烦人精",
+        "updated_at": "2026-12-05 00:12:03",
+        "rank_change": -1,
+        "heat_change": -4000,
+        "is_new": false,
         "boards_count": 1,
         "stale_update": false,
         "category": "乡村生活"
