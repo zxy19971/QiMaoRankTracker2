@@ -8,56 +8,56 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-11-30",
+  "date": "2026-12-06",
   "category": {
     "name": "穿越历史",
     "major": "历史",
     "count": 1,
-    "total_heat": 51000,
+    "total_heat": 60000,
     "trend": {
       "new_count": 1,
       "dropped_count": 0,
       "new_books": [
         {
-          "title": "我的岳父是崇祯",
-          "book_id": 215732
+          "title": "我率秦军三百万，为秦续命万万年",
+          "book_id": 9464730
         }
       ],
       "dropped_books": [],
       "top_risers": [],
       "top_fallers": [],
       "heat_leaders": [],
-      "summary": "「穿越历史」新上榜 《我的岳父是崇祯》。",
+      "summary": "「穿越历史」新上榜 《我率秦军三百万，为秦续命万万年》。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 20,
-        "title": "我的岳父是崇祯",
-        "book_id": 215732,
-        "url": "https://www.qimao.com/shuku/215732/",
-        "author": "隔壁小王本尊",
-        "author_url": "https://www.qimao.com/zuozhe/%E9%9A%94%E5%A3%81%E5%B0%8F%E7%8E%8B%E6%9C%AC%E5%B0%8A_14/",
+        "rank": 17,
+        "title": "我率秦军三百万，为秦续命万万年",
+        "book_id": 9464730,
+        "url": "https://www.qimao.com/shuku/9464730/",
+        "author": "人生短短急个球",
+        "author_url": "https://www.qimao.com/zuozhe/%E4%BA%BA%E7%94%9F%E7%9F%AD%E7%9F%AD%E6%80%A5%E4%B8%AA%E7%90%83_14/",
         "major": "历史",
         "minor": "穿越历史",
         "major_id": 56,
         "minor_id": 57,
         "minor_url": "https://www.qimao.com/shuku/a-56-57-a-a-a-a-click-1/",
         "status": "已完结",
-        "word_count_text": "195.82万字",
-        "word_count": 1958200,
-        "heat": 51000,
+        "word_count_text": "246.86万字",
+        "word_count": 2468600,
+        "heat": 60000,
         "platform_trend": "rise",
         "badge": "",
-        "intro": "一个现代军校生周世显重生大明，成为大明最后一个驸马。\n凭一己之力建立了一支近代铁军，保江山，驱鞑虏。\n饮马天山之巅，垂钓贝加尔湖，所到之处，皆为汉土。",
-        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/73/216150_360x480.jpg?time=1638352861",
-        "latest_chapter": " 第571章  终章",
-        "updated_at": "2022-10-21 16:31:06",
+        "intro": "开局身陷囹圄，投胎成祖龙之子，扶苏。\n非但不悲，反而喜上心头。\n三十万戍边大军，尽在掌握中。\n到那时，挥三十万大军直奔咸阳，杀入章台宫，以清君侧。\n檄文昭告天下，胡亥受阉人蛊惑，我扶苏才是正统。\n大秦，非二世而亡！\n平百越，战匈奴，杀胡蛮，横扫九州，扫平世界！\n使天下，真正的书同文，车同轨，肤同黄！\n日月所照，皆归秦土！\n粉丝群：902222695。",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/941/2821131_360x480.jpg?time=1777338598",
+        "latest_chapter": " 第1134章  山海不负，感谢相逢",
+        "updated_at": "2026-12-04 00:55:09",
         "rank_change": 0,
         "heat_change": 0,
         "is_new": true,
         "boards_count": 1,
-        "stale_update": true,
+        "stale_update": false,
         "category": "穿越历史"
       }
     ]

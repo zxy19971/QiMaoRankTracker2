@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-06",
+  "board": "girl-hot-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 2,
+    "dropped_count": 2,
+    "avg_heat": 360700,
+    "total_heat": 7214000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "总裁豪门",
+      "trend": {
+        "new_count": 2,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "离婚夜，被顶级大佬困在臂弯里越界",
+            "book_id": 11891991
+          },
+          {
+            "title": "她玩火",
+            "book_id": 12264417
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "六年后，我携四个幼崽炸翻前夫家",
+            "book_id": 1658048,
+            "intro": "外界传言，南知意不孕不育，婆婆嫌弃，因此成为帝家弃妇。谁知几年后，她携崽回归，惊艳众人。\n观众1：“这两只崽，怎么有点眼熟？”\n观众2：“颜值高、智商妖……我绝对在哪见过！”\n观众3：“这不是帝少家的"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "夫人反差太大，司总沦陷了！",
+            "book_id": 13030701,
+            "rank_change": 2
+          },
+          {
+            "title": "唯她是图",
+            "book_id": 12860100,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "大佬十代单传，我为他一胎生四宝",
+            "book_id": 1726987,
+            "rank_change": -1
+          },
+          {
+            "title": "第五年重逢，驰先生再度失控",
+            "book_id": 2072940,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "封总，太太想跟你离婚很久了",
+            "book_id": 1879266,
+            "heat_change": 259000
+          },
+          {
+            "title": "夫人反差太大，司总沦陷了！",
+            "book_id": 13030701,
+            "heat_change": 19000
+          },
+          {
+            "title": "离婚后她惊艳了世界",
+            "book_id": 222767,
+            "heat_change": -14000
+          }
+        ],
+        "summary": "「总裁豪门」新上榜 《离婚夜，被顶级大佬困在臂弯里越界》、《她玩火》；《六年后，我携四个幼崽炸翻前夫家》 掉出榜单；《夫人反差太大，司总沦陷了！》上升2位领涨；《大佬十代单传，我为他一胎生四宝》下滑1位；《封总，太太想跟你离婚很久了》热度+259000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "宫闱宅斗",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "抢我婚约嫁太子？我携孕肚嫁皇帝",
+            "book_id": 2048050,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "凤池生春",
+            "book_id": 1830569,
+            "rank_change": -2
+          },
+          {
+            "title": "被逼自刎，嫡女重生撕婚书覆皇朝",
+            "book_id": 2074363,
+            "rank_change": -1
+          },
+          {
+            "title": "凰宫梦",
+            "book_id": 1836527,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "皇叔借点功德，王妃把符画猛了",
+            "book_id": 1803283,
+            "heat_change": -22000
+          },
+          {
+            "title": "凤池生春",
+            "book_id": 1830569,
+            "heat_change": -14000
+          },
+          {
+            "title": "朱门春闺",
+            "book_id": 2085985,
+            "heat_change": -11000
+          }
+        ],
+        "summary": "「宫闱宅斗」《抢我婚约嫁太子？我携孕肚嫁皇帝》上升1位领涨；《凤池生春》下滑2位；《皇叔借点功德，王妃把符画猛了》热度-22000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "年代重生",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "飒美小神医虐渣忙，随军误撩首长被疯宠",
+            "book_id": 2086561,
+            "intro": "【痞帅忠犬团长×飒美霸道医生】【双强CP+智商在线+悬疑+爽文】\n宋凝车祸穿越七零，开局就是地狱难度：被逼婚，遭拐卖、遇劫匪、还要跟一个痞帅的扫黑队长顾铮联手杀敌！\n她本以为只是意外，谁知再次相见，他"
+          }
+        ],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "领证日换嫁首长，随军后我连生两胎",
+            "book_id": 11835048,
+            "heat_change": -11000
+          },
+          {
+            "title": "错嫁随军：新婚夜冷面军少沦陷了",
+            "book_id": 12792057,
+            "heat_change": -6000
+          }
+        ],
+        "summary": "「年代重生」《飒美小神医虐渣忙，随军误撩首长被疯宠》 掉出榜单；《领证日换嫁首长，随军后我连生两胎》热度-11000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古代情缘",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "嫡姐惨死？她抬棺杀疯京城！",
+            "book_id": 13021647,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "嫡姐惨死？她抬棺杀疯京城！",
+            "book_id": 13021647,
+            "heat_change": 33000
+          }
+        ],
+        "summary": "「古代情缘」《嫡姐惨死？她抬棺杀疯京城！》上升1位领涨；《嫡姐惨死？她抬棺杀疯京城！》热度+33000。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

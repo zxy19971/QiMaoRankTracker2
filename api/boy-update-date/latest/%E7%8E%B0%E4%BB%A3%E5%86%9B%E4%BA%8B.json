@@ -8,27 +8,26 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "category": {
     "name": "现代军事",
     "major": "军事",
-    "count": 1,
-    "total_heat": 0,
+    "count": 2,
+    "total_heat": 70,
     "trend": {
-      "new_count": 0,
+      "new_count": 1,
       "dropped_count": 0,
-      "new_books": [],
+      "new_books": [
+        {
+          "title": "五次入伍，我给全军上强度！",
+          "book_id": 12958047
+        }
+      ],
       "dropped_books": [],
       "top_risers": [],
       "top_fallers": [],
-      "heat_leaders": [
-        {
-          "title": "三百斤入伍，首长让我当女军医？",
-          "book_id": 13346439,
-          "heat_change": -1
-        }
-      ],
-      "summary": "「现代军事」《三百斤入伍，首长让我当女军医？》热度-1。",
+      "heat_leaders": [],
+      "summary": "「现代军事」新上榜 《五次入伍，我给全军上强度！》。",
       "ai_source": "rule"
     },
     "books": [
@@ -55,10 +54,39 @@
         "latest_chapter": " 第260章  往后还有更远的路，谁也别掉队",
         "updated_at": "2026-11-30 10:01:05",
         "rank_change": 0,
-        "heat_change": -1,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 1,
         "stale_update": true,
+        "category": "现代军事"
+      },
+      {
+        "rank": 10,
+        "title": "五次入伍，我给全军上强度！",
+        "book_id": 12958047,
+        "url": "https://www.qimao.com/shuku/12958047/",
+        "author": "莲青",
+        "author_url": "https://www.qimao.com/zuozhe/%E8%8E%B2%E9%9D%92_14/",
+        "major": "军事",
+        "minor": "现代军事",
+        "major_id": 60,
+        "minor_id": 61,
+        "minor_url": "https://www.qimao.com/shuku/a-60-61-a-a-a-a-click-1/",
+        "status": "连载中",
+        "word_count_text": "93.82万字",
+        "word_count": 938200,
+        "heat": 70,
+        "platform_trend": "rise",
+        "badge": "",
+        "intro": "“千万富翁跑来当新兵？脑子进水了！”\n林青峰八年横跨四大兵种，刚退伍暴富，却又闲得发慌第五次穿上军装。\n顶着“0杠”新兵衔，他的骨子里却装满了海陆空满级兵王的变态操作！\n班长试图教他叠豆腐块，他反手弄出一个特级内务；老兵想给他上规矩，他一招制敌全放倒。\n军演大放异彩，蓝军司令被他活捉，全军哗然！\n“报告！那个叫林青峰的新兵，把咱军区司令部端了！”\n林青峰：“基操勿六，第五次来总得弄点大动静。”",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4320/12958047_360x480.jpg?time=1785297012",
+        "latest_chapter": " 第442章  第四名",
+        "updated_at": "2026-12-06 05:12:04",
+        "rank_change": 0,
+        "heat_change": 0,
+        "is_new": true,
+        "boards_count": 1,
+        "stale_update": false,
         "category": "现代军事"
       }
     ]

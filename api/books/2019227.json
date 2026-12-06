@@ -9,37 +9,19 @@
   "word_count_text": "132.17万字",
   "latest": [
     {
-      "board": "girl-over-date",
-      "board_name": "女生完结日榜",
-      "rank": 10,
-      "heat": 105000
-    },
-    {
       "board": "girl-over-month",
       "board_name": "女生完结月榜",
       "rank": 10,
       "heat": 3433000
+    },
+    {
+      "board": "girl-over-date",
+      "board_name": "女生完结日榜",
+      "rank": 12,
+      "heat": 100000
     }
   ],
   "history": [
-    {
-      "d": "2026-09-06",
-      "b": "girl-hot-month",
-      "r": 15,
-      "h": 10015000
-    },
-    {
-      "d": "2026-09-06",
-      "b": "girl-over-date",
-      "r": 5,
-      "h": 232000
-    },
-    {
-      "d": "2026-09-06",
-      "b": "girl-over-month",
-      "r": 3,
-      "h": 10015000
-    },
     {
       "d": "2026-09-07",
       "b": "girl-hot-month",
@@ -1590,6 +1572,18 @@
     },
     {
       "d": "2026-12-05",
+      "b": "girl-over-month",
+      "r": 10,
+      "h": 3433000
+    },
+    {
+      "d": "2026-12-06",
+      "b": "girl-over-date",
+      "r": 12,
+      "h": 100000
+    },
+    {
+      "d": "2026-12-06",
       "b": "girl-over-month",
       "r": 10,
       "h": 3433000

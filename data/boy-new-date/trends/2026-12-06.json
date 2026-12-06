@@ -1,0 +1,325 @@
+{
+  "date": "2026-12-06",
+  "board": "boy-new-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 2,
+    "dropped_count": 2,
+    "avg_heat": 26700,
+    "total_heat": 534000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "架空历史",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "让你替少爷出征，你咋君临天下了",
+            "book_id": 14139102
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "大乾第一好圣孙",
+            "book_id": 13619796,
+            "intro": "李宁穿越成大乾好圣孙　　\n自己的皇爷爷正沉溺于修仙　　\n自己的父王正和叔叔们夺嫡　　\n自己则深陷科举舞弊的阴谋　　\n整个京城都在等着看自己笑话　　\n可谁曾想。　　\n他一个连名字都不会写的废物世子　　\n"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "状元，诗仙，女帝相好的！",
+            "book_id": 13767324,
+            "rank_change": 3
+          },
+          {
+            "title": "开局发配边疆，我杀敌爆经验，君临天下",
+            "book_id": 13719996,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "边关第一杀神",
+            "book_id": 13428687,
+            "rank_change": -1
+          },
+          {
+            "title": "犯上家奴，替假世子成亲后问鼎武圣！",
+            "book_id": 13307478,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "边关第一杀神",
+            "book_id": 13428687,
+            "heat_change": -5000
+          },
+          {
+            "title": "开局发配边疆，我杀敌爆经验，君临天下",
+            "book_id": 13719996,
+            "heat_change": -2000
+          },
+          {
+            "title": "状元，诗仙，女帝相好的！",
+            "book_id": 13767324,
+            "heat_change": 1000
+          }
+        ],
+        "summary": "「架空历史」新上榜 《让你替少爷出征，你咋君临天下了》；《大乾第一好圣孙》 掉出榜单；《状元，诗仙，女帝相好的！》上升3位领涨；《边关第一杀神》下滑1位；《边关第一杀神》热度-5000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高武",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "都市大猛仙",
+            "book_id": 12947607,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "诡异降临：离婚后无我镇命，她全家慌了",
+            "book_id": 13734438,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "诡异降临：离婚后无我镇命，她全家慌了",
+            "book_id": 13734438,
+            "heat_change": -6000
+          },
+          {
+            "title": "都市大猛仙",
+            "book_id": 12947607,
+            "heat_change": 3000
+          },
+          {
+            "title": "我医武双绝，体内有尊神农鼎",
+            "book_id": 13674141,
+            "heat_change": -2000
+          }
+        ],
+        "summary": "「都市高武」《都市大猛仙》上升1位领涨；《诡异降临：离婚后无我镇命，她全家慌了》下滑2位；《诡异降临：离婚后无我镇命，她全家慌了》热度-6000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "乡村生活",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "重生70：断亲入赘，三枪轰出万元户",
+            "book_id": 13780857,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "重回80：村霸赶海，顶美娇娘暴力宠",
+            "book_id": 13659135,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "重回80：村霸赶海，顶美娇娘暴力宠",
+            "book_id": 13659135,
+            "heat_change": -5000
+          },
+          {
+            "title": "重生70：断亲入赘，三枪轰出万元户",
+            "book_id": 13780857,
+            "heat_change": 4000
+          }
+        ],
+        "summary": "「乡村生活」《重生70：断亲入赘，三枪轰出万元户》上升2位领涨；《重回80：村霸赶海，顶美娇娘暴力宠》下滑1位；《重回80：村霸赶海，顶美娇娘暴力宠》热度-5000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "幻想修真",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "废丹房老头，被仙子逼婚了",
+            "book_id": 13608798,
+            "rank_change": -2
+          },
+          {
+            "title": "成仙",
+            "book_id": 13343910,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "成仙",
+            "book_id": 13343910,
+            "heat_change": -5000
+          },
+          {
+            "title": "废丹房老头，被仙子逼婚了",
+            "book_id": 13608798,
+            "heat_change": -2000
+          }
+        ],
+        "summary": "「幻想修真」《废丹房老头，被仙子逼婚了》下滑2位；《成仙》热度-5000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古典仙侠",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "长生隐仙",
+            "book_id": 13425288,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "大道仙炉",
+            "book_id": 13309743,
+            "heat_change": -2000
+          },
+          {
+            "title": "长生隐仙",
+            "book_id": 13425288,
+            "heat_change": 1000
+          }
+        ],
+        "summary": "「古典仙侠」《长生隐仙》上升2位领涨；《大道仙炉》热度-2000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "东方玄幻",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "时停神龙鼎，宗门弟子随心配",
+            "book_id": 14223162,
+            "intro": "废柴少年叶尘，无意中觉醒血脉传承的神龙鼎，拥有定格时间的能力...\n十息之内，世间万物定格一瞬。\n只有叶尘能够自由活动，随心所欲...\n时间停止！\n绝色宗主、天骄圣女、魔道妖女...一个个在时间停止中"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "纯阳剑仙：我的老婆是女帝",
+            "book_id": 13560672,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "凡人修仙：功法不对劲？这是好事啊！",
+            "book_id": 13735752,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "凡人修仙：功法不对劲？这是好事啊！",
+            "book_id": 13735752,
+            "heat_change": -3000
+          },
+          {
+            "title": "纯阳剑仙：我的老婆是女帝",
+            "book_id": 13560672,
+            "heat_change": 1000
+          }
+        ],
+        "summary": "「东方玄幻」《时停神龙鼎，宗门弟子随心配》 掉出榜单；《纯阳剑仙：我的老婆是女帝》上升2位领涨；《凡人修仙：功法不对劲？这是好事啊！》下滑1位；《凡人修仙：功法不对劲？这是好事啊！》热度-3000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市生活",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「都市生活」榜单结构稳定，无明显变动。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "虚拟网游",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "网游：双面间谍，从冒充原住民开始",
+            "book_id": 13735158,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "网游：双面间谍，从冒充原住民开始",
+            "book_id": 13735158,
+            "heat_change": -2000
+          }
+        ],
+        "summary": "「虚拟网游」《网游：双面间谍，从冒充原住民开始》下滑1位；《网游：双面间谍，从冒充原住民开始》热度-2000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "异世大陆",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "人在边荒，永远比高冷女帝高六个境界",
+            "book_id": 14133603
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「异世大陆」新上榜 《人在边荒，永远比高冷女帝高六个境界》。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T10:50:52",
+  "generated_at": "2026-12-06T10:10:14",
   "boards": [
     {
       "slug": "boy-hot-date",
@@ -9,11 +9,10 @@
       "type_name": "大热榜",
       "period": "date",
       "period_name": "日榜",
-      "latest_date": "2026-12-05",
+      "latest_date": "2026-12-06",
       "book_count": 20,
       "categories": [
         "东方玄幻",
-        "古典仙侠",
         "商战职场",
         "架空历史",
         "王朝争霸",
@@ -29,7 +28,7 @@
       "type_name": "大热榜",
       "period": "month",
       "period_name": "月榜",
-      "latest_date": "2026-12-05",
+      "latest_date": "2026-12-06",
       "book_count": 20,
       "categories": [
         "东方玄幻",
@@ -49,13 +48,14 @@
       "type_name": "新书榜",
       "period": "date",
       "period_name": "日榜",
-      "latest_date": "2026-12-05",
+      "latest_date": "2026-12-06",
       "book_count": 20,
       "categories": [
         "东方玄幻",
         "乡村生活",
         "古典仙侠",
         "幻想修真",
+        "异世大陆",
         "架空历史",
         "虚拟网游",
         "都市生活",
@@ -70,7 +70,7 @@
       "type_name": "新书榜",
       "period": "month",
       "period_name": "月榜",
-      "latest_date": "2026-12-05",
+      "latest_date": "2026-12-06",
       "book_count": 20,
       "categories": [
         "乡村生活",
@@ -93,16 +93,16 @@
       "type_name": "完结榜",
       "period": "date",
       "period_name": "日榜",
-      "latest_date": "2026-12-05",
+      "latest_date": "2026-12-06",
       "book_count": 20,
       "categories": [
         "东方玄幻",
         "商战职场",
         "奇门秘术",
         "幻想修真",
-        "异世大陆",
         "末世危机",
         "架空历史",
+        "穿越历史",
         "都市高武"
       ]
     },
@@ -114,7 +114,7 @@
       "type_name": "完结榜",
       "period": "month",
       "period_name": "月榜",
-      "latest_date": "2026-12-05",
+      "latest_date": "2026-12-06",
       "book_count": 20,
       "categories": [
         "东方玄幻",
@@ -135,7 +135,7 @@
       "type_name": "收藏榜",
       "period": "date",
       "period_name": "日榜",
-      "latest_date": "2026-12-05",
+      "latest_date": "2026-12-06",
       "book_count": 20,
       "categories": [
         "东方玄幻",
@@ -156,7 +156,7 @@
       "type_name": "更新榜",
       "period": "date",
       "period_name": "日榜",
-      "latest_date": "2026-12-05",
+      "latest_date": "2026-12-06",
       "book_count": 20,
       "categories": [
         "东方玄幻",
@@ -167,7 +167,7 @@
         "恐怖灵异",
         "架空历史",
         "现代军事",
-        "穿越历史",
+        "都市生活",
         "都市高手",
         "都市高武"
       ]
@@ -180,7 +180,7 @@
       "type_name": "大热榜",
       "period": "date",
       "period_name": "日榜",
-      "latest_date": "2026-12-05",
+      "latest_date": "2026-12-06",
       "book_count": 20,
       "categories": [
         "古代情缘",
@@ -197,7 +197,7 @@
       "type_name": "大热榜",
       "period": "month",
       "period_name": "月榜",
-      "latest_date": "2026-12-05",
+      "latest_date": "2026-12-06",
       "book_count": 20,
       "categories": [
         "古代情缘",
@@ -214,7 +214,7 @@
       "type_name": "新书榜",
       "period": "date",
       "period_name": "日榜",
-      "latest_date": "2026-12-05",
+      "latest_date": "2026-12-06",
       "book_count": 20,
       "categories": [
         "古代情缘",
@@ -232,7 +232,7 @@
       "type_name": "新书榜",
       "period": "month",
       "period_name": "月榜",
-      "latest_date": "2026-12-05",
+      "latest_date": "2026-12-06",
       "book_count": 20,
       "categories": [
         "古代情缘",
@@ -252,7 +252,7 @@
       "type_name": "完结榜",
       "period": "date",
       "period_name": "日榜",
-      "latest_date": "2026-12-05",
+      "latest_date": "2026-12-06",
       "book_count": 20,
       "categories": [
         "宫闱宅斗",
@@ -270,7 +270,7 @@
       "type_name": "完结榜",
       "period": "month",
       "period_name": "月榜",
-      "latest_date": "2026-12-05",
+      "latest_date": "2026-12-06",
       "book_count": 20,
       "categories": [
         "古代情缘",
@@ -289,7 +289,7 @@
       "type_name": "收藏榜",
       "period": "date",
       "period_name": "日榜",
-      "latest_date": "2026-12-05",
+      "latest_date": "2026-12-06",
       "book_count": 20,
       "categories": [
         "古代情缘",
@@ -307,7 +307,7 @@
       "type_name": "更新榜",
       "period": "date",
       "period_name": "日榜",
-      "latest_date": "2026-12-05",
+      "latest_date": "2026-12-06",
       "book_count": 20,
       "categories": [
         "古代情缘",

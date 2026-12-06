@@ -8,33 +8,27 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "category": {
     "name": "架空历史",
     "major": "历史",
     "count": 1,
-    "total_heat": 1,
+    "total_heat": 0,
     "trend": {
       "new_count": 0,
-      "dropped_count": 1,
+      "dropped_count": 0,
       "new_books": [],
-      "dropped_books": [
-        {
-          "title": "我贱民仵作，从摸尸登道武圣！",
-          "book_id": 13979733,
-          "intro": "陆安，穿越妖武乱世，成为一名社会底层仵作。\n仵作为贱役，俸银微末，人寿不长，还常受人白眼嫌疑。\n最要命的是，年幼妹妹大病需要救治，城中山狼帮逼迫他偿还五十两巨额利息。\n陆安被压的喘不过气来，他咬牙坚持"
-        }
-      ],
+      "dropped_books": [],
       "top_risers": [],
-      "top_fallers": [
+      "top_fallers": [],
+      "heat_leaders": [
         {
           "title": "太监凶猛",
           "book_id": 11674809,
-          "rank_change": -1
+          "heat_change": -1
         }
       ],
-      "heat_leaders": [],
-      "summary": "「架空历史」《我贱民仵作，从摸尸登道武圣！》 掉出榜单；《太监凶猛》下滑1位。",
+      "summary": "「架空历史」《太监凶猛》热度-1。",
       "ai_source": "rule"
     },
     "books": [
@@ -51,17 +45,17 @@
         "minor_id": 58,
         "minor_url": "https://www.qimao.com/shuku/a-56-58-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "163.92万字",
-        "word_count": 1639200,
-        "heat": 1,
-        "platform_trend": "drop",
+        "word_count_text": "165.24万字",
+        "word_count": 1652400,
+        "heat": 0,
+        "platform_trend": "",
         "badge": "",
         "intro": "现代医道圣手意外成为后宫假太监！那便只能一步一步往上爬，从小魏子变成九千岁！醒掌天下权，醉卧美人膝！脚踹狗权贵，拳打恶皇帝！\n魏无忌的逆袭之路，要从贵妃娘娘想怀孕开始！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3892/11674809_360x480.jpg?time=1775701161",
-        "latest_chapter": " 第493章  西南大联合！",
-        "updated_at": "2026-12-05 00:42:05",
-        "rank_change": -1,
-        "heat_change": 0,
+        "latest_chapter": " 第497章  先难后易，先定西南！",
+        "updated_at": "2026-12-06 00:42:06",
+        "rank_change": 0,
+        "heat_change": -1,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,

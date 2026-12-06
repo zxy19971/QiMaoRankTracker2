@@ -9,10 +9,10 @@
   "word_count_text": "246.86万字",
   "latest": [
     {
-      "board": "boy-update-date",
-      "board_name": "男生更新日榜",
-      "rank": 20,
-      "heat": 2
+      "board": "boy-over-date",
+      "board_name": "男生完结日榜",
+      "rank": 17,
+      "heat": 60000
     }
   ],
   "history": [
@@ -147,6 +147,12 @@
       "b": "boy-update-date",
       "r": 20,
       "h": 2
+    },
+    {
+      "d": "2026-12-06",
+      "b": "boy-over-date",
+      "r": 17,
+      "h": 60000
     }
   ]
 }

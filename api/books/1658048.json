@@ -12,34 +12,16 @@
       "board": "girl-over-date",
       "board_name": "女生完结日榜",
       "rank": 5,
-      "heat": 168000
+      "heat": 159000
     },
     {
       "board": "girl-over-month",
       "board_name": "女生完结月榜",
       "rank": 5,
       "heat": 4859000
-    },
-    {
-      "board": "girl-hot-date",
-      "board_name": "女生大热日榜",
-      "rank": 20,
-      "heat": 168000
     }
   ],
   "history": [
-    {
-      "d": "2026-09-06",
-      "b": "girl-over-date",
-      "r": 6,
-      "h": 191000
-    },
-    {
-      "d": "2026-09-06",
-      "b": "girl-over-month",
-      "r": 8,
-      "h": 6170000
-    },
     {
       "d": "2026-09-07",
       "b": "girl-over-date",
@@ -1296,6 +1278,18 @@
     },
     {
       "d": "2026-12-05",
+      "b": "girl-over-month",
+      "r": 5,
+      "h": 4859000
+    },
+    {
+      "d": "2026-12-06",
+      "b": "girl-over-date",
+      "r": 5,
+      "h": 159000
+    },
+    {
+      "d": "2026-12-06",
       "b": "girl-over-month",
       "r": 5,
       "h": 4859000
