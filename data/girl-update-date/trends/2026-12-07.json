@@ -1,0 +1,251 @@
+{
+  "date": "2026-12-07",
+  "board": "girl-update-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 3,
+    "dropped_count": 3,
+    "avg_heat": 2,
+    "total_heat": 40,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "宫闱宅斗",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "守寡后重生，冷戾夫君被我驯服了",
+            "book_id": 13904949
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "禁庭春",
+            "book_id": 13278996,
+            "intro": "为了助宇文恕登上皇位，锦瑟这个假公主倾尽所有。\n宇文恕承诺，等他做了皇帝，就立锦瑟为后，转头却求娶了别的女人，任由那女人对锦瑟百般羞辱，打聋了锦瑟一只耳朵。\n直到那时，锦瑟才明白，原来自己在他眼里，不"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "玉鸾诏",
+            "book_id": 13497288,
+            "rank_change": 4
+          },
+          {
+            "title": "枕边奴",
+            "book_id": 13537935,
+            "rank_change": 3
+          },
+          {
+            "title": "凰命错",
+            "book_id": 13123386,
+            "rank_change": 3
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "皇叔借点功德，王妃把符画猛了",
+            "book_id": 1803283,
+            "rank_change": -4
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "玉鸾诏",
+            "book_id": 13497288,
+            "heat_change": 3
+          },
+          {
+            "title": "枕边奴",
+            "book_id": 13537935,
+            "heat_change": 2
+          },
+          {
+            "title": "凰命错",
+            "book_id": 13123386,
+            "heat_change": 2
+          }
+        ],
+        "summary": "「宫闱宅斗」新上榜 《守寡后重生，冷戾夫君被我驯服了》；《禁庭春》 掉出榜单；《玉鸾诏》上升4位领涨；《皇叔借点功德，王妃把符画猛了》下滑4位；《玉鸾诏》热度+3。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "年代重生",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "八零寡妇小渔女，海钓养崽赢麻了",
+            "book_id": 13462458
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "凝脂美人在七零：随军海岛甜翻天",
+            "book_id": 13686789,
+            "rank_change": 2
+          },
+          {
+            "title": "带着空间去下乡，生财暴富撩糙汉！",
+            "book_id": 13470801,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "带着空间去下乡，生财暴富撩糙汉！",
+            "book_id": 13470801,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「年代重生」新上榜 《八零寡妇小渔女，海钓养崽赢麻了》；《凝脂美人在七零：随军海岛甜翻天》上升2位领涨；《带着空间去下乡，生财暴富撩糙汉！》热度+1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "总裁豪门",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "渣夫逼我假离婚？真离另嫁他悔疯！",
+            "book_id": 13071267,
+            "intro": "小三挺孕肚上门逼宫那天，阮棠枝才知道结婚三年的竹马出轨了！\n保镖压着她跪在季朝霖面前，被他掐着脖颈签下离婚协议。\n“假离婚而已，孩子不能是私生子，等复婚记你名下，反正你也生不了。”\n“离婚期间我不碰你"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "霍二爷，新婚请克制！",
+            "book_id": 10373634,
+            "rank_change": 1
+          },
+          {
+            "title": "离婚后她惊艳了世界",
+            "book_id": 222767,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "她玩火",
+            "book_id": 12264417,
+            "heat_change": -2
+          },
+          {
+            "title": "离婚后她惊艳了世界",
+            "book_id": 222767,
+            "heat_change": -2
+          },
+          {
+            "title": "霍二爷，新婚请克制！",
+            "book_id": 10373634,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「总裁豪门」《渣夫逼我假离婚？真离另嫁他悔疯！》 掉出榜单；《霍二爷，新婚请克制！》上升1位领涨；《她玩火》热度-2。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古代情缘",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "新婚夜流放，飒爽太子妃种出西北大仓！",
+            "book_id": 13463133,
+            "intro": "【替嫁流放+打脸爽文+基建+双向救赎】\n沈婉宁拿着证据去公司的路上，被车撞飞了，一睁眼，成了书中的炮灰太子妃，刚醒来就发现自己竟然被渣爹和姨娘算计，替代残废太子，新婚夜还强了短命太子！\n沈婉宁气不过，"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "王妃她是引渡人",
+            "book_id": 12507633,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「古代情缘」《新婚夜流放，飒爽太子妃种出西北大仓！》 掉出榜单；《王妃她是引渡人》上升1位领涨。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市奇幻",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "家有玄妻，百邪不侵！",
+            "book_id": 11820759
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「都市奇幻」新上榜 《家有玄妻，百邪不侵！》。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "现代悬疑",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "能听见祂心声，我成了警局团宠",
+            "book_id": 14003166,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "能听见祂心声，我成了警局团宠",
+            "book_id": 14003166,
+            "heat_change": -2
+          }
+        ],
+        "summary": "「现代悬疑」《能听见祂心声，我成了警局团宠》上升1位领涨；《能听见祂心声，我成了警局团宠》热度-2。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "娱乐明星",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "影帝被鬼索命，五岁幼崽拿剑劈瓜",
+            "book_id": 13758519,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「娱乐明星」《影帝被鬼索命，五岁幼崽拿剑劈瓜》热度-1。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

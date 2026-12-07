@@ -8,31 +8,49 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "category": {
     "name": "现代军事",
     "major": "军事",
     "count": 2,
-    "total_heat": 70,
+    "total_heat": 2,
     "trend": {
-      "new_count": 1,
+      "new_count": 0,
       "dropped_count": 0,
-      "new_books": [
+      "new_books": [],
+      "dropped_books": [],
+      "top_risers": [
         {
           "title": "五次入伍，我给全军上强度！",
-          "book_id": 12958047
+          "book_id": 12958047,
+          "rank_change": 1
         }
       ],
-      "dropped_books": [],
-      "top_risers": [],
-      "top_fallers": [],
-      "heat_leaders": [],
-      "summary": "「现代军事」新上榜 《五次入伍，我给全军上强度！》。",
+      "top_fallers": [
+        {
+          "title": "三百斤入伍，首长让我当女军医？",
+          "book_id": 13346439,
+          "rank_change": -1
+        }
+      ],
+      "heat_leaders": [
+        {
+          "title": "五次入伍，我给全军上强度！",
+          "book_id": 12958047,
+          "heat_change": -69
+        },
+        {
+          "title": "三百斤入伍，首长让我当女军医？",
+          "book_id": 13346439,
+          "heat_change": 1
+        }
+      ],
+      "summary": "「现代军事」《五次入伍，我给全军上强度！》上升1位领涨；《三百斤入伍，首长让我当女军医？》下滑1位；《五次入伍，我给全军上强度！》热度-69。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 5,
+        "rank": 6,
         "title": "三百斤入伍，首长让我当女军医？",
         "book_id": 13346439,
         "url": "https://www.qimao.com/shuku/13346439/",
@@ -46,22 +64,22 @@
         "status": "已完结",
         "word_count_text": "59.5万字",
         "word_count": 595000,
-        "heat": 0,
-        "platform_trend": "",
+        "heat": 1,
+        "platform_trend": "drop",
         "badge": "",
         "intro": "为了满足爷爷遗愿，三百多斤的陆轩假意参军。\n本想体检就会直接被刷下来。\n结果万万没想到，老军医爷爷不仅诈病，甚至还安排了司令老战友，将陆轩破格录取了！\n将近半吨的陆轩被迫参军入伍，正发愁时，好在系统觉醒。\n“用脂肪可以兑换能力？那还等什么，换！”\n陆轩一边用脂肪兑换能力，同时持续胡吃海塞增加体重。\n当三个月新兵训练期结束。\n陆轩上称。\n嚯，四百一十斤，高高的！\n军区首长震惊。\n“卧槽？一定是训练量还不够，从今天开始，新兵训练五公里改五十公里！”\n“引体向上一千个！”\n“俯卧撑两千个，我不信他还瘦不下来！”\n又三个月过去，陆轩再次上称。\n嚯，四百八十斤，胖了七十！\n全军：？？？？\n自此，陆轩声名鹊起。\n但却没人知道，重达半吨的陆轩已悄悄掌握了所有的军事技能！\n肉身堪比空天母舰，是全球步兵的巅峰，是兵王中的兵王！\n陆轩：“从今天开始，叫我超级特重兵军医！”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4449/13346439_360x480.jpg?time=1791973917",
         "latest_chapter": " 第260章  往后还有更远的路，谁也别掉队",
         "updated_at": "2026-11-30 10:01:05",
-        "rank_change": 0,
-        "heat_change": 0,
+        "rank_change": -1,
+        "heat_change": 1,
         "is_new": false,
         "boards_count": 1,
         "stale_update": true,
         "category": "现代军事"
       },
       {
-        "rank": 10,
+        "rank": 9,
         "title": "五次入伍，我给全军上强度！",
         "book_id": 12958047,
         "url": "https://www.qimao.com/shuku/12958047/",
@@ -73,18 +91,18 @@
         "minor_id": 61,
         "minor_url": "https://www.qimao.com/shuku/a-60-61-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "93.82万字",
-        "word_count": 938200,
-        "heat": 70,
+        "word_count_text": "95.69万字",
+        "word_count": 956900,
+        "heat": 1,
         "platform_trend": "rise",
         "badge": "",
         "intro": "“千万富翁跑来当新兵？脑子进水了！”\n林青峰八年横跨四大兵种，刚退伍暴富，却又闲得发慌第五次穿上军装。\n顶着“0杠”新兵衔，他的骨子里却装满了海陆空满级兵王的变态操作！\n班长试图教他叠豆腐块，他反手弄出一个特级内务；老兵想给他上规矩，他一招制敌全放倒。\n军演大放异彩，蓝军司令被他活捉，全军哗然！\n“报告！那个叫林青峰的新兵，把咱军区司令部端了！”\n林青峰：“基操勿六，第五次来总得弄点大动静。”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4320/12958047_360x480.jpg?time=1785297012",
-        "latest_chapter": " 第442章  第四名",
-        "updated_at": "2026-12-06 05:12:04",
-        "rank_change": 0,
-        "heat_change": 0,
-        "is_new": true,
+        "latest_chapter": " 第450章  当新兵送",
+        "updated_at": "2026-12-07 05:12:06",
+        "rank_change": 1,
+        "heat_change": -69,
+        "is_new": false,
         "boards_count": 1,
         "stale_update": false,
         "category": "现代军事"

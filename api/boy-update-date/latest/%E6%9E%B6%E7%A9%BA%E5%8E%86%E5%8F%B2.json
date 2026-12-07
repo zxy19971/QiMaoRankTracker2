@@ -8,27 +8,26 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "category": {
     "name": "架空历史",
     "major": "历史",
-    "count": 1,
-    "total_heat": 0,
+    "count": 2,
+    "total_heat": 5,
     "trend": {
-      "new_count": 0,
+      "new_count": 1,
       "dropped_count": 0,
-      "new_books": [],
+      "new_books": [
+        {
+          "title": "让你当个纨绔，你咋毒谋天下",
+          "book_id": 13400022
+        }
+      ],
       "dropped_books": [],
       "top_risers": [],
       "top_fallers": [],
-      "heat_leaders": [
-        {
-          "title": "太监凶猛",
-          "book_id": 11674809,
-          "heat_change": -1
-        }
-      ],
-      "summary": "「架空历史」《太监凶猛》热度-1。",
+      "heat_leaders": [],
+      "summary": "「架空历史」新上榜 《让你当个纨绔，你咋毒谋天下》。",
       "ai_source": "rule"
     },
     "books": [
@@ -45,18 +44,47 @@
         "minor_id": 58,
         "minor_url": "https://www.qimao.com/shuku/a-56-58-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "165.24万字",
-        "word_count": 1652400,
+        "word_count_text": "166.55万字",
+        "word_count": 1665500,
         "heat": 0,
         "platform_trend": "",
         "badge": "",
         "intro": "现代医道圣手意外成为后宫假太监！那便只能一步一步往上爬，从小魏子变成九千岁！醒掌天下权，醉卧美人膝！脚踹狗权贵，拳打恶皇帝！\n魏无忌的逆袭之路，要从贵妃娘娘想怀孕开始！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3892/11674809_360x480.jpg?time=1775701161",
-        "latest_chapter": " 第497章  先难后易，先定西南！",
-        "updated_at": "2026-12-06 00:42:06",
+        "latest_chapter": " 第501章  大战蛊兵！",
+        "updated_at": "2026-12-07 00:42:05",
         "rank_change": 0,
-        "heat_change": -1,
+        "heat_change": 0,
         "is_new": false,
+        "boards_count": 1,
+        "stale_update": false,
+        "category": "架空历史"
+      },
+      {
+        "rank": 18,
+        "title": "让你当个纨绔，你咋毒谋天下",
+        "book_id": 13400022,
+        "url": "https://www.qimao.com/shuku/13400022/",
+        "author": "人生短短急个球",
+        "author_url": "https://www.qimao.com/zuozhe/%E4%BA%BA%E7%94%9F%E7%9F%AD%E7%9F%AD%E6%80%A5%E4%B8%AA%E7%90%83_14/",
+        "major": "历史",
+        "minor": "架空历史",
+        "major_id": 56,
+        "minor_id": 58,
+        "minor_url": "https://www.qimao.com/shuku/a-56-58-a-a-a-a-click-1/",
+        "status": "连载中",
+        "word_count_text": "67.72万字",
+        "word_count": 677200,
+        "heat": 5,
+        "platform_trend": "rise",
+        "badge": "",
+        "intro": "穿越大离王朝，成为国公嫡孙，本该锦衣玉食，富贵一生。\n李玄真却迎来天崩开局，奸人陷害，他半只脚踏进鬼门关！\n生死一线，昔日人人嗤笑的纨绔，骤然觉醒，化身毒士。\n凭绝世智谋破死局，挽国公府于倾覆；\n挥笔诗词惊天下，文章震彻大离朝堂。\n党争汹汹，朝堂糜烂。\n他搅动风云，扫尽奸佞，倾力辅佐长公主登临九五之尊。\n一句‘活阎王来了’便可吓退百万雄师！\n北击蛮夷，平定四海，重整九州山河，铸就万国来朝的盛世。\n待到功成，手握‘从龙大功’的李玄真只想躺平当纨绔，\n不曾想，深夜宫车传召，女帝屏退所有内侍，独留他一人于深宫之内。\n李玄真傻了……\n陛下！哪有这么考验功臣的啊！",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4467/13400022_360x480.jpg?time=1792936970",
+        "latest_chapter": " 第287章  好戏即将开场",
+        "updated_at": "2026-12-07 00:10:08",
+        "rank_change": 0,
+        "heat_change": 0,
+        "is_new": true,
         "boards_count": 1,
         "stale_update": false,
         "category": "架空历史"

@@ -1,0 +1,341 @@
+{
+  "date": "2026-12-07",
+  "board": "boy-update-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 1,
+    "dropped_count": 1,
+    "avg_heat": 1,
+    "total_heat": 34,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "东方玄幻",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "吞天混沌经",
+            "book_id": 1780785,
+            "intro": "【热血】【无敌】【情感丰富，不喜勿入】\n万年前，妖族和魔族降临世间，\n它们力可拔山，吞云赶月，以人族为血食，\n人族可生存的区域不断减少，\n现在，天下九片大陆仅剩一域，\n人族武者用血肉筑成城墙，抵御异族"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "吞天神体",
+            "book_id": 1880008,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "有帝族背景还开挂，我无敌了！",
+            "book_id": 1924831,
+            "rank_change": -1
+          },
+          {
+            "title": "吞噬九重天",
+            "book_id": 1655967,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "鸿蒙霸体诀",
+            "book_id": 1655407,
+            "heat_change": -3
+          },
+          {
+            "title": "有帝族背景还开挂，我无敌了！",
+            "book_id": 1924831,
+            "heat_change": 1
+          },
+          {
+            "title": "吞噬九重天",
+            "book_id": 1655967,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「东方玄幻」《吞天混沌经》 掉出榜单；《吞天神体》上升1位领涨；《有帝族背景还开挂，我无敌了！》下滑1位；《鸿蒙霸体诀》热度-3。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "幻想修真",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "大唐镇妖司",
+            "book_id": 11913075,
+            "rank_change": 5
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "乾坤造化诀",
+            "book_id": 12897039,
+            "rank_change": -7
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "大唐镇妖司",
+            "book_id": 11913075,
+            "heat_change": -7
+          },
+          {
+            "title": "乾坤造化诀",
+            "book_id": 12897039,
+            "heat_change": 5
+          }
+        ],
+        "summary": "「幻想修真」《大唐镇妖司》上升5位领涨；《乾坤造化诀》下滑7位；《大唐镇妖司》热度-7。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "架空历史",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "让你当个纨绔，你咋毒谋天下",
+            "book_id": 13400022
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「架空历史」新上榜 《让你当个纨绔，你咋毒谋天下》。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高武",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "都市大猛仙",
+            "book_id": 12947607,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "高武严父，永远比儿子高五个境界",
+            "book_id": 12565608,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "都市大猛仙",
+            "book_id": 12947607,
+            "heat_change": 2
+          },
+          {
+            "title": "高武严父，永远比儿子高五个境界",
+            "book_id": 12565608,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「都市高武」《都市大猛仙》上升2位领涨；《高武严父，永远比儿子高五个境界》下滑1位；《都市大猛仙》热度+2。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "现代军事",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "五次入伍，我给全军上强度！",
+            "book_id": 12958047,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "三百斤入伍，首长让我当女军医？",
+            "book_id": 13346439,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "五次入伍，我给全军上强度！",
+            "book_id": 12958047,
+            "heat_change": -69
+          },
+          {
+            "title": "三百斤入伍，首长让我当女军医？",
+            "book_id": 13346439,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「现代军事」《五次入伍，我给全军上强度！》上升1位领涨；《三百斤入伍，首长让我当女军医？》下滑1位；《五次入伍，我给全军上强度！》热度-69。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高手",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "SSSSSSSSSSSSS级镇狱狂龙",
+            "book_id": 2038385,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "SSSSSSSSSSSSS级镇狱狂龙",
+            "book_id": 2038385,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「都市高手」《SSSSSSSSSSSSS级镇狱狂龙》下滑1位；《SSSSSSSSSSSSS级镇狱狂龙》热度+1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "商战职场",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "野性攀登",
+            "book_id": 13408218,
+            "rank_change": 3
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "野性攀登",
+            "book_id": 13408218,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「商战职场」《野性攀登》上升3位领涨；《野性攀登》热度+1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "乡村生活",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "重生70：断亲入赘，三枪轰出万元户",
+            "book_id": 13780857,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "重生70：断亲入赘，三枪轰出万元户",
+            "book_id": 13780857,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「乡村生活」《重生70：断亲入赘，三枪轰出万元户》下滑2位；《重生70：断亲入赘，三枪轰出万元户》热度+1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市生活",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "三年不同房，我娶绝美知青你哭啥",
+            "book_id": 13962321,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "三年不同房，我娶绝美知青你哭啥",
+            "book_id": 13962321,
+            "heat_change": -36
+          }
+        ],
+        "summary": "「都市生活」《三年不同房，我娶绝美知青你哭啥》上升2位领涨；《三年不同房，我娶绝美知青你哭啥》热度-36。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "奇门秘术",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "天黑请点灯",
+            "book_id": 1982358,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "天黑请点灯",
+            "book_id": 1982358,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「奇门秘术」《天黑请点灯》下滑1位；《天黑请点灯》热度+1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "恐怖灵异",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「恐怖灵异」榜单结构稳定，无明显变动。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

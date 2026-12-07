@@ -8,31 +8,38 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "category": {
     "name": "都市生活",
     "major": "都市",
     "count": 1,
-    "total_heat": 38,
+    "total_heat": 2,
     "trend": {
-      "new_count": 1,
+      "new_count": 0,
       "dropped_count": 0,
-      "new_books": [
+      "new_books": [],
+      "dropped_books": [],
+      "top_risers": [
         {
           "title": "三年不同房，我娶绝美知青你哭啥",
-          "book_id": 13962321
+          "book_id": 13962321,
+          "rank_change": 2
         }
       ],
-      "dropped_books": [],
-      "top_risers": [],
       "top_fallers": [],
-      "heat_leaders": [],
-      "summary": "「都市生活」新上榜 《三年不同房，我娶绝美知青你哭啥》。",
+      "heat_leaders": [
+        {
+          "title": "三年不同房，我娶绝美知青你哭啥",
+          "book_id": 13962321,
+          "heat_change": -36
+        }
+      ],
+      "summary": "「都市生活」《三年不同房，我娶绝美知青你哭啥》上升2位领涨；《三年不同房，我娶绝美知青你哭啥》热度-36。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 16,
+        "rank": 14,
         "title": "三年不同房，我娶绝美知青你哭啥",
         "book_id": 13962321,
         "url": "https://www.qimao.com/shuku/13962321/",
@@ -44,18 +51,18 @@
         "minor_id": 223,
         "minor_url": "https://www.qimao.com/shuku/a-203-223-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "26.29万字",
-        "word_count": 262900,
-        "heat": 38,
+        "word_count_text": "27.1万字",
+        "word_count": 271000,
+        "heat": 2,
         "platform_trend": "rise",
         "badge": "",
         "intro": "苏青山和村花林娇娇成婚三年，媳妇怕他高大魁梧不肯同房，他一直忍让。\n夜里他好心帮她盖被，忍不住亲了一口，反被她拿剪刀刺伤胳膊。\n这一刀，彻底寒了苏青山的心，他直接提了离婚。\n离婚后，女知青主动找上门要嫁他。\n娶了知青娇妻，苏青山好运不断，上山打猎赚大钱，日子越来越红火。\n前妻林娇娇后悔不已，哭着回头求复合。\n苏青山冷冷回绝：“当初是你拿剪刀伤我，心里还装着别人，是你不要我的，别再来纠缠！”\n“滚！”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4655/13962321_360x480.jpg?time=1793584986",
-        "latest_chapter": " 第129章  哇哦真管用诶",
-        "updated_at": "2026-12-05 12:22:03",
-        "rank_change": 0,
-        "heat_change": 0,
-        "is_new": true,
+        "latest_chapter": " 第133章  鬼哭狼嚎装可怜",
+        "updated_at": "2026-12-06 12:22:03",
+        "rank_change": 2,
+        "heat_change": -36,
+        "is_new": false,
         "boards_count": 1,
         "stale_update": false,
         "category": "都市生活"

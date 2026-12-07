@@ -1,0 +1,237 @@
+{
+  "date": "2026-12-07",
+  "board": "girl-new-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 2,
+    "dropped_count": 2,
+    "avg_heat": 52350,
+    "total_heat": 1047000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "宫闱宅斗",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "小通房又又又跑路，清冷世子疯魔了",
+            "book_id": 13481988
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "皇后令",
+            "book_id": 13424982,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "夺妻色",
+            "book_id": 13378512,
+            "rank_change": -1
+          },
+          {
+            "title": "枕边奴",
+            "book_id": 13537935,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "夺妻色",
+            "book_id": 13378512,
+            "heat_change": -9000
+          },
+          {
+            "title": "镇远侯家的寡嫂杀疯了",
+            "book_id": 13449312,
+            "heat_change": -4000
+          },
+          {
+            "title": "禁庭春",
+            "book_id": 13278996,
+            "heat_change": 3000
+          }
+        ],
+        "summary": "「宫闱宅斗」新上榜 《小通房又又又跑路，清冷世子疯魔了》；《皇后令》上升1位领涨；《夺妻色》下滑1位；《夺妻色》热度-9000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "总裁豪门",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "婚尽，周总却对前妻念念不忘了",
+            "book_id": 13484496,
+            "rank_change": -4
+          },
+          {
+            "title": "深吻，太太要离婚，陆总失控越界",
+            "book_id": 13546641,
+            "rank_change": -3
+          },
+          {
+            "title": "霍总别跪了，你老婆在参加国宴",
+            "book_id": 13614846,
+            "rank_change": -3
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "深吻，太太要离婚，陆总失控越界",
+            "book_id": 13546641,
+            "heat_change": -7000
+          },
+          {
+            "title": "婚尽，周总却对前妻念念不忘了",
+            "book_id": 13484496,
+            "heat_change": -4000
+          },
+          {
+            "title": "提离婚后，霍总他对前妻上瘾了",
+            "book_id": 13562400,
+            "heat_change": 2000
+          }
+        ],
+        "summary": "「总裁豪门」《婚尽，周总却对前妻念念不忘了》下滑4位；《深吻，太太要离婚，陆总失控越界》热度-7000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "年代重生",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "重回七零拒婚，我靠空间种植养全家",
+            "book_id": 13961415
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "八零：带崽上门，周团长他蓄谋已久",
+            "book_id": 13222098,
+            "intro": "因反抗家里的催婚无果后，宋熹微索性直接逃婚。\n然而，刚离家就被一小团子给“讹”上了。\n三岁多的小团子，软萌可爱，却非要说自己是她的儿子。\n宋熹微被气笑了，她洁身自爱二十年，连男同志的手都没牵过，怎么可"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "六零随军：大小姐她美貌动人",
+            "book_id": 13776792,
+            "rank_change": 3
+          },
+          {
+            "title": "八零媳妇太勾人，裴教授每天都在破防",
+            "book_id": 13716891,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "八零媳妇太勾人，裴教授每天都在破防",
+            "book_id": 13716891,
+            "heat_change": 22000
+          },
+          {
+            "title": "六零随军：大小姐她美貌动人",
+            "book_id": 13776792,
+            "heat_change": 3000
+          }
+        ],
+        "summary": "「年代重生」新上榜 《重回七零拒婚，我靠空间种植养全家》；《八零：带崽上门，周团长他蓄谋已久》 掉出榜单；《六零随军：大小姐她美貌动人》上升3位领涨；《八零媳妇太勾人，裴教授每天都在破防》热度+22000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古代情缘",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "地狱归，驭百鬼，王妃回京后杀疯了",
+            "book_id": 13123449,
+            "intro": "江黎在大婚日被未婚夫送来保护她的暗卫灌毒酒，被舅舅一家剥了脸皮，最后九根镇魂钉将她钉死在梨树下。\n\n　　阴差阳错之下，体内尘封的玄医灵脉被打通，可她的肉身被毁，魂魄进入了镇西侯府大小姐江离的身体。\n\n"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "世子妃掐指一算，全京城百无禁忌",
+            "book_id": 13539387,
+            "rank_change": 1
+          },
+          {
+            "title": "给白月光腾位置，侯爷他悔疯了",
+            "book_id": 13397169,
+            "rank_change": 1
+          },
+          {
+            "title": "夺妻欢",
+            "book_id": 13263660,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "世子妃掐指一算，全京城百无禁忌",
+            "book_id": 13539387,
+            "heat_change": 5000
+          },
+          {
+            "title": "夺妻欢",
+            "book_id": 13263660,
+            "heat_change": 3000
+          },
+          {
+            "title": "给白月光腾位置，侯爷他悔疯了",
+            "book_id": 13397169,
+            "heat_change": 2000
+          }
+        ],
+        "summary": "「古代情缘」《地狱归，驭百鬼，王妃回京后杀疯了》 掉出榜单；《世子妃掐指一算，全京城百无禁忌》上升1位领涨；《世子妃掐指一算，全京城百无禁忌》热度+5000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "职场情缘",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "南音无尽夏",
+            "book_id": 13913373,
+            "rank_change": -3
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "南音无尽夏",
+            "book_id": 13913373,
+            "heat_change": -7000
+          }
+        ],
+        "summary": "「职场情缘」《南音无尽夏》下滑3位；《南音无尽夏》热度-7000。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

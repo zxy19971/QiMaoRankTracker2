@@ -8,7 +8,7 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "category": {
     "name": "奇门秘术",
     "major": "奇闻异事",
@@ -21,14 +21,8 @@
       "dropped_books": [],
       "top_risers": [],
       "top_fallers": [],
-      "heat_leaders": [
-        {
-          "title": "民间诡闻实录",
-          "book_id": 197091,
-          "heat_change": -2000
-        }
-      ],
-      "summary": "「奇门秘术」《民间诡闻实录》热度-2000。",
+      "heat_leaders": [],
+      "summary": "「奇门秘术」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
@@ -55,7 +49,7 @@
         "latest_chapter": " 第1179章  或许我可以给你答案（全书完）",
         "updated_at": "2021-10-12 11:14:06",
         "rank_change": 0,
-        "heat_change": -2000,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 3,
         "stale_update": true,

@@ -8,21 +8,32 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "category": {
     "name": "都市生活",
     "major": "都市",
-    "count": 1,
-    "total_heat": 55000,
+    "count": 2,
+    "total_heat": 67000,
     "trend": {
-      "new_count": 0,
+      "new_count": 1,
       "dropped_count": 0,
-      "new_books": [],
+      "new_books": [
+        {
+          "title": "穿书反派，病娇女主倒贴我！",
+          "book_id": 14015511
+        }
+      ],
       "dropped_books": [],
       "top_risers": [],
       "top_fallers": [],
-      "heat_leaders": [],
-      "summary": "「都市生活」榜单结构稳定，无明显变动。",
+      "heat_leaders": [
+        {
+          "title": "高高在上不给碰，我换亲你哭什么",
+          "book_id": 13938639,
+          "heat_change": -1000
+        }
+      ],
+      "summary": "「都市生活」新上榜 《穿书反派，病娇女主倒贴我！》；《高高在上不给碰，我换亲你哭什么》热度-1000。",
       "ai_source": "rule"
     },
     "books": [
@@ -39,19 +50,48 @@
         "minor_id": 223,
         "minor_url": "https://www.qimao.com/shuku/a-203-223-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "25.49万字",
-        "word_count": 254900,
-        "heat": 55000,
-        "platform_trend": "rise",
+        "word_count_text": "26.42万字",
+        "word_count": 264200,
+        "heat": 54000,
+        "platform_trend": "drop",
         "badge": "",
         "intro": "卖掉老婆，换来小姨子？\n全村人等着看林诚的笑话！\n彩礼被贪、外债压身、饥荒肆虐，林诚开局就是地狱模式！\n这一世，他要带着小媳妇，在饥荒年里靠赶海杀疯了！\n大青蟹、大黄鱼、极品鲍鱼堆满仓！\n当全村人饿得两眼发绿时，林诚家却飘出了红烧肉的香气，前妻一家肠子都悔青了……",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4647/13938639_360x480.jpg?time=1793239938",
-        "latest_chapter": " 第123章  善因得善果！",
-        "updated_at": "2026-12-05 18:44:05",
+        "latest_chapter": " 第127章  拜访陈鹤年！",
+        "updated_at": "2026-12-07 00:34:04",
         "rank_change": 0,
-        "heat_change": 0,
+        "heat_change": -1000,
         "is_new": false,
         "boards_count": 2,
+        "stale_update": false,
+        "category": "都市生活"
+      },
+      {
+        "rank": 17,
+        "title": "穿书反派，病娇女主倒贴我！",
+        "book_id": 14015511,
+        "url": "https://www.qimao.com/shuku/14015511/",
+        "author": "驴得水",
+        "author_url": "https://www.qimao.com/zuozhe/%E9%A9%B4%E5%BE%97%E6%B0%B4_14/",
+        "major": "都市",
+        "minor": "都市生活",
+        "major_id": 203,
+        "minor_id": 223,
+        "minor_url": "https://www.qimao.com/shuku/a-203-223-a-a-a-a-click-1/",
+        "status": "连载中",
+        "word_count_text": "20.96万字",
+        "word_count": 209600,
+        "heat": 13000,
+        "platform_trend": "rise",
+        "badge": "",
+        "intro": "【穿书】+【双女主】+【救赎】+【口嫌体正直】+【成长系病娇】+【修罗场】\n纪淮穿到了一本男频后宫爽文里。\n原主是书中的一个反派龙套，因经常欺负沈明微和许清缇两位女主，但没想到她们的真实身份一个是江城豪门千金，一个是地下黑社会千金，最后落得个囚禁鞭打肢解扔海喂鱼的下场。\n-\n纪淮不想重蹈覆辙，于是开始拼命提高两女主的好感度，却没想到用力过猛，事情开始变得不对劲。。\n-\n为了让两位女主按照剧情和男主走到一起。\n纪淮跪下来：“求你们了姑奶奶，你们去喜欢顾延舟吧，他才是你们的男主啊！”\n却没想到被沈明微一把掐住了脖子，语气阴冷，“撩完老娘就想跑？谁给你的权利？”\n许清缇站在一旁，眼底泛红，声音软糯，“阿淮，我很乖的，你别不要我可以吗？”",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4672/14015511_360x480.jpg?time=1793778611",
+        "latest_chapter": " 第88章  我承认你确实很迷人。",
+        "updated_at": "2026-12-07 08:02:04",
+        "rank_change": 0,
+        "heat_change": 0,
+        "is_new": true,
+        "boards_count": 1,
         "stale_update": false,
         "category": "都市生活"
       }

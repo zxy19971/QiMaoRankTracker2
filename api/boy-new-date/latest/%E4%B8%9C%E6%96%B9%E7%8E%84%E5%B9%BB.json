@@ -8,42 +8,35 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "category": {
     "name": "东方玄幻",
     "major": "玄幻奇幻",
     "count": 2,
-    "total_heat": 32000,
+    "total_heat": 35000,
     "trend": {
       "new_count": 0,
-      "dropped_count": 1,
+      "dropped_count": 0,
       "new_books": [],
-      "dropped_books": [
-        {
-          "title": "时停神龙鼎，宗门弟子随心配",
-          "book_id": 14223162,
-          "intro": "废柴少年叶尘，无意中觉醒血脉传承的神龙鼎，拥有定格时间的能力...\n十息之内，世间万物定格一瞬。\n只有叶尘能够自由活动，随心所欲...\n时间停止！\n绝色宗主、天骄圣女、魔道妖女...一个个在时间停止中"
-        }
-      ],
+      "dropped_books": [],
       "top_risers": [
-        {
-          "title": "纯阳剑仙：我的老婆是女帝",
-          "book_id": 13560672,
-          "rank_change": 2
-        }
-      ],
-      "top_fallers": [
         {
           "title": "凡人修仙：功法不对劲？这是好事啊！",
           "book_id": 13735752,
-          "rank_change": -1
+          "rank_change": 2
+        },
+        {
+          "title": "纯阳剑仙：我的老婆是女帝",
+          "book_id": 13560672,
+          "rank_change": 1
         }
       ],
+      "top_fallers": [],
       "heat_leaders": [
         {
           "title": "凡人修仙：功法不对劲？这是好事啊！",
           "book_id": 13735752,
-          "heat_change": -3000
+          "heat_change": 2000
         },
         {
           "title": "纯阳剑仙：我的老婆是女帝",
@@ -51,12 +44,12 @@
           "heat_change": 1000
         }
       ],
-      "summary": "「东方玄幻」《时停神龙鼎，宗门弟子随心配》 掉出榜单；《纯阳剑仙：我的老婆是女帝》上升2位领涨；《凡人修仙：功法不对劲？这是好事啊！》下滑1位；《凡人修仙：功法不对劲？这是好事啊！》热度-3000。",
+      "summary": "「东方玄幻」《凡人修仙：功法不对劲？这是好事啊！》上升2位领涨；《凡人修仙：功法不对劲？这是好事啊！》热度+2000。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 10,
+        "rank": 9,
         "title": "纯阳剑仙：我的老婆是女帝",
         "book_id": 13560672,
         "url": "https://www.qimao.com/shuku/13560672/",
@@ -68,16 +61,16 @@
         "minor_id": 37,
         "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "27.19万字",
-        "word_count": 271900,
-        "heat": 19000,
+        "word_count_text": "27.35万字",
+        "word_count": 273500,
+        "heat": 20000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "在一个月黑风高的夜晚，两名身中剧毒的绝色女帝先后钻进林烬屋子，让林烬帮她们解毒。\n林烬费尽全身精力帮她们解毒之后，她们竟都让林烬帮忙镇压对方。\n林烬很懵逼，有没有搞错？我废柴一个，哪能镇压你们这两个威震万界的绝世大佬啊？\n两名女帝各自赐予林烬惊天动地的大帝传承，让林烬迅速修炼变强。\n多年后，林烬终于修到至强，脚踏乾坤，登临万界之巅。\n两名女帝再次要求，让林烬帮忙镇压对方。\n林烬冷笑，反手就将两名女帝霸道地拥入怀中。\n帮你们镇压对方？开玩笑呢！\n俗话说，家和才能万事兴，我连诸天万界都能执掌，还掌握不了你们？\n来来来，都乖乖给为夫生孩子，生他个十个八个的，都给为夫好好相处！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4521/13560672_360x480.jpg?time=1790210139",
-        "latest_chapter": " 第127章  林烬，你敢不敢跟我比一场！",
-        "updated_at": "2026-12-06 00:09:03",
-        "rank_change": 2,
+        "latest_chapter": " 第128章  你们莫不是钻研到了狗肚子里？",
+        "updated_at": "2026-12-07 01:47:03",
+        "rank_change": 1,
         "heat_change": 1000,
         "is_new": false,
         "boards_count": 1,
@@ -85,7 +78,7 @@
         "category": "东方玄幻"
       },
       {
-        "rank": 15,
+        "rank": 13,
         "title": "凡人修仙：功法不对劲？这是好事啊！",
         "book_id": 13735752,
         "url": "https://www.qimao.com/shuku/13735752/",
@@ -97,17 +90,17 @@
         "minor_id": 37,
         "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "42.49万字",
-        "word_count": 424900,
-        "heat": 13000,
-        "platform_trend": "drop",
+        "word_count_text": "43.3万字",
+        "word_count": 433000,
+        "heat": 15000,
+        "platform_trend": "rise",
         "badge": "",
         "intro": "【功法不对劲】+【这是好事啊！】+【凡人逆袭修仙爽文】+【搞笑】\n五行杂灵根的郭祥，天煞孤星，被县里当成祭品烧死，青梅竹马的妹妹却被冷月宗仙人一眼看中带走。\n为活命，他被迫修炼龟甲诀。可这功法越练越不对劲：\n虚空一炼，灵气运转快十倍！\n虚空百炼，木桶药泥尽数吞尽，先天境巅峰指日可成！\n当他将这“不对劲”的修炼方式，用在所有功法上时：\n御剑术炼万次，一剑破万法！\n炼丹术炼十万次，废丹化极品！\n阵法炼百万次，一念成阵，仙神皆困！\n郭祥从此打破五灵根桎梏，从替死鬼一路炼到强者巅峰……",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4579/13735752_360x480.jpg?time=1791897326",
-        "latest_chapter": " 第207章  把我的尸骸带回宣国",
-        "updated_at": "2026-12-05 17:52:03",
-        "rank_change": -1,
-        "heat_change": -3000,
+        "latest_chapter": " 第211章  果然没死",
+        "updated_at": "2026-12-06 22:57:03",
+        "rank_change": 2,
+        "heat_change": 2000,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,
