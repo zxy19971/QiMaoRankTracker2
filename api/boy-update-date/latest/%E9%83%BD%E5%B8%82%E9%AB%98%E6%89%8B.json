@@ -8,7 +8,7 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "category": {
     "name": "都市高手",
     "major": "都市",
@@ -27,19 +27,13 @@
           "rank_change": -1
         }
       ],
-      "heat_leaders": [
-        {
-          "title": "SSSSSSSSSSSSS级镇狱狂龙",
-          "book_id": 2038385,
-          "heat_change": 1
-        }
-      ],
-      "summary": "「都市高手」《SSSSSSSSSSSSS级镇狱狂龙》下滑1位；《SSSSSSSSSSSSS级镇狱狂龙》热度+1。",
+      "heat_leaders": [],
+      "summary": "「都市高手」《SSSSSSSSSSSSS级镇狱狂龙》下滑1位。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 4,
+        "rank": 5,
         "title": "SSSSSSSSSSSSS级镇狱狂龙",
         "book_id": 2038385,
         "url": "https://www.qimao.com/shuku/2038385/",
@@ -51,17 +45,17 @@
         "minor_id": 220,
         "minor_url": "https://www.qimao.com/shuku/a-203-220-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "388.08万字",
-        "word_count": 3880800,
+        "word_count_text": "389.71万字",
+        "word_count": 3897100,
         "heat": 1,
         "platform_trend": "drop",
         "badge": "",
         "intro": "【红果爆火短剧《SSSSS级镇狱狂龙》原著】【爆爽预警！！！】【圣母心慎点！！！】【脑子寄存处！！！】豪门少爷楚凌霄被初恋女友设计入狱，家人意外惨死，家业被女友一家掠夺侵占！出狱后，楚凌霄为家人报仇，夺回家业，最后却发现，这一切的主谋竟然是……",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/844/2530155_360x480.jpg?time=1758768998",
-        "latest_chapter": " 第1679章  一了百了",
-        "updated_at": "2026-12-07 07:02:16",
+        "latest_chapter": " 第1686章  老石场",
+        "updated_at": "2026-12-08 07:07:12",
         "rank_change": -1,
-        "heat_change": 1,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,
@@ -80,15 +74,15 @@
         "minor_id": 220,
         "minor_url": "https://www.qimao.com/shuku/a-203-220-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "406.9万字",
-        "word_count": 4069000,
+        "word_count_text": "408.05万字",
+        "word_count": 4080500,
         "heat": 0,
         "platform_trend": "",
         "badge": "",
         "intro": "“大嫂，老大看着呢！”\n“当他是死人！”\n……\n“总裁姐姐，我不是司机。”\n“现在，是我的专属司机！”\n……\n最开始，叶辰只想老老实实在夜总会，当一名服务员赚钱还债，奈何这世界的女人太癫，那他只好更加癫一点。",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/916/2747768_360x480.jpg?time=1790776185",
-        "latest_chapter": " 第1486章  开启，踏入！",
-        "updated_at": "2026-12-07 01:48:13",
+        "latest_chapter": " 第1490章  秘境问世！",
+        "updated_at": "2026-12-08 08:06:11",
         "rank_change": 0,
         "heat_change": 0,
         "is_new": false,

@@ -8,8 +8,8 @@
     "period": "month",
     "period_name": "月榜"
   },
-  "date": "2026-12-07",
-  "prev_date": "2026-12-06",
+  "date": "2026-12-08",
+  "prev_date": "2026-12-07",
   "books": [
     {
       "rank": 1,
@@ -587,7 +587,7 @@
       "rank_change": 0,
       "heat_change": 0,
       "is_new": false,
-      "boards_count": 2,
+      "boards_count": 1,
       "stale_update": true,
       "category": "都市奇幻"
     }
@@ -1281,7 +1281,7 @@
           "rank_change": 0,
           "heat_change": 0,
           "is_new": false,
-          "boards_count": 2,
+          "boards_count": 1,
           "stale_update": true,
           "category": "都市奇幻"
         }

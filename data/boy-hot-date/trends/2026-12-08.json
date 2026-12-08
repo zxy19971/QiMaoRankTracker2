@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-08",
+  "board": "boy-hot-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 0,
+    "dropped_count": 0,
+    "avg_heat": 353750,
+    "total_heat": 7075000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "东方玄幻",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "九阴九阳",
+            "book_id": 2063605,
+            "rank_change": 2
+          },
+          {
+            "title": "荒古武神",
+            "book_id": 216404,
+            "rank_change": 2
+          },
+          {
+            "title": "极道剑尊",
+            "book_id": 219040,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "吞噬九重天",
+            "book_id": 1655967,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "极道剑尊",
+            "book_id": 219040,
+            "heat_change": 26000
+          },
+          {
+            "title": "葬神棺",
+            "book_id": 1761978,
+            "heat_change": 11000
+          },
+          {
+            "title": "九阴九阳",
+            "book_id": 2063605,
+            "heat_change": 11000
+          }
+        ],
+        "summary": "「东方玄幻」《九阴九阳》上升2位领涨；《吞噬九重天》下滑2位；《极道剑尊》热度+26000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "架空历史",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "边军悍卒",
+            "book_id": 1882754,
+            "rank_change": 2
+          },
+          {
+            "title": "让你当个替身，你咋君临天下",
+            "book_id": 12647139,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "逍遥四公子",
+            "book_id": 1809361,
+            "heat_change": 17000
+          },
+          {
+            "title": "让你当个替身，你咋君临天下",
+            "book_id": 12647139,
+            "heat_change": 16000
+          },
+          {
+            "title": "边军悍卒",
+            "book_id": 1882754,
+            "heat_change": 11000
+          }
+        ],
+        "summary": "「架空历史」《边军悍卒》上升2位领涨；《逍遥四公子》热度+17000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高手",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "舔狗反派只想苟，女主不按套路走！",
+            "book_id": 1710753,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "傲世潜龙",
+            "book_id": 207105,
+            "rank_change": -6
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "傲世潜龙",
+            "book_id": 207105,
+            "heat_change": -34000
+          },
+          {
+            "title": "警报！真龙出狱！",
+            "book_id": 1834789,
+            "heat_change": -17000
+          },
+          {
+            "title": "舔狗反派只想苟，女主不按套路走！",
+            "book_id": 1710753,
+            "heat_change": 15000
+          }
+        ],
+        "summary": "「都市高手」《舔狗反派只想苟，女主不按套路走！》上升1位领涨；《傲世潜龙》下滑6位；《傲世潜龙》热度-34000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高武",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "盖世神医",
+            "book_id": 195958,
+            "heat_change": 85000
+          }
+        ],
+        "summary": "「都市高武」《盖世神医》热度+85000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "商战职场",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "桃花劫",
+            "book_id": 2028957,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "桃花劫",
+            "book_id": 2028957,
+            "heat_change": -10000
+          }
+        ],
+        "summary": "「商战职场」《桃花劫》下滑1位；《桃花劫》热度-10000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "王朝争霸",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "大周第一武夫",
+            "book_id": 2074426,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "大周第一武夫",
+            "book_id": 2074426,
+            "heat_change": -1000
+          }
+        ],
+        "summary": "「王朝争霸」《大周第一武夫》下滑1位；《大周第一武夫》热度-1000。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

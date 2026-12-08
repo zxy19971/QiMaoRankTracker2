@@ -9,31 +9,19 @@
   "word_count_text": "840.97万字",
   "latest": [
     {
-      "board": "boy-hot-date",
-      "board_name": "男生大热日榜",
-      "rank": 12,
-      "heat": 261000
-    },
-    {
       "board": "boy-hot-month",
       "board_name": "男生大热月榜",
       "rank": 16,
       "heat": 7372000
+    },
+    {
+      "board": "boy-hot-date",
+      "board_name": "男生大热日榜",
+      "rank": 18,
+      "heat": 227000
     }
   ],
   "history": [
-    {
-      "d": "2026-09-08",
-      "b": "boy-hot-date",
-      "r": 17,
-      "h": 252000
-    },
-    {
-      "d": "2026-09-08",
-      "b": "boy-hot-month",
-      "r": 14,
-      "h": 8596000
-    },
     {
       "d": "2026-09-09",
       "b": "boy-hot-date",
@@ -1092,6 +1080,18 @@
     },
     {
       "d": "2026-12-07",
+      "b": "boy-hot-month",
+      "r": 16,
+      "h": 7372000
+    },
+    {
+      "d": "2026-12-08",
+      "b": "boy-hot-date",
+      "r": 18,
+      "h": 227000
+    },
+    {
+      "d": "2026-12-08",
       "b": "boy-hot-month",
       "r": 16,
       "h": 7372000

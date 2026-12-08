@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-08",
+  "board": "girl-new-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 2,
+    "dropped_count": 2,
+    "avg_heat": 51650,
+    "total_heat": 1033000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "宫闱宅斗",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "朱门误",
+            "book_id": 13500249
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "小通房又又又跑路，清冷世子疯魔了",
+            "book_id": 13481988,
+            "intro": "[强取豪夺+双洁+极限拉扯+上位者低头还当狗]\n[外冷内骚疯批世子×外柔内强心机丫鬟]\n现代社畜季向晚（晚棠）穿越古代，为救家人卖身入国公府为婢。\n三年来靠着调制草药攒够了赎身钱，准备出府过安稳清净日"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "冷宫三年无所出，胖皇后死遁杀疯了",
+            "book_id": 13597167,
+            "rank_change": 1
+          },
+          {
+            "title": "枕边奴",
+            "book_id": 13537935,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "夺妻色",
+            "book_id": 13378512,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "夺妻色",
+            "book_id": 13378512,
+            "heat_change": -7000
+          },
+          {
+            "title": "冷宫三年无所出，胖皇后死遁杀疯了",
+            "book_id": 13597167,
+            "heat_change": 7000
+          },
+          {
+            "title": "皇后令",
+            "book_id": 13424982,
+            "heat_change": 3000
+          }
+        ],
+        "summary": "「宫闱宅斗」新上榜 《朱门误》；《小通房又又又跑路，清冷世子疯魔了》 掉出榜单；《冷宫三年无所出，胖皇后死遁杀疯了》上升1位领涨；《夺妻色》下滑1位；《夺妻色》热度-7000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "总裁豪门",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "深吻，太太要离婚，陆总失控越界",
+            "book_id": 13546641,
+            "rank_change": 2
+          },
+          {
+            "title": "提离婚后，霍总他对前妻上瘾了",
+            "book_id": 13562400,
+            "rank_change": 1
+          },
+          {
+            "title": "霍总别跪了，你老婆在参加国宴",
+            "book_id": 13614846,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "婚前不熟，婚后失控",
+            "book_id": 13300485,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "婚前不熟，婚后失控",
+            "book_id": 13300485,
+            "heat_change": -7000
+          },
+          {
+            "title": "深吻，太太要离婚，陆总失控越界",
+            "book_id": 13546641,
+            "heat_change": 4000
+          },
+          {
+            "title": "谢总，夫人已改嫁，让你跪远点",
+            "book_id": 13156719,
+            "heat_change": -2000
+          }
+        ],
+        "summary": "「总裁豪门」《深吻，太太要离婚，陆总失控越界》上升2位领涨；《婚前不熟，婚后失控》下滑1位；《婚前不熟，婚后失控》热度-7000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "年代重生",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "虎宝宝带妈随军，糙汉首长又又又沦陷了",
+            "book_id": 14042745
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "八零媳妇太勾人，裴教授每天都在破防",
+            "book_id": 13716891,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "重回七零拒婚，我靠空间种植养全家",
+            "book_id": 13961415,
+            "rank_change": -4
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "重回七零拒婚，我靠空间种植养全家",
+            "book_id": 13961415,
+            "heat_change": -23000
+          },
+          {
+            "title": "八零媳妇太勾人，裴教授每天都在破防",
+            "book_id": 13716891,
+            "heat_change": 10000
+          },
+          {
+            "title": "六零随军：大小姐她美貌动人",
+            "book_id": 13776792,
+            "heat_change": 3000
+          }
+        ],
+        "summary": "「年代重生」新上榜 《虎宝宝带妈随军，糙汉首长又又又沦陷了》；《八零媳妇太勾人，裴教授每天都在破防》上升2位领涨；《重回七零拒婚，我靠空间种植养全家》下滑4位；《重回七零拒婚，我靠空间种植养全家》热度-23000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古代情缘",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "夺妻欢",
+            "book_id": 13263660,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "世子妃掐指一算，全京城百无禁忌",
+            "book_id": 13539387,
+            "heat_change": 3000
+          },
+          {
+            "title": "给白月光腾位置，侯爷他悔疯了",
+            "book_id": 13397169,
+            "heat_change": 1000
+          }
+        ],
+        "summary": "「古代情缘」《夺妻欢》上升2位领涨；《世子妃掐指一算，全京城百无禁忌》热度+3000。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

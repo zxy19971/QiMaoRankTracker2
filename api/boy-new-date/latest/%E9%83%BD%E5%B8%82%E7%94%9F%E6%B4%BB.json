@@ -8,37 +8,48 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "category": {
     "name": "都市生活",
     "major": "都市",
-    "count": 2,
-    "total_heat": 67000,
+    "count": 3,
+    "total_heat": 78000,
     "trend": {
       "new_count": 1,
       "dropped_count": 0,
       "new_books": [
         {
-          "title": "穿书反派，病娇女主倒贴我！",
-          "book_id": 14015511
+          "title": "减肥一斤奖励八千万？萝莉校花馋哭了！",
+          "book_id": 13864785
         }
       ],
       "dropped_books": [],
       "top_risers": [],
-      "top_fallers": [],
-      "heat_leaders": [
+      "top_fallers": [
         {
           "title": "高高在上不给碰，我换亲你哭什么",
           "book_id": 13938639,
+          "rank_change": -2
+        },
+        {
+          "title": "穿书反派，病娇女主倒贴我！",
+          "book_id": 14015511,
+          "rank_change": -1
+        }
+      ],
+      "heat_leaders": [
+        {
+          "title": "穿书反派，病娇女主倒贴我！",
+          "book_id": 14015511,
           "heat_change": -1000
         }
       ],
-      "summary": "「都市生活」新上榜 《穿书反派，病娇女主倒贴我！》；《高高在上不给碰，我换亲你哭什么》热度-1000。",
+      "summary": "「都市生活」新上榜 《减肥一斤奖励八千万？萝莉校花馋哭了！》；《高高在上不给碰，我换亲你哭什么》下滑2位；《穿书反派，病娇女主倒贴我！》热度-1000。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 2,
+        "rank": 4,
         "title": "高高在上不给碰，我换亲你哭什么",
         "book_id": 13938639,
         "url": "https://www.qimao.com/shuku/13938639/",
@@ -50,24 +61,24 @@
         "minor_id": 223,
         "minor_url": "https://www.qimao.com/shuku/a-203-223-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "26.42万字",
-        "word_count": 264200,
+        "word_count_text": "27.32万字",
+        "word_count": 273200,
         "heat": 54000,
-        "platform_trend": "drop",
+        "platform_trend": "rise",
         "badge": "",
         "intro": "卖掉老婆，换来小姨子？\n全村人等着看林诚的笑话！\n彩礼被贪、外债压身、饥荒肆虐，林诚开局就是地狱模式！\n这一世，他要带着小媳妇，在饥荒年里靠赶海杀疯了！\n大青蟹、大黄鱼、极品鲍鱼堆满仓！\n当全村人饿得两眼发绿时，林诚家却飘出了红烧肉的香气，前妻一家肠子都悔青了……",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4647/13938639_360x480.jpg?time=1793239938",
-        "latest_chapter": " 第127章  拜访陈鹤年！",
-        "updated_at": "2026-12-07 00:34:04",
-        "rank_change": 0,
-        "heat_change": -1000,
+        "latest_chapter": " 第131章  这是穷亲戚？",
+        "updated_at": "2026-12-07 23:13:03",
+        "rank_change": -2,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
         "category": "都市生活"
       },
       {
-        "rank": 17,
+        "rank": 18,
         "title": "穿书反派，病娇女主倒贴我！",
         "book_id": 14015511,
         "url": "https://www.qimao.com/shuku/14015511/",
@@ -79,15 +90,44 @@
         "minor_id": 223,
         "minor_url": "https://www.qimao.com/shuku/a-203-223-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "20.96万字",
-        "word_count": 209600,
-        "heat": 13000,
-        "platform_trend": "rise",
+        "word_count_text": "21.41万字",
+        "word_count": 214100,
+        "heat": 12000,
+        "platform_trend": "drop",
         "badge": "",
         "intro": "【穿书】+【双女主】+【救赎】+【口嫌体正直】+【成长系病娇】+【修罗场】\n纪淮穿到了一本男频后宫爽文里。\n原主是书中的一个反派龙套，因经常欺负沈明微和许清缇两位女主，但没想到她们的真实身份一个是江城豪门千金，一个是地下黑社会千金，最后落得个囚禁鞭打肢解扔海喂鱼的下场。\n-\n纪淮不想重蹈覆辙，于是开始拼命提高两女主的好感度，却没想到用力过猛，事情开始变得不对劲。。\n-\n为了让两位女主按照剧情和男主走到一起。\n纪淮跪下来：“求你们了姑奶奶，你们去喜欢顾延舟吧，他才是你们的男主啊！”\n却没想到被沈明微一把掐住了脖子，语气阴冷，“撩完老娘就想跑？谁给你的权利？”\n许清缇站在一旁，眼底泛红，声音软糯，“阿淮，我很乖的，你别不要我可以吗？”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4672/14015511_360x480.jpg?time=1793778611",
-        "latest_chapter": " 第88章  我承认你确实很迷人。",
-        "updated_at": "2026-12-07 08:02:04",
+        "latest_chapter": " 第90章  你确定这不是在喂猪吗？",
+        "updated_at": "2026-12-08 08:02:04",
+        "rank_change": -1,
+        "heat_change": -1000,
+        "is_new": false,
+        "boards_count": 1,
+        "stale_update": false,
+        "category": "都市生活"
+      },
+      {
+        "rank": 19,
+        "title": "减肥一斤奖励八千万？萝莉校花馋哭了！",
+        "book_id": 13864785,
+        "url": "https://www.qimao.com/shuku/13864785/",
+        "author": "在下小七",
+        "author_url": "https://www.qimao.com/zuozhe/%E5%9C%A8%E4%B8%8B%E5%B0%8F%E4%B8%83_14/",
+        "major": "都市",
+        "minor": "都市生活",
+        "major_id": 203,
+        "minor_id": 223,
+        "minor_url": "https://www.qimao.com/shuku/a-203-223-a-a-a-a-click-1/",
+        "status": "连载中",
+        "word_count_text": "21.94万字",
+        "word_count": 219400,
+        "heat": 12000,
+        "platform_trend": "rise",
+        "badge": "",
+        "intro": "【减肥成首富】【大学校园】【全能天才】\n睁开眼，江寒发现，自己竟然变成了337斤的大胖子！\n室友厌恶、青梅恶言恶语、周围人目光异样。\n好在的是，系统到来！\n【宿主体重每下降一斤，将获得八千万元的现金奖励！】\n【宿主每消耗1大卡，便能获得1点积分。】\n【积分可用于兑换一切奖励！】\n看着自己的系统，江寒笑了。\n渐渐的，当大家反应过来的时候，江寒已经成为了众人心中的白月光！\n“天呐！那个满身腹肌，长的像是明星的人，是江寒？”\n“等等！全网爆红的网络歌手，是江寒？”\n“我靠！江寒昨晚登上了金融板块头条，资产上万亿！”\n萝莉校花看着面前的江寒，满脸羞红。\n“江寒！今晚……你能来我家教我弹钢琴吗……”",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4622/13864785_360x480.jpg?time=1793083425",
+        "latest_chapter": " 第91章  运动会报名，乔雨落要江寒死？！！",
+        "updated_at": "2026-12-07 22:10:04",
         "rank_change": 0,
         "heat_change": 0,
         "is_new": true,

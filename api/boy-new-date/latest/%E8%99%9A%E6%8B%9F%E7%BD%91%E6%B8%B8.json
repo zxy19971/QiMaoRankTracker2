@@ -8,38 +8,31 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-06",
+  "date": "2026-12-08",
   "category": {
     "name": "虚拟网游",
     "major": "游戏",
     "count": 1,
     "total_heat": 13000,
     "trend": {
-      "new_count": 0,
+      "new_count": 1,
       "dropped_count": 0,
-      "new_books": [],
+      "new_books": [
+        {
+          "title": "网游：双面间谍，从冒充原住民开始",
+          "book_id": 13735158
+        }
+      ],
       "dropped_books": [],
       "top_risers": [],
-      "top_fallers": [
-        {
-          "title": "网游：双面间谍，从冒充原住民开始",
-          "book_id": 13735158,
-          "rank_change": -1
-        }
-      ],
-      "heat_leaders": [
-        {
-          "title": "网游：双面间谍，从冒充原住民开始",
-          "book_id": 13735158,
-          "heat_change": -2000
-        }
-      ],
-      "summary": "「虚拟网游」《网游：双面间谍，从冒充原住民开始》下滑1位；《网游：双面间谍，从冒充原住民开始》热度-2000。",
+      "top_fallers": [],
+      "heat_leaders": [],
+      "summary": "「虚拟网游」新上榜 《网游：双面间谍，从冒充原住民开始》。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 16,
+        "rank": 15,
         "title": "网游：双面间谍，从冒充原住民开始",
         "book_id": 13735158,
         "url": "https://www.qimao.com/shuku/13735158/",
@@ -51,18 +44,18 @@
         "minor_id": 232,
         "minor_url": "https://www.qimao.com/shuku/a-75-232-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "33.84万字",
-        "word_count": 338400,
+        "word_count_text": "35.07万字",
+        "word_count": 350700,
         "heat": 13000,
-        "platform_trend": "drop",
+        "platform_trend": "rise",
         "badge": "",
         "intro": "游戏入侵，所有人都被以玩家身份，传送到另一个世界。\n赵尘除外！\n他既是玩家，也是原住民。\n穿越而来，他成为赵家村的一名民兵。\n玩家的专属属性面板，他有。\n原住民独有的学习能力，他也有！\n他还能给其他玩家发布任务。\n在其他玩家还在温饱线上挣扎的时候，他已经领悟了武学。\n赵尘从一名民兵开始成长，既是一方霸主，也是一名巅峰玩家！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4579/13735158_360x480.jpg?time=1791883367",
-        "latest_chapter": " 第166章  先行离开",
-        "updated_at": "2026-12-05 18:46:03",
-        "rank_change": -1,
-        "heat_change": -2000,
-        "is_new": false,
+        "latest_chapter": " 第172章  来了",
+        "updated_at": "2026-12-07 19:24:03",
+        "rank_change": 0,
+        "heat_change": 0,
+        "is_new": true,
         "boards_count": 1,
         "stale_update": false,
         "category": "虚拟网游"

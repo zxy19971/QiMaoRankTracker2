@@ -8,7 +8,7 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "category": {
     "name": "古典仙侠",
     "major": "武侠仙侠",
@@ -19,14 +19,14 @@
       "dropped_count": 0,
       "new_books": [],
       "dropped_books": [],
-      "top_risers": [
+      "top_risers": [],
+      "top_fallers": [
         {
           "title": "大道仙炉",
           "book_id": 13309743,
-          "rank_change": 1
+          "rank_change": -1
         }
       ],
-      "top_fallers": [],
       "heat_leaders": [
         {
           "title": "长生隐仙",
@@ -36,10 +36,10 @@
         {
           "title": "大道仙炉",
           "book_id": 13309743,
-          "heat_change": 1000
+          "heat_change": -1000
         }
       ],
-      "summary": "「古典仙侠」《大道仙炉》上升1位领涨；《长生隐仙》热度+1000。",
+      "summary": "「古典仙侠」《大道仙炉》下滑1位；《长生隐仙》热度+1000。",
       "ai_source": "rule"
     },
     "books": [
@@ -56,15 +56,15 @@
         "minor_id": 52,
         "minor_url": "https://www.qimao.com/shuku/a-205-52-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "38.31万字",
-        "word_count": 383100,
-        "heat": 29000,
+        "word_count_text": "39.53万字",
+        "word_count": 395300,
+        "heat": 30000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "【凡人修仙】【长生流】【无系统】【苟道无敌】【有血有肉】【忍无可忍，则无需再忍】\n永生者林奇，本打算静静苟过万年。\n直到一名凡人老者，赠他一碗热面，一袭书生袍，轻声道一句：“留下吧。”\n他死了。那是林奇第一次落泪。\n漫长岁月里他渐渐懂得：永生是蛰伏苟存，生命却是激情和不屈。\n悠悠万载，始终是当年那一碗热面，让他未曾冷漠成一块顽石，心底长存那一丝，属于人类的温热。",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4476/13425288_360x480.jpg?time=1792569254",
-        "latest_chapter": " 第181章  无妄之灾",
-        "updated_at": "2026-12-06 11:01:05",
+        "latest_chapter": " 第187章  少年魔罗",
+        "updated_at": "2026-12-08 11:13:03",
         "rank_change": 0,
         "heat_change": 1000,
         "is_new": false,
@@ -73,7 +73,7 @@
         "category": "古典仙侠"
       },
       {
-        "rank": 12,
+        "rank": 13,
         "title": "大道仙炉",
         "book_id": 13309743,
         "url": "https://www.qimao.com/shuku/13309743/",
@@ -87,15 +87,15 @@
         "status": "连载中",
         "word_count_text": "43.73万字",
         "word_count": 437300,
-        "heat": 16000,
-        "platform_trend": "rise",
+        "heat": 15000,
+        "platform_trend": "drop",
         "badge": "",
         "intro": "一朝穿成苍云宗杂役，随时都会被杀，偏遇上疯批师姐　，甩锅杀人不眨眼……\n李元最大的梦想，是早日晋升正式弟子　，像人一样活着，奈何资质平庸，缺乏资源。\n偶然发现神秘小黑罐，废丹放进去，转眼变成极品丹药……\n一夜突破，拿捏师姐，修法炼丹　，问道长生　，从此踏上一条无敌仙路！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4437/13309743_360x480.jpg?time=1794896092",
         "latest_chapter": " 第206章  孽咒九箭书",
         "updated_at": "2026-12-07 00:06:05",
-        "rank_change": 1,
-        "heat_change": 1000,
+        "rank_change": -1,
+        "heat_change": -1000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,

@@ -8,88 +8,60 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "category": {
     "name": "都市高武",
     "major": "都市",
-    "count": 4,
-    "total_heat": 129000,
+    "count": 2,
+    "total_heat": 154000,
     "trend": {
-      "new_count": 1,
-      "dropped_count": 1,
-      "new_books": [
-        {
-          "title": "野性巅峰，从女总裁赖上我开始",
-          "book_id": 14061588
-        }
-      ],
+      "new_count": 0,
+      "dropped_count": 2,
+      "new_books": [],
       "dropped_books": [
         {
-          "title": "都市大猛仙",
-          "book_id": 12947607,
-          "intro": "陆玄，虽然因为太穷被女友甩了，可他却天赋异禀，自从觉醒了家族传承，修炼了阴阳秘术之后，身上散发出了更令异性着迷的气息……从此，他医武同修，无论是医术、修为、还是身为男人……他都勇猛无敌，总有美女慕名而"
+          "title": "都市之极品修仙",
+          "book_id": 13525731,
+          "intro": "陈山河遭女友背叛，意外获得修仙传承，本以为自己能跟小说里面的主角一样被极品美女环绕，暮然回首，自己怎么就成了她们的后爹？！"
+        },
+        {
+          "title": "野性巅峰，从女总裁赖上我开始",
+          "book_id": 14061588,
+          "intro": "林峰本想当一个普通的小保安，和女朋友过平凡生活，却被美女总裁强势推倒。\n从此，冷艳女总裁，豪门千金，社会大嫂，一一接踵而来...."
         }
       ],
       "top_risers": [
         {
           "title": "诡异降临：离婚后无我镇命，她全家慌了",
           "book_id": 13734438,
-          "rank_change": 3
+          "rank_change": 5
         }
       ],
-      "top_fallers": [],
+      "top_fallers": [
+        {
+          "title": "我医武双绝，体内有尊神农鼎",
+          "book_id": 13674141,
+          "rank_change": -1
+        }
+      ],
       "heat_leaders": [
         {
           "title": "诡异降临：离婚后无我镇命，她全家慌了",
           "book_id": 13734438,
-          "heat_change": 6000
+          "heat_change": 68000
         },
         {
           "title": "我医武双绝，体内有尊神农鼎",
           "book_id": 13674141,
-          "heat_change": -2000
-        },
-        {
-          "title": "都市之极品修仙",
-          "book_id": 13525731,
           "heat_change": 1000
         }
       ],
-      "summary": "「都市高武」新上榜 《野性巅峰，从女总裁赖上我开始》；《都市大猛仙》 掉出榜单；《诡异降临：离婚后无我镇命，她全家慌了》上升3位领涨；《诡异降临：离婚后无我镇命，她全家慌了》热度+6000。",
+      "summary": "「都市高武」《都市之极品修仙》、《野性巅峰，从女总裁赖上我开始》 掉出榜单；《诡异降临：离婚后无我镇命，她全家慌了》上升5位领涨；《我医武双绝，体内有尊神农鼎》下滑1位；《诡异降临：离婚后无我镇命，她全家慌了》热度+68000。",
       "ai_source": "rule"
     },
     "books": [
       {
         "rank": 1,
-        "title": "我医武双绝，体内有尊神农鼎",
-        "book_id": 13674141,
-        "url": "https://www.qimao.com/shuku/13674141/",
-        "author": "月辰",
-        "author_url": "https://www.qimao.com/zuozhe/%E6%9C%88%E8%BE%B0_14/",
-        "major": "都市",
-        "minor": "都市高武",
-        "major_id": 203,
-        "minor_id": 219,
-        "minor_url": "https://www.qimao.com/shuku/a-203-219-a-a-a-a-click-1/",
-        "status": "连载中",
-        "word_count_text": "25.59万字",
-        "word_count": 255900,
-        "heat": 55000,
-        "platform_trend": "drop",
-        "badge": "蝉联榜首",
-        "intro": "半月前，我是修罗杀神，令暗黑界闻风丧胆。\n半月后，我医武双绝，体内封印上古神农鼎，本想低调做个业务员，却引无数女神竞折腰。\n神农鼎出，万毒化引，生死人肉白骨，古医世家跪地称祖。\n神农鼎落，杀气吞天，碾碎万千强者，古武宗门俯首称臣。\n直到神农鼎第九层解封，我才发现，鼎中封印的不止是神药……",
-        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4559/13674141_360x480.jpg?time=1791784506",
-        "latest_chapter": " 第122章  一千亿换命？不愿意就死！",
-        "updated_at": "2026-12-07 09:19:03",
-        "rank_change": 0,
-        "heat_change": -2000,
-        "is_new": false,
-        "boards_count": 2,
-        "stale_update": false,
-        "category": "都市高武"
-      },
-      {
-        "rank": 6,
         "title": "诡异降临：离婚后无我镇命，她全家慌了",
         "book_id": 13734438,
         "url": "https://www.qimao.com/shuku/13734438/",
@@ -101,77 +73,48 @@
         "minor_id": 219,
         "minor_url": "https://www.qimao.com/shuku/a-203-219-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "29.81万字",
-        "word_count": 298100,
-        "heat": 30000,
+        "word_count_text": "30.43万字",
+        "word_count": 304300,
+        "heat": 98000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "林轩受父亲之命，剥离自身地魂封于婚书内，为妻子秦若雪镇命三年。\n最终却被秦若雪嫌弃是个傻子，选择烧毁婚书，与他离婚，打算另寻新欢。\n婚书焚，地魂归，神智现。\n林轩走得干脆，没有一丝留恋。\n就在当晚，秦若雪在去找新欢的电梯上遭遇诡异袭击，秦家上下才知晓她离婚之事，举家惶恐！\n同时，林轩推开镇阴司尘封三年的大门，瞬间引得诸方势力震动！\n自那日开始。\n华国各地怪事频发，废弃多年的旧小学里夜里为何有唱戏声，偏远村落又为何全村人一夜之间消失无踪，翻涌江面下那双灯笼大小的眼睛又是何物之眸？\n顶流女星邀他同床驱邪，高岭之花女总裁甘愿侍奉左右，百年女鬼为仆，千年狐妖为婢。\n而林轩行事只遵循一个法则。\n镇压天下阴邪，司掌人间正义！\n在此途中，他也一点点揭开诡异降临人间的秘辛，母亲的真实身份，最终窥得镇阴司隐藏最深的秘密！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4579/13734438_360x480.jpg?time=1792047717",
-        "latest_chapter": " 第141章  奇怪的新阵法",
-        "updated_at": "2026-12-07 01:15:02",
-        "rank_change": 3,
-        "heat_change": 6000,
+        "latest_chapter": " 第144章  神龙山弃徒",
+        "updated_at": "2026-12-08 00:01:05",
+        "rank_change": 5,
+        "heat_change": 68000,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,
         "category": "都市高武"
       },
       {
-        "rank": 8,
-        "title": "都市之极品修仙",
-        "book_id": 13525731,
-        "url": "https://www.qimao.com/shuku/13525731/",
-        "author": "神选码字人",
-        "author_url": "https://www.qimao.com/zuozhe/%E7%A5%9E%E9%80%89%E7%A0%81%E5%AD%97%E4%BA%BA_14/",
+        "rank": 2,
+        "title": "我医武双绝，体内有尊神农鼎",
+        "book_id": 13674141,
+        "url": "https://www.qimao.com/shuku/13674141/",
+        "author": "月辰",
+        "author_url": "https://www.qimao.com/zuozhe/%E6%9C%88%E8%BE%B0_14/",
         "major": "都市",
         "minor": "都市高武",
         "major_id": 203,
         "minor_id": 219,
         "minor_url": "https://www.qimao.com/shuku/a-203-219-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "49.46万字",
-        "word_count": 494600,
-        "heat": 29000,
+        "word_count_text": "26.01万字",
+        "word_count": 260100,
+        "heat": 56000,
         "platform_trend": "rise",
         "badge": "",
-        "intro": "陈山河遭女友背叛，意外获得修仙传承，本以为自己能跟小说里面的主角一样被极品美女环绕，暮然回首，自己怎么就成了她们的后爹？！",
-        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4509/13525731_360x480.jpg?time=1789983868",
-        "latest_chapter": " 第226章  鸿运蟠桃",
-        "updated_at": "2026-12-07 00:38:04",
-        "rank_change": 0,
+        "intro": "半月前，我是修罗杀神，令暗黑界闻风丧胆。\n半月后，我医武双绝，体内封印上古神农鼎，本想低调做个业务员，却引无数女神竞折腰。\n神农鼎出，万毒化引，生死人肉白骨，古医世家跪地称祖。\n神农鼎落，杀气吞天，碾碎万千强者，古武宗门俯首称臣。\n直到神农鼎第九层解封，我才发现，鼎中封印的不止是神药……",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4559/13674141_360x480.jpg?time=1791784506",
+        "latest_chapter": " 第124章  陆唐飙车党，撞死秦锋？",
+        "updated_at": "2026-12-08 09:04:02",
+        "rank_change": -1,
         "heat_change": 1000,
         "is_new": false,
-        "boards_count": 1,
-        "stale_update": false,
-        "category": "都市高武"
-      },
-      {
-        "rank": 14,
-        "title": "野性巅峰，从女总裁赖上我开始",
-        "book_id": 14061588,
-        "url": "https://www.qimao.com/shuku/14061588/",
-        "author": "幸运咖啡",
-        "author_url": "https://www.qimao.com/zuozhe/%E5%B9%B8%E8%BF%90%E5%92%96%E5%95%A1_14/",
-        "major": "都市",
-        "minor": "都市高武",
-        "major_id": 203,
-        "minor_id": 219,
-        "minor_url": "https://www.qimao.com/shuku/a-203-219-a-a-a-a-click-1/",
-        "status": "连载中",
-        "word_count_text": "21.77万字",
-        "word_count": 217700,
-        "heat": 15000,
-        "platform_trend": "rise",
-        "badge": "",
-        "intro": "林峰本想当一个普通的小保安，和女朋友过平凡生活，却被美女总裁强势推倒。\n从此，冷艳女总裁，豪门千金，社会大嫂，一一接踵而来....",
-        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4688/14061588_360x480.jpg?time=1794468179",
-        "latest_chapter": " 第93章  神奇葫芦送生机",
-        "updated_at": "2026-12-06 12:12:03",
-        "rank_change": 0,
-        "heat_change": 0,
-        "is_new": true,
-        "boards_count": 1,
+        "boards_count": 2,
         "stale_update": false,
         "category": "都市高武"
       }

@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-08",
+  "board": "girl-update-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 3,
+    "dropped_count": 3,
+    "avg_heat": 1,
+    "total_heat": 35,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "宫闱宅斗",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "朱门春闺",
+            "book_id": 2085985
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "皇叔借点功德，王妃把符画猛了",
+            "book_id": 1803283,
+            "intro": "《奔跑吧》同款！又名《吾妃有令》，短剧《吾妃有令》原著，已上线。\n【护妻狂魔+团宠+爽文】\n白莲花妹妹抢了她的婚约，还把她送给一个纨绔当玩物。\n她转身爬上了皇叔的马车，被他一身功德闪瞎了眼。\n他要死了"
+          }
+        ],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "枕边奴",
+            "book_id": 13537935,
+            "rank_change": -5
+          },
+          {
+            "title": "凰命错",
+            "book_id": 13123386,
+            "rank_change": -4
+          },
+          {
+            "title": "守寡后重生，冷戾夫君被我驯服了",
+            "book_id": 13904949,
+            "rank_change": -3
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "守寡后重生，冷戾夫君被我驯服了",
+            "book_id": 13904949,
+            "heat_change": -8
+          },
+          {
+            "title": "玉鸾诏",
+            "book_id": 13497288,
+            "heat_change": -4
+          },
+          {
+            "title": "枕边奴",
+            "book_id": 13537935,
+            "heat_change": 2
+          }
+        ],
+        "summary": "「宫闱宅斗」新上榜 《朱门春闺》；《皇叔借点功德，王妃把符画猛了》 掉出榜单；《枕边奴》下滑5位；《守寡后重生，冷戾夫君被我驯服了》热度-8。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "总裁豪门",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "渣夫逼我假离婚？真离另嫁他悔疯！",
+            "book_id": 13071267
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "离婚后她惊艳了世界",
+            "book_id": 222767,
+            "rank_change": -3
+          },
+          {
+            "title": "她玩火",
+            "book_id": 12264417,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "她玩火",
+            "book_id": 12264417,
+            "heat_change": 2
+          },
+          {
+            "title": "离婚后她惊艳了世界",
+            "book_id": 222767,
+            "heat_change": 2
+          },
+          {
+            "title": "霍二爷，新婚请克制！",
+            "book_id": 10373634,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「总裁豪门」新上榜 《渣夫逼我假离婚？真离另嫁他悔疯！》；《离婚后她惊艳了世界》下滑3位；《她玩火》热度+2。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "年代重生",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "穿成九零年代文后妈，靠弹幕致富养女主",
+            "book_id": 13916841
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "凝脂美人在七零：随军海岛甜翻天",
+            "book_id": 13686789,
+            "intro": "【扮猪吃虎明艳美人VS桀骜不驯老狐狸】\n【架空年代+年龄差+追妻火葬场+囤货+美食赶海+发家致富】\n苏珍妮一睁眼，发现自己穿书了\n原书里，继妹偷走原身的贴身玉佩后，李代桃僵随军海岛，幸福一生\n原身被恶"
+          }
+        ],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "带着空间去下乡，生财暴富撩糙汉！",
+            "book_id": 13470801,
+            "rank_change": -1
+          },
+          {
+            "title": "八零寡妇小渔女，海钓养崽赢麻了",
+            "book_id": 13462458,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "八零寡妇小渔女，海钓养崽赢麻了",
+            "book_id": 13462458,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「年代重生」新上榜 《穿成九零年代文后妈，靠弹幕致富养女主》；《凝脂美人在七零：随军海岛甜翻天》 掉出榜单；《带着空间去下乡，生财暴富撩糙汉！》下滑1位；《八零寡妇小渔女，海钓养崽赢麻了》热度-1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古代情缘",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "王妃她是引渡人",
+            "book_id": 12507633,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「古代情缘」《王妃她是引渡人》上升1位领涨。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "现代悬疑",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "能听见祂心声，我成了警局团宠",
+            "book_id": 14003166,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "能听见祂心声，我成了警局团宠",
+            "book_id": 14003166,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「现代悬疑」《能听见祂心声，我成了警局团宠》上升2位领涨；《能听见祂心声，我成了警局团宠》热度+1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "娱乐明星",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「娱乐明星」榜单结构稳定，无明显变动。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

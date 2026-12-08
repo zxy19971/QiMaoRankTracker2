@@ -8,46 +8,46 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "category": {
     "name": "年代重生",
     "major": "现代言情",
-    "count": 3,
-    "total_heat": 166000,
+    "count": 4,
+    "total_heat": 177000,
     "trend": {
       "new_count": 1,
-      "dropped_count": 1,
+      "dropped_count": 0,
       "new_books": [
         {
-          "title": "重回七零拒婚，我靠空间种植养全家",
-          "book_id": 13961415
+          "title": "虎宝宝带妈随军，糙汉首长又又又沦陷了",
+          "book_id": 14042745
         }
       ],
-      "dropped_books": [
-        {
-          "title": "八零：带崽上门，周团长他蓄谋已久",
-          "book_id": 13222098,
-          "intro": "因反抗家里的催婚无果后，宋熹微索性直接逃婚。\n然而，刚离家就被一小团子给“讹”上了。\n三岁多的小团子，软萌可爱，却非要说自己是她的儿子。\n宋熹微被气笑了，她洁身自爱二十年，连男同志的手都没牵过，怎么可"
-        }
-      ],
+      "dropped_books": [],
       "top_risers": [
         {
-          "title": "六零随军：大小姐她美貌动人",
-          "book_id": 13776792,
-          "rank_change": 3
+          "title": "八零媳妇太勾人，裴教授每天都在破防",
+          "book_id": 13716891,
+          "rank_change": 2
+        }
+      ],
+      "top_fallers": [
+        {
+          "title": "重回七零拒婚，我靠空间种植养全家",
+          "book_id": 13961415,
+          "rank_change": -4
+        }
+      ],
+      "heat_leaders": [
+        {
+          "title": "重回七零拒婚，我靠空间种植养全家",
+          "book_id": 13961415,
+          "heat_change": -23000
         },
         {
           "title": "八零媳妇太勾人，裴教授每天都在破防",
           "book_id": 13716891,
-          "rank_change": 1
-        }
-      ],
-      "top_fallers": [],
-      "heat_leaders": [
-        {
-          "title": "八零媳妇太勾人，裴教授每天都在破防",
-          "book_id": 13716891,
-          "heat_change": 22000
+          "heat_change": 10000
         },
         {
           "title": "六零随军：大小姐她美貌动人",
@@ -55,12 +55,12 @@
           "heat_change": 3000
         }
       ],
-      "summary": "「年代重生」新上榜 《重回七零拒婚，我靠空间种植养全家》；《八零：带崽上门，周团长他蓄谋已久》 掉出榜单；《六零随军：大小姐她美貌动人》上升3位领涨；《八零媳妇太勾人，裴教授每天都在破防》热度+22000。",
+      "summary": "「年代重生」新上榜 《虎宝宝带妈随军，糙汉首长又又又沦陷了》；《八零媳妇太勾人，裴教授每天都在破防》上升2位领涨；《重回七零拒婚，我靠空间种植养全家》下滑4位；《重回七零拒婚，我靠空间种植养全家》热度-23000。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 5,
+        "rank": 3,
         "title": "八零媳妇太勾人，裴教授每天都在破防",
         "book_id": 13716891,
         "url": "https://www.qimao.com/shuku/13716891/",
@@ -72,24 +72,24 @@
         "minor_id": 278,
         "minor_url": "https://www.qimao.com/shuku/a-1-278-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "22.96万字",
-        "word_count": 229600,
-        "heat": 79000,
+        "word_count_text": "23.38万字",
+        "word_count": 233800,
+        "heat": 89000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "裴桢一直坚定的认为，沈玉姝此女爱慕虚荣、攀附权势，不是好女人。\n但他还坚定认为，睡了他就是他的人，想和其他男人在一起，除非他死。\n沈玉姝：“知道我不是好女人，你也要娶？”\n裴桢：“权势随你用，我只有一个要求。”\n沈玉姝：“什么？”\n裴桢：“和我结婚后，必须履行夫妻义务，一周七次。”\n沈玉姝：“……”\n当初是谁骂她是女妖精，让她拿钱滚出京北？\n高冷之花逐渐发疯，恨她太美太勾人，更恨明月高悬不独照我。",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4573/13716891_360x480.jpg?time=1792767790",
-        "latest_chapter": " 第108章  你最近有没有安分？",
-        "updated_at": "2026-12-07 08:02:10",
-        "rank_change": 1,
-        "heat_change": 22000,
+        "latest_chapter": " 第110章  你和裴教授是怎么认识的？",
+        "updated_at": "2026-12-08 08:02:08",
+        "rank_change": 2,
+        "heat_change": 10000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
         "category": "年代重生"
       },
       {
-        "rank": 8,
+        "rank": 12,
         "title": "重回七零拒婚，我靠空间种植养全家",
         "book_id": 13961415,
         "url": "https://www.qimao.com/shuku/13961415/",
@@ -101,18 +101,18 @@
         "minor_id": 278,
         "minor_url": "https://www.qimao.com/shuku/a-1-278-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "16.15万字",
-        "word_count": 161500,
-        "heat": 57000,
-        "platform_trend": "rise",
-        "badge": "飙升13名",
+        "word_count_text": "16.61万字",
+        "word_count": 166100,
+        "heat": 34000,
+        "platform_trend": "drop",
+        "badge": "",
         "intro": "【双重生】【七零年代】【空间】【虐渣复仇】【家长里短】\n沈清禾重生了。\n一睁眼回到全家收到下放通知那天，渣男江世乾上门‘施舍’求娶。\n前世她以为抓住救命稻草，嫁过去才知道自己只是他和军婚表妹偷情的遮羞布。\n父母病重，他扣下救命钱。\n大哥断腿，他冷眼旁观。\n她拼死反抗，却被一把推倒，含恨而终。\n老天开眼，让她重回七零年秋。\n她拒绝下嫁。\n开启空间。\n一边蛊惑父母卖房，卖工作囤货。\n渣男设计她生米煮成熟饭。\n她转手把渣女扔进去。\n就在渣女军婚老公回来捉奸时。\n一个男人突然冲进屋，将渣男背了出来。\n随后冷眼瞥向她，“年纪轻轻的姑娘，不要太心狠手辣。”\n结果渣女情动时自己叫错名字。\n真相大白，男人后悔道歉。\n沈清禾懒得理，带着家人上了去东北的火车。\n没想到男人追着她去了东北下乡。\n……\n半年后，东北大炕上。\n男人跪着给沈清禾捂脚。\n沈清禾一脚踹过去，“我这人，心狠，以后离我远点。”\n陆川一把抓住洁白嫩脚，贴了上来，“媳妇，狠点好，把渣男都踹走。”\n“但你踹了他们，就不能踹我了。”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4654/13961415_360x480.jpg?time=1793583324",
-        "latest_chapter": " 第74章  进山训练",
-        "updated_at": "2026-12-07 08:56:03",
-        "rank_change": 0,
-        "heat_change": 0,
-        "is_new": true,
+        "latest_chapter": " 第76章  该追还是得追",
+        "updated_at": "2026-12-08 09:22:03",
+        "rank_change": -4,
+        "heat_change": -23000,
+        "is_new": false,
         "boards_count": 1,
         "stale_update": false,
         "category": "年代重生"
@@ -130,19 +130,48 @@
         "minor_id": 278,
         "minor_url": "https://www.qimao.com/shuku/a-1-278-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "22.41万字",
-        "word_count": 224100,
-        "heat": 30000,
+        "word_count_text": "22.82万字",
+        "word_count": 228200,
+        "heat": 33000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "娇软端庄美腻大小姐VS粗野痞帅糙汉军官\n温漾为求庇护千里奔赴海岛履行婚约，没成想娃娃亲对象被重生女截胡了。\n正打算无功而返，谁曾想娃娃亲的死对头对她一见钟情，又争又抢。\n“结婚吗？老子不抽烟不喝酒工作上进婚姻忠诚，唯一的缺点就是太疼媳妇。”\n原以为只是一场交易，他图她身子，她谋他庇护。\n谁知婚后他还真将她宠上了天，在这风雨飘摇的年代，护她一世周全，予她一生幸福。\n就是这糙汉，糙了点，也粗了点，她有些吃不消。",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4593/13776792_360x480.jpg?time=1792247918",
-        "latest_chapter": " 第104章  江烬你要死啊",
-        "updated_at": "2026-12-06 22:24:03",
-        "rank_change": 3,
+        "latest_chapter": " 第106章  你总算理我了",
+        "updated_at": "2026-12-07 22:38:03",
+        "rank_change": 0,
         "heat_change": 3000,
         "is_new": false,
         "boards_count": 2,
+        "stale_update": false,
+        "category": "年代重生"
+      },
+      {
+        "rank": 19,
+        "title": "虎宝宝带妈随军，糙汉首长又又又沦陷了",
+        "book_id": 14042745,
+        "url": "https://www.qimao.com/shuku/14042745/",
+        "author": "小阿妙",
+        "author_url": "https://www.qimao.com/zuozhe/%E5%B0%8F%E9%98%BF%E5%A6%99_14/",
+        "major": "现代言情",
+        "minor": "年代重生",
+        "major_id": 1,
+        "minor_id": 278,
+        "minor_url": "https://www.qimao.com/shuku/a-1-278-a-a-a-a-click-1/",
+        "status": "连载中",
+        "word_count_text": "21.48万字",
+        "word_count": 214800,
+        "heat": 21000,
+        "platform_trend": "rise",
+        "badge": "飙升11名",
+        "intro": "【虎头虎脑团宠小女主VS身娇体弱酷似林妹妹的妈VS糙到没边酷似鲁智深的爸】\n东北虎王妞妞穿成三岁奶团子，睁眼就看见亲妈在上吊，黑心爷奶两头造谣，拆散她爹娘，虎虎有的是力气和手段收拾她们，直接掏空顾家老巢，带妈随军！\n回到小兴安岭老家的虎虎简直如鱼得水。\n打遍家属院无敌手，一跃成为孩子王，骑野猪抓间谍搞养殖，偷偷暴富后惊艳所有人！\n随手捡的小哥哥都是修真界老祖，军区首长金尊玉贵的小孙子，运气简直好到爆！\n坏姑姑追来想要破坏爸妈？干就完了！\n隔壁坏姨姨冒认妈妈身份骗婚？虎虎直接让她身败名裂滚回老家。\n糙汉爹壮得像头熊不喜欢妈妈？那不能够的，小虎宝直接给妈妈找了备胎一号二号三号四号……真是孝得够够的！\n糙汉爹气得把虎宝妈按床上哭唧唧，媳妇不要离开我呜呜呜……",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4681/14042745_360x480.jpg?time=1793868714",
+        "latest_chapter": " 第101章  老登儿！我跟你不共戴天！",
+        "updated_at": "2026-12-08 13:22:03",
+        "rank_change": 0,
+        "heat_change": 0,
+        "is_new": true,
+        "boards_count": 1,
         "stale_update": false,
         "category": "年代重生"
       }

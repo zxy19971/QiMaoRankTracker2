@@ -1,0 +1,325 @@
+{
+  "date": "2026-12-08",
+  "board": "boy-new-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 5,
+    "dropped_count": 5,
+    "avg_heat": 29400,
+    "total_heat": 588000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "架空历史",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 2,
+        "new_books": [
+          {
+            "title": "边军悍卒，只杀不渡！",
+            "book_id": 13767711
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "犯上家奴，替假世子成亲后问鼎武圣！",
+            "book_id": 13307478,
+            "intro": "身为侯府小厮，李玄不小心撞破女扮男装的公子，以为死路一条，万万没想到，唯一的活路是帮假公子去跟将门之女洞房！\n更让他没想到的是，洞房之后将门之女食髓知味，居然要求他做出......\n为了在侯府更好的活"
+          },
+          {
+            "title": "开局发配边疆，我杀敌爆经验，君临天下",
+            "book_id": 13719996,
+            "intro": "特种兵宁继勋穿越大靖王朝，稀里糊涂毁了公主清白，他被扣上　“意图刺杀公主”　的罪名，发配北疆死囚营：　那是座有进无回的人间炼狱，死囚命贱如草，要么死于营内私斗，要么填阵战场当炮灰。\n濒死反杀之际，铁血"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "边关暴雪，绝美青梅求拯救",
+            "book_id": 14095146,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "让你替少爷出征，你咋君临天下了",
+            "book_id": 14139102,
+            "rank_change": -4
+          },
+          {
+            "title": "边关第一杀神",
+            "book_id": 13428687,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "边关第一杀神",
+            "book_id": 13428687,
+            "heat_change": 5000
+          },
+          {
+            "title": "边关暴雪，绝美青梅求拯救",
+            "book_id": 14095146,
+            "heat_change": 2000
+          },
+          {
+            "title": "让你替少爷出征，你咋君临天下了",
+            "book_id": 14139102,
+            "heat_change": -2000
+          }
+        ],
+        "summary": "「架空历史」新上榜 《边军悍卒，只杀不渡！》；《犯上家奴，替假世子成亲后问鼎武圣！》、《开局发配边疆，我杀敌爆经验，君临天下》 掉出榜单；《边关暴雪，绝美青梅求拯救》上升1位领涨；《让你替少爷出征，你咋君临天下了》下滑4位；《边关第一杀神》热度+5000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "乡村生活",
+      "trend": {
+        "new_count": 2,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "重生1976：开局救下高干千金",
+            "book_id": 13462677
+          },
+          {
+            "title": "狩猎80：大哥逃婚后，我代娶极品美人",
+            "book_id": 14136744
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "重回80：村霸赶海，顶美娇娘暴力宠",
+            "book_id": 13659135,
+            "rank_change": 3
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "重生70：断亲入赘，三枪轰出万元户",
+            "book_id": 13780857,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "重生70：断亲入赘，三枪轰出万元户",
+            "book_id": 13780857,
+            "heat_change": 7000
+          },
+          {
+            "title": "重回80：村霸赶海，顶美娇娘暴力宠",
+            "book_id": 13659135,
+            "heat_change": 3000
+          }
+        ],
+        "summary": "「乡村生活」新上榜 《重生1976：开局救下高干千金》、《狩猎80：大哥逃婚后，我代娶极品美人》；《重回80：村霸赶海，顶美娇娘暴力宠》上升3位领涨；《重生70：断亲入赘，三枪轰出万元户》下滑1位；《重生70：断亲入赘，三枪轰出万元户》热度+7000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市生活",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "减肥一斤奖励八千万？萝莉校花馋哭了！",
+            "book_id": 13864785
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "高高在上不给碰，我换亲你哭什么",
+            "book_id": 13938639,
+            "rank_change": -2
+          },
+          {
+            "title": "穿书反派，病娇女主倒贴我！",
+            "book_id": 14015511,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "穿书反派，病娇女主倒贴我！",
+            "book_id": 14015511,
+            "heat_change": -1000
+          }
+        ],
+        "summary": "「都市生活」新上榜 《减肥一斤奖励八千万？萝莉校花馋哭了！》；《高高在上不给碰，我换亲你哭什么》下滑2位；《穿书反派，病娇女主倒贴我！》热度-1000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高武",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 2,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "都市之极品修仙",
+            "book_id": 13525731,
+            "intro": "陈山河遭女友背叛，意外获得修仙传承，本以为自己能跟小说里面的主角一样被极品美女环绕，暮然回首，自己怎么就成了她们的后爹？！"
+          },
+          {
+            "title": "野性巅峰，从女总裁赖上我开始",
+            "book_id": 14061588,
+            "intro": "林峰本想当一个普通的小保安，和女朋友过平凡生活，却被美女总裁强势推倒。\n从此，冷艳女总裁，豪门千金，社会大嫂，一一接踵而来...."
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "诡异降临：离婚后无我镇命，她全家慌了",
+            "book_id": 13734438,
+            "rank_change": 5
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "我医武双绝，体内有尊神农鼎",
+            "book_id": 13674141,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "诡异降临：离婚后无我镇命，她全家慌了",
+            "book_id": 13734438,
+            "heat_change": 68000
+          },
+          {
+            "title": "我医武双绝，体内有尊神农鼎",
+            "book_id": 13674141,
+            "heat_change": 1000
+          }
+        ],
+        "summary": "「都市高武」《都市之极品修仙》、《野性巅峰，从女总裁赖上我开始》 掉出榜单；《诡异降临：离婚后无我镇命，她全家慌了》上升5位领涨；《我医武双绝，体内有尊神农鼎》下滑1位；《诡异降临：离婚后无我镇命，她全家慌了》热度+68000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "幻想修真",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "成仙",
+            "book_id": 13343910,
+            "rank_change": 3
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "废丹房老头，被仙子逼婚了",
+            "book_id": 13608798,
+            "heat_change": 7000
+          },
+          {
+            "title": "成仙",
+            "book_id": 13343910,
+            "heat_change": 5000
+          }
+        ],
+        "summary": "「幻想修真」《成仙》上升3位领涨；《废丹房老头，被仙子逼婚了》热度+7000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古典仙侠",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "大道仙炉",
+            "book_id": 13309743,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "长生隐仙",
+            "book_id": 13425288,
+            "heat_change": 1000
+          },
+          {
+            "title": "大道仙炉",
+            "book_id": 13309743,
+            "heat_change": -1000
+          }
+        ],
+        "summary": "「古典仙侠」《大道仙炉》下滑1位；《长生隐仙》热度+1000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "东方玄幻",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "凡人修仙：功法不对劲？这是好事啊！",
+            "book_id": 13735752,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "纯阳剑仙：我的老婆是女帝",
+            "book_id": 13560672,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "凡人修仙：功法不对劲？这是好事啊！",
+            "book_id": 13735752,
+            "heat_change": 2000
+          },
+          {
+            "title": "纯阳剑仙：我的老婆是女帝",
+            "book_id": 13560672,
+            "heat_change": -1000
+          }
+        ],
+        "summary": "「东方玄幻」《凡人修仙：功法不对劲？这是好事啊！》上升2位领涨；《纯阳剑仙：我的老婆是女帝》下滑1位；《凡人修仙：功法不对劲？这是好事啊！》热度+2000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "虚拟网游",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "网游：双面间谍，从冒充原住民开始",
+            "book_id": 13735158
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「虚拟网游」新上榜 《网游：双面间谍，从冒充原住民开始》。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}
