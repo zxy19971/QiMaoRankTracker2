@@ -8,32 +8,43 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "category": {
     "name": "都市高手",
     "major": "都市",
     "count": 2,
-    "total_heat": 1,
+    "total_heat": 2,
     "trend": {
       "new_count": 0,
       "dropped_count": 0,
       "new_books": [],
       "dropped_books": [],
-      "top_risers": [],
-      "top_fallers": [
+      "top_risers": [
         {
           "title": "SSSSSSSSSSSSS级镇狱狂龙",
           "book_id": 2038385,
-          "rank_change": -1
+          "rank_change": 1
+        },
+        {
+          "title": "美女总裁，请上车",
+          "book_id": 2091347,
+          "rank_change": 1
         }
       ],
-      "heat_leaders": [],
-      "summary": "「都市高手」《SSSSSSSSSSSSS级镇狱狂龙》下滑1位。",
+      "top_fallers": [],
+      "heat_leaders": [
+        {
+          "title": "美女总裁，请上车",
+          "book_id": 2091347,
+          "heat_change": 1
+        }
+      ],
+      "summary": "「都市高手」《SSSSSSSSSSSSS级镇狱狂龙》上升1位领涨；《美女总裁，请上车》热度+1。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 5,
+        "rank": 4,
         "title": "SSSSSSSSSSSSS级镇狱狂龙",
         "book_id": 2038385,
         "url": "https://www.qimao.com/shuku/2038385/",
@@ -45,16 +56,16 @@
         "minor_id": 220,
         "minor_url": "https://www.qimao.com/shuku/a-203-220-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "389.71万字",
-        "word_count": 3897100,
+        "word_count_text": "390.87万字",
+        "word_count": 3908700,
         "heat": 1,
-        "platform_trend": "drop",
+        "platform_trend": "rise",
         "badge": "",
         "intro": "【红果爆火短剧《SSSSS级镇狱狂龙》原著】【爆爽预警！！！】【圣母心慎点！！！】【脑子寄存处！！！】豪门少爷楚凌霄被初恋女友设计入狱，家人意外惨死，家业被女友一家掠夺侵占！出狱后，楚凌霄为家人报仇，夺回家业，最后却发现，这一切的主谋竟然是……",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/844/2530155_360x480.jpg?time=1758768998",
-        "latest_chapter": " 第1686章  老石场",
-        "updated_at": "2026-12-08 07:07:12",
-        "rank_change": -1,
+        "latest_chapter": " 第1691章  情人",
+        "updated_at": "2026-12-09 07:02:16",
+        "rank_change": 1,
         "heat_change": 0,
         "is_new": false,
         "boards_count": 1,
@@ -62,7 +73,7 @@
         "category": "都市高手"
       },
       {
-        "rank": 11,
+        "rank": 10,
         "title": "美女总裁，请上车",
         "book_id": 2091347,
         "url": "https://www.qimao.com/shuku/2091347/",
@@ -74,17 +85,17 @@
         "minor_id": 220,
         "minor_url": "https://www.qimao.com/shuku/a-203-220-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "408.05万字",
-        "word_count": 4080500,
-        "heat": 0,
-        "platform_trend": "",
+        "word_count_text": "409.17万字",
+        "word_count": 4091700,
+        "heat": 1,
+        "platform_trend": "rise",
         "badge": "",
         "intro": "“大嫂，老大看着呢！”\n“当他是死人！”\n……\n“总裁姐姐，我不是司机。”\n“现在，是我的专属司机！”\n……\n最开始，叶辰只想老老实实在夜总会，当一名服务员赚钱还债，奈何这世界的女人太癫，那他只好更加癫一点。",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/916/2747768_360x480.jpg?time=1790776185",
-        "latest_chapter": " 第1490章  秘境问世！",
-        "updated_at": "2026-12-08 08:06:11",
-        "rank_change": 0,
-        "heat_change": 0,
+        "latest_chapter": " 第1494章  苍茫古界！",
+        "updated_at": "2026-12-09 01:51:11",
+        "rank_change": 1,
+        "heat_change": 1,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,

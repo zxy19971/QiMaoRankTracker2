@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T15:04:19",
-  "date": "2026-12-08",
+  "generated_at": "2026-12-09T13:24:36",
+  "date": "2026-12-09",
   "authors": [
     {
       "author": "化十",
@@ -25,10 +25,21 @@
       ]
     },
     {
+      "author": "乐希",
+      "author_url": "https://www.qimao.com/zuozhe/%E4%B9%90%E5%B8%8C_14/",
+      "books": 2,
+      "boards": 4,
+      "total_heat": 6886000,
+      "titles": [
+        "去父留子后才知，前夫爱的人竟是我",
+        "谢总，夫人已改嫁，让你跪远点"
+      ]
+    },
+    {
       "author": "随山月",
       "author_url": "https://www.qimao.com/zuozhe/%E9%9A%8F%E5%B1%B1%E6%9C%88_14/",
       "books": 2,
-      "boards": 6,
+      "boards": 7,
       "total_heat": 6466000,
       "titles": [
         "解春衫",
@@ -47,22 +58,11 @@
       ]
     },
     {
-      "author": "乐希",
-      "author_url": "https://www.qimao.com/zuozhe/%E4%B9%90%E5%B8%8C_14/",
-      "books": 2,
-      "boards": 3,
-      "total_heat": 3990000,
-      "titles": [
-        "去父留子后才知，前夫爱的人竟是我",
-        "谢总，夫人已改嫁，让你跪远点"
-      ]
-    },
-    {
       "author": "骑着猫的小鱼干",
       "author_url": "https://www.qimao.com/zuozhe/%E9%AA%91%E7%9D%80%E7%8C%AB%E7%9A%84%E5%B0%8F%E9%B1%BC%E5%B9%B2_14/",
       "books": 2,
       "boards": 4,
-      "total_heat": 2916000,
+      "total_heat": 2915000,
       "titles": [
         "大佬归来，假千金她不装了",
         "世子妃掐指一算，全京城百无禁忌"
@@ -72,8 +72,8 @@
       "author": "莫小弃",
       "author_url": "https://www.qimao.com/zuozhe/%E8%8E%AB%E5%B0%8F%E5%BC%83_14/",
       "books": 2,
-      "boards": 2,
-      "total_heat": 2265000,
+      "boards": 3,
+      "total_heat": 2584000,
       "titles": [
         "为奴三年后，整个侯府跪求我原谅",
         "镇远侯家的寡嫂杀疯了"
@@ -95,7 +95,7 @@
       "author_url": "https://www.qimao.com/zuozhe/%E4%BA%BA%E7%94%9F%E7%9F%AD%E7%9F%AD%E6%80%A5%E4%B8%AA%E7%90%83_14/",
       "books": 2,
       "boards": 2,
-      "total_heat": 72004,
+      "total_heat": 76001,
       "titles": [
         "我率秦军三百万，为秦续命万万年",
         "让你当个纨绔，你咋毒谋天下"
@@ -197,7 +197,7 @@
       "author": "九九月",
       "author_url": "https://www.qimao.com/zuozhe/%E4%B9%9D%E4%B9%9D%E6%9C%88_14/",
       "books": 1,
-      "boards": 3,
+      "boards": 2,
       "total_heat": 14441000,
       "titles": [
         "夫人反差太大，司总沦陷了！"

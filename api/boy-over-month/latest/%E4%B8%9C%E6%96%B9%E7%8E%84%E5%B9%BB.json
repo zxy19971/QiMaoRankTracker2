@@ -8,7 +8,7 @@
     "period": "month",
     "period_name": "月榜"
   },
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "category": {
     "name": "东方玄幻",
     "major": "玄幻奇幻",
@@ -20,9 +20,25 @@
       "new_books": [],
       "dropped_books": [],
       "top_risers": [],
-      "top_fallers": [],
+      "top_fallers": [
+        {
+          "title": "让你当炉做鼎，你炼阴阳证大道？",
+          "book_id": 11556534,
+          "rank_change": -1
+        },
+        {
+          "title": "玲珑塔",
+          "book_id": 1754203,
+          "rank_change": -1
+        },
+        {
+          "title": "武逆九千界",
+          "book_id": 215086,
+          "rank_change": -1
+        }
+      ],
       "heat_leaders": [],
-      "summary": "「东方玄幻」榜单结构稳定，无明显变动。",
+      "summary": "「东方玄幻」《让你当炉做鼎，你炼阴阳证大道？》下滑1位。",
       "ai_source": "rule"
     },
     "books": [
@@ -114,7 +130,7 @@
         "category": "东方玄幻"
       },
       {
-        "rank": 7,
+        "rank": 8,
         "title": "让你当炉做鼎，你炼阴阳证大道？",
         "book_id": 11556534,
         "url": "https://www.qimao.com/shuku/11556534/",
@@ -130,12 +146,12 @@
         "word_count": 1823200,
         "heat": 4227000,
         "platform_trend": "drop",
-        "badge": "最新上榜",
+        "badge": "",
         "intro": "百岁炉鼎，地狱开局，受尽妖女垂涎。\n即将被敲骨吸髓之际，梦入太虚，得无上传承！\n【先天圣体】觉醒！\n【逆天神功】加身！\n一夜之间，老树开花，震彻八方！\n自此，满门妖女、世间绝色，皆为李寒山登临绝巅的无上大药。\n魅魔天骄，俯首称臣，只求一夕垂怜！\n冷艳女魔，高傲尽碎，甘愿共修阴阳！\n清纯圣女，托付元阴，全心助他突破！\n更有梦中少女仙子，神魂交融，手把手教他横扫万界。\n正魔鏖战？天骄争霸？\n世人只知，合欢宗出了个百岁老魔，一日采遍魔宗，一力定鼎大荒！\n“让你当炉做鼎，你竟把全宗圣女炼成了阴阳大药？”\n“没办法，老夫这该死的纯阳圣体，就是这么霸道！”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3853/11556534_360x480.jpg?time=1783684018",
         "latest_chapter": " 第729章  红尘仙心",
         "updated_at": "2026-12-02 00:02:28",
-        "rank_change": 0,
+        "rank_change": -1,
         "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
@@ -143,7 +159,7 @@
         "category": "东方玄幻"
       },
       {
-        "rank": 9,
+        "rank": 10,
         "title": "玲珑塔",
         "book_id": 1754203,
         "url": "https://www.qimao.com/shuku/1754203/",
@@ -164,7 +180,7 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/464/1391957_360x480.jpg?time=1734693379",
         "latest_chapter": " 第2753章  前往上苍之上（大结局）",
         "updated_at": "2026-08-31 16:32:19",
-        "rank_change": 0,
+        "rank_change": -1,
         "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
@@ -172,7 +188,7 @@
         "category": "东方玄幻"
       },
       {
-        "rank": 10,
+        "rank": 11,
         "title": "武逆九千界",
         "book_id": 215086,
         "url": "https://www.qimao.com/shuku/215086/",
@@ -193,7 +209,7 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/72/214711_360x480.jpg?time=1638353151",
         "latest_chapter": " 第6329章  至尊神位，万世之主！",
         "updated_at": "2026-10-31 21:36:37",
-        "rank_change": 0,
+        "rank_change": -1,
         "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
@@ -201,7 +217,7 @@
         "category": "东方玄幻"
       },
       {
-        "rank": 14,
+        "rank": 15,
         "title": "炼神鼎",
         "book_id": 1850695,
         "url": "https://www.qimao.com/shuku/1850695/",
@@ -222,7 +238,7 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/554/1661549_360x480.jpg?time=1741244455",
         "latest_chapter": " 第3247章  飞升仙界（终章）",
         "updated_at": "2026-11-30 02:32:23",
-        "rank_change": 0,
+        "rank_change": -1,
         "heat_change": 0,
         "is_new": false,
         "boards_count": 2,

@@ -8,7 +8,7 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-05",
+  "date": "2026-12-09",
   "category": {
     "name": "异世大陆",
     "major": "玄幻奇幻",
@@ -56,7 +56,7 @@
         "rank_change": 0,
         "heat_change": 0,
         "is_new": true,
-        "boards_count": 2,
+        "boards_count": 1,
         "stale_update": true,
         "category": "异世大陆"
       }

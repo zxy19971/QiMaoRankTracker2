@@ -8,8 +8,8 @@
     "period": "month",
     "period_name": "月榜"
   },
-  "date": "2026-12-08",
-  "prev_date": "2026-12-07",
+  "date": "2026-12-09",
+  "prev_date": "2026-12-08",
   "books": [
     {
       "rank": 1,
@@ -123,7 +123,7 @@
       "rank_change": 0,
       "heat_change": 0,
       "is_new": false,
-      "boards_count": 2,
+      "boards_count": 3,
       "stale_update": true,
       "category": "幻想修真"
     },
@@ -187,6 +187,35 @@
     },
     {
       "rank": 7,
+      "title": "妙手大仙医",
+      "book_id": 1724453,
+      "url": "https://www.qimao.com/shuku/1724453/",
+      "author": "金佛",
+      "author_url": "https://www.qimao.com/zuozhe/%E9%87%91%E4%BD%9B_14/",
+      "major": "都市",
+      "minor": "都市高手",
+      "major_id": 203,
+      "minor_id": 220,
+      "minor_url": "https://www.qimao.com/shuku/a-203-220-a-a-a-a-click-1/",
+      "status": "已完结",
+      "word_count_text": "521.59万字",
+      "word_count": 5215900,
+      "heat": 4494000,
+      "platform_trend": "drop",
+      "badge": "",
+      "intro": "陈万里获得仙人传承，一朝觉醒，便如龙飞九天。\n一手握惊世医术，活死人肉白骨，达官显贵尽低头！一手持杀人利剑，斩破虚空，举世强者亦折服！\n从此红颜相伴，兄弟相随，纵情都市……",
+      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/438/1311684_360x480.jpg?time=1689903101",
+      "latest_chapter": " 第2121章  同归天地，仙途重开！",
+      "updated_at": "2026-12-07 01:57:16",
+      "rank_change": 0,
+      "heat_change": 0,
+      "is_new": true,
+      "boards_count": 2,
+      "stale_update": false,
+      "category": "都市高手"
+    },
+    {
+      "rank": 8,
       "title": "让你当炉做鼎，你炼阴阳证大道？",
       "book_id": 11556534,
       "url": "https://www.qimao.com/shuku/11556534/",
@@ -202,12 +231,12 @@
       "word_count": 1823200,
       "heat": 4227000,
       "platform_trend": "drop",
-      "badge": "最新上榜",
+      "badge": "",
       "intro": "百岁炉鼎，地狱开局，受尽妖女垂涎。\n即将被敲骨吸髓之际，梦入太虚，得无上传承！\n【先天圣体】觉醒！\n【逆天神功】加身！\n一夜之间，老树开花，震彻八方！\n自此，满门妖女、世间绝色，皆为李寒山登临绝巅的无上大药。\n魅魔天骄，俯首称臣，只求一夕垂怜！\n冷艳女魔，高傲尽碎，甘愿共修阴阳！\n清纯圣女，托付元阴，全心助他突破！\n更有梦中少女仙子，神魂交融，手把手教他横扫万界。\n正魔鏖战？天骄争霸？\n世人只知，合欢宗出了个百岁老魔，一日采遍魔宗，一力定鼎大荒！\n“让你当炉做鼎，你竟把全宗圣女炼成了阴阳大药？”\n“没办法，老夫这该死的纯阳圣体，就是这么霸道！”",
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3853/11556534_360x480.jpg?time=1783684018",
       "latest_chapter": " 第729章  红尘仙心",
       "updated_at": "2026-12-02 00:02:28",
-      "rank_change": 0,
+      "rank_change": -1,
       "heat_change": 0,
       "is_new": false,
       "boards_count": 2,
@@ -215,7 +244,7 @@
       "category": "东方玄幻"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "小司机的美女总裁老婆",
       "book_id": 2052700,
       "url": "https://www.qimao.com/shuku/2052700/",
@@ -236,7 +265,7 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/860/2577837_360x480.jpg?time=1756131016",
       "latest_chapter": " 第962章  混成圣宫，仙福永享（大结局）",
       "updated_at": "2026-04-02 18:35:10",
-      "rank_change": 0,
+      "rank_change": -1,
       "heat_change": 0,
       "is_new": false,
       "boards_count": 2,
@@ -244,7 +273,7 @@
       "category": "都市高武"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "玲珑塔",
       "book_id": 1754203,
       "url": "https://www.qimao.com/shuku/1754203/",
@@ -265,7 +294,7 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/464/1391957_360x480.jpg?time=1734693379",
       "latest_chapter": " 第2753章  前往上苍之上（大结局）",
       "updated_at": "2026-08-31 16:32:19",
-      "rank_change": 0,
+      "rank_change": -1,
       "heat_change": 0,
       "is_new": false,
       "boards_count": 2,
@@ -273,7 +302,7 @@
       "category": "东方玄幻"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "title": "武逆九千界",
       "book_id": 215086,
       "url": "https://www.qimao.com/shuku/215086/",
@@ -294,7 +323,7 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/72/214711_360x480.jpg?time=1638353151",
       "latest_chapter": " 第6329章  至尊神位，万世之主！",
       "updated_at": "2026-10-31 21:36:37",
-      "rank_change": 0,
+      "rank_change": -1,
       "heat_change": 0,
       "is_new": false,
       "boards_count": 2,
@@ -302,7 +331,7 @@
       "category": "东方玄幻"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "title": "打到北极圈了，你让我继承皇位？",
       "book_id": 1864493,
       "url": "https://www.qimao.com/shuku/1864493/",
@@ -323,7 +352,7 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/596/1786901_360x480.jpg?time=1741945783",
       "latest_chapter": " 第1257章  番外三：星辰大海",
       "updated_at": "2026-03-31 22:07:15",
-      "rank_change": 0,
+      "rank_change": -1,
       "heat_change": 0,
       "is_new": false,
       "boards_count": 2,
@@ -331,7 +360,7 @@
       "category": "架空历史"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "title": "无敌六皇子",
       "book_id": 1747899,
       "url": "https://www.qimao.com/shuku/1747899/",
@@ -352,7 +381,7 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/463/1386980_360x480.jpg?time=1697014079",
       "latest_chapter": " 第1634章  番外——十年后",
       "updated_at": "2025-03-03 00:03:29",
-      "rank_change": 0,
+      "rank_change": -1,
       "heat_change": 0,
       "is_new": false,
       "boards_count": 3,
@@ -360,7 +389,7 @@
       "category": "架空历史"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "title": "天命纨绔",
       "book_id": 9839805,
       "url": "https://www.qimao.com/shuku/9839805/",
@@ -381,15 +410,15 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3280/9839805_360x480.jpg?time=1772734262",
       "latest_chapter": " 第962章  后记+完本感言",
       "updated_at": "2026-11-08 00:07:18",
-      "rank_change": 0,
+      "rank_change": -1,
       "heat_change": 0,
       "is_new": false,
-      "boards_count": 2,
+      "boards_count": 1,
       "stale_update": true,
       "category": "架空历史"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "title": "炼神鼎",
       "book_id": 1850695,
       "url": "https://www.qimao.com/shuku/1850695/",
@@ -410,7 +439,7 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/554/1661549_360x480.jpg?time=1741244455",
       "latest_chapter": " 第3247章  飞升仙界（终章）",
       "updated_at": "2026-11-30 02:32:23",
-      "rank_change": 0,
+      "rank_change": -1,
       "heat_change": 0,
       "is_new": false,
       "boards_count": 2,
@@ -418,7 +447,7 @@
       "category": "东方玄幻"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "title": "镇天神医",
       "book_id": 1675640,
       "url": "https://www.qimao.com/shuku/1675640/",
@@ -439,7 +468,7 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/173/517384_360x480.jpg?time=1701050600",
       "latest_chapter": " 第2590章  圆满。",
       "updated_at": "2025-12-15 11:18:20",
-      "rank_change": 0,
+      "rank_change": -1,
       "heat_change": 0,
       "is_new": false,
       "boards_count": 2,
@@ -447,7 +476,7 @@
       "category": "都市高武"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "title": "全球灾变之末日游戏",
       "book_id": 219542,
       "url": "https://www.qimao.com/shuku/219542/",
@@ -468,7 +497,7 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/77/230791_360x480.jpg?time=1638497797",
       "latest_chapter": " 第2210章  星耀终结",
       "updated_at": "2024-08-28 22:04:25",
-      "rank_change": 0,
+      "rank_change": -1,
       "heat_change": 0,
       "is_new": false,
       "boards_count": 3,
@@ -476,7 +505,7 @@
       "category": "末世危机"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "title": "民间诡闻实录",
       "book_id": 197091,
       "url": "https://www.qimao.com/shuku/197091/",
@@ -497,7 +526,7 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/69/204271_360x480.jpg?time=1638355449",
       "latest_chapter": " 第1179章  或许我可以给你答案（全书完）",
       "updated_at": "2021-10-12 11:14:06",
-      "rank_change": 0,
+      "rank_change": -1,
       "heat_change": 0,
       "is_new": false,
       "boards_count": 3,
@@ -505,7 +534,7 @@
       "category": "奇门秘术"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "title": "警报！龙国出现SSS级修仙者！",
       "book_id": 1812053,
       "url": "https://www.qimao.com/shuku/1812053/",
@@ -526,7 +555,7 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/522/1565527_360x480.jpg?time=1747072818",
       "latest_chapter": " 第2448章  终战:时空圆满",
       "updated_at": "2026-10-01 00:02:31",
-      "rank_change": 0,
+      "rank_change": -1,
       "heat_change": 0,
       "is_new": false,
       "boards_count": 1,
@@ -534,7 +563,7 @@
       "category": "都市高武"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "title": "我在都市修了个野仙",
       "book_id": 2078908,
       "url": "https://www.qimao.com/shuku/2078908/",
@@ -555,41 +584,12 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/907/2718192_360x480.jpg?time=1770139124",
       "latest_chapter": " 第1491章  大婚（大结局）",
       "updated_at": "2026-11-30 06:12:12",
-      "rank_change": 0,
+      "rank_change": -1,
       "heat_change": 0,
       "is_new": false,
       "boards_count": 2,
       "stale_update": true,
       "category": "都市高武"
-    },
-    {
-      "rank": 20,
-      "title": "刚抽中SSS级天赋，你跟我说游戏停服",
-      "book_id": 2027749,
-      "url": "https://www.qimao.com/shuku/2027749/",
-      "author": "吃猫的鱼仔",
-      "author_url": "https://www.qimao.com/zuozhe/%E5%90%83%E7%8C%AB%E7%9A%84%E9%B1%BC%E4%BB%94_14/",
-      "major": "玄幻奇幻",
-      "minor": "异世大陆",
-      "major_id": 202,
-      "minor_id": 39,
-      "minor_url": "https://www.qimao.com/shuku/a-202-39-a-a-a-a-click-1/",
-      "status": "已完结",
-      "word_count_text": "236.82万字",
-      "word_count": 2368200,
-      "heat": 1706000,
-      "platform_trend": "drop",
-      "badge": "",
-      "intro": "云澈穿越到了游戏世界，还成了秦王府的赘婿。\n可他的命运似乎仅限于成为秦大小姐修炼双修之法的牺牲品。\n濒临死亡之际，天赋神来之手显威，云澈幸运获得了对方的双修之法。\n一夜之间，云澈修为突飞猛进，成为大元帝国所有男人羡慕嫉妒恨的焦点。\n对着秦王爷施展神来之手，抓取成功，恭喜获得上品身法，飞絮飘步。\n对着小姨子施展神来之手，抓取成功，恭喜获得中品防具，冰丝锦绣衣。\n对着秦女魔施展神来之手，抓取成功，恭喜获得100点经验。\n对着毒灵花施展神来之手，抓取成功，恭喜获得5点毒抗。\n对着巨灵龟施展神来之手，抓取成功，恭喜获得500点耐力。\n对着NPC老爷爷施展神来之手，抓取成功，恭喜获得转职卷轴（唯一）。\n云澈满脸狂喜，不用做任务就能成功转职，这比躺平还爽啊！\n某日，云澈偶然遇到了同班同学，他这才得知，原来是地球疯了，带着全人类融入到了妖魔与邪修肆虐的神武世界，艰难苟活。\n他只不过是比其他人早来那么一年时间而已......",
-      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/822/2463092_360x480.jpg?time=1761124724",
-      "latest_chapter": " 第1074章  仙人也折腰(终)",
-      "updated_at": "2026-09-06 08:21:09",
-      "rank_change": 0,
-      "heat_change": 0,
-      "is_new": false,
-      "boards_count": 1,
-      "stale_update": true,
-      "category": "异世大陆"
     }
   ],
   "categories": [
@@ -604,9 +604,25 @@
         "new_books": [],
         "dropped_books": [],
         "top_risers": [],
-        "top_fallers": [],
+        "top_fallers": [
+          {
+            "title": "让你当炉做鼎，你炼阴阳证大道？",
+            "book_id": 11556534,
+            "rank_change": -1
+          },
+          {
+            "title": "玲珑塔",
+            "book_id": 1754203,
+            "rank_change": -1
+          },
+          {
+            "title": "武逆九千界",
+            "book_id": 215086,
+            "rank_change": -1
+          }
+        ],
         "heat_leaders": [],
-        "summary": "「东方玄幻」榜单结构稳定，无明显变动。",
+        "summary": "「东方玄幻」《让你当炉做鼎，你炼阴阳证大道？》下滑1位。",
         "ai_source": "rule"
       },
       "books": [
@@ -698,7 +714,7 @@
           "category": "东方玄幻"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "title": "让你当炉做鼎，你炼阴阳证大道？",
           "book_id": 11556534,
           "url": "https://www.qimao.com/shuku/11556534/",
@@ -714,12 +730,12 @@
           "word_count": 1823200,
           "heat": 4227000,
           "platform_trend": "drop",
-          "badge": "最新上榜",
+          "badge": "",
           "intro": "百岁炉鼎，地狱开局，受尽妖女垂涎。\n即将被敲骨吸髓之际，梦入太虚，得无上传承！\n【先天圣体】觉醒！\n【逆天神功】加身！\n一夜之间，老树开花，震彻八方！\n自此，满门妖女、世间绝色，皆为李寒山登临绝巅的无上大药。\n魅魔天骄，俯首称臣，只求一夕垂怜！\n冷艳女魔，高傲尽碎，甘愿共修阴阳！\n清纯圣女，托付元阴，全心助他突破！\n更有梦中少女仙子，神魂交融，手把手教他横扫万界。\n正魔鏖战？天骄争霸？\n世人只知，合欢宗出了个百岁老魔，一日采遍魔宗，一力定鼎大荒！\n“让你当炉做鼎，你竟把全宗圣女炼成了阴阳大药？”\n“没办法，老夫这该死的纯阳圣体，就是这么霸道！”",
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3853/11556534_360x480.jpg?time=1783684018",
           "latest_chapter": " 第729章  红尘仙心",
           "updated_at": "2026-12-02 00:02:28",
-          "rank_change": 0,
+          "rank_change": -1,
           "heat_change": 0,
           "is_new": false,
           "boards_count": 2,
@@ -727,7 +743,7 @@
           "category": "东方玄幻"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "title": "玲珑塔",
           "book_id": 1754203,
           "url": "https://www.qimao.com/shuku/1754203/",
@@ -748,7 +764,7 @@
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/464/1391957_360x480.jpg?time=1734693379",
           "latest_chapter": " 第2753章  前往上苍之上（大结局）",
           "updated_at": "2026-08-31 16:32:19",
-          "rank_change": 0,
+          "rank_change": -1,
           "heat_change": 0,
           "is_new": false,
           "boards_count": 2,
@@ -756,7 +772,7 @@
           "category": "东方玄幻"
         },
         {
-          "rank": 10,
+          "rank": 11,
           "title": "武逆九千界",
           "book_id": 215086,
           "url": "https://www.qimao.com/shuku/215086/",
@@ -777,7 +793,7 @@
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/72/214711_360x480.jpg?time=1638353151",
           "latest_chapter": " 第6329章  至尊神位，万世之主！",
           "updated_at": "2026-10-31 21:36:37",
-          "rank_change": 0,
+          "rank_change": -1,
           "heat_change": 0,
           "is_new": false,
           "boards_count": 2,
@@ -785,7 +801,7 @@
           "category": "东方玄幻"
         },
         {
-          "rank": 14,
+          "rank": 15,
           "title": "炼神鼎",
           "book_id": 1850695,
           "url": "https://www.qimao.com/shuku/1850695/",
@@ -806,7 +822,7 @@
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/554/1661549_360x480.jpg?time=1741244455",
           "latest_chapter": " 第3247章  飞升仙界（终章）",
           "updated_at": "2026-11-30 02:32:23",
-          "rank_change": 0,
+          "rank_change": -1,
           "heat_change": 0,
           "is_new": false,
           "boards_count": 2,
@@ -826,9 +842,25 @@
         "new_books": [],
         "dropped_books": [],
         "top_risers": [],
-        "top_fallers": [],
+        "top_fallers": [
+          {
+            "title": "打到北极圈了，你让我继承皇位？",
+            "book_id": 1864493,
+            "rank_change": -1
+          },
+          {
+            "title": "无敌六皇子",
+            "book_id": 1747899,
+            "rank_change": -1
+          },
+          {
+            "title": "天命纨绔",
+            "book_id": 9839805,
+            "rank_change": -1
+          }
+        ],
         "heat_leaders": [],
-        "summary": "「架空历史」榜单结构稳定，无明显变动。",
+        "summary": "「架空历史」《打到北极圈了，你让我继承皇位？》下滑1位。",
         "ai_source": "rule"
       },
       "books": [
@@ -862,7 +894,7 @@
           "category": "架空历史"
         },
         {
-          "rank": 11,
+          "rank": 12,
           "title": "打到北极圈了，你让我继承皇位？",
           "book_id": 1864493,
           "url": "https://www.qimao.com/shuku/1864493/",
@@ -883,7 +915,7 @@
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/596/1786901_360x480.jpg?time=1741945783",
           "latest_chapter": " 第1257章  番外三：星辰大海",
           "updated_at": "2026-03-31 22:07:15",
-          "rank_change": 0,
+          "rank_change": -1,
           "heat_change": 0,
           "is_new": false,
           "boards_count": 2,
@@ -891,7 +923,7 @@
           "category": "架空历史"
         },
         {
-          "rank": 12,
+          "rank": 13,
           "title": "无敌六皇子",
           "book_id": 1747899,
           "url": "https://www.qimao.com/shuku/1747899/",
@@ -912,7 +944,7 @@
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/463/1386980_360x480.jpg?time=1697014079",
           "latest_chapter": " 第1634章  番外——十年后",
           "updated_at": "2025-03-03 00:03:29",
-          "rank_change": 0,
+          "rank_change": -1,
           "heat_change": 0,
           "is_new": false,
           "boards_count": 3,
@@ -920,7 +952,7 @@
           "category": "架空历史"
         },
         {
-          "rank": 13,
+          "rank": 14,
           "title": "天命纨绔",
           "book_id": 9839805,
           "url": "https://www.qimao.com/shuku/9839805/",
@@ -941,10 +973,10 @@
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3280/9839805_360x480.jpg?time=1772734262",
           "latest_chapter": " 第962章  后记+完本感言",
           "updated_at": "2026-11-08 00:07:18",
-          "rank_change": 0,
+          "rank_change": -1,
           "heat_change": 0,
           "is_new": false,
-          "boards_count": 2,
+          "boards_count": 1,
           "stale_update": true,
           "category": "架空历史"
         }
@@ -961,14 +993,30 @@
         "new_books": [],
         "dropped_books": [],
         "top_risers": [],
-        "top_fallers": [],
+        "top_fallers": [
+          {
+            "title": "小司机的美女总裁老婆",
+            "book_id": 2052700,
+            "rank_change": -1
+          },
+          {
+            "title": "镇天神医",
+            "book_id": 1675640,
+            "rank_change": -1
+          },
+          {
+            "title": "警报！龙国出现SSS级修仙者！",
+            "book_id": 1812053,
+            "rank_change": -1
+          }
+        ],
         "heat_leaders": [],
-        "summary": "「都市高武」榜单结构稳定，无明显变动。",
+        "summary": "「都市高武」《小司机的美女总裁老婆》下滑1位。",
         "ai_source": "rule"
       },
       "books": [
         {
-          "rank": 8,
+          "rank": 9,
           "title": "小司机的美女总裁老婆",
           "book_id": 2052700,
           "url": "https://www.qimao.com/shuku/2052700/",
@@ -989,7 +1037,7 @@
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/860/2577837_360x480.jpg?time=1756131016",
           "latest_chapter": " 第962章  混成圣宫，仙福永享（大结局）",
           "updated_at": "2026-04-02 18:35:10",
-          "rank_change": 0,
+          "rank_change": -1,
           "heat_change": 0,
           "is_new": false,
           "boards_count": 2,
@@ -997,7 +1045,7 @@
           "category": "都市高武"
         },
         {
-          "rank": 15,
+          "rank": 16,
           "title": "镇天神医",
           "book_id": 1675640,
           "url": "https://www.qimao.com/shuku/1675640/",
@@ -1018,7 +1066,7 @@
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/173/517384_360x480.jpg?time=1701050600",
           "latest_chapter": " 第2590章  圆满。",
           "updated_at": "2025-12-15 11:18:20",
-          "rank_change": 0,
+          "rank_change": -1,
           "heat_change": 0,
           "is_new": false,
           "boards_count": 2,
@@ -1026,7 +1074,7 @@
           "category": "都市高武"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "title": "警报！龙国出现SSS级修仙者！",
           "book_id": 1812053,
           "url": "https://www.qimao.com/shuku/1812053/",
@@ -1047,7 +1095,7 @@
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/522/1565527_360x480.jpg?time=1747072818",
           "latest_chapter": " 第2448章  终战:时空圆满",
           "updated_at": "2026-10-01 00:02:31",
-          "rank_change": 0,
+          "rank_change": -1,
           "heat_change": 0,
           "is_new": false,
           "boards_count": 1,
@@ -1055,7 +1103,7 @@
           "category": "都市高武"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "title": "我在都市修了个野仙",
           "book_id": 2078908,
           "url": "https://www.qimao.com/shuku/2078908/",
@@ -1076,7 +1124,7 @@
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/907/2718192_360x480.jpg?time=1770139124",
           "latest_chapter": " 第1491章  大婚（大结局）",
           "updated_at": "2026-11-30 06:12:12",
-          "rank_change": 0,
+          "rank_change": -1,
           "heat_change": 0,
           "is_new": false,
           "boards_count": 2,
@@ -1127,7 +1175,7 @@
           "rank_change": 0,
           "heat_change": 0,
           "is_new": false,
-          "boards_count": 2,
+          "boards_count": 3,
           "stale_update": true,
           "category": "幻想修真"
         }
@@ -1182,6 +1230,59 @@
       ]
     },
     {
+      "name": "都市高手",
+      "major": "都市",
+      "count": 1,
+      "total_heat": 4494000,
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "妙手大仙医",
+            "book_id": 1724453
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「都市高手」新上榜 《妙手大仙医》。",
+        "ai_source": "rule"
+      },
+      "books": [
+        {
+          "rank": 7,
+          "title": "妙手大仙医",
+          "book_id": 1724453,
+          "url": "https://www.qimao.com/shuku/1724453/",
+          "author": "金佛",
+          "author_url": "https://www.qimao.com/zuozhe/%E9%87%91%E4%BD%9B_14/",
+          "major": "都市",
+          "minor": "都市高手",
+          "major_id": 203,
+          "minor_id": 220,
+          "minor_url": "https://www.qimao.com/shuku/a-203-220-a-a-a-a-click-1/",
+          "status": "已完结",
+          "word_count_text": "521.59万字",
+          "word_count": 5215900,
+          "heat": 4494000,
+          "platform_trend": "drop",
+          "badge": "",
+          "intro": "陈万里获得仙人传承，一朝觉醒，便如龙飞九天。\n一手握惊世医术，活死人肉白骨，达官显贵尽低头！一手持杀人利剑，斩破虚空，举世强者亦折服！\n从此红颜相伴，兄弟相随，纵情都市……",
+          "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/438/1311684_360x480.jpg?time=1689903101",
+          "latest_chapter": " 第2121章  同归天地，仙途重开！",
+          "updated_at": "2026-12-07 01:57:16",
+          "rank_change": 0,
+          "heat_change": 0,
+          "is_new": true,
+          "boards_count": 2,
+          "stale_update": false,
+          "category": "都市高手"
+        }
+      ]
+    },
+    {
       "name": "末世危机",
       "major": "科幻",
       "count": 1,
@@ -1192,14 +1293,20 @@
         "new_books": [],
         "dropped_books": [],
         "top_risers": [],
-        "top_fallers": [],
+        "top_fallers": [
+          {
+            "title": "全球灾变之末日游戏",
+            "book_id": 219542,
+            "rank_change": -1
+          }
+        ],
         "heat_leaders": [],
-        "summary": "「末世危机」榜单结构稳定，无明显变动。",
+        "summary": "「末世危机」《全球灾变之末日游戏》下滑1位。",
         "ai_source": "rule"
       },
       "books": [
         {
-          "rank": 16,
+          "rank": 17,
           "title": "全球灾变之末日游戏",
           "book_id": 219542,
           "url": "https://www.qimao.com/shuku/219542/",
@@ -1220,7 +1327,7 @@
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/77/230791_360x480.jpg?time=1638497797",
           "latest_chapter": " 第2210章  星耀终结",
           "updated_at": "2024-08-28 22:04:25",
-          "rank_change": 0,
+          "rank_change": -1,
           "heat_change": 0,
           "is_new": false,
           "boards_count": 3,
@@ -1240,14 +1347,20 @@
         "new_books": [],
         "dropped_books": [],
         "top_risers": [],
-        "top_fallers": [],
+        "top_fallers": [
+          {
+            "title": "民间诡闻实录",
+            "book_id": 197091,
+            "rank_change": -1
+          }
+        ],
         "heat_leaders": [],
-        "summary": "「奇门秘术」榜单结构稳定，无明显变动。",
+        "summary": "「奇门秘术」《民间诡闻实录》下滑1位。",
         "ai_source": "rule"
       },
       "books": [
         {
-          "rank": 17,
+          "rank": 18,
           "title": "民间诡闻实录",
           "book_id": 197091,
           "url": "https://www.qimao.com/shuku/197091/",
@@ -1268,7 +1381,7 @@
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/69/204271_360x480.jpg?time=1638355449",
           "latest_chapter": " 第1179章  或许我可以给你答案（全书完）",
           "updated_at": "2021-10-12 11:14:06",
-          "rank_change": 0,
+          "rank_change": -1,
           "heat_change": 0,
           "is_new": false,
           "boards_count": 3,
@@ -1276,62 +1389,14 @@
           "category": "奇门秘术"
         }
       ]
-    },
-    {
-      "name": "异世大陆",
-      "major": "玄幻奇幻",
-      "count": 1,
-      "total_heat": 1706000,
-      "trend": {
-        "new_count": 0,
-        "dropped_count": 0,
-        "new_books": [],
-        "dropped_books": [],
-        "top_risers": [],
-        "top_fallers": [],
-        "heat_leaders": [],
-        "summary": "「异世大陆」榜单结构稳定，无明显变动。",
-        "ai_source": "rule"
-      },
-      "books": [
-        {
-          "rank": 20,
-          "title": "刚抽中SSS级天赋，你跟我说游戏停服",
-          "book_id": 2027749,
-          "url": "https://www.qimao.com/shuku/2027749/",
-          "author": "吃猫的鱼仔",
-          "author_url": "https://www.qimao.com/zuozhe/%E5%90%83%E7%8C%AB%E7%9A%84%E9%B1%BC%E4%BB%94_14/",
-          "major": "玄幻奇幻",
-          "minor": "异世大陆",
-          "major_id": 202,
-          "minor_id": 39,
-          "minor_url": "https://www.qimao.com/shuku/a-202-39-a-a-a-a-click-1/",
-          "status": "已完结",
-          "word_count_text": "236.82万字",
-          "word_count": 2368200,
-          "heat": 1706000,
-          "platform_trend": "drop",
-          "badge": "",
-          "intro": "云澈穿越到了游戏世界，还成了秦王府的赘婿。\n可他的命运似乎仅限于成为秦大小姐修炼双修之法的牺牲品。\n濒临死亡之际，天赋神来之手显威，云澈幸运获得了对方的双修之法。\n一夜之间，云澈修为突飞猛进，成为大元帝国所有男人羡慕嫉妒恨的焦点。\n对着秦王爷施展神来之手，抓取成功，恭喜获得上品身法，飞絮飘步。\n对着小姨子施展神来之手，抓取成功，恭喜获得中品防具，冰丝锦绣衣。\n对着秦女魔施展神来之手，抓取成功，恭喜获得100点经验。\n对着毒灵花施展神来之手，抓取成功，恭喜获得5点毒抗。\n对着巨灵龟施展神来之手，抓取成功，恭喜获得500点耐力。\n对着NPC老爷爷施展神来之手，抓取成功，恭喜获得转职卷轴（唯一）。\n云澈满脸狂喜，不用做任务就能成功转职，这比躺平还爽啊！\n某日，云澈偶然遇到了同班同学，他这才得知，原来是地球疯了，带着全人类融入到了妖魔与邪修肆虐的神武世界，艰难苟活。\n他只不过是比其他人早来那么一年时间而已......",
-          "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/822/2463092_360x480.jpg?time=1761124724",
-          "latest_chapter": " 第1074章  仙人也折腰(终)",
-          "updated_at": "2026-09-06 08:21:09",
-          "rank_change": 0,
-          "heat_change": 0,
-          "is_new": false,
-          "boards_count": 1,
-          "stale_update": true,
-          "category": "异世大陆"
-        }
-      ]
     }
   ],
   "stats": {
     "total_books": 20,
-    "new_count": 0,
-    "dropped_count": 0,
-    "avg_heat": 4128000,
-    "total_heat": 82560000,
+    "new_count": 1,
+    "dropped_count": 1,
+    "avg_heat": 4267400,
+    "total_heat": 85348000,
     "first_day": false
   },
   "keywords": [
@@ -1344,11 +1409,11 @@
       "count": 7
     },
     {
-      "word": "穿越",
-      "count": 6
+      "word": "历史",
+      "count": 5
     },
     {
-      "word": "历史",
+      "word": "穿越",
       "count": 5
     },
     {
@@ -1372,10 +1437,6 @@
       "count": 2
     },
     {
-      "word": "赘婿",
-      "count": 2
-    },
-    {
       "word": "争霸",
       "count": 1
     },
@@ -1384,11 +1445,11 @@
       "count": 1
     },
     {
-      "word": "游戏",
+      "word": "神医",
       "count": 1
     },
     {
-      "word": "神医",
+      "word": "赘婿",
       "count": 1
     },
     {

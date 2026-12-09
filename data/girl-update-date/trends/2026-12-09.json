@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-09",
+  "board": "girl-update-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 0,
+    "dropped_count": 0,
+    "avg_heat": 1,
+    "total_heat": 26,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "宫闱宅斗",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "凰命错",
+            "book_id": 13123386,
+            "rank_change": 7
+          },
+          {
+            "title": "侯爷绝嗣？好孕丫鬟又又又是喜脉",
+            "book_id": 12583887,
+            "rank_change": 2
+          },
+          {
+            "title": "芙蓉帐下",
+            "book_id": 13507191,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "朱门春闺",
+            "book_id": 2085985,
+            "rank_change": -2
+          },
+          {
+            "title": "凰宫梦",
+            "book_id": 1836527,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "朱门春闺",
+            "book_id": 2085985,
+            "heat_change": -10
+          },
+          {
+            "title": "枕边奴",
+            "book_id": 13537935,
+            "heat_change": -4
+          },
+          {
+            "title": "凰命错",
+            "book_id": 13123386,
+            "heat_change": 3
+          }
+        ],
+        "summary": "「宫闱宅斗」《凰命错》上升7位领涨；《朱门春闺》下滑2位；《朱门春闺》热度-10。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "总裁豪门",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "渣夫逼我假离婚？真离另嫁他悔疯！",
+            "book_id": 13071267,
+            "rank_change": -2
+          },
+          {
+            "title": "她玩火",
+            "book_id": 12264417,
+            "rank_change": -2
+          },
+          {
+            "title": "离婚后她惊艳了世界",
+            "book_id": 222767,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "渣夫逼我假离婚？真离另嫁他悔疯！",
+            "book_id": 13071267,
+            "heat_change": 2
+          },
+          {
+            "title": "离婚后她惊艳了世界",
+            "book_id": 222767,
+            "heat_change": -2
+          }
+        ],
+        "summary": "「总裁豪门」《渣夫逼我假离婚？真离另嫁他悔疯！》下滑2位；《渣夫逼我假离婚？真离另嫁他悔疯！》热度+2。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "年代重生",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "八零寡妇小渔女，海钓养崽赢麻了",
+            "book_id": 13462458,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "带着空间去下乡，生财暴富撩糙汉！",
+            "book_id": 13470801,
+            "rank_change": -1
+          },
+          {
+            "title": "穿成九零年代文后妈，靠弹幕致富养女主",
+            "book_id": 13916841,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "穿成九零年代文后妈，靠弹幕致富养女主",
+            "book_id": 13916841,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「年代重生」《八零寡妇小渔女，海钓养崽赢麻了》上升1位领涨；《带着空间去下乡，生财暴富撩糙汉！》下滑1位；《穿成九零年代文后妈，靠弹幕致富养女主》热度+1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古代情缘",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "王妃她是引渡人",
+            "book_id": 12507633,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「古代情缘」《王妃她是引渡人》热度-1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "现代悬疑",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "能听见祂心声，我成了警局团宠",
+            "book_id": 14003166,
+            "rank_change": -3
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "能听见祂心声，我成了警局团宠",
+            "book_id": 14003166,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「现代悬疑」《能听见祂心声，我成了警局团宠》下滑3位；《能听见祂心声，我成了警局团宠》热度+1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "娱乐明星",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「娱乐明星」榜单结构稳定，无明显变动。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

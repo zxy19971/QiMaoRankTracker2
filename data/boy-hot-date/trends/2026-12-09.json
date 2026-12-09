@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-09",
+  "board": "boy-hot-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 1,
+    "dropped_count": 1,
+    "avg_heat": 350750,
+    "total_heat": 7015000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "东方玄幻",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "我一杂役，怎么成掌门孩子他爹了？",
+            "book_id": 12026346
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "鸿蒙霸体诀",
+            "book_id": 1655407,
+            "heat_change": 11000
+          },
+          {
+            "title": "极道剑尊",
+            "book_id": 219040,
+            "heat_change": 6000
+          },
+          {
+            "title": "吞噬九重天",
+            "book_id": 1655967,
+            "heat_change": 5000
+          }
+        ],
+        "summary": "「东方玄幻」新上榜 《我一杂役，怎么成掌门孩子他爹了？》；《鸿蒙霸体诀》热度+11000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "架空历史",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "边军悍卒",
+            "book_id": 1882754,
+            "heat_change": -11000
+          },
+          {
+            "title": "夫人在上！",
+            "book_id": 12465015,
+            "heat_change": -4000
+          },
+          {
+            "title": "逍遥四公子",
+            "book_id": 1809361,
+            "heat_change": 3000
+          }
+        ],
+        "summary": "「架空历史」《边军悍卒》热度-11000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高手",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "傲世潜龙",
+            "book_id": 207105,
+            "intro": "藏锋慰忠骨，出鞘镇山河！回归都市，王东当起夜班司机，自此他的人生如鱼得水……"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "真龙下山，我体内有头绝世凶兽",
+            "book_id": 13335867,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "真龙下山，我体内有头绝世凶兽",
+            "book_id": 13335867,
+            "heat_change": 13000
+          },
+          {
+            "title": "警报！真龙出狱！",
+            "book_id": 1834789,
+            "heat_change": -10000
+          },
+          {
+            "title": "舔狗反派只想苟，女主不按套路走！",
+            "book_id": 1710753,
+            "heat_change": -8000
+          }
+        ],
+        "summary": "「都市高手」《傲世潜龙》 掉出榜单；《真龙下山，我体内有头绝世凶兽》上升1位领涨；《真龙下山，我体内有头绝世凶兽》热度+13000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高武",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "高武严父，永远比儿子高五个境界",
+            "book_id": 12565608,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "盖世神医",
+            "book_id": 195958,
+            "heat_change": -17000
+          },
+          {
+            "title": "高武严父，永远比儿子高五个境界",
+            "book_id": 12565608,
+            "heat_change": -13000
+          }
+        ],
+        "summary": "「都市高武」《高武严父，永远比儿子高五个境界》上升1位领涨；《盖世神医》热度-17000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "商战职场",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "桃花劫",
+            "book_id": 2028957,
+            "heat_change": 3000
+          }
+        ],
+        "summary": "「商战职场」《桃花劫》热度+3000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "王朝争霸",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "大周第一武夫",
+            "book_id": 2074426,
+            "heat_change": -2000
+          }
+        ],
+        "summary": "「王朝争霸」《大周第一武夫》热度-2000。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

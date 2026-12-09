@@ -8,12 +8,12 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "category": {
     "name": "幻想修真",
     "major": "武侠仙侠",
     "count": 2,
-    "total_heat": 77000,
+    "total_heat": 74000,
     "trend": {
       "new_count": 0,
       "dropped_count": 0,
@@ -21,30 +21,36 @@
       "dropped_books": [],
       "top_risers": [
         {
-          "title": "成仙",
-          "book_id": 13343910,
-          "rank_change": 3
+          "title": "废丹房老头，被仙子逼婚了",
+          "book_id": 13608798,
+          "rank_change": 1
         }
       ],
-      "top_fallers": [],
+      "top_fallers": [
+        {
+          "title": "成仙",
+          "book_id": 13343910,
+          "rank_change": -4
+        }
+      ],
       "heat_leaders": [
+        {
+          "title": "成仙",
+          "book_id": 13343910,
+          "heat_change": -6000
+        },
         {
           "title": "废丹房老头，被仙子逼婚了",
           "book_id": 13608798,
-          "heat_change": 7000
-        },
-        {
-          "title": "成仙",
-          "book_id": 13343910,
-          "heat_change": 5000
+          "heat_change": 3000
         }
       ],
-      "summary": "「幻想修真」《成仙》上升3位领涨；《废丹房老头，被仙子逼婚了》热度+7000。",
+      "summary": "「幻想修真」《废丹房老头，被仙子逼婚了》上升1位领涨；《成仙》下滑4位；《成仙》热度-6000。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 3,
+        "rank": 2,
         "title": "废丹房老头，被仙子逼婚了",
         "book_id": 13608798,
         "url": "https://www.qimao.com/shuku/13608798/",
@@ -56,24 +62,24 @@
         "minor_id": 225,
         "minor_url": "https://www.qimao.com/shuku/a-205-225-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "37.2万字",
-        "word_count": 372000,
-        "heat": 54000,
+        "word_count_text": "37.91万字",
+        "word_count": 379100,
+        "heat": 57000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "【凡人流】　【传统玄幻】　【多女主】　【扮猪吃虎】【杀伐果断】\n玄天宗废丹峰杂役李凡，身怀废品五灵根，年入古稀行将就木之时，竟被宗门仙子沈婉凝逼婚！\n可成婚当晚，便被仙子做了炉鼎，濒死之时，竟唤醒了造化仙鼎。\n造化仙鼎可变废为宝！\n废丹顷刻便极品灵丹！\n不仅如此，兵器，符箓，甚至功法，都可晋升！\n而且，只要和女修结缘，造化仙鼎可晋升的品阶便越高，功能越多！\n只要双修，就变强！\n自此，李凡于微末崛起，踏上长生路，奇遇不断。\n李凡：这仙好啊，这仙，得修！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4537/13608798_360x480.jpg?time=1791364816",
-        "latest_chapter": " 第149章  成功混入黯星殿，圣主阴谋！",
-        "updated_at": "2026-12-08 01:45:04",
-        "rank_change": 0,
-        "heat_change": 7000,
+        "latest_chapter": " 第152章  天魔棺，傲娇的叶倾仙！",
+        "updated_at": "2026-12-09 01:50:03",
+        "rank_change": 1,
+        "heat_change": 3000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
         "category": "幻想修真"
       },
       {
-        "rank": 8,
+        "rank": 12,
         "title": "成仙",
         "book_id": 13343910,
         "url": "https://www.qimao.com/shuku/13343910/",
@@ -85,17 +91,17 @@
         "minor_id": 225,
         "minor_url": "https://www.qimao.com/shuku/a-205-225-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "42.77万字",
-        "word_count": 427700,
-        "heat": 23000,
-        "platform_trend": "rise",
+        "word_count_text": "43.38万字",
+        "word_count": 433800,
+        "heat": 17000,
+        "platform_trend": "drop",
         "badge": "",
         "intro": "【凡人流】【无系统】凡人皇朝大衍太子萧澈，天生浊灵锁脉，八年时间倾尽国库之财换不来一缕灵气入体，满朝文武跪请废储。\n父皇以帝王颜面换来仙门举荐帖，送他入青阳宗求仙。\n仙门不收废人，他成了无人问津的伙房杂役。\n直到那半块清浊玉染血——\n缠锁灵根的先天浊气，开始寸寸崩解。\n世人皆以灵根定天命，断言他此生止步凡人！\n他偏要以这身浊骨，亲手叩开仙门！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4448/13343910_360x480.jpg?time=1793100390",
-        "latest_chapter": " 第201章  记忆石，最坏的打算！",
-        "updated_at": "2026-12-08 00:36:02",
-        "rank_change": 3,
-        "heat_change": 5000,
+        "latest_chapter": " 第204章  新晋内门，额外考核",
+        "updated_at": "2026-12-09 11:40:05",
+        "rank_change": -4,
+        "heat_change": -6000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,

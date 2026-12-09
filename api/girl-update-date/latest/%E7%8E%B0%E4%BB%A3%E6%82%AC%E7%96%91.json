@@ -8,25 +8,25 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "category": {
     "name": "现代悬疑",
     "major": "现代言情",
     "count": 1,
-    "total_heat": 2,
+    "total_heat": 3,
     "trend": {
       "new_count": 0,
       "dropped_count": 0,
       "new_books": [],
       "dropped_books": [],
-      "top_risers": [
+      "top_risers": [],
+      "top_fallers": [
         {
           "title": "能听见祂心声，我成了警局团宠",
           "book_id": 14003166,
-          "rank_change": 2
+          "rank_change": -3
         }
       ],
-      "top_fallers": [],
       "heat_leaders": [
         {
           "title": "能听见祂心声，我成了警局团宠",
@@ -34,12 +34,12 @@
           "heat_change": 1
         }
       ],
-      "summary": "「现代悬疑」《能听见祂心声，我成了警局团宠》上升2位领涨；《能听见祂心声，我成了警局团宠》热度+1。",
+      "summary": "「现代悬疑」《能听见祂心声，我成了警局团宠》下滑3位；《能听见祂心声，我成了警局团宠》热度+1。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 14,
+        "rank": 17,
         "title": "能听见祂心声，我成了警局团宠",
         "book_id": 14003166,
         "url": "https://www.qimao.com/shuku/14003166/",
@@ -51,16 +51,16 @@
         "minor_id": 312,
         "minor_url": "https://www.qimao.com/shuku/a-1-312-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "16.78万字",
-        "word_count": 167800,
-        "heat": 2,
-        "platform_trend": "rise",
+        "word_count_text": "17.22万字",
+        "word_count": 172200,
+        "heat": 3,
+        "platform_trend": "drop",
         "badge": "",
         "intro": "【悬疑+脑洞+微群像+单元剧+团宠】\n失去亲情事业这一天，许七元觉得自己得了精神病。\n因为她的脑袋里有个声音，能辨别别人话中真假。\n她把这个声音叫做祂。\n去租房，房东中介说：“房主家中出了事急需钱才这么便宜。”\n祂却说：“假的，这是个凶宅。”\n去报案，遇嫌疑人在喊冤枉。\n祂说：“假的，他就是杀人凶手。”\n买鸵鸟肉，祂说：“假的，这是人肉。”\n因为有祂，她被警局雇用为顾问，帮助警局破了一案又一案，成为警局团宠。\n而当她以为日子会越来越好时，祂的身份渐渐显露出来。\n这时，她才知道，祂的出现不是偶然，而是必然……",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4668/14003166_360x480.jpg?time=1794023304",
-        "latest_chapter": " 第75章  她得了产后抑郁症",
-        "updated_at": "2026-12-08 09:12:04",
-        "rank_change": 2,
+        "latest_chapter": " 第77章  不开心，她的小钱钱飞了",
+        "updated_at": "2026-12-09 09:12:05",
+        "rank_change": -3,
         "heat_change": 1,
         "is_new": false,
         "boards_count": 1,

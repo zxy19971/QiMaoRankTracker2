@@ -11,14 +11,14 @@
     {
       "board": "boy-over-month",
       "board_name": "男生完结月榜",
-      "rank": 10,
+      "rank": 11,
       "heat": 2899000
     },
     {
       "board": "boy-over-date",
       "board_name": "男生完结日榜",
       "rank": 12,
-      "heat": 88000
+      "heat": 87000
     }
   ],
   "history": [
@@ -428,6 +428,18 @@
       "d": "2026-12-08",
       "b": "boy-over-month",
       "r": 10,
+      "h": 2899000
+    },
+    {
+      "d": "2026-12-09",
+      "b": "boy-over-date",
+      "r": 12,
+      "h": 87000
+    },
+    {
+      "d": "2026-12-09",
+      "b": "boy-over-month",
+      "r": 11,
       "h": 2899000
     }
   ]

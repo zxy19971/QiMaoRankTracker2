@@ -8,31 +8,26 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "category": {
     "name": "架空历史",
     "major": "历史",
     "count": 4,
-    "total_heat": 95000,
+    "total_heat": 89000,
     "trend": {
       "new_count": 1,
-      "dropped_count": 2,
+      "dropped_count": 1,
       "new_books": [
         {
-          "title": "边军悍卒，只杀不渡！",
-          "book_id": 13767711
+          "title": "开局发配边疆，我杀敌爆经验，君临天下",
+          "book_id": 13719996
         }
       ],
       "dropped_books": [
         {
-          "title": "犯上家奴，替假世子成亲后问鼎武圣！",
-          "book_id": 13307478,
-          "intro": "身为侯府小厮，李玄不小心撞破女扮男装的公子，以为死路一条，万万没想到，唯一的活路是帮假公子去跟将门之女洞房！\n更让他没想到的是，洞房之后将门之女食髓知味，居然要求他做出......\n为了在侯府更好的活"
-        },
-        {
-          "title": "开局发配边疆，我杀敌爆经验，君临天下",
-          "book_id": 13719996,
-          "intro": "特种兵宁继勋穿越大靖王朝，稀里糊涂毁了公主清白，他被扣上　“意图刺杀公主”　的罪名，发配北疆死囚营：　那是座有进无回的人间炼狱，死囚命贱如草，要么死于营内私斗，要么填阵战场当炮灰。\n濒死反杀之际，铁血"
+          "title": "让你替少爷出征，你咋君临天下了",
+          "book_id": 14139102,
+          "intro": "【架空历史】【爽文】【杀伐果断】【有勇有谋】【无系统】\n上辈子，曹玄是特种兵炊事班长，这辈子穿越古代侯门伙房杂役，因跟少爷长得有七八分相似，被迫披甲顶替入伍，成为童子军。\n结果曹玄不仅杀疯了，还杀穿了"
         }
       ],
       "top_risers": [
@@ -44,13 +39,13 @@
       ],
       "top_fallers": [
         {
-          "title": "让你替少爷出征，你咋君临天下了",
-          "book_id": 14139102,
-          "rank_change": -4
-        },
-        {
           "title": "边关第一杀神",
           "book_id": 13428687,
+          "rank_change": -1
+        },
+        {
+          "title": "边军悍卒，只杀不渡！",
+          "book_id": 13767711,
           "rank_change": -1
         }
       ],
@@ -58,25 +53,15 @@
         {
           "title": "边关第一杀神",
           "book_id": 13428687,
-          "heat_change": 5000
-        },
-        {
-          "title": "边关暴雪，绝美青梅求拯救",
-          "book_id": 14095146,
-          "heat_change": 2000
-        },
-        {
-          "title": "让你替少爷出征，你咋君临天下了",
-          "book_id": 14139102,
-          "heat_change": -2000
+          "heat_change": -5000
         }
       ],
-      "summary": "「架空历史」新上榜 《边军悍卒，只杀不渡！》；《犯上家奴，替假世子成亲后问鼎武圣！》、《开局发配边疆，我杀敌爆经验，君临天下》 掉出榜单；《边关暴雪，绝美青梅求拯救》上升1位领涨；《让你替少爷出征，你咋君临天下了》下滑4位；《边关第一杀神》热度+5000。",
+      "summary": "「架空历史」新上榜 《开局发配边疆，我杀敌爆经验，君临天下》；《让你替少爷出征，你咋君临天下了》 掉出榜单；《边关暴雪，绝美青梅求拯救》上升1位领涨；《边关第一杀神》下滑1位；《边关第一杀神》热度-5000。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 5,
+        "rank": 6,
         "title": "边关第一杀神",
         "book_id": 13428687,
         "url": "https://www.qimao.com/shuku/13428687/",
@@ -88,24 +73,24 @@
         "minor_id": 58,
         "minor_url": "https://www.qimao.com/shuku/a-56-58-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "36.84万字",
-        "word_count": 368400,
-        "heat": 49000,
-        "platform_trend": "rise",
+        "word_count_text": "37.44万字",
+        "word_count": 374400,
+        "heat": 44000,
+        "platform_trend": "drop",
         "badge": "",
         "intro": "别人穿越，直接天胡起飞。\n　　而徐虎穿越，直接成了大雍王朝边疆痴傻的戊卒。\n　　天天被同伍士卒欺凌、霸占杀敌的军功不说，还特么睡朝廷赏赐给他的媳妇！\n　　真是叔叔可忍、婶婶不能忍！\n　　徐虎勃然大怒，先杀奸夫再杀淫妇。\n　　别人领兵打仗稳扎稳打，小爷打仗从来不按常理出牌！\n　　什长起步，一路高升。\n　　三头通吃，势力暴涨。\n　　士、农、工、商、军，通通一把抓。\n　　八百玄甲军硬撼北莽七千步卒，三千铁浮屠虐杀两万天狼铁骑。\n　　玉雄关对掏，谁输谁叛军！\n　　手持天龙戟，背负逐日弓，胯下追风马，怀中美佳人。\n　　徐虎横扫蛮夷，被大雍卸麻杀驴，一怒之下率军南下。\n　　可是打进皇宫，看到龙椅上那个与自己有八分相似的男孩时，徐虎有些懵了！\n　　这……\n　　反，还是不反？",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4477/13428687_360x480.jpg?time=1794896087",
-        "latest_chapter": " 第162章  探查凉州，乞丐也抢？",
-        "updated_at": "2026-12-08 10:02:04",
+        "latest_chapter": " 第164章  大战起，全力攻城！",
+        "updated_at": "2026-12-09 10:02:05",
         "rank_change": -1,
-        "heat_change": 5000,
+        "heat_change": -5000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
         "category": "架空历史"
       },
       {
-        "rank": 9,
+        "rank": 8,
         "title": "边关暴雪，绝美青梅求拯救",
         "book_id": 14095146,
         "url": "https://www.qimao.com/shuku/14095146/",
@@ -117,24 +102,24 @@
         "minor_id": 58,
         "minor_url": "https://www.qimao.com/shuku/a-56-58-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "15.81万字",
-        "word_count": 158100,
+        "word_count_text": "16.46万字",
+        "word_count": 164600,
         "heat": 22000,
-        "platform_trend": "rise",
+        "platform_trend": "drop",
         "badge": "",
         "intro": "21世纪最强兵王魂穿大曜王朝，成了一名边军的窝囊士卒。\n恰逢百年罕见的雪灾，胡奴南下侵袭。\n林安面对胡人的威胁，上级的压榨，可以杀人的雪灾中。\n以铁血手腕，杀胡人，整顿边军军纪，将一盘散沙的边军，训成了一群嗷嗷叫的狼。\n当天下权柄尽在他的掌握中时，他对天下人说：当时，我只是想带着自己的女人，活下来，真的。",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4699/14095146_360x480.jpg?time=1794902548",
-        "latest_chapter": " 第74章  让伍长努努力",
-        "updated_at": "2026-12-08 00:28:03",
+        "latest_chapter": " 第77章  滚回你的草原去吧",
+        "updated_at": "2026-12-09 00:43:03",
         "rank_change": 1,
-        "heat_change": 2000,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,
         "category": "架空历史"
       },
       {
-        "rank": 14,
+        "rank": 15,
         "title": "边军悍卒，只杀不渡！",
         "book_id": 13767711,
         "url": "https://www.qimao.com/shuku/13767711/",
@@ -146,47 +131,47 @@
         "minor_id": 58,
         "minor_url": "https://www.qimao.com/shuku/a-56-58-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "28.27万字",
-        "word_count": 282700,
+        "word_count_text": "29万字",
+        "word_count": 290000,
         "heat": 13000,
-        "platform_trend": "rise",
-        "badge": "飙升10名",
+        "platform_trend": "drop",
+        "badge": "",
         "intro": "陆青穿越大雍边军，成了身份卑贱的马奴，开局大雪封山，从雪窝子里捡回来一个漂亮老婆。\n本想守着娘子，喂喂马，混口饭吃，安安稳稳过日子。\n奈何边关不太平，北狄铁骑犯境，军中弱肉强食。\n想活命。\n就得拿刀！\n此时，识海石碑觉醒。\n救一命，得一法。\n斩一敌，凝一煞。\n别人从军求军功，陆青从军只求活路。\n犯我边关者，杀！\n辱我袍泽者，杀！\n欺我妻儿者，杀！\n从马奴到悍卒，从悍卒到武圣。\n他曾救过垂死之人，也曾屠过满门仇敌。\n有人问他，手握救人医术，为何偏偏杀性如此之重？\n陆青提刀而立。\n这世道菩萨渡不了。\n那便我渡。\n只杀不‘渡’！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4590/13767711_360x480.jpg?time=1794541845",
-        "latest_chapter": " 第85章  卫纾坦诚，北狄总攻",
-        "updated_at": "2026-12-08 00:29:03",
-        "rank_change": 0,
+        "latest_chapter": " 第87章  不择手段变强，双盈满合鸣赐福",
+        "updated_at": "2026-12-09 00:44:03",
+        "rank_change": -1,
         "heat_change": 0,
-        "is_new": true,
+        "is_new": false,
         "boards_count": 1,
         "stale_update": false,
         "category": "架空历史"
       },
       {
         "rank": 20,
-        "title": "让你替少爷出征，你咋君临天下了",
-        "book_id": 14139102,
-        "url": "https://www.qimao.com/shuku/14139102/",
-        "author": "古今多世",
-        "author_url": "https://www.qimao.com/zuozhe/%E5%8F%A4%E4%BB%8A%E5%A4%9A%E4%B8%96_14/",
+        "title": "开局发配边疆，我杀敌爆经验，君临天下",
+        "book_id": 13719996,
+        "url": "https://www.qimao.com/shuku/13719996/",
+        "author": "小窝",
+        "author_url": "https://www.qimao.com/zuozhe/%E5%B0%8F%E7%AA%9D_14/",
         "major": "历史",
         "minor": "架空历史",
         "major_id": 56,
         "minor_id": 58,
         "minor_url": "https://www.qimao.com/shuku/a-56-58-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "23.29万字",
-        "word_count": 232900,
-        "heat": 11000,
+        "word_count_text": "30.14万字",
+        "word_count": 301400,
+        "heat": 10000,
         "platform_trend": "drop",
         "badge": "",
-        "intro": "【架空历史】【爽文】【杀伐果断】【有勇有谋】【无系统】\n上辈子，曹玄是特种兵炊事班长，这辈子穿越古代侯门伙房杂役，因跟少爷长得有七八分相似，被迫披甲顶替入伍，成为童子军。\n结果曹玄不仅杀疯了，还杀穿了。\n十六岁操刀，十七岁布阵，十九岁著《兵道新解》，二十一岁率八百残兵大破五万胡骑，二十四岁革新军制，二十五岁发明三棱血槽枪，二十六岁组建铁浮屠重骑，二十八岁将大塘疆域扩至漠北三千里。\n他改良的塘军伙食标准，让大塘士卒人均战力暴涨三倍。\n他发明的沙盘推演法，被录入武庙十哲传承。\n他校注的《孙子兵法》批注，成了各朝将门传家宝。\n阵前论战，杀得北蛮十二部金刀勇士自刎谢罪。\n沙场点兵，吓得西夏十万铁鹞子连夜撤军。\n二十六岁掌虎符，二十八岁封冠军侯，三十岁官拜天下兵马大元帅。\n灭倭寇只用半月，平南疆未超旬日，率三千玄甲军奔袭三千里直取突厥王帐。\n当他的\"曹\"字帅旗插上罗马城头时，欧罗巴十六国君主跪迎王师。\n金銮殿上，小皇帝战战兢兢让出龙椅：“要不...您坐着批奏折？”\n满朝武将红着眼嘶吼：“大帅不登基，这仗老子不打了！”\n而这一切，都要从替少爷系上那副染血的战甲说起......",
-        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4714/14139102_360x480.jpg?time=1794481617",
-        "latest_chapter": " 第83章  四将围猎",
-        "updated_at": "2026-12-08 13:22:02",
-        "rank_change": -4,
-        "heat_change": -2000,
-        "is_new": false,
+        "intro": "特种兵宁继勋穿越大靖王朝，稀里糊涂毁了公主清白，他被扣上　“意图刺杀公主”　的罪名，发配北疆死囚营：　那是座有进无回的人间炼狱，死囚命贱如草，要么死于营内私斗，要么填阵战场当炮灰。\n濒死反杀之际，铁血斩敌系统骤然激活！斩杀敌人就能让自己变得更强！\n自此，大靖王朝少了一个白面书生，多了一个杀敌无数的定天王！\n异族入侵，朝堂争斗，民间匪患，玄宗争霸，仙门敞开，宁继勋杀出属于自己的无敌道路！\n外族强敌强迫公主和亲，公主领着几岁的女儿嘲笑道：我孩子的父亲你们招惹不起！\n天崩开局又怎样？\n偏要从这无间地狱里，一刀一刀砍出一条通天路，直抵权力之巅！",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4574/13719996_360x480.jpg?time=1794408421",
+        "latest_chapter": " 第140章  跟踪匪首埋下隐患",
+        "updated_at": "2026-12-09 12:03:03",
+        "rank_change": 0,
+        "heat_change": 0,
+        "is_new": true,
         "boards_count": 1,
         "stale_update": false,
         "category": "架空历史"
