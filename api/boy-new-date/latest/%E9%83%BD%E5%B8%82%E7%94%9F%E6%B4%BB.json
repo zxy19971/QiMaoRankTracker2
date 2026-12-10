@@ -8,49 +8,38 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "category": {
     "name": "都市生活",
     "major": "都市",
     "count": 1,
-    "total_heat": 52000,
+    "total_heat": 45000,
     "trend": {
       "new_count": 0,
-      "dropped_count": 2,
+      "dropped_count": 0,
       "new_books": [],
-      "dropped_books": [
-        {
-          "title": "穿书反派，病娇女主倒贴我！",
-          "book_id": 14015511,
-          "intro": "【穿书】+【双女主】+【救赎】+【口嫌体正直】+【成长系病娇】+【修罗场】\n纪淮穿到了一本男频后宫爽文里。\n原主是书中的一个反派龙套，因经常欺负沈明微和许清缇两位女主，但没想到她们的真实身份一个是江城"
-        },
-        {
-          "title": "减肥一斤奖励八千万？萝莉校花馋哭了！",
-          "book_id": 13864785,
-          "intro": "【减肥成首富】【大学校园】【全能天才】\n睁开眼，江寒发现，自己竟然变成了337斤的大胖子！\n室友厌恶、青梅恶言恶语、周围人目光异样。\n好在的是，系统到来！\n【宿主体重每下降一斤，将获得八千万元的现金奖"
-        }
-      ],
-      "top_risers": [
+      "dropped_books": [],
+      "top_risers": [],
+      "top_fallers": [
         {
           "title": "高高在上不给碰，我换亲你哭什么",
           "book_id": 13938639,
-          "rank_change": 1
+          "rank_change": -3
         }
       ],
-      "top_fallers": [],
       "heat_leaders": [
         {
           "title": "高高在上不给碰，我换亲你哭什么",
           "book_id": 13938639,
-          "heat_change": -2000
+          "heat_change": -7000
         }
       ],
-      "summary": "「都市生活」《穿书反派，病娇女主倒贴我！》、《减肥一斤奖励八千万？萝莉校花馋哭了！》 掉出榜单；《高高在上不给碰，我换亲你哭什么》上升1位领涨；《高高在上不给碰，我换亲你哭什么》热度-2000。",
+      "summary": "「都市生活」《高高在上不给碰，我换亲你哭什么》下滑3位；《高高在上不给碰，我换亲你哭什么》热度-7000。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 3,
+        "rank": 6,
         "title": "高高在上不给碰，我换亲你哭什么",
         "book_id": 13938639,
         "url": "https://www.qimao.com/shuku/13938639/",
@@ -62,17 +51,17 @@
         "minor_id": 223,
         "minor_url": "https://www.qimao.com/shuku/a-203-223-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "27.32万字",
-        "word_count": 273200,
-        "heat": 52000,
+        "word_count_text": "28.82万字",
+        "word_count": 288200,
+        "heat": 45000,
         "platform_trend": "drop",
         "badge": "",
         "intro": "卖掉老婆，换来小姨子？\n全村人等着看林诚的笑话！\n彩礼被贪、外债压身、饥荒肆虐，林诚开局就是地狱模式！\n这一世，他要带着小媳妇，在饥荒年里靠赶海杀疯了！\n大青蟹、大黄鱼、极品鲍鱼堆满仓！\n当全村人饿得两眼发绿时，林诚家却飘出了红烧肉的香气，前妻一家肠子都悔青了……",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4647/13938639_360x480.jpg?time=1793239938",
-        "latest_chapter": " 第131章  这是穷亲戚？",
-        "updated_at": "2026-12-07 23:13:03",
-        "rank_change": 1,
-        "heat_change": -2000,
+        "latest_chapter": " 第138章  周秀兰的前夫！",
+        "updated_at": "2026-12-10 08:22:04",
+        "rank_change": -3,
+        "heat_change": -7000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,

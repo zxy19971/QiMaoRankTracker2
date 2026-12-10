@@ -8,46 +8,21 @@
     "period": "month",
     "period_name": "月榜"
   },
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "category": {
     "name": "总裁豪门",
     "major": "现代言情",
     "count": 9,
     "total_heat": 37920000,
     "trend": {
-      "new_count": 2,
+      "new_count": 0,
       "dropped_count": 0,
-      "new_books": [
-        {
-          "title": "分手六年，贺律师又沦陷了",
-          "book_id": 2094083
-        },
-        {
-          "title": "去父留子后才知，前夫爱的人竟是我",
-          "book_id": 1979346
-        }
-      ],
+      "new_books": [],
       "dropped_books": [],
       "top_risers": [],
-      "top_fallers": [
-        {
-          "title": "大佬归来，假千金她不装了",
-          "book_id": 1699328,
-          "rank_change": -2
-        },
-        {
-          "title": "八年冷淡你提离婚，我签字你疯什么",
-          "book_id": 2067317,
-          "rank_change": -2
-        },
-        {
-          "title": "惯坏她",
-          "book_id": 10034568,
-          "rank_change": -2
-        }
-      ],
+      "top_fallers": [],
       "heat_leaders": [],
-      "summary": "「总裁豪门」新上榜 《分手六年，贺律师又沦陷了》、《去父留子后才知，前夫爱的人竟是我》；《大佬归来，假千金她不装了》下滑2位。",
+      "summary": "「总裁豪门」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
@@ -180,18 +155,18 @@
         "minor_id": 8,
         "minor_url": "https://www.qimao.com/shuku/a-1-8-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "106.59万字",
-        "word_count": 1065900,
+        "word_count_text": "106.7万字",
+        "word_count": 1067000,
         "heat": 4060000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "六年前，温昭宁热烈追求法学院校草贺淮钦\n交往三个月后，她轻飘飘一句“睡腻了”将他无情甩下\n\n分手六年，两人再相见\n当年的大小姐和穷小子如今身份调转\n他成了红圈所顶级大佬，而她背负债务带着女儿被家暴\n贺淮钦作为她的离婚代理律师出现，望着她的眼神却满是嘲讽\n“这一切都是你咎由自取。”\n温昭宁知道，贺淮钦恨她入骨\n\n她有意不再和贺淮钦产生牵连，\n离开那日，她笑着祝他“新婚快乐”\n可这个男人却翻山越岭来寻她\n小镇的民宿，他将她堵在昏暗的房间，红着眼眶抱紧她：“你真的忍心再丢下我一次？”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/925/2772564_360x480.jpg?time=1764931857",
-        "latest_chapter": " 第541章  天生一对",
-        "updated_at": "2026-12-08 19:32:07",
+        "latest_chapter": " 第542章  好好爱她",
+        "updated_at": "2026-12-09 18:31:06",
         "rank_change": 0,
         "heat_change": 0,
-        "is_new": true,
+        "is_new": false,
         "boards_count": 2,
         "stale_update": false,
         "category": "总裁豪门"
@@ -220,9 +195,9 @@
         "updated_at": "2026-12-07 13:31:08",
         "rank_change": 0,
         "heat_change": 0,
-        "is_new": true,
+        "is_new": false,
         "boards_count": 2,
-        "stale_update": false,
+        "stale_update": true,
         "category": "总裁豪门"
       },
       {
@@ -247,7 +222,7 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/410/1229482_360x480.jpg?time=1683772413",
         "latest_chapter": " 第1284章  番外：大婚（完）",
         "updated_at": "2025-02-07 02:05:33",
-        "rank_change": -2,
+        "rank_change": 0,
         "heat_change": 0,
         "is_new": false,
         "boards_count": 3,
@@ -276,7 +251,7 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/888/2661763_360x480.jpg?time=1767668788",
         "latest_chapter": " 第657章  人间幸福，不过如此",
         "updated_at": "2026-09-28 19:41:06",
-        "rank_change": -2,
+        "rank_change": 0,
         "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
@@ -305,7 +280,7 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3345/10034568_360x480.jpg?time=1776046465",
         "latest_chapter": " 第290章  冰山会为你哗然（完）",
         "updated_at": "2026-07-01 08:01:07",
-        "rank_change": -2,
+        "rank_change": 0,
         "heat_change": 0,
         "is_new": false,
         "boards_count": 2,

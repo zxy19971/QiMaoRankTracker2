@@ -8,43 +8,33 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "category": {
     "name": "架空历史",
     "major": "历史",
     "count": 2,
-    "total_heat": 2,
+    "total_heat": 1,
     "trend": {
       "new_count": 0,
       "dropped_count": 0,
       "new_books": [],
       "dropped_books": [],
-      "top_risers": [
-        {
-          "title": "太监凶猛",
-          "book_id": 11674809,
-          "rank_change": 1
-        },
+      "top_risers": [],
+      "top_fallers": [
         {
           "title": "让你当个纨绔，你咋毒谋天下",
           "book_id": 13400022,
-          "rank_change": 1
+          "rank_change": -1
         }
       ],
-      "top_fallers": [],
       "heat_leaders": [
         {
-          "title": "让你当个纨绔，你咋毒谋天下",
-          "book_id": 13400022,
-          "heat_change": -3
-        },
-        {
           "title": "太监凶猛",
           "book_id": 11674809,
-          "heat_change": 1
+          "heat_change": -1
         }
       ],
-      "summary": "「架空历史」《太监凶猛》上升1位领涨；《让你当个纨绔，你咋毒谋天下》热度-3。",
+      "summary": "「架空历史」《让你当个纨绔，你咋毒谋天下》下滑1位；《太监凶猛》热度-1。",
       "ai_source": "rule"
     },
     "books": [
@@ -61,24 +51,24 @@
         "minor_id": 58,
         "minor_url": "https://www.qimao.com/shuku/a-56-58-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "169.21万字",
-        "word_count": 1692100,
-        "heat": 1,
-        "platform_trend": "rise",
+        "word_count_text": "170.52万字",
+        "word_count": 1705200,
+        "heat": 0,
+        "platform_trend": "",
         "badge": "",
         "intro": "现代医道圣手意外成为后宫假太监！那便只能一步一步往上爬，从小魏子变成九千岁！醒掌天下权，醉卧美人膝！脚踹狗权贵，拳打恶皇帝！\n魏无忌的逆袭之路，要从贵妃娘娘想怀孕开始！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3892/11674809_360x480.jpg?time=1775701161",
-        "latest_chapter": " 第509章  又见赵如构！",
-        "updated_at": "2026-12-09 00:42:05",
-        "rank_change": 1,
-        "heat_change": 1,
+        "latest_chapter": " 第513章  蛊神卵！",
+        "updated_at": "2026-12-10 00:42:05",
+        "rank_change": 0,
+        "heat_change": -1,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,
         "category": "架空历史"
       },
       {
-        "rank": 13,
+        "rank": 14,
         "title": "让你当个纨绔，你咋毒谋天下",
         "book_id": 13400022,
         "url": "https://www.qimao.com/shuku/13400022/",
@@ -90,17 +80,17 @@
         "minor_id": 58,
         "minor_url": "https://www.qimao.com/shuku/a-56-58-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "70.93万字",
-        "word_count": 709300,
+        "word_count_text": "71.95万字",
+        "word_count": 719500,
         "heat": 1,
-        "platform_trend": "rise",
+        "platform_trend": "drop",
         "badge": "",
         "intro": "穿越大离王朝，成为国公嫡孙，本该锦衣玉食，富贵一生。\n李玄真却迎来天崩开局，奸人陷害，他半只脚踏进鬼门关！\n生死一线，昔日人人嗤笑的纨绔，骤然觉醒，化身毒士。\n凭绝世智谋破死局，挽国公府于倾覆；\n挥笔诗词惊天下，文章震彻大离朝堂。\n党争汹汹，朝堂糜烂。\n他搅动风云，扫尽奸佞，倾力辅佐长公主登临九五之尊。\n一句‘活阎王来了’便可吓退百万雄师！\n北击蛮夷，平定四海，重整九州山河，铸就万国来朝的盛世。\n待到功成，手握‘从龙大功’的李玄真只想躺平当纨绔，\n不曾想，深夜宫车传召，女帝屏退所有内侍，独留他一人于深宫之内。\n李玄真傻了……\n陛下！哪有这么考验功臣的啊！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4467/13400022_360x480.jpg?time=1792936970",
-        "latest_chapter": " 第302章  名气太大，也不是一件好事",
-        "updated_at": "2026-12-09 01:50:05",
-        "rank_change": 1,
-        "heat_change": -3,
+        "latest_chapter": " 第307章  以一敌二，大获全胜",
+        "updated_at": "2026-12-10 00:02:28",
+        "rank_change": -1,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,

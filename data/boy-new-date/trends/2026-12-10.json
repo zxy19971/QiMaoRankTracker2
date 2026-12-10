@@ -1,0 +1,334 @@
+{
+  "date": "2026-12-10",
+  "board": "boy-new-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 3,
+    "dropped_count": 3,
+    "avg_heat": 29900,
+    "total_heat": 598000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "都市高武",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "离婚后，总裁姐姐非要嫁给我",
+            "book_id": 14316009
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "步步登峰：从救下美女总裁开始！",
+            "book_id": 13558608,
+            "rank_change": -2
+          },
+          {
+            "title": "我医武双绝，体内有尊神农鼎",
+            "book_id": 13674141,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "诡异降临：离婚后无我镇命，她全家慌了",
+            "book_id": 13734438,
+            "heat_change": -19000
+          },
+          {
+            "title": "我医武双绝，体内有尊神农鼎",
+            "book_id": 13674141,
+            "heat_change": -4000
+          },
+          {
+            "title": "步步登峰：从救下美女总裁开始！",
+            "book_id": 13558608,
+            "heat_change": 2000
+          }
+        ],
+        "summary": "「都市高武」新上榜 《离婚后，总裁姐姐非要嫁给我》；《步步登峰：从救下美女总裁开始！》下滑2位；《诡异降临：离婚后无我镇命，她全家慌了》热度-19000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "乡村生活",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "重生70：断亲入赘，三枪轰出万元户",
+            "book_id": 13780857,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "重回80：村霸赶海，顶美娇娘暴力宠",
+            "book_id": 13659135,
+            "rank_change": -2
+          },
+          {
+            "title": "重生1976：开局救下高干千金",
+            "book_id": 13462677,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "重生70：断亲入赘，三枪轰出万元户",
+            "book_id": 13780857,
+            "heat_change": 8000
+          },
+          {
+            "title": "重生1976：开局救下高干千金",
+            "book_id": 13462677,
+            "heat_change": 2000
+          },
+          {
+            "title": "重回80：村霸赶海，顶美娇娘暴力宠",
+            "book_id": 13659135,
+            "heat_change": 1000
+          }
+        ],
+        "summary": "「乡村生活」《重生70：断亲入赘，三枪轰出万元户》上升2位领涨；《重回80：村霸赶海，顶美娇娘暴力宠》下滑2位；《重生70：断亲入赘，三枪轰出万元户》热度+8000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "东方玄幻",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "老夫一百岁，今日踏仙途",
+            "book_id": 13744791
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "纯阳剑仙：我的老婆是女帝",
+            "book_id": 13560672,
+            "rank_change": -4
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "凡人修仙：功法不对劲？这是好事啊！",
+            "book_id": 13735752,
+            "heat_change": 2000
+          }
+        ],
+        "summary": "「东方玄幻」新上榜 《老夫一百岁，今日踏仙途》；《纯阳剑仙：我的老婆是女帝》下滑4位；《凡人修仙：功法不对劲？这是好事啊！》热度+2000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "幻想修真",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "成仙",
+            "book_id": 13343910,
+            "rank_change": 3
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "成仙",
+            "book_id": 13343910,
+            "heat_change": 2000
+          },
+          {
+            "title": "废丹房老头，被仙子逼婚了",
+            "book_id": 13608798,
+            "heat_change": -1000
+          }
+        ],
+        "summary": "「幻想修真」《成仙》上升3位领涨；《成仙》热度+2000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "架空历史",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 2,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "边军悍卒，只杀不渡！",
+            "book_id": 13767711,
+            "intro": "陆青穿越大雍边军，成了身份卑贱的马奴，开局大雪封山，从雪窝子里捡回来一个漂亮老婆。\n本想守着娘子，喂喂马，混口饭吃，安安稳稳过日子。\n奈何边关不太平，北狄铁骑犯境，军中弱肉强食。\n想活命。\n就得拿刀！"
+          },
+          {
+            "title": "开局发配边疆，我杀敌爆经验，君临天下",
+            "book_id": 13719996,
+            "intro": "特种兵宁继勋穿越大靖王朝，稀里糊涂毁了公主清白，他被扣上　“意图刺杀公主”　的罪名，发配北疆死囚营：　那是座有进无回的人间炼狱，死囚命贱如草，要么死于营内私斗，要么填阵战场当炮灰。\n濒死反杀之际，铁血"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "边关第一杀神",
+            "book_id": 13428687,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "边关第一杀神",
+            "book_id": 13428687,
+            "heat_change": 5000
+          },
+          {
+            "title": "边关暴雪，绝美青梅求拯救",
+            "book_id": 14095146,
+            "heat_change": -2000
+          }
+        ],
+        "summary": "「架空历史」《边军悍卒，只杀不渡！》、《开局发配边疆，我杀敌爆经验，君临天下》 掉出榜单；《边关第一杀神》上升2位领涨；《边关第一杀神》热度+5000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古典仙侠",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "大道仙炉",
+            "book_id": 13309743,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "大道仙炉",
+            "book_id": 13309743,
+            "heat_change": 1000
+          }
+        ],
+        "summary": "「古典仙侠」《大道仙炉》下滑1位；《大道仙炉》热度+1000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市生活",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "高高在上不给碰，我换亲你哭什么",
+            "book_id": 13938639,
+            "rank_change": -3
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "高高在上不给碰，我换亲你哭什么",
+            "book_id": 13938639,
+            "heat_change": -7000
+          }
+        ],
+        "summary": "「都市生活」《高高在上不给碰，我换亲你哭什么》下滑3位；《高高在上不给碰，我换亲你哭什么》热度-7000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "穿越历史",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "大秦悍卒，从贱奴到横扫六国！",
+            "book_id": 14030451,
+            "rank_change": 5
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "大秦悍卒，从贱奴到横扫六国！",
+            "book_id": 14030451,
+            "heat_change": 7000
+          }
+        ],
+        "summary": "「穿越历史」《大秦悍卒，从贱奴到横扫六国！》上升5位领涨；《大秦悍卒，从贱奴到横扫六国！》热度+7000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高手",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "医武狂龙：美女总裁非我不嫁",
+            "book_id": 13716609
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「都市高手」新上榜 《医武狂龙：美女总裁非我不嫁》。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "虚拟网游",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "游戏入侵，我靠分解尸体百炼成神",
+            "book_id": 13876125,
+            "intro": "【锻体碎片+序列晋升+游戏入侵】\n玩全息游戏《废土》，林杰发现的第一个问题是——这游戏没有退出键。\n痛觉百分百，死了就是真死，连捡垃圾都要身份证。\n他被扔进九环下水道当清理工，全城死亡率最高的职业：分"
+          }
+        ],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "游戏入侵，从冒充原住民开始",
+            "book_id": 13735158,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [],
+        "summary": "「虚拟网游」《游戏入侵，我靠分解尸体百炼成神》 掉出榜单；《游戏入侵，从冒充原住民开始》下滑1位。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

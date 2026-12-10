@@ -8,31 +8,38 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "category": {
     "name": "穿越历史",
     "major": "历史",
     "count": 1,
-    "total_heat": 10000,
+    "total_heat": 17000,
     "trend": {
-      "new_count": 1,
+      "new_count": 0,
       "dropped_count": 0,
-      "new_books": [
+      "new_books": [],
+      "dropped_books": [],
+      "top_risers": [
         {
           "title": "大秦悍卒，从贱奴到横扫六国！",
-          "book_id": 14030451
+          "book_id": 14030451,
+          "rank_change": 5
         }
       ],
-      "dropped_books": [],
-      "top_risers": [],
       "top_fallers": [],
-      "heat_leaders": [],
-      "summary": "「穿越历史」新上榜 《大秦悍卒，从贱奴到横扫六国！》。",
+      "heat_leaders": [
+        {
+          "title": "大秦悍卒，从贱奴到横扫六国！",
+          "book_id": 14030451,
+          "heat_change": 7000
+        }
+      ],
+      "summary": "「穿越历史」《大秦悍卒，从贱奴到横扫六国！》上升5位领涨；《大秦悍卒，从贱奴到横扫六国！》热度+7000。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 18,
+        "rank": 13,
         "title": "大秦悍卒，从贱奴到横扫六国！",
         "book_id": 14030451,
         "url": "https://www.qimao.com/shuku/14030451/",
@@ -44,18 +51,18 @@
         "minor_id": 57,
         "minor_url": "https://www.qimao.com/shuku/a-56-57-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "13.21万字",
-        "word_count": 132100,
-        "heat": 10000,
+        "word_count_text": "13.63万字",
+        "word_count": 136300,
+        "heat": 17000,
         "platform_trend": "rise",
-        "badge": "飙升18名",
+        "badge": "",
         "intro": "开局被奸计陷害！？\n身为前世最传奇的运动员，秦锐来到尚未统一天下的大秦，身份是最卑贱的贱奴。\n结果被陷害私通！死罪！\n怂？逃？认命？\n不！\n贱奴出身又如何？\n就是干！\n杀人夺身，降服女将！\n横扫六国，一统天下！\n我就是要一步一步一步登到最高！\n六国王妃皆入我手！\n天下权柄尽在我身！\n贱奴，也能称王！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4677/14030451_360x480.jpg?time=1795083460",
-        "latest_chapter": " 第60章  饿死百万人？",
-        "updated_at": "2026-12-08 20:26:03",
-        "rank_change": 0,
-        "heat_change": 0,
-        "is_new": true,
+        "latest_chapter": " 第62章  四个女乐，公主吃醋",
+        "updated_at": "2026-12-09 19:47:02",
+        "rank_change": 5,
+        "heat_change": 7000,
+        "is_new": false,
         "boards_count": 1,
         "stale_update": false,
         "category": "穿越历史"

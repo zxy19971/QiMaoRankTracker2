@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-10",
+  "board": "girl-over-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 0,
+    "dropped_count": 0,
+    "avg_heat": 126900,
+    "total_heat": 2538000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "总裁豪门",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "形婚两年不同房，改嫁大佬被宠坏",
+            "book_id": 11539740,
+            "rank_change": 1
+          },
+          {
+            "title": "分手六年，贺律师又沦陷了",
+            "book_id": 2094083,
+            "rank_change": 1
+          },
+          {
+            "title": "惯坏她",
+            "book_id": 10034568,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "他的瘾",
+            "book_id": 1814440,
+            "rank_change": -1
+          },
+          {
+            "title": "去父留子后才知，前夫爱的人竟是我",
+            "book_id": 1979346,
+            "rank_change": -1
+          },
+          {
+            "title": "深情失控，他服软低哄别离婚",
+            "book_id": 2016334,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "去父留子后才知，前夫爱的人竟是我",
+            "book_id": 1979346,
+            "heat_change": -16000
+          },
+          {
+            "title": "他的瘾",
+            "book_id": 1814440,
+            "heat_change": -15000
+          },
+          {
+            "title": "第五年重逢，驰先生再度失控",
+            "book_id": 2072940,
+            "heat_change": -8000
+          }
+        ],
+        "summary": "「总裁豪门」《形婚两年不同房，改嫁大佬被宠坏》上升1位领涨；《他的瘾》下滑1位；《去父留子后才知，前夫爱的人竟是我》热度-16000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "宫闱宅斗",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "随母改嫁旺新家，重生嫡女嘎嘎乱杀",
+            "book_id": 2019227,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "裂春风",
+            "book_id": 10024089,
+            "heat_change": -7000
+          },
+          {
+            "title": "第一凤女",
+            "book_id": 1803136,
+            "heat_change": -4000
+          },
+          {
+            "title": "凤池生春",
+            "book_id": 1830569,
+            "heat_change": -3000
+          }
+        ],
+        "summary": "「宫闱宅斗」《随母改嫁旺新家，重生嫡女嘎嘎乱杀》上升1位领涨；《裂春风》热度-7000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "年代重生",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "小娇媳要随军，禁欲指挥官心慌慌",
+            "book_id": 1952077,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "大院来了个带空间的小萌宝",
+            "book_id": 10152036,
+            "rank_change": -3
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "大院来了个带空间的小萌宝",
+            "book_id": 10152036,
+            "heat_change": -11000
+          },
+          {
+            "title": "小娇媳要随军，禁欲指挥官心慌慌",
+            "book_id": 1952077,
+            "heat_change": -1000
+          }
+        ],
+        "summary": "「年代重生」《小娇媳要随军，禁欲指挥官心慌慌》上升1位领涨；《大院来了个带空间的小萌宝》下滑3位；《大院来了个带空间的小萌宝》热度-11000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "玄幻仙侠",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "第一瞳术师",
+            "book_id": 215243,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「玄幻仙侠」《第一瞳术师》上升1位领涨。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

@@ -8,24 +8,18 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "category": {
     "name": "年代重生",
     "major": "现代言情",
     "count": 3,
-    "total_heat": 3,
+    "total_heat": 2,
     "trend": {
       "new_count": 0,
       "dropped_count": 0,
       "new_books": [],
       "dropped_books": [],
-      "top_risers": [
-        {
-          "title": "八零寡妇小渔女，海钓养崽赢麻了",
-          "book_id": 13462458,
-          "rank_change": 1
-        }
-      ],
+      "top_risers": [],
       "top_fallers": [
         {
           "title": "带着空间去下乡，生财暴富撩糙汉！",
@@ -40,17 +34,17 @@
       ],
       "heat_leaders": [
         {
-          "title": "穿成九零年代文后妈，靠弹幕致富养女主",
-          "book_id": 13916841,
-          "heat_change": 1
+          "title": "八零寡妇小渔女，海钓养崽赢麻了",
+          "book_id": 13462458,
+          "heat_change": -1
         }
       ],
-      "summary": "「年代重生」《八零寡妇小渔女，海钓养崽赢麻了》上升1位领涨；《带着空间去下乡，生财暴富撩糙汉！》下滑1位；《穿成九零年代文后妈，靠弹幕致富养女主》热度+1。",
+      "summary": "「年代重生」《带着空间去下乡，生财暴富撩糙汉！》下滑1位；《八零寡妇小渔女，海钓养崽赢麻了》热度-1。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 9,
+        "rank": 10,
         "title": "带着空间去下乡，生财暴富撩糙汉！",
         "book_id": 13470801,
         "url": "https://www.qimao.com/shuku/13470801/",
@@ -62,15 +56,15 @@
         "minor_id": 278,
         "minor_url": "https://www.qimao.com/shuku/a-1-278-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "54.73万字",
-        "word_count": 547300,
+        "word_count_text": "55.33万字",
+        "word_count": 553300,
         "heat": 1,
         "platform_trend": "drop",
         "badge": "",
         "intro": "【专心向钱女知青×爹系糙汉护林员】\n【甜宠+东北林场+年龄差+追妻+大女主+挣钱暴富】\n穿到1971年，沈鹊应成了被迫下乡的林场知青。\n开局被分到公分最低的五七队，其他人都等着看热闹。\n谁知道，这个城里来的姑娘，居然盯上了整座山！\n桦树皮能作画，废木段能种木耳，林下能养蜂...\n别人眼里的穷山沟，在她眼里全是钱！\n拿到分红的时候，所有人看她的眼神都变了。\n那个从不正眼看人的护林队长谢惟锋，也开始每天路过她门口。\n沈鹊应：搞钱要紧，恋爱往后排。\n谢惟锋：那沈云舟凭什么能靠近你？\n沈鹊应：拜托，他是我哥！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4491/13470801_360x480.jpg?time=1793108192",
-        "latest_chapter": " 第178章  脸丢尽了",
-        "updated_at": "2026-12-08 23:38:04",
+        "latest_chapter": " 第180章  搞这出？（求好评）",
+        "updated_at": "2026-12-09 23:43:04",
         "rank_change": -1,
         "heat_change": 0,
         "is_new": false,
@@ -79,7 +73,7 @@
         "category": "年代重生"
       },
       {
-        "rank": 10,
+        "rank": 11,
         "title": "穿成九零年代文后妈，靠弹幕致富养女主",
         "book_id": 13916841,
         "url": "https://www.qimao.com/shuku/13916841/",
@@ -101,7 +95,7 @@
         "latest_chapter": " 第124章  大结局",
         "updated_at": "2026-12-08 07:02:03",
         "rank_change": -1,
-        "heat_change": 1,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,
@@ -120,17 +114,17 @@
         "minor_id": 278,
         "minor_url": "https://www.qimao.com/shuku/a-1-278-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "55.8万字",
-        "word_count": 558000,
-        "heat": 1,
-        "platform_trend": "rise",
+        "word_count_text": "56.44万字",
+        "word_count": 564400,
+        "heat": 0,
+        "platform_trend": "",
         "badge": "",
         "intro": "【年代+赶海+听懂兽语+随军+双洁+爱国】\n上辈子何小鱼稀里糊涂二嫁给小叔子陈耀祖后，在乡下尽心尽力伺候婆婆和养子，挣钱养家，疾病缠身卧床不起。\n直到临死前才知道这辈子白活了！\n一切都是婆婆和小叔子的算计，自己与牺牲的营长丈夫的孩子被重男轻女的婆婆扔了，自己养子其实是小叔子和城里媳妇生的亲儿子！\n重来一世，她回到了还没喝下婆婆下了药的汤，也没有稀里糊涂被小叔子强占。\n这辈子，她要做自己，要为自己好好活上一世！\n坏婆婆小叔子算计？她反手把那碗加了料的药喂给了婆婆，还当着所有人面戳穿他们的真面目，拿回该得的一切！\n一个死了丈夫的女人没法过日子？没关系，她意外发现她的海螺项链能够听到千里之外的动静，甚至还让她拥有了听懂海洋动物语言的能力！\n从此淘海下海，她捡海货珍珠捡到手软，村里人恨不得把她娶回家供起来！\n咦，她那牺牲的老公居然出现了，还拦在她面前，“我的媳妇，谁想打主意？”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4488/13462458_360x480.jpg?time=1789349913",
-        "latest_chapter": " 第261章  离开叶家",
-        "updated_at": "2026-12-09 06:02:04",
-        "rank_change": 1,
-        "heat_change": 0,
+        "latest_chapter": " 第264章  捞到两头肥羊了啊",
+        "updated_at": "2026-12-10 06:02:04",
+        "rank_change": 0,
+        "heat_change": -1,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,

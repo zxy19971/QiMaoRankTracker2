@@ -8,39 +8,38 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "category": {
     "name": "东方玄幻",
     "major": "玄幻奇幻",
-    "count": 2,
-    "total_heat": 34000,
+    "count": 3,
+    "total_heat": 48000,
     "trend": {
-      "new_count": 0,
+      "new_count": 1,
       "dropped_count": 0,
-      "new_books": [],
-      "dropped_books": [],
-      "top_risers": [
+      "new_books": [
         {
-          "title": "凡人修仙：功法不对劲？这是好事啊！",
-          "book_id": 13735752,
-          "rank_change": 1
+          "title": "老夫一百岁，今日踏仙途",
+          "book_id": 13744791
         }
       ],
+      "dropped_books": [],
+      "top_risers": [],
       "top_fallers": [
         {
           "title": "纯阳剑仙：我的老婆是女帝",
           "book_id": 13560672,
-          "rank_change": -1
+          "rank_change": -4
         }
       ],
       "heat_leaders": [
         {
-          "title": "纯阳剑仙：我的老婆是女帝",
-          "book_id": 13560672,
-          "heat_change": -2000
+          "title": "凡人修仙：功法不对劲？这是好事啊！",
+          "book_id": 13735752,
+          "heat_change": 2000
         }
       ],
-      "summary": "「东方玄幻」《凡人修仙：功法不对劲？这是好事啊！》上升1位领涨；《纯阳剑仙：我的老婆是女帝》下滑1位；《纯阳剑仙：我的老婆是女帝》热度-2000。",
+      "summary": "「东方玄幻」新上榜 《老夫一百岁，今日踏仙途》；《纯阳剑仙：我的老婆是女帝》下滑4位；《凡人修仙：功法不对劲？这是好事啊！》热度+2000。",
       "ai_source": "rule"
     },
     "books": [
@@ -57,24 +56,24 @@
         "minor_id": 37,
         "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "44.94万字",
-        "word_count": 449400,
-        "heat": 17000,
+        "word_count_text": "45.76万字",
+        "word_count": 457600,
+        "heat": 19000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "【功法不对劲】+【这是好事啊！】+【凡人逆袭修仙爽文】+【搞笑】\n五行杂灵根的郭祥，天煞孤星，被县里当成祭品烧死，青梅竹马的妹妹却被冷月宗仙人一眼看中带走。\n为活命，他被迫修炼龟甲诀。可这功法越练越不对劲：\n虚空一炼，灵气运转快十倍！\n虚空百炼，木桶药泥尽数吞尽，先天境巅峰指日可成！\n当他将这“不对劲”的修炼方式，用在所有功法上时：\n御剑术炼万次，一剑破万法！\n炼丹术炼十万次，废丹化极品！\n阵法炼百万次，一念成阵，仙神皆困！\n郭祥从此打破五灵根桎梏，从替死鬼一路炼到强者巅峰……",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4579/13735752_360x480.jpg?time=1791897326",
-        "latest_chapter": " 第219章  看走眼了",
-        "updated_at": "2026-12-08 16:52:04",
-        "rank_change": 1,
-        "heat_change": 0,
+        "latest_chapter": " 第223章  下去陪你儿子吧",
+        "updated_at": "2026-12-09 16:02:04",
+        "rank_change": 0,
+        "heat_change": 2000,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,
         "category": "东方玄幻"
       },
       {
-        "rank": 11,
+        "rank": 15,
         "title": "纯阳剑仙：我的老婆是女帝",
         "book_id": 13560672,
         "url": "https://www.qimao.com/shuku/13560672/",
@@ -86,18 +85,47 @@
         "minor_id": 37,
         "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "28.16万字",
-        "word_count": 281600,
+        "word_count_text": "28.76万字",
+        "word_count": 287600,
         "heat": 17000,
         "platform_trend": "drop",
         "badge": "",
         "intro": "在一个月黑风高的夜晚，两名身中剧毒的绝色女帝先后钻进林烬屋子，让林烬帮她们解毒。\n林烬费尽全身精力帮她们解毒之后，她们竟都让林烬帮忙镇压对方。\n林烬很懵逼，有没有搞错？我废柴一个，哪能镇压你们这两个威震万界的绝世大佬啊？\n两名女帝各自赐予林烬惊天动地的大帝传承，让林烬迅速修炼变强。\n多年后，林烬终于修到至强，脚踏乾坤，登临万界之巅。\n两名女帝再次要求，让林烬帮忙镇压对方。\n林烬冷笑，反手就将两名女帝霸道地拥入怀中。\n帮你们镇压对方？开玩笑呢！\n俗话说，家和才能万事兴，我连诸天万界都能执掌，还掌握不了你们？\n来来来，都乖乖给为夫生孩子，生他个十个八个的，都给为夫好好相处！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4521/13560672_360x480.jpg?time=1790210139",
-        "latest_chapter": " 第132章  马无夜草不肥，人无横财不富",
-        "updated_at": "2026-12-08 23:40:05",
-        "rank_change": -1,
-        "heat_change": -2000,
+        "latest_chapter": " 第135章  超越齐麟、楚云峥！",
+        "updated_at": "2026-12-10 14:36:03",
+        "rank_change": -4,
+        "heat_change": 0,
         "is_new": false,
+        "boards_count": 1,
+        "stale_update": false,
+        "category": "东方玄幻"
+      },
+      {
+        "rank": 20,
+        "title": "老夫一百岁，今日踏仙途",
+        "book_id": 13744791,
+        "url": "https://www.qimao.com/shuku/13744791/",
+        "author": "半缕烟华",
+        "author_url": "https://www.qimao.com/zuozhe/%E5%8D%8A%E7%BC%95%E7%83%9F%E5%8D%8E_14/",
+        "major": "玄幻奇幻",
+        "minor": "东方玄幻",
+        "major_id": 202,
+        "minor_id": 37,
+        "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
+        "status": "连载中",
+        "word_count_text": "34.72万字",
+        "word_count": 347200,
+        "heat": 12000,
+        "platform_trend": "rise",
+        "badge": "飙升55名",
+        "intro": "八十年前，未婚妻林雪鸢测出灵根，丢下一句：“仙凡有别”悔婚而去，将陈青山的母亲气得一病不起。\n时光荏苒，岁月匆匆。\n已达百岁高龄的陈青山却被意外测出身怀上古神根——空灵根。\n陈青山：\n空灵根？\n百岁，正是闯的年纪！\n这仙路，老朽也想要去闯一闯......\n林雪鸢，你不是说仙凡有别吗？不知道当年被你抛弃，被你认为早就已经老死的凡人出现在你面前，俯瞰你之时，你会是一副什么样的表情？",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4582/13744791_360x480.jpg?time=1796709158",
+        "latest_chapter": " 第146章  掌门师兄，斩杀你，罪名够大了吗？",
+        "updated_at": "2026-12-10 08:02:05",
+        "rank_change": 0,
+        "heat_change": 0,
+        "is_new": true,
         "boards_count": 1,
         "stale_update": false,
         "category": "东方玄幻"

@@ -8,72 +8,49 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "category": {
     "name": "年代重生",
     "major": "现代言情",
     "count": 2,
-    "total_heat": 199000,
+    "total_heat": 187000,
     "trend": {
       "new_count": 0,
       "dropped_count": 0,
       "new_books": [],
       "dropped_books": [],
-      "top_risers": [],
-      "top_fallers": [
+      "top_risers": [
         {
           "title": "小娇媳要随军，禁欲指挥官心慌慌",
           "book_id": 1952077,
-          "rank_change": -1
+          "rank_change": 1
+        }
+      ],
+      "top_fallers": [
+        {
+          "title": "大院来了个带空间的小萌宝",
+          "book_id": 10152036,
+          "rank_change": -3
         }
       ],
       "heat_leaders": [
         {
           "title": "大院来了个带空间的小萌宝",
           "book_id": 10152036,
-          "heat_change": -8000
+          "heat_change": -11000
         },
         {
           "title": "小娇媳要随军，禁欲指挥官心慌慌",
           "book_id": 1952077,
-          "heat_change": -7000
+          "heat_change": -1000
         }
       ],
-      "summary": "「年代重生」《小娇媳要随军，禁欲指挥官心慌慌》下滑1位；《大院来了个带空间的小萌宝》热度-8000。",
+      "summary": "「年代重生」《小娇媳要随军，禁欲指挥官心慌慌》上升1位领涨；《大院来了个带空间的小萌宝》下滑3位；《大院来了个带空间的小萌宝》热度-11000。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 10,
-        "title": "大院来了个带空间的小萌宝",
-        "book_id": 10152036,
-        "url": "https://www.qimao.com/shuku/10152036/",
-        "author": "世梦",
-        "author_url": "https://www.qimao.com/zuozhe/%E4%B8%96%E6%A2%A6_14/",
-        "major": "现代言情",
-        "minor": "年代重生",
-        "major_id": 1,
-        "minor_id": 278,
-        "minor_url": "https://www.qimao.com/shuku/a-1-278-a-a-a-a-click-1/",
-        "status": "已完结",
-        "word_count_text": "108.26万字",
-        "word_count": 1082600,
-        "heat": 103000,
-        "platform_trend": "drop",
-        "badge": "",
-        "intro": "姜安安六岁就被极品亲戚算计——\n堂姐顶替她被大院军官收养，三姑把她给痴傻继子当童养媳。\n全村都觉得这丫头完了，没爹没妈，命比黄连苦。\n重生回来，姜安安当着全村的面掀了桌子。\n秦家这才发现——被骗了。\n真正的姜安安，瘦小得像只病猫，眼神却凶得像狼崽。\n军官小叔连夜追到村里，沉默几秒，脱下军大衣，把她从头裹到脚。\n后来整个大院都在传，秦家捡了个宝贝——\n小小年纪，辅导谁谁开窍，大院孩子围着她叫小老师。\n姜安安苟住发育，靠辅导作业攒空间返利，发家致富。\n救秦老爷子于生死一线。\n帮恋爱脑大姐踹掉凤凰男。\n给傻白甜二姐牵红线搭鹊桥。\n连最皮的秦壮壮也成了她的跟屁虫。\n秦家养父母更是把她当亲闺女疼。\n只有秦屿知道，这个软乎乎的小团宠，对他私下藏了多少爪子。\n终于，在多年后，把人堵在书桌前，嗓音低哑：\n“姜安安，你帮了所有人。”\n“什么时候——帮帮我？”",
-        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3385/10152036_360x480.jpg?time=1776388181",
-        "latest_chapter": " 第505章  番外终章",
-        "updated_at": "2026-11-20 03:36:07",
-        "rank_change": 0,
-        "heat_change": -8000,
-        "is_new": false,
-        "boards_count": 2,
-        "stale_update": true,
-        "category": "年代重生"
-      },
-      {
-        "rank": 13,
+        "rank": 12,
         "title": "小娇媳要随军，禁欲指挥官心慌慌",
         "book_id": 1952077,
         "url": "https://www.qimao.com/shuku/1952077/",
@@ -87,15 +64,44 @@
         "status": "已完结",
         "word_count_text": "125.02万字",
         "word_count": 1250200,
-        "heat": 96000,
+        "heat": 95000,
         "platform_trend": "drop",
         "badge": "",
         "intro": "许长夏第一次见江耀时，厅堂之上，小姑娘肤白如雪，一双含烟带雾的动人杏眸能勾魂，江家一大家子看着她直抽凉气。\n唯独男人一身笔挺军装，浑身肃气，盯着她的眼神平淡冷漠毫无波澜。\n上一辈的救命之恩无以为报，江耀即将远赴战场生死未卜，双方长辈催促两人尽快订婚领证，许长夏含羞带怯点头应下。\n第二次见面，在订婚夜，许长夏在灯下等了江耀许久，他没进房。\n收拾好了睡下，困意刚来，男人却携着门外的凉风躺在了她身旁：“你和江池怎么回事？”\n江耀自以为根正苗红正人君子，却阴差阳错抢了自己的未来弟媳，为了她的一句请求，还是让她随军跟自己上了小岛军属院。\n每每回来，闻着屋里的烟火气，看着里头穿着单薄衣衫的窈窕身影，江耀的眼底渐渐起了占有之意。\n他要将她占为己有，让她彻彻底底成为自己的妻！\n许长夏心中有一个秘密：她重生了，几个月后江耀就会战死，她一定要在那之前救他于水火。",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/663/1987062_360x480.jpg?time=1766391721",
         "latest_chapter": " 第540章  大结局",
         "updated_at": "2026-01-30 22:39:12",
-        "rank_change": -1,
-        "heat_change": -7000,
+        "rank_change": 1,
+        "heat_change": -1000,
+        "is_new": false,
+        "boards_count": 2,
+        "stale_update": true,
+        "category": "年代重生"
+      },
+      {
+        "rank": 13,
+        "title": "大院来了个带空间的小萌宝",
+        "book_id": 10152036,
+        "url": "https://www.qimao.com/shuku/10152036/",
+        "author": "世梦",
+        "author_url": "https://www.qimao.com/zuozhe/%E4%B8%96%E6%A2%A6_14/",
+        "major": "现代言情",
+        "minor": "年代重生",
+        "major_id": 1,
+        "minor_id": 278,
+        "minor_url": "https://www.qimao.com/shuku/a-1-278-a-a-a-a-click-1/",
+        "status": "已完结",
+        "word_count_text": "108.26万字",
+        "word_count": 1082600,
+        "heat": 92000,
+        "platform_trend": "drop",
+        "badge": "",
+        "intro": "姜安安六岁就被极品亲戚算计——\n堂姐顶替她被大院军官收养，三姑把她给痴傻继子当童养媳。\n全村都觉得这丫头完了，没爹没妈，命比黄连苦。\n重生回来，姜安安当着全村的面掀了桌子。\n秦家这才发现——被骗了。\n真正的姜安安，瘦小得像只病猫，眼神却凶得像狼崽。\n军官小叔连夜追到村里，沉默几秒，脱下军大衣，把她从头裹到脚。\n后来整个大院都在传，秦家捡了个宝贝——\n小小年纪，辅导谁谁开窍，大院孩子围着她叫小老师。\n姜安安苟住发育，靠辅导作业攒空间返利，发家致富。\n救秦老爷子于生死一线。\n帮恋爱脑大姐踹掉凤凰男。\n给傻白甜二姐牵红线搭鹊桥。\n连最皮的秦壮壮也成了她的跟屁虫。\n秦家养父母更是把她当亲闺女疼。\n只有秦屿知道，这个软乎乎的小团宠，对他私下藏了多少爪子。\n终于，在多年后，把人堵在书桌前，嗓音低哑：\n“姜安安，你帮了所有人。”\n“什么时候——帮帮我？”",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3385/10152036_360x480.jpg?time=1776388181",
+        "latest_chapter": " 第505章  番外终章",
+        "updated_at": "2026-11-20 03:36:07",
+        "rank_change": -3,
+        "heat_change": -11000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": true,

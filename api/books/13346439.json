@@ -12,7 +12,7 @@
       "board": "boy-update-date",
       "board_name": "男生更新日榜",
       "rank": 8,
-      "heat": 2
+      "heat": 0
     }
   ],
   "history": [
@@ -135,6 +135,12 @@
       "b": "boy-update-date",
       "r": 8,
       "h": 2
+    },
+    {
+      "d": "2026-12-10",
+      "b": "boy-update-date",
+      "r": 8,
+      "h": 0
     }
   ]
 }

@@ -8,32 +8,21 @@
     "period": "month",
     "period_name": "月榜"
   },
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "category": {
     "name": "都市高手",
     "major": "都市",
     "count": 2,
     "total_heat": 413000,
     "trend": {
-      "new_count": 1,
+      "new_count": 0,
       "dropped_count": 0,
-      "new_books": [
-        {
-          "title": "下山退婚，我成神医你哭什么？",
-          "book_id": 13628355
-        }
-      ],
+      "new_books": [],
       "dropped_books": [],
-      "top_risers": [
-        {
-          "title": "医武狂龙：美女总裁非我不嫁",
-          "book_id": 13716609,
-          "rank_change": 4
-        }
-      ],
+      "top_risers": [],
       "top_fallers": [],
       "heat_leaders": [],
-      "summary": "「都市高手」新上榜 《下山退婚，我成神医你哭什么？》；《医武狂龙：美女总裁非我不嫁》上升4位领涨。",
+      "summary": "「都市高手」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
@@ -50,19 +39,19 @@
         "minor_id": 220,
         "minor_url": "https://www.qimao.com/shuku/a-203-220-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "35.69万字",
-        "word_count": 356900,
+        "word_count_text": "36.3万字",
+        "word_count": 363000,
         "heat": 245000,
         "platform_trend": "rise",
         "badge": "飙升41名",
         "intro": "“昨晚的事烂在肚子里，这一百万拿着滚！”\n国际暗黑界至高主宰、天医门传人陈玄遭逢背叛身中奇毒，隐姓埋名归国，开局却在酒店被中药的冰山女总裁白清宵强行扑倒！\n为寻极阴宝物与百年灵药压制残毒，他转身入职天元集团，成了女总裁手下一名月薪十万的看门小保安。\n他本想低调养伤，奈何总有不长眼的蝼蚁跳出来找死！假神医招摇撞骗？一巴掌扇飞！豪门大少带百人堵门？谈笑间灰飞烟灭，反手勒索百亿巨资！暗网十亿美金悬赏？杀手头目见他当场吓尿下跪！\n省城武王、苗疆邪修、隐世古族、境外叛徒接踵而至。\n陈玄叼着烟，拎着黑漆棺材一路横推：“我这人最讲道理，你们是自己躺进去，还是我帮你们体面？”\n当阎罗马甲彻底曝光，全球震颤，众美环绕，谁敢不服？",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4573/13716609_360x480.jpg?time=1794388771",
-        "latest_chapter": " 第132章  金针逼出惊天反转，陪小蛊奴杀回苗疆！",
-        "updated_at": "2026-12-08 22:02:03",
-        "rank_change": 4,
+        "latest_chapter": " 第134章  机舱给小蛊奴按脚，五毒教圣女被逼嫁人？",
+        "updated_at": "2026-12-09 22:02:03",
+        "rank_change": 0,
         "heat_change": 0,
         "is_new": false,
-        "boards_count": 1,
+        "boards_count": 2,
         "stale_update": false,
         "category": "都市高手"
       },
@@ -79,18 +68,18 @@
         "minor_id": 220,
         "minor_url": "https://www.qimao.com/shuku/a-203-220-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "39.77万字",
-        "word_count": 397700,
+        "word_count_text": "40.18万字",
+        "word_count": 401800,
         "heat": 168000,
         "platform_trend": "rise",
         "badge": "飙升19名",
         "intro": "下山前，师父丢给林峰九封顶级婚书，让他挑个顺眼的成家。\n结果刚踏进江城苏家大门，高冷总裁未婚妻便甩下一张支票，满眼鄙夷：“乡巴佬，我们不是一个世界的人，拿着五十万滚出江城！”\n林峰果断撕毁婚书，转身离去。\n谁料前脚刚出苏家，江城首富便领着千金在门外战战兢兢跪迎：“求神医出手救命，我宋家愿奉上半数家产！”\n世人皆以为林峰只是个山里来的落魄穷小子，却不知他一身通天医武，阎王要人三更死，他能留人到五更！\n当绝世神医之名震动天下，豪门贵胄争相巴结、绝色千金与冷艳御姐排队倒贴时，昔日不可一世的未婚妻终于悔断肝肠，哭着在雨中跪求复合。\n林峰居高临下，神色淡然：“退婚是你选的，现在后悔？滚去后面排队！”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4543/13628355_360x480.jpg?time=1792067387",
-        "latest_chapter": " 第177章  烈酒刁难",
-        "updated_at": "2026-12-09 00:02:10",
+        "latest_chapter": " 第179章  绝杀之刑",
+        "updated_at": "2026-12-10 00:02:13",
         "rank_change": 0,
         "heat_change": 0,
-        "is_new": true,
+        "is_new": false,
         "boards_count": 1,
         "stale_update": false,
         "category": "都市高手"
