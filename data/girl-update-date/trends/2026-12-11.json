@@ -1,0 +1,234 @@
+{
+  "date": "2026-12-11",
+  "board": "girl-update-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 2,
+    "dropped_count": 2,
+    "avg_heat": 0,
+    "total_heat": 16,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "宫闱宅斗",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "凰命错",
+            "book_id": 13123386,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "玉鸾诏",
+            "book_id": 13497288,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "皇叔借点功德，王妃把符画猛了",
+            "book_id": 1803283,
+            "heat_change": -13
+          },
+          {
+            "title": "窃春恩",
+            "book_id": 13537935,
+            "heat_change": -3
+          },
+          {
+            "title": "侯爷绝嗣？好孕丫鬟又又又是喜脉",
+            "book_id": 12583887,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「宫闱宅斗」《凰命错》上升1位领涨；《玉鸾诏》下滑1位；《皇叔借点功德，王妃把符画猛了》热度-13。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "总裁豪门",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "渣夫逼我假离婚？真离另嫁他悔疯！",
+            "book_id": 13071267,
+            "intro": "小三挺孕肚上门逼宫那天，阮棠枝才知道结婚三年的竹马出轨了！\n保镖压着她跪在季朝霖面前，被他掐着脖颈签下离婚协议。\n“假离婚而已，孩子不能是私生子，等复婚记你名下，反正你也生不了。”\n“离婚期间我不碰你"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "她玩火",
+            "book_id": 12264417,
+            "rank_change": 3
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "她玩火",
+            "book_id": 12264417,
+            "heat_change": 3
+          },
+          {
+            "title": "离婚后她惊艳了世界",
+            "book_id": 222767,
+            "heat_change": -2
+          }
+        ],
+        "summary": "「总裁豪门」《渣夫逼我假离婚？真离另嫁他悔疯！》 掉出榜单；《她玩火》上升3位领涨；《她玩火》热度+3。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古代情缘",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "娇软美人出嫁后",
+            "book_id": 12985077
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「古代情缘」新上榜 《娇软美人出嫁后》。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "年代重生",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "八零寡妇小渔女，海钓养崽赢麻了",
+            "book_id": 13462458,
+            "intro": "【年代+赶海+听懂兽语+随军+双洁+爱国】\n上辈子何小鱼稀里糊涂二嫁给小叔子陈耀祖后，在乡下尽心尽力伺候婆婆和养子，挣钱养家，疾病缠身卧床不起。\n直到临死前才知道这辈子白活了！\n一切都是婆婆和小叔子的"
+          }
+        ],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "穿成九零年代文后妈，靠弹幕致富养女主",
+            "book_id": 13916841,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "带着空间去下乡，生财暴富撩糙汉！",
+            "book_id": 13470801,
+            "heat_change": -1
+          },
+          {
+            "title": "穿成九零年代文后妈，靠弹幕致富养女主",
+            "book_id": 13916841,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「年代重生」《八零寡妇小渔女，海钓养崽赢麻了》 掉出榜单；《穿成九零年代文后妈，靠弹幕致富养女主》下滑2位；《带着空间去下乡，生财暴富撩糙汉！》热度-1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市奇幻",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "家有玄妻，百邪不侵！",
+            "book_id": 11820759
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「都市奇幻」新上榜 《家有玄妻，百邪不侵！》。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "现代悬疑",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "能听见祂心声，我成了警局团宠",
+            "book_id": 14003166,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "能听见祂心声，我成了警局团宠",
+            "book_id": 14003166,
+            "heat_change": -2
+          }
+        ],
+        "summary": "「现代悬疑」《能听见祂心声，我成了警局团宠》下滑1位；《能听见祂心声，我成了警局团宠》热度-2。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "现实生活",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "爹残娘病弟饿哭，六岁福宝赶山养全家",
+            "book_id": 13965717,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "爹残娘病弟饿哭，六岁福宝赶山养全家",
+            "book_id": 13965717,
+            "heat_change": -5
+          }
+        ],
+        "summary": "「现实生活」《爹残娘病弟饿哭，六岁福宝赶山养全家》上升1位领涨；《爹残娘病弟饿哭，六岁福宝赶山养全家》热度-5。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "娱乐明星",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「娱乐明星」榜单结构稳定，无明显变动。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

@@ -8,33 +8,27 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "category": {
     "name": "都市高武",
     "major": "都市",
     "count": 1,
-    "total_heat": 1157000,
+    "total_heat": 1153000,
     "trend": {
       "new_count": 0,
-      "dropped_count": 1,
+      "dropped_count": 0,
       "new_books": [],
-      "dropped_books": [
-        {
-          "title": "高武严父，永远比儿子高五个境界",
-          "book_id": 12565608,
-          "intro": "处在高武世界底层已久的王怀安意外觉醒了【望父成龙】的系统，并且获得了【自己永远比儿子高五个境界】的系统加持，\n从此以后，王怀安开始了培养儿子王腾的培养计划。\n向着儿子疯狂的砸资源，儿子越强，他越强！\n"
-        }
-      ],
+      "dropped_books": [],
       "top_risers": [],
       "top_fallers": [],
       "heat_leaders": [
         {
           "title": "盖世神医",
           "book_id": 195958,
-          "heat_change": -10000
+          "heat_change": -4000
         }
       ],
-      "summary": "「都市高武」《高武严父，永远比儿子高五个境界》 掉出榜单；《盖世神医》热度-10000。",
+      "summary": "「都市高武」《盖世神医》热度-4000。",
       "ai_source": "rule"
     },
     "books": [
@@ -51,17 +45,17 @@
         "minor_id": 219,
         "minor_url": "https://www.qimao.com/shuku/a-203-219-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "947.73万字",
-        "word_count": 9477300,
-        "heat": 1157000,
+        "word_count_text": "948.34万字",
+        "word_count": 9483400,
+        "heat": 1153000,
         "platform_trend": "drop",
         "badge": "蝉联榜首",
         "intro": "任你权势滔天，任你富可敌国，在我面前不要嚣张。\n我是叶秋，能救你的命，也能要你的命！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/68/203050_360x480.jpg?time=1607394498",
-        "latest_chapter": " 第4622章  活神兽！",
-        "updated_at": "2026-12-09 23:41:32",
+        "latest_chapter": " 第4625章  绝境之战（下）",
+        "updated_at": "2026-12-10 20:51:33",
         "rank_change": 0,
-        "heat_change": -10000,
+        "heat_change": -4000,
         "is_new": false,
         "boards_count": 3,
         "stale_update": false,

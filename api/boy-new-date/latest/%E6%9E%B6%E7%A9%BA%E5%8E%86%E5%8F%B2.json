@@ -8,54 +8,53 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "category": {
     "name": "架空历史",
     "major": "历史",
-    "count": 2,
-    "total_heat": 69000,
+    "count": 3,
+    "total_heat": 77000,
     "trend": {
-      "new_count": 0,
-      "dropped_count": 2,
-      "new_books": [],
-      "dropped_books": [
+      "new_count": 1,
+      "dropped_count": 0,
+      "new_books": [
         {
-          "title": "边军悍卒，只杀不渡！",
-          "book_id": 13767711,
-          "intro": "陆青穿越大雍边军，成了身份卑贱的马奴，开局大雪封山，从雪窝子里捡回来一个漂亮老婆。\n本想守着娘子，喂喂马，混口饭吃，安安稳稳过日子。\n奈何边关不太平，北狄铁骑犯境，军中弱肉强食。\n想活命。\n就得拿刀！"
-        },
-        {
-          "title": "开局发配边疆，我杀敌爆经验，君临天下",
-          "book_id": 13719996,
-          "intro": "特种兵宁继勋穿越大靖王朝，稀里糊涂毁了公主清白，他被扣上　“意图刺杀公主”　的罪名，发配北疆死囚营：　那是座有进无回的人间炼狱，死囚命贱如草，要么死于营内私斗，要么填阵战场当炮灰。\n濒死反杀之际，铁血"
+          "title": "状元，诗仙，女帝相好的！",
+          "book_id": 13767324
         }
       ],
-      "top_risers": [
-        {
-          "title": "边关第一杀神",
-          "book_id": 13428687,
-          "rank_change": 2
-        }
-      ],
-      "top_fallers": [],
-      "heat_leaders": [
-        {
-          "title": "边关第一杀神",
-          "book_id": 13428687,
-          "heat_change": 5000
-        },
+      "dropped_books": [],
+      "top_risers": [],
+      "top_fallers": [
         {
           "title": "边关暴雪，绝美青梅求拯救",
           "book_id": 14095146,
-          "heat_change": -2000
+          "rank_change": -8
+        },
+        {
+          "title": "边关第一杀神",
+          "book_id": 13428687,
+          "rank_change": -1
         }
       ],
-      "summary": "「架空历史」《边军悍卒，只杀不渡！》、《开局发配边疆，我杀敌爆经验，君临天下》 掉出榜单；《边关第一杀神》上升2位领涨；《边关第一杀神》热度+5000。",
+      "heat_leaders": [
+        {
+          "title": "边关暴雪，绝美青梅求拯救",
+          "book_id": 14095146,
+          "heat_change": -3000
+        },
+        {
+          "title": "边关第一杀神",
+          "book_id": 13428687,
+          "heat_change": -1000
+        }
+      ],
+      "summary": "「架空历史」新上榜 《状元，诗仙，女帝相好的！》；《边关暴雪，绝美青梅求拯救》下滑8位；《边关暴雪，绝美青梅求拯救》热度-3000。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 4,
+        "rank": 5,
         "title": "边关第一杀神",
         "book_id": 13428687,
         "url": "https://www.qimao.com/shuku/13428687/",
@@ -67,24 +66,24 @@
         "minor_id": 58,
         "minor_url": "https://www.qimao.com/shuku/a-56-58-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "38.01万字",
-        "word_count": 380100,
-        "heat": 49000,
-        "platform_trend": "rise",
+        "word_count_text": "38.56万字",
+        "word_count": 385600,
+        "heat": 48000,
+        "platform_trend": "drop",
         "badge": "",
         "intro": "别人穿越，直接天胡起飞。\n　　而徐虎穿越，直接成了大雍王朝边疆痴傻的戊卒。\n　　天天被同伍士卒欺凌、霸占杀敌的军功不说，还特么睡朝廷赏赐给他的媳妇！\n　　真是叔叔可忍、婶婶不能忍！\n　　徐虎勃然大怒，先杀奸夫再杀淫妇。\n　　别人领兵打仗稳扎稳打，小爷打仗从来不按常理出牌！\n　　什长起步，一路高升。\n　　三头通吃，势力暴涨。\n　　士、农、工、商、军，通通一把抓。\n　　八百玄甲军硬撼北莽七千步卒，三千铁浮屠虐杀两万天狼铁骑。\n　　玉雄关对掏，谁输谁叛军！\n　　手持天龙戟，背负逐日弓，胯下追风马，怀中美佳人。\n　　徐虎横扫蛮夷，被大雍卸麻杀驴，一怒之下率军南下。\n　　可是打进皇宫，看到龙椅上那个与自己有八分相似的男孩时，徐虎有些懵了！\n　　这……\n　　反，还是不反？",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4477/13428687_360x480.jpg?time=1794896087",
-        "latest_chapter": " 第166章  如墙而进，所向披靡！",
-        "updated_at": "2026-12-10 10:02:05",
-        "rank_change": 2,
-        "heat_change": 5000,
+        "latest_chapter": " 第168章  居然被霍帅用鞭子抽了？",
+        "updated_at": "2026-12-11 10:02:04",
+        "rank_change": -1,
+        "heat_change": -1000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
         "category": "架空历史"
       },
       {
-        "rank": 8,
+        "rank": 16,
         "title": "边关暴雪，绝美青梅求拯救",
         "book_id": 14095146,
         "url": "https://www.qimao.com/shuku/14095146/",
@@ -96,18 +95,47 @@
         "minor_id": 58,
         "minor_url": "https://www.qimao.com/shuku/a-56-58-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "17.09万字",
-        "word_count": 170900,
-        "heat": 20000,
+        "word_count_text": "17.71万字",
+        "word_count": 177100,
+        "heat": 17000,
         "platform_trend": "drop",
         "badge": "",
         "intro": "21世纪最强兵王魂穿大曜王朝，成了一名边军的窝囊士卒。\n恰逢百年罕见的雪灾，胡奴南下侵袭。\n林安面对胡人的威胁，上级的压榨，可以杀人的雪灾中。\n以铁血手腕，杀胡人，整顿边军军纪，将一盘散沙的边军，训成了一群嗷嗷叫的狼。\n当天下权柄尽在他的掌握中时，他对天下人说：当时，我只是想带着自己的女人，活下来，真的。",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4699/14095146_360x480.jpg?time=1794902548",
-        "latest_chapter": " 第80章  与狗争食",
-        "updated_at": "2026-12-10 00:01:05",
-        "rank_change": 0,
-        "heat_change": -2000,
+        "latest_chapter": " 第83章  夺命追击",
+        "updated_at": "2026-12-10 21:40:05",
+        "rank_change": -8,
+        "heat_change": -3000,
         "is_new": false,
+        "boards_count": 1,
+        "stale_update": false,
+        "category": "架空历史"
+      },
+      {
+        "rank": 19,
+        "title": "状元，诗仙，女帝相好的！",
+        "book_id": 13767324,
+        "url": "https://www.qimao.com/shuku/13767324/",
+        "author": "张正经",
+        "author_url": "https://www.qimao.com/zuozhe/%E5%BC%A0%E6%AD%A3%E7%BB%8F_14/",
+        "major": "历史",
+        "minor": "架空历史",
+        "major_id": 56,
+        "minor_id": 58,
+        "minor_url": "https://www.qimao.com/shuku/a-56-58-a-a-a-a-click-1/",
+        "status": "连载中",
+        "word_count_text": "24.45万字",
+        "word_count": 244500,
+        "heat": 12000,
+        "platform_trend": "rise",
+        "badge": "",
+        "intro": "大学生沈贞穿越成安国公世子，本该享尽荣华，　可他刚一睁眼，却发现自己已半只脚踩进了鬼门关。\n爷爷满朝政敌，前身却偏偏买了个进士！\n当着皇帝的面殿试，不是风光无限，而是杀机临门！\n满城都在等着看他掉脑袋，可谁都没想到，这个人人看不起的纨绔世子，竟从一场诗会开始，步步翻盘！\n诗词惊世，文章镇国，权谋入局，搅动天下风云！\n女帝惊呼：“状元是你，秀衣门少主是你，就连反贼头目都是你相好的，说，还有什么瞒着朕的？”",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4590/13767324_360x480.jpg?time=1792145502",
+        "latest_chapter": " 第99章  娘炮小皇帝",
+        "updated_at": "2026-12-11 16:11:03",
+        "rank_change": 0,
+        "heat_change": 0,
+        "is_new": true,
         "boards_count": 1,
         "stale_update": false,
         "category": "架空历史"

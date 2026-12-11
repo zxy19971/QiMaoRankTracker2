@@ -8,31 +8,38 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "category": {
     "name": "现实生活",
     "major": "现代言情",
     "count": 1,
-    "total_heat": 6,
+    "total_heat": 1,
     "trend": {
-      "new_count": 1,
+      "new_count": 0,
       "dropped_count": 0,
-      "new_books": [
+      "new_books": [],
+      "dropped_books": [],
+      "top_risers": [
         {
           "title": "爹残娘病弟饿哭，六岁福宝赶山养全家",
-          "book_id": 13965717
+          "book_id": 13965717,
+          "rank_change": 1
         }
       ],
-      "dropped_books": [],
-      "top_risers": [],
       "top_fallers": [],
-      "heat_leaders": [],
-      "summary": "「现实生活」新上榜 《爹残娘病弟饿哭，六岁福宝赶山养全家》。",
+      "heat_leaders": [
+        {
+          "title": "爹残娘病弟饿哭，六岁福宝赶山养全家",
+          "book_id": 13965717,
+          "heat_change": -5
+        }
+      ],
+      "summary": "「现实生活」《爹残娘病弟饿哭，六岁福宝赶山养全家》上升1位领涨；《爹残娘病弟饿哭，六岁福宝赶山养全家》热度-5。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 20,
+        "rank": 19,
         "title": "爹残娘病弟饿哭，六岁福宝赶山养全家",
         "book_id": 13965717,
         "url": "https://www.qimao.com/shuku/13965717/",
@@ -44,18 +51,18 @@
         "minor_id": 274,
         "minor_url": "https://www.qimao.com/shuku/a-1-274-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "25.37万字",
-        "word_count": 253700,
-        "heat": 6,
+        "word_count_text": "26.99万字",
+        "word_count": 269900,
+        "heat": 1,
         "platform_trend": "rise",
         "badge": "",
         "intro": "【萌娃】【赶山】【福宝】【种田致富】【团宠温情】\n父亲工伤断腿急需巨额手术费，母亲产后虚弱卧床，双胞胎弟弟饿得嗷嗷直哭，奶粉罐彻底见底！\n面对即将家破人亡的绝境，七十岁奶奶绝望瘫软，六岁的小云朵却默默抹去眼泪。\n她穿上破草鞋，背起比自己还高的旧竹篓，提起生锈小药锄，一头扎进了凶险莫测的荒山！\n全村人都笑她不知死活，断言她半天就得哭着爬回来。\n可谁也没想到，小短腿一滑，竟一屁股坐出漫山遍野的极品红托竹荪！再一挪脚，连几十年难得一见的老山鸡枞王都乖乖垫在她屁股底下！\n老猎户看傻了，村民们眼红了！\n小小的肩膀扛起整个家，从换奶粉到包圆手术费，六岁福宝赶山逆天改命，带着濒死全家一路暴富！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4656/13965717_360x480.jpg?time=1793675802",
-        "latest_chapter": " 第108章  抱出大腿粗老葛，转头遭骨折价",
-        "updated_at": "2026-12-09 20:11:03",
-        "rank_change": 0,
-        "heat_change": 0,
-        "is_new": true,
+        "latest_chapter": " 第114章  刚到鉴定窗口，省城律师反咬一口",
+        "updated_at": "2026-12-11 15:53:03",
+        "rank_change": 1,
+        "heat_change": -5,
+        "is_new": false,
         "boards_count": 1,
         "stale_update": false,
         "category": "现实生活"

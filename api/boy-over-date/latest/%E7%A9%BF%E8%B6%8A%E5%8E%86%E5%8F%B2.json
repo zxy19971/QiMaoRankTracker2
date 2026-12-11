@@ -8,12 +8,12 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "category": {
     "name": "穿越历史",
     "major": "历史",
     "count": 1,
-    "total_heat": 81000,
+    "total_heat": 84000,
     "trend": {
       "new_count": 0,
       "dropped_count": 0,
@@ -25,10 +25,10 @@
         {
           "title": "我率秦军三百万，为秦续命万万年",
           "book_id": 9464730,
-          "heat_change": 5000
+          "heat_change": 3000
         }
       ],
-      "summary": "「穿越历史」《我率秦军三百万，为秦续命万万年》热度+5000。",
+      "summary": "「穿越历史」《我率秦军三百万，为秦续命万万年》热度+3000。",
       "ai_source": "rule"
     },
     "books": [
@@ -47,7 +47,7 @@
         "status": "已完结",
         "word_count_text": "246.86万字",
         "word_count": 2468600,
-        "heat": 81000,
+        "heat": 84000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "开局身陷囹圄，投胎成祖龙之子，扶苏。\n非但不悲，反而喜上心头。\n三十万戍边大军，尽在掌握中。\n到那时，挥三十万大军直奔咸阳，杀入章台宫，以清君侧。\n檄文昭告天下，胡亥受阉人蛊惑，我扶苏才是正统。\n大秦，非二世而亡！\n平百越，战匈奴，杀胡蛮，横扫九州，扫平世界！\n使天下，真正的书同文，车同轨，肤同黄！\n日月所照，皆归秦土！\n粉丝群：902222695。",
@@ -55,7 +55,7 @@
         "latest_chapter": " 第1134章  山海不负，感谢相逢",
         "updated_at": "2026-12-04 00:55:09",
         "rank_change": 0,
-        "heat_change": 5000,
+        "heat_change": 3000,
         "is_new": false,
         "boards_count": 1,
         "stale_update": true,
