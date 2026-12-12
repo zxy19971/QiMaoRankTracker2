@@ -8,38 +8,38 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "category": {
     "name": "穿越历史",
     "major": "历史",
     "count": 1,
-    "total_heat": 25000,
+    "total_heat": 28000,
     "trend": {
       "new_count": 0,
       "dropped_count": 0,
       "new_books": [],
       "dropped_books": [],
-      "top_risers": [
+      "top_risers": [],
+      "top_fallers": [
         {
           "title": "大秦悍卒，从贱奴到横扫六国！",
           "book_id": 14030451,
-          "rank_change": 5
+          "rank_change": -1
         }
       ],
-      "top_fallers": [],
       "heat_leaders": [
         {
           "title": "大秦悍卒，从贱奴到横扫六国！",
           "book_id": 14030451,
-          "heat_change": 8000
+          "heat_change": 3000
         }
       ],
-      "summary": "「穿越历史」《大秦悍卒，从贱奴到横扫六国！》上升5位领涨；《大秦悍卒，从贱奴到横扫六国！》热度+8000。",
+      "summary": "「穿越历史」《大秦悍卒，从贱奴到横扫六国！》下滑1位；《大秦悍卒，从贱奴到横扫六国！》热度+3000。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 8,
+        "rank": 9,
         "title": "大秦悍卒，从贱奴到横扫六国！",
         "book_id": 14030451,
         "url": "https://www.qimao.com/shuku/14030451/",
@@ -51,17 +51,17 @@
         "minor_id": 57,
         "minor_url": "https://www.qimao.com/shuku/a-56-57-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "14.09万字",
-        "word_count": 140900,
-        "heat": 25000,
+        "word_count_text": "14.55万字",
+        "word_count": 145500,
+        "heat": 28000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "开局被奸计陷害！？\n身为前世最传奇的运动员，秦锐来到尚未统一天下的大秦，身份是最卑贱的贱奴。\n结果被陷害私通！死罪！\n怂？逃？认命？\n不！\n贱奴出身又如何？\n就是干！\n杀人夺身，降服女将！\n横扫六国，一统天下！\n我就是要一步一步一步登到最高！\n六国王妃皆入我手！\n天下权柄尽在我身！\n贱奴，也能称王！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4677/14030451_360x480.jpg?time=1795083460",
-        "latest_chapter": " 第64章  热气球，人能飞！",
-        "updated_at": "2026-12-10 19:20:04",
-        "rank_change": 5,
-        "heat_change": 8000,
+        "latest_chapter": " 第66章  王妃要倚靠",
+        "updated_at": "2026-12-11 21:07:04",
+        "rank_change": -1,
+        "heat_change": 3000,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,

@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-12",
+  "board": "girl-over-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 1,
+    "dropped_count": 1,
+    "avg_heat": 119800,
+    "total_heat": 2396000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "总裁豪门",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "惯坏她",
+            "book_id": 10034568
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "八年冷淡你提离婚，我签字你疯什么",
+            "book_id": 2067317,
+            "intro": "怀孕25周，容姝在产检时撞见丈夫出轨。\n她身形肥胖，样貌粗俗，艰难地捧着肚子，被丈夫年轻漂亮的情人称呼为阿姨，当众被丈夫厌弃。\n可她和盛廷琛的第一次见面，也是风光无限受人追捧的存在。\n认定她爬床上位的"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "分手六年，贺律师又沦陷了",
+            "book_id": 2094083,
+            "rank_change": 4
+          },
+          {
+            "title": "大佬归来，假千金她不装了",
+            "book_id": 1699328,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "他的瘾",
+            "book_id": 1814440,
+            "rank_change": -3
+          },
+          {
+            "title": "深情失控，他服软低哄别离婚",
+            "book_id": 2016334,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "他的瘾",
+            "book_id": 1814440,
+            "heat_change": -24000
+          },
+          {
+            "title": "第五年重逢，驰先生再度失控",
+            "book_id": 2072940,
+            "heat_change": -20000
+          },
+          {
+            "title": "分手六年，贺律师又沦陷了",
+            "book_id": 2094083,
+            "heat_change": 17000
+          }
+        ],
+        "summary": "「总裁豪门」新上榜 《惯坏她》；《八年冷淡你提离婚，我签字你疯什么》 掉出榜单；《分手六年，贺律师又沦陷了》上升4位领涨；《他的瘾》下滑3位；《他的瘾》热度-24000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "宫闱宅斗",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "第一凤女",
+            "book_id": 1803136,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "凤池生春",
+            "book_id": 1830569,
+            "heat_change": -17000
+          },
+          {
+            "title": "被逼自刎，嫡女重生撕婚书覆皇朝",
+            "book_id": 2074363,
+            "heat_change": -12000
+          },
+          {
+            "title": "裂春风",
+            "book_id": 10024089,
+            "heat_change": -11000
+          }
+        ],
+        "summary": "「宫闱宅斗」《第一凤女》上升1位领涨；《凤池生春》热度-17000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "年代重生",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "大院来了个带空间的小萌宝",
+            "book_id": 10152036,
+            "rank_change": -2
+          },
+          {
+            "title": "小娇媳要随军，禁欲指挥官心慌慌",
+            "book_id": 1952077,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "小娇媳要随军，禁欲指挥官心慌慌",
+            "book_id": 1952077,
+            "heat_change": -8000
+          },
+          {
+            "title": "大院来了个带空间的小萌宝",
+            "book_id": 10152036,
+            "heat_change": -5000
+          }
+        ],
+        "summary": "「年代重生」《大院来了个带空间的小萌宝》下滑2位；《小娇媳要随军，禁欲指挥官心慌慌》热度-8000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "玄幻仙侠",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "第一瞳术师",
+            "book_id": 215243,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "第一瞳术师",
+            "book_id": 215243,
+            "heat_change": -2000
+          }
+        ],
+        "summary": "「玄幻仙侠」《第一瞳术师》上升1位领涨；《第一瞳术师》热度-2000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市奇幻",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "阴当",
+            "book_id": 1979356,
+            "heat_change": -3000
+          }
+        ],
+        "summary": "「都市奇幻」《阴当》热度-3000。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

@@ -8,55 +8,38 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "category": {
     "name": "都市高武",
     "major": "都市",
     "count": 3,
-    "total_heat": 168000,
+    "total_heat": 294000,
     "trend": {
       "new_count": 0,
-      "dropped_count": 1,
+      "dropped_count": 0,
       "new_books": [],
-      "dropped_books": [
-        {
-          "title": "离婚后，总裁姐姐非要嫁给我",
-          "book_id": 14316009,
-          "intro": "软弱被人欺，贫穷抬不起头，自从那晚跟美女总裁一夜风情之后，让他踏上了人生巅峰，黑道大佬，世家豪门皆被他踩在脚下，高冷总裁，豪门千金接踵而来，只为目睹这位傲世强者的霸气风姿！"
-        }
-      ],
-      "top_risers": [
+      "dropped_books": [],
+      "top_risers": [],
+      "top_fallers": [
         {
           "title": "步步登峰：从救下美女总裁开始！",
           "book_id": 13558608,
-          "rank_change": 4
-        }
-      ],
-      "top_fallers": [
-        {
-          "title": "我医武双绝，体内有尊神农鼎",
-          "book_id": 13674141,
           "rank_change": -1
         }
       ],
       "heat_leaders": [
         {
-          "title": "步步登峰：从救下美女总裁开始！",
-          "book_id": 13558608,
-          "heat_change": 2000
-        },
-        {
           "title": "诡异降临：离婚后无我镇命，她全家慌了",
           "book_id": 13734438,
-          "heat_change": -1000
+          "heat_change": 129000
         },
         {
           "title": "我医武双绝，体内有尊神农鼎",
           "book_id": 13674141,
-          "heat_change": -1000
+          "heat_change": -3000
         }
       ],
-      "summary": "「都市高武」《离婚后，总裁姐姐非要嫁给我》 掉出榜单；《步步登峰：从救下美女总裁开始！》上升4位领涨；《我医武双绝，体内有尊神农鼎》下滑1位；《步步登峰：从救下美女总裁开始！》热度+2000。",
+      "summary": "「都市高武」《步步登峰：从救下美女总裁开始！》下滑1位；《诡异降临：离婚后无我镇命，她全家慌了》热度+129000。",
       "ai_source": "rule"
     },
     "books": [
@@ -73,19 +56,19 @@
         "minor_id": 219,
         "minor_url": "https://www.qimao.com/shuku/a-203-219-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "32.29万字",
-        "word_count": 322900,
-        "heat": 103000,
-        "platform_trend": "drop",
+        "word_count_text": "33.14万字",
+        "word_count": 331400,
+        "heat": 232000,
+        "platform_trend": "rise",
         "badge": "蝉联榜首",
         "intro": "林轩受父亲之命，剥离自身地魂封于婚书内，为妻子秦若雪镇命三年。\n最终却被秦若雪嫌弃是个傻子，选择烧毁婚书，与他离婚，打算另寻新欢。\n婚书焚，地魂归，神智现。\n林轩走得干脆，没有一丝留恋。\n就在当晚，秦若雪在去找新欢的电梯上遭遇诡异袭击，秦家上下才知晓她离婚之事，举家惶恐！\n同时，林轩推开镇阴司尘封三年的大门，瞬间引得诸方势力震动！\n自那日开始。\n华国各地怪事频发，废弃多年的旧小学里夜里为何有唱戏声，偏远村落又为何全村人一夜之间消失无踪，翻涌江面下那双灯笼大小的眼睛又是何物之眸？\n顶流女星邀他同床驱邪，高岭之花女总裁甘愿侍奉左右，百年女鬼为仆，千年狐妖为婢。\n而林轩行事只遵循一个法则。\n镇压天下阴邪，司掌人间正义！\n在此途中，他也一点点揭开诡异降临人间的秘辛，母亲的真实身份，最终窥得镇阴司隐藏最深的秘密！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4579/13734438_360x480.jpg?time=1792047717",
-        "latest_chapter": " 第153章  寻护体神祇的来源",
-        "updated_at": "2026-12-10 23:45:03",
+        "latest_chapter": " 第157章  老祖解惑",
+        "updated_at": "2026-12-12 18:32:04",
         "rank_change": 0,
-        "heat_change": -1000,
+        "heat_change": 129000,
         "is_new": false,
-        "boards_count": 1,
+        "boards_count": 2,
         "stale_update": false,
         "category": "都市高武"
       },
@@ -102,24 +85,24 @@
         "minor_id": 219,
         "minor_url": "https://www.qimao.com/shuku/a-203-219-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "27.25万字",
-        "word_count": 272500,
-        "heat": 47000,
+        "word_count_text": "27.67万字",
+        "word_count": 276700,
+        "heat": 44000,
         "platform_trend": "drop",
         "badge": "",
         "intro": "半月前，我是修罗杀神，令暗黑界闻风丧胆。\n半月后，我医武双绝，体内封印上古神农鼎，本想低调做个业务员，却引无数女神竞折腰。\n神农鼎出，万毒化引，生死人肉白骨，古医世家跪地称祖。\n神农鼎落，杀气吞天，碾碎万千强者，古武宗门俯首称臣。\n直到神农鼎第九层解封，我才发现，鼎中封印的不止是神药……",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4559/13674141_360x480.jpg?time=1791784506",
-        "latest_chapter": " 第130章  罢免慕知微？让秦锋一无所有？",
-        "updated_at": "2026-12-11 09:24:03",
-        "rank_change": -1,
-        "heat_change": -1000,
+        "latest_chapter": " 第132章  暗中密谋？陆家上门！",
+        "updated_at": "2026-12-12 10:10:03",
+        "rank_change": 0,
+        "heat_change": -3000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
         "category": "都市高武"
       },
       {
-        "rank": 12,
+        "rank": 13,
         "title": "步步登峰：从救下美女总裁开始！",
         "book_id": 13558608,
         "url": "https://www.qimao.com/shuku/13558608/",
@@ -131,17 +114,17 @@
         "minor_id": 219,
         "minor_url": "https://www.qimao.com/shuku/a-203-219-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "34.35万字",
-        "word_count": 343500,
+        "word_count_text": "34.82万字",
+        "word_count": 348200,
         "heat": 18000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "夏凡省吃俭用凑齐彩礼首付，就等和相恋多年的女友领证成家。\n结果没等来婚期，先等来了八年感情的潦草收场，真心尽数喂了狗！\n可也就是那一夜，他的人生开了挂！\n没人知道他身上藏着什么秘密，只知道从前那个穷小子，渐渐变成了最不能惹的人！\n昔日踩低他的人纷纷赔笑脸，曾经高不可攀的权贵争相攀附。\n有人说他撞了大运，有人说他本就是高人隐世。\n只有夏凡清楚，这都市浮沉里，财富、地位、美人都不过是附赠品。\n拥有一身旁人想都不敢想的通天本事，他的辉煌人生，现在才刚刚开始！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4520/13558608_360x480.jpg?time=1790927093",
-        "latest_chapter": " 第148章  什么五百块？",
-        "updated_at": "2026-12-10 20:12:03",
-        "rank_change": 4,
-        "heat_change": 2000,
+        "latest_chapter": " 第150章  碰上这么个舅妈，换谁能忍？",
+        "updated_at": "2026-12-11 20:12:04",
+        "rank_change": -1,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,

@@ -8,43 +8,49 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "category": {
     "name": "都市高手",
     "major": "都市",
     "count": 2,
-    "total_heat": 32000,
+    "total_heat": 38000,
     "trend": {
-      "new_count": 1,
+      "new_count": 0,
       "dropped_count": 0,
-      "new_books": [
-        {
-          "title": "女神总裁的绝品大保安",
-          "book_id": 14216466
-        }
-      ],
+      "new_books": [],
       "dropped_books": [],
       "top_risers": [
         {
-          "title": "医武狂龙：美女总裁非我不嫁",
-          "book_id": 13716609,
-          "rank_change": 3
+          "title": "女神总裁的绝品大保安",
+          "book_id": 14216466,
+          "rank_change": 2
         }
       ],
-      "top_fallers": [],
+      "top_fallers": [
+        {
+          "title": "医武狂龙：美女总裁非我不嫁",
+          "book_id": 13716609,
+          "rank_change": -1
+        }
+      ],
       "heat_leaders": [
         {
           "title": "医武狂龙：美女总裁非我不嫁",
           "book_id": 13716609,
           "heat_change": 3000
+        },
+        {
+          "title": "女神总裁的绝品大保安",
+          "book_id": 14216466,
+          "heat_change": 3000
         }
       ],
-      "summary": "「都市高手」新上榜 《女神总裁的绝品大保安》；《医武狂龙：美女总裁非我不嫁》上升3位领涨；《医武狂龙：美女总裁非我不嫁》热度+3000。",
+      "summary": "「都市高手」《女神总裁的绝品大保安》上升2位领涨；《医武狂龙：美女总裁非我不嫁》下滑1位；《医武狂龙：美女总裁非我不嫁》热度+3000。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 9,
+        "rank": 10,
         "title": "医武狂龙：美女总裁非我不嫁",
         "book_id": 13716609,
         "url": "https://www.qimao.com/shuku/13716609/",
@@ -56,16 +62,16 @@
         "minor_id": 220,
         "minor_url": "https://www.qimao.com/shuku/a-203-220-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "36.87万字",
-        "word_count": 368700,
-        "heat": 20000,
+        "word_count_text": "37.61万字",
+        "word_count": 376100,
+        "heat": 23000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "“昨晚的事烂在肚子里，这一百万拿着滚！”\n国际暗黑界至高主宰、天医门传人陈玄遭逢背叛身中奇毒，隐姓埋名归国，开局却在酒店被中药的冰山女总裁白清宵强行扑倒！\n为寻极阴宝物与百年灵药压制残毒，他转身入职天元集团，成了女总裁手下一名月薪十万的看门小保安。\n他本想低调养伤，奈何总有不长眼的蝼蚁跳出来找死！假神医招摇撞骗？一巴掌扇飞！豪门大少带百人堵门？谈笑间灰飞烟灭，反手勒索百亿巨资！暗网十亿美金悬赏？杀手头目见他当场吓尿下跪！\n省城武王、苗疆邪修、隐世古族、境外叛徒接踵而至。\n陈玄叼着烟，拎着黑漆棺材一路横推：“我这人最讲道理，你们是自己躺进去，还是我帮你们体面？”\n当阎罗马甲彻底曝光，全球震颤，众美环绕，谁敢不服？",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4573/13716609_360x480.jpg?time=1794388771",
-        "latest_chapter": " 第136章  三个老顽固拦路？一扫把抽醒你们！",
-        "updated_at": "2026-12-10 23:02:03",
-        "rank_change": 3,
+        "latest_chapter": " 第139章  想打我贴身女奴的主意，一巴掌全扇飞！",
+        "updated_at": "2026-12-12 15:30:03",
+        "rank_change": -1,
         "heat_change": 3000,
         "is_new": false,
         "boards_count": 2,
@@ -73,7 +79,7 @@
         "category": "都市高手"
       },
       {
-        "rank": 20,
+        "rank": 18,
         "title": "女神总裁的绝品大保安",
         "book_id": 14216466,
         "url": "https://www.qimao.com/shuku/14216466/",
@@ -85,18 +91,18 @@
         "minor_id": 220,
         "minor_url": "https://www.qimao.com/shuku/a-203-220-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "11.89万字",
-        "word_count": 118900,
-        "heat": 12000,
+        "word_count_text": "12.3万字",
+        "word_count": 123000,
+        "heat": 15000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "落魄富二代陈绍因体质特殊，被家族遗弃。\n临死之际，遇到同样体质特殊的美女总裁苏晚晴。\n二人阴差阳错......\n互补成功，\n陈绍从此走向人生巅峰。\n苏晚晴：“管好你的嘴！”\n林雪儿：“去，没羞没燥的。”\n徐菲：“就你最猴急了！”\n“......”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4739/14216466_360x480.jpg?time=1794800243",
-        "latest_chapter": " 第50章  亲人背刺！高傲大小姐神志全乱",
-        "updated_at": "2026-12-10 23:38:02",
-        "rank_change": 0,
-        "heat_change": 0,
-        "is_new": true,
+        "latest_chapter": " 第52章  大小姐偷亲定终身，冷艳总裁光脚寻夫",
+        "updated_at": "2026-12-11 22:55:03",
+        "rank_change": 2,
+        "heat_change": 3000,
+        "is_new": false,
         "boards_count": 1,
         "stale_update": false,
         "category": "都市高手"

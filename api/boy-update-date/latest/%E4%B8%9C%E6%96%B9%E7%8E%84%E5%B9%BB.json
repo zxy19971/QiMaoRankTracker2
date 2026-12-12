@@ -8,59 +8,59 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "category": {
     "name": "东方玄幻",
     "major": "玄幻奇幻",
     "count": 6,
-    "total_heat": 20,
+    "total_heat": 14,
     "trend": {
-      "new_count": 2,
+      "new_count": 1,
       "dropped_count": 1,
       "new_books": [
         {
-          "title": "九阴九阳",
-          "book_id": 2063605
-        },
-        {
-          "title": "开局自曝系统，家族助我娶妻成仙！",
-          "book_id": 12138936
+          "title": "妻为夫纲三百条？真当本圣子舔狗呀！",
+          "book_id": 13455348
         }
       ],
       "dropped_books": [
         {
-          "title": "妻为夫纲三百条？真当本圣子舔狗呀！",
-          "book_id": 13455348,
-          "intro": "【美人们好香】+【猛猛重振夫威】+【我的圣体真无敌】\n陆尘魂穿玄天宗圣子，迎娶宗门第一美人儿！\n他本以为是天胡开局，岂料大婚之夜却被妻子楚灵汐拒绝亲热？\n还要约法三百条，以控夫纲！\n陆尘这才知道，楚灵"
+          "title": "开局自曝系统，家族助我娶妻成仙！",
+          "book_id": 12138936,
+          "intro": "姜无痕穿越成为帝族姜家的帝子，开局却面对破鞋白月光退婚？\n“我接受你的礼物，不代表我喜欢你！”\n面对逆天言论，他选择重拳出击！\n怒斩狗男女，并反手迎娶了她评分96的36D庶女堂姐！\n自此，姜无痕开启了"
         }
       ],
-      "top_risers": [
-        {
-          "title": "吞天神体",
-          "book_id": 1880008,
-          "rank_change": 2
-        },
-        {
-          "title": "鸿蒙霸体诀",
-          "book_id": 1655407,
-          "rank_change": 1
-        }
-      ],
+      "top_risers": [],
       "top_fallers": [
+        {
+          "title": "九阴九阳",
+          "book_id": 2063605,
+          "rank_change": -3
+        },
         {
           "title": "吞噬九重天",
           "book_id": 1655967,
+          "rank_change": -1
+        },
+        {
+          "title": "吞天神体",
+          "book_id": 1880008,
           "rank_change": -1
         }
       ],
       "heat_leaders": [
         {
+          "title": "九阴九阳",
+          "book_id": 2063605,
+          "heat_change": -10
+        },
+        {
           "title": "吞天神体",
           "book_id": 1880008,
-          "heat_change": 2
+          "heat_change": -1
         }
       ],
-      "summary": "「东方玄幻」新上榜 《九阴九阳》、《开局自曝系统，家族助我娶妻成仙！》；《妻为夫纲三百条？真当本圣子舔狗呀！》 掉出榜单；《吞天神体》上升2位领涨；《吞噬九重天》下滑1位；《吞天神体》热度+2。",
+      "summary": "「东方玄幻」新上榜 《妻为夫纲三百条？真当本圣子舔狗呀！》；《开局自曝系统，家族助我娶妻成仙！》 掉出榜单；《九阴九阳》下滑3位；《九阴九阳》热度-10。",
       "ai_source": "rule"
     },
     "books": [
@@ -77,15 +77,15 @@
         "minor_id": 37,
         "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "672万字",
-        "word_count": 6720000,
+        "word_count_text": "674.07万字",
+        "word_count": 6740700,
         "heat": 0,
         "platform_trend": "",
         "badge": "",
         "intro": "【爽文+无敌+专干天命之子+行事无所顾忌】\n帝族一怒，浮尸亿万里！\n欺我儿背后无人是吧，那本帝今天就让你们的九族死个一干二净！！！\n陈稳刚穿越就陷入必死之局，反手觉醒最强体质混沌序列体，外加金手指天命大熔炉。\n你是荒古圣体，来自天命帝族？\n桀桀桀，给老子熔了他！\n你是万世重生者，来自始皇一族？\n桀桀桀，再老子熔了他！\n你是系统拥有者，来自荒古世家？\n桀桀桀，来嘛，来嘛，全都是老子的……\n我管你来自什么势力，管你拥有什么金手指，统统都得成为我变强的养分。\n比个人实力？不好意思，我直接开挂。\n比背景？那更不好意思了。\n我的父族是天命帝族，我的母族还是天命帝族。\n我哥是元始暴君，一双暴龙手可杀穿万古禁地。\n我姐是红狱女王，一人一枪可镇杀百万异域外敌。\n从这一刻开始，我陈稳要一步一步走到最高！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/654/1960135_360x480.jpg?time=1742464871",
-        "latest_chapter": " 第2559章  杀上借命一族，滚出来受死",
-        "updated_at": "2026-12-10 23:57:21",
+        "latest_chapter": " 第2567章  天狼帮来人，陈稳麻烦大了",
+        "updated_at": "2026-12-12 15:17:21",
         "rank_change": 0,
         "heat_change": 0,
         "is_new": false,
@@ -94,7 +94,7 @@
         "category": "东方玄幻"
       },
       {
-        "rank": 11,
+        "rank": 12,
         "title": "吞噬九重天",
         "book_id": 1655967,
         "url": "https://www.qimao.com/shuku/1655967/",
@@ -106,15 +106,15 @@
         "minor_id": 37,
         "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "1186.98万字",
-        "word_count": 11869800,
+        "word_count_text": "1188.46万字",
+        "word_count": 11884600,
         "heat": 1,
         "platform_trend": "drop",
         "badge": "",
         "intro": "【传统玄幻：杀伐果断+大帝+剑道+神魔煅体+神念师……】\n少年许辰，遭逢背叛，险些惨死之时，天帝殿现，一朝传承，逆天改命！\n帝阶武学，信手捏来。\n……\n世间一直有天帝殿的传说。\n殿中有绝世大帝传承。\n镇古绝今的噬天大帝。\n《吞噬帝诀》，噬天噬地噬万物，练至大成，连大道都可吞噬。\n战天斗地的战天大帝。\n《战天诀》，天战斗地，盖世无敌，练到大成，战力提升256倍，拳破寰宇，弹指灭星辰。\n气吞寰宇的黄泉大帝。\n惊才绝艳的虚空大帝。\n……",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/91/272776_360x480.jpg?time=1689643974",
-        "latest_chapter": " 第4331章  林长峰心态崩了，强势击败！",
-        "updated_at": "2026-12-11 13:47:31",
+        "latest_chapter": " 第4336章  试探，真正手段！",
+        "updated_at": "2026-12-12 14:37:30",
         "rank_change": -1,
         "heat_change": 0,
         "is_new": false,
@@ -123,7 +123,7 @@
         "category": "东方玄幻"
       },
       {
-        "rank": 13,
+        "rank": 14,
         "title": "吞天神体",
         "book_id": 1880008,
         "url": "https://www.qimao.com/shuku/1880008/",
@@ -135,17 +135,17 @@
         "minor_id": 37,
         "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "472.93万字",
-        "word_count": 4729300,
-        "heat": 2,
-        "platform_trend": "rise",
+        "word_count_text": "473.83万字",
+        "word_count": 4738300,
+        "heat": 1,
+        "platform_trend": "drop",
         "badge": "",
         "intro": "【传统玄幻】【杀伐果断】【热血】【剑修】【微群像】\n秦云意外开启太古封神殿，遇到绝色神女，被迫重铸吞天神脉。\n世间万物，皆可吞噬为自身所用。\n天道？\n一样吞噬！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/625/1872928_360x480.jpg?time=1774947942",
-        "latest_chapter": " 第2105章  你得随我们回玄魔族！（加更第三章）",
-        "updated_at": "2026-12-11 09:11:18",
-        "rank_change": 2,
-        "heat_change": 2,
+        "latest_chapter": " 第2109章  两位元识强者！",
+        "updated_at": "2026-12-12 00:11:19",
+        "rank_change": -1,
+        "heat_change": -1,
         "is_new": false,
         "boards_count": 3,
         "stale_update": false,
@@ -153,6 +153,35 @@
       },
       {
         "rank": 15,
+        "title": "妻为夫纲三百条？真当本圣子舔狗呀！",
+        "book_id": 13455348,
+        "url": "https://www.qimao.com/shuku/13455348/",
+        "author": "苗苗这小妞儿",
+        "author_url": "https://www.qimao.com/zuozhe/%E8%8B%97%E8%8B%97%E8%BF%99%E5%B0%8F%E5%A6%9E%E5%84%BF_14/",
+        "major": "玄幻奇幻",
+        "minor": "东方玄幻",
+        "major_id": 202,
+        "minor_id": 37,
+        "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
+        "status": "连载中",
+        "word_count_text": "34.22万字",
+        "word_count": 342200,
+        "heat": 8,
+        "platform_trend": "rise",
+        "badge": "",
+        "intro": "【美人们好香】+【猛猛重振夫威】+【我的圣体真无敌】\n陆尘魂穿玄天宗圣子，迎娶宗门第一美人儿！\n他本以为是天胡开局，岂料大婚之夜却被妻子楚灵汐拒绝亲热？\n还要约法三百条，以控夫纲！\n陆尘这才知道，楚灵汐心里一直住着她的白月光大师兄，欲为他守身如玉！\n面对如此T0小仙女，陆尘直接不干了!\n“退聘礼！”\n“不退！”\n陆尘一巴掌扇过去！\n“好家伙，真当本圣子是舔狗呀？既然你不退聘，那就以身相偿吧......”",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4486/13455348_360x480.jpg?time=1793890842",
+        "latest_chapter": " 第152章  大劫将至？福兮祸兮？（三更）",
+        "updated_at": "2026-12-12 17:14:02",
+        "rank_change": 0,
+        "heat_change": 0,
+        "is_new": true,
+        "boards_count": 1,
+        "stale_update": false,
+        "category": "东方玄幻"
+      },
+      {
+        "rank": 16,
         "title": "鸿蒙霸体诀",
         "book_id": 1655407,
         "url": "https://www.qimao.com/shuku/1655407/",
@@ -164,16 +193,16 @@
         "minor_id": 37,
         "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "1081.46万字",
-        "word_count": 10814600,
+        "word_count_text": "1082.12万字",
+        "word_count": 10821200,
         "heat": 1,
-        "platform_trend": "rise",
+        "platform_trend": "drop",
         "badge": "",
         "intro": "十万年前，九位风姿卓绝，独断万古的女帝，妖后，被封印于鸿蒙金塔之中。\n十万年后，少年萧诺，被家族迫害，沦为弃子。阴差阳错之下，开启鸿蒙金塔，修炼霸体神诀，成就无上神体。\n自此诸天仙魔，皆将烟消云散。",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/91/270336_1659697789_360x480.jpg",
-        "latest_chapter": " 第3943章  送宝",
-        "updated_at": "2026-12-11 11:41:29",
-        "rank_change": 1,
+        "latest_chapter": " 第3946章  姬家，姬楚文",
+        "updated_at": "2026-12-12 01:51:30",
+        "rank_change": -1,
         "heat_change": 0,
         "is_new": false,
         "boards_count": 3,
@@ -181,7 +210,7 @@
         "category": "东方玄幻"
       },
       {
-        "rank": 17,
+        "rank": 20,
         "title": "九阴九阳",
         "book_id": 2063605,
         "url": "https://www.qimao.com/shuku/2063605/",
@@ -193,48 +222,19 @@
         "minor_id": 37,
         "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "303.28万字",
-        "word_count": 3032800,
-        "heat": 13,
-        "platform_trend": "rise",
+        "word_count_text": "303.48万字",
+        "word_count": 3034800,
+        "heat": 3,
+        "platform_trend": "drop",
         "badge": "",
         "intro": "吞噬阴元即可提升修为？\n林辰九世轮回归来，觉醒混沌鼎，并成为极乐峰上唯一的男弟子！\n小师妹的纯阴之体？炼作灵源！\n大师姐的玄冰灵根？炼为道基！\n宗门圣女的星辰血脉？炼入己身！\n女帝的至尊道骨？炼成无上神通！\n炼！炼！！炼！！！\n这一世，他以三千红颜为鼎炉，诸天法则为薪柴，誓要焚尽万世枷锁，炼出一条独断万古的长生大道！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/882/2643190_360x480.jpg?time=1757347533",
-        "latest_chapter": " 第936章  叶家宇宙！楚家和叶家联姻！",
-        "updated_at": "2026-12-11 18:14:09",
-        "rank_change": 0,
-        "heat_change": 0,
-        "is_new": true,
+        "latest_chapter": " 第937章  再见楚玉瑶，身份暴露遭围堵！",
+        "updated_at": "2026-12-11 23:41:11",
+        "rank_change": -3,
+        "heat_change": -10,
+        "is_new": false,
         "boards_count": 2,
-        "stale_update": false,
-        "category": "东方玄幻"
-      },
-      {
-        "rank": 18,
-        "title": "开局自曝系统，家族助我娶妻成仙！",
-        "book_id": 12138936,
-        "url": "https://www.qimao.com/shuku/12138936/",
-        "author": "关山难越",
-        "author_url": "https://www.qimao.com/zuozhe/%E5%85%B3%E5%B1%B1%E9%9A%BE%E8%B6%8A_14/",
-        "major": "玄幻奇幻",
-        "minor": "东方玄幻",
-        "major_id": 202,
-        "minor_id": 37,
-        "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
-        "status": "连载中",
-        "word_count_text": "165.23万字",
-        "word_count": 1652300,
-        "heat": 3,
-        "platform_trend": "rise",
-        "badge": "",
-        "intro": "姜无痕穿越成为帝族姜家的帝子，开局却面对破鞋白月光退婚？\n“我接受你的礼物，不代表我喜欢你！”\n面对逆天言论，他选择重拳出击！\n怒斩狗男女，并反手迎娶了她评分96的36D庶女堂姐！\n自此，姜无痕开启了开挂的一生。\n只要迎娶天之骄女，诞下麒麟子，不仅能变强，还能获得帝兵、仙丹、功法等丰厚奖励！\n姜无痕：我都是帝子了，身后站着不朽帝族，干嘛还要自己找人？\n开局向家族自爆系统，家族助他诸天娶妻！\n清纯圣女、妖娆魔女、九尾天狐、落难姐妹花……\n小孩子才做选择，我全都要！\n沉睡了几十万年的女帝苏醒？\n我看那女帝也是风韵犹存！\n你说天道不公？\n那就是母了！\n我要干翻的，是这苍穹！",
-        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4047/12138936_360x480.jpg?time=1782037332",
-        "latest_chapter": " 第676章  对希儿宝贝，倾囊相授！",
-        "updated_at": "2026-12-11 10:11:06",
-        "rank_change": 0,
-        "heat_change": 0,
-        "is_new": true,
-        "boards_count": 1,
         "stale_update": false,
         "category": "东方玄幻"
       }

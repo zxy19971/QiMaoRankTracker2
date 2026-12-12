@@ -8,7 +8,7 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "category": {
     "name": "奇门秘术",
     "major": "奇闻异事",
@@ -20,20 +20,20 @@
       "new_books": [],
       "dropped_books": [],
       "top_risers": [],
-      "top_fallers": [],
-      "heat_leaders": [
+      "top_fallers": [
         {
           "title": "民间诡闻实录",
           "book_id": 197091,
-          "heat_change": -2000
+          "rank_change": -1
         }
       ],
-      "summary": "「奇门秘术」《民间诡闻实录》热度-2000。",
+      "heat_leaders": [],
+      "summary": "「奇门秘术」《民间诡闻实录》下滑1位。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 17,
+        "rank": 18,
         "title": "民间诡闻实录",
         "book_id": 197091,
         "url": "https://www.qimao.com/shuku/197091/",
@@ -54,8 +54,8 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/69/204271_360x480.jpg?time=1638355449",
         "latest_chapter": " 第1179章  或许我可以给你答案（全书完）",
         "updated_at": "2021-10-12 11:14:06",
-        "rank_change": 0,
-        "heat_change": -2000,
+        "rank_change": -1,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 3,
         "stale_update": true,

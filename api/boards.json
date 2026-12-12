@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:52:25",
+  "generated_at": "2026-12-12T18:58:13",
   "boards": [
     {
       "slug": "boy-hot-date",
@@ -9,7 +9,7 @@
       "type_name": "大热榜",
       "period": "date",
       "period_name": "日榜",
-      "latest_date": "2026-12-11",
+      "latest_date": "2026-12-12",
       "book_count": 20,
       "categories": [
         "东方玄幻",
@@ -29,7 +29,7 @@
       "type_name": "大热榜",
       "period": "month",
       "period_name": "月榜",
-      "latest_date": "2026-12-11",
+      "latest_date": "2026-12-12",
       "book_count": 20,
       "categories": [
         "东方玄幻",
@@ -50,7 +50,7 @@
       "type_name": "新书榜",
       "period": "date",
       "period_name": "日榜",
-      "latest_date": "2026-12-11",
+      "latest_date": "2026-12-12",
       "book_count": 20,
       "categories": [
         "东方玄幻",
@@ -73,7 +73,7 @@
       "type_name": "新书榜",
       "period": "month",
       "period_name": "月榜",
-      "latest_date": "2026-12-11",
+      "latest_date": "2026-12-12",
       "book_count": 20,
       "categories": [
         "乡村生活",
@@ -96,7 +96,7 @@
       "type_name": "完结榜",
       "period": "date",
       "period_name": "日榜",
-      "latest_date": "2026-12-11",
+      "latest_date": "2026-12-12",
       "book_count": 20,
       "categories": [
         "东方玄幻",
@@ -118,7 +118,7 @@
       "type_name": "完结榜",
       "period": "month",
       "period_name": "月榜",
-      "latest_date": "2026-12-11",
+      "latest_date": "2026-12-12",
       "book_count": 20,
       "categories": [
         "东方玄幻",
@@ -139,7 +139,7 @@
       "type_name": "收藏榜",
       "period": "date",
       "period_name": "日榜",
-      "latest_date": "2026-12-11",
+      "latest_date": "2026-12-12",
       "book_count": 20,
       "categories": [
         "东方玄幻",
@@ -160,16 +160,16 @@
       "type_name": "更新榜",
       "period": "date",
       "period_name": "日榜",
-      "latest_date": "2026-12-11",
+      "latest_date": "2026-12-12",
       "book_count": 20,
       "categories": [
         "东方玄幻",
+        "商战职场",
         "奇门秘术",
         "幻想修真",
         "恐怖灵异",
         "末世危机",
         "架空历史",
-        "现代军事",
         "都市高手",
         "都市高武"
       ]
@@ -182,7 +182,7 @@
       "type_name": "大热榜",
       "period": "date",
       "period_name": "日榜",
-      "latest_date": "2026-12-11",
+      "latest_date": "2026-12-12",
       "book_count": 20,
       "categories": [
         "古代情缘",
@@ -199,7 +199,7 @@
       "type_name": "大热榜",
       "period": "month",
       "period_name": "月榜",
-      "latest_date": "2026-12-11",
+      "latest_date": "2026-12-12",
       "book_count": 20,
       "categories": [
         "古代情缘",
@@ -216,7 +216,7 @@
       "type_name": "新书榜",
       "period": "date",
       "period_name": "日榜",
-      "latest_date": "2026-12-11",
+      "latest_date": "2026-12-12",
       "book_count": 20,
       "categories": [
         "古代情缘",
@@ -233,7 +233,7 @@
       "type_name": "新书榜",
       "period": "month",
       "period_name": "月榜",
-      "latest_date": "2026-12-11",
+      "latest_date": "2026-12-12",
       "book_count": 20,
       "categories": [
         "古代情缘",
@@ -253,7 +253,7 @@
       "type_name": "完结榜",
       "period": "date",
       "period_name": "日榜",
-      "latest_date": "2026-12-11",
+      "latest_date": "2026-12-12",
       "book_count": 20,
       "categories": [
         "宫闱宅斗",
@@ -271,7 +271,7 @@
       "type_name": "完结榜",
       "period": "month",
       "period_name": "月榜",
-      "latest_date": "2026-12-11",
+      "latest_date": "2026-12-12",
       "book_count": 20,
       "categories": [
         "古代情缘",
@@ -289,7 +289,7 @@
       "type_name": "收藏榜",
       "period": "date",
       "period_name": "日榜",
-      "latest_date": "2026-12-11",
+      "latest_date": "2026-12-12",
       "book_count": 20,
       "categories": [
         "古代情缘",
@@ -307,7 +307,7 @@
       "type_name": "更新榜",
       "period": "date",
       "period_name": "日榜",
-      "latest_date": "2026-12-11",
+      "latest_date": "2026-12-12",
       "book_count": 20,
       "categories": [
         "古代情缘",

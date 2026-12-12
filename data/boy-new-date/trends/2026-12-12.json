@@ -1,0 +1,324 @@
+{
+  "date": "2026-12-12",
+  "board": "boy-new-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 2,
+    "dropped_count": 2,
+    "avg_heat": 38100,
+    "total_heat": 762000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "都市高武",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "步步登峰：从救下美女总裁开始！",
+            "book_id": 13558608,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "诡异降临：离婚后无我镇命，她全家慌了",
+            "book_id": 13734438,
+            "heat_change": 129000
+          },
+          {
+            "title": "我医武双绝，体内有尊神农鼎",
+            "book_id": 13674141,
+            "heat_change": -3000
+          }
+        ],
+        "summary": "「都市高武」《步步登峰：从救下美女总裁开始！》下滑1位；《诡异降临：离婚后无我镇命，她全家慌了》热度+129000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "乡村生活",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "重生70：断亲入赘，三枪轰出万元户",
+            "book_id": 13780857,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "重回80：村霸赶海，顶美娇娘暴力宠",
+            "book_id": 13659135,
+            "rank_change": -5
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "重生70：断亲入赘，三枪轰出万元户",
+            "book_id": 13780857,
+            "heat_change": 14000
+          },
+          {
+            "title": "重回80：村霸赶海，顶美娇娘暴力宠",
+            "book_id": 13659135,
+            "heat_change": -3000
+          }
+        ],
+        "summary": "「乡村生活」《重生70：断亲入赘，三枪轰出万元户》上升1位领涨；《重回80：村霸赶海，顶美娇娘暴力宠》下滑5位；《重生70：断亲入赘，三枪轰出万元户》热度+14000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "架空历史",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "本侍卫只想躺平，皇后娘娘求我君临天下",
+            "book_id": 13695813
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "状元，诗仙，女帝相好的！",
+            "book_id": 13767324,
+            "intro": "大学生沈贞穿越成安国公世子，本该享尽荣华，　可他刚一睁眼，却发现自己已半只脚踩进了鬼门关。\n爷爷满朝政敌，前身却偏偏买了个进士！\n当着皇帝的面殿试，不是风光无限，而是杀机临门！\n满城都在等着看他掉脑袋"
+          }
+        ],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "边关第一杀神",
+            "book_id": 13428687,
+            "heat_change": -1000
+          },
+          {
+            "title": "边关暴雪，绝美青梅求拯救",
+            "book_id": 14095146,
+            "heat_change": -1000
+          }
+        ],
+        "summary": "「架空历史」新上榜 《本侍卫只想躺平，皇后娘娘求我君临天下》；《状元，诗仙，女帝相好的！》 掉出榜单；《边关第一杀神》热度-1000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "幻想修真",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "成仙",
+            "book_id": 13343910,
+            "rank_change": -2
+          },
+          {
+            "title": "废丹房老头，被仙子逼婚了",
+            "book_id": 13608798,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "废丹房老头，被仙子逼婚了",
+            "book_id": 13608798,
+            "heat_change": -2000
+          },
+          {
+            "title": "成仙",
+            "book_id": 13343910,
+            "heat_change": -1000
+          }
+        ],
+        "summary": "「幻想修真」《成仙》下滑2位；《废丹房老头，被仙子逼婚了》热度-2000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古典仙侠",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "大道仙炉",
+            "book_id": 13309743
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「古典仙侠」新上榜 《大道仙炉》。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高手",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "女神总裁的绝品大保安",
+            "book_id": 14216466,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "医武狂龙：美女总裁非我不嫁",
+            "book_id": 13716609,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "医武狂龙：美女总裁非我不嫁",
+            "book_id": 13716609,
+            "heat_change": 3000
+          },
+          {
+            "title": "女神总裁的绝品大保安",
+            "book_id": 14216466,
+            "heat_change": 3000
+          }
+        ],
+        "summary": "「都市高手」《女神总裁的绝品大保安》上升2位领涨；《医武狂龙：美女总裁非我不嫁》下滑1位；《医武狂龙：美女总裁非我不嫁》热度+3000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "东方玄幻",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "老夫一百岁，今日踏仙途",
+            "book_id": 13744791,
+            "intro": "八十年前，未婚妻林雪鸢测出灵根，丢下一句：“仙凡有别”悔婚而去，将陈青山的母亲气得一病不起。\n时光荏苒，岁月匆匆。\n已达百岁高龄的陈青山却被意外测出身怀上古神根——空灵根。\n陈青山：\n空灵根？\n百岁，"
+          }
+        ],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "凡人修仙：功法不对劲？这是好事啊！",
+            "book_id": 13735752,
+            "rank_change": -9
+          },
+          {
+            "title": "纯阳剑仙：我的老婆是女帝",
+            "book_id": 13560672,
+            "rank_change": -4
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "凡人修仙：功法不对劲？这是好事啊！",
+            "book_id": 13735752,
+            "heat_change": -4000
+          },
+          {
+            "title": "纯阳剑仙：我的老婆是女帝",
+            "book_id": 13560672,
+            "heat_change": -2000
+          }
+        ],
+        "summary": "「东方玄幻」《老夫一百岁，今日踏仙途》 掉出榜单；《凡人修仙：功法不对劲？这是好事啊！》下滑9位；《凡人修仙：功法不对劲？这是好事啊！》热度-4000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市生活",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "高高在上不给碰，我换亲你哭什么",
+            "book_id": 13938639,
+            "heat_change": -1000
+          }
+        ],
+        "summary": "「都市生活」《高高在上不给碰，我换亲你哭什么》热度-1000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "虚拟网游",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "游戏入侵，从冒充原住民开始",
+            "book_id": 13735158,
+            "rank_change": 7
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "游戏入侵，从冒充原住民开始",
+            "book_id": 13735158,
+            "heat_change": 14000
+          }
+        ],
+        "summary": "「虚拟网游」《游戏入侵，从冒充原住民开始》上升7位领涨；《游戏入侵，从冒充原住民开始》热度+14000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "穿越历史",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "大秦悍卒，从贱奴到横扫六国！",
+            "book_id": 14030451,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "大秦悍卒，从贱奴到横扫六国！",
+            "book_id": 14030451,
+            "heat_change": 3000
+          }
+        ],
+        "summary": "「穿越历史」《大秦悍卒，从贱奴到横扫六国！》下滑1位；《大秦悍卒，从贱奴到横扫六国！》热度+3000。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

@@ -12,7 +12,7 @@
       "board": "girl-over-date",
       "board_name": "女生完结日榜",
       "rank": 1,
-      "heat": 323000
+      "heat": 311000
     },
     {
       "board": "girl-over-month",
@@ -21,50 +21,20 @@
       "heat": 9821000
     },
     {
-      "board": "girl-hot-date",
-      "board_name": "女生大热日榜",
-      "rank": 8,
-      "heat": 323000
-    },
-    {
       "board": "girl-hot-month",
       "board_name": "女生大热月榜",
       "rank": 8,
       "heat": 9821000
+    },
+    {
+      "board": "girl-hot-date",
+      "board_name": "女生大热日榜",
+      "rank": 9,
+      "heat": 311000
     }
   ],
   "history": [
     {
-      "d": "2026-09-12",
-      "b": "girl-hot-date",
-      "r": 9,
-      "h": 364000
-    },
-    {
-      "d": "2026-09-12",
-      "b": "girl-hot-month",
-      "r": 12,
-      "h": 10667000
-    },
-    {
-      "d": "2026-09-12",
-      "b": "girl-over-date",
-      "r": 3,
-      "h": 364000
-    },
-    {
-      "d": "2026-09-12",
-      "b": "girl-over-month",
-      "r": 3,
-      "h": 10667000
-    },
-    {
-      "d": "2026-09-12",
-      "b": "girl-update-date",
-      "r": 3,
-      "h": 4
-    },
-    {
       "d": "2026-09-13",
       "b": "girl-hot-date",
       "r": 9,
@@ -2268,6 +2238,30 @@
     },
     {
       "d": "2026-12-11",
+      "b": "girl-over-month",
+      "r": 1,
+      "h": 9821000
+    },
+    {
+      "d": "2026-12-12",
+      "b": "girl-hot-date",
+      "r": 9,
+      "h": 311000
+    },
+    {
+      "d": "2026-12-12",
+      "b": "girl-hot-month",
+      "r": 8,
+      "h": 9821000
+    },
+    {
+      "d": "2026-12-12",
+      "b": "girl-over-date",
+      "r": 1,
+      "h": 311000
+    },
+    {
+      "d": "2026-12-12",
       "b": "girl-over-month",
       "r": 1,
       "h": 9821000

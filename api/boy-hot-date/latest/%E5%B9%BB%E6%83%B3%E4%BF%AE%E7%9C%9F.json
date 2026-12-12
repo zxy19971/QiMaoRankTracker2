@@ -8,32 +8,38 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "category": {
     "name": "幻想修真",
     "major": "武侠仙侠",
     "count": 1,
-    "total_heat": 200000,
+    "total_heat": 225000,
     "trend": {
       "new_count": 0,
       "dropped_count": 0,
       "new_books": [],
       "dropped_books": [],
-      "top_risers": [],
+      "top_risers": [
+        {
+          "title": "聚宝仙炉",
+          "book_id": 12452187,
+          "rank_change": 2
+        }
+      ],
       "top_fallers": [],
       "heat_leaders": [
         {
           "title": "聚宝仙炉",
           "book_id": 12452187,
-          "heat_change": 6000
+          "heat_change": 25000
         }
       ],
-      "summary": "「幻想修真」《聚宝仙炉》热度+6000。",
+      "summary": "「幻想修真」《聚宝仙炉》上升2位领涨；《聚宝仙炉》热度+25000。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 20,
+        "rank": 18,
         "title": "聚宝仙炉",
         "book_id": 12452187,
         "url": "https://www.qimao.com/shuku/12452187/",
@@ -45,17 +51,17 @@
         "minor_id": 225,
         "minor_url": "https://www.qimao.com/shuku/a-205-225-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "84.52万字",
-        "word_count": 845200,
-        "heat": 200000,
+        "word_count_text": "84.94万字",
+        "word_count": 849400,
+        "heat": 225000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "【凡人流】【大时间跨越】死瘸子陆凡自幼加入道宗，身怀五行变异杂灵根，筑基无望，最大愿望就是达到炼气十层，不受欺负，却意外获得补天炉，能够补全万物，瘸腿放进去立马正常，一颗丹药掰开放进去，立马变成两颗，残缺功法放进去立刻补全，就这般，一生二，二生四，靠着补天炉，把丹药当饭吃，从此走上一条唯我独尊之路。",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4151/12452187_360x480.jpg?time=1786160083",
-        "latest_chapter": " 第402章  萃骨炼血",
-        "updated_at": "2026-12-10 21:05:04",
-        "rank_change": 0,
-        "heat_change": 6000,
+        "latest_chapter": " 第404章  变故",
+        "updated_at": "2026-12-11 22:53:04",
+        "rank_change": 2,
+        "heat_change": 25000,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,
