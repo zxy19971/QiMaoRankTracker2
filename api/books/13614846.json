@@ -9,16 +9,16 @@
   "word_count_text": "29.65万字",
   "latest": [
     {
-      "board": "girl-new-date",
-      "board_name": "女生新书日榜",
-      "rank": 16,
-      "heat": 21000
-    },
-    {
       "board": "girl-new-month",
       "board_name": "女生新书月榜",
       "rank": 16,
       "heat": 474000
+    },
+    {
+      "board": "girl-new-date",
+      "board_name": "女生新书日榜",
+      "rank": 17,
+      "heat": 20000
     }
   ],
   "history": [
@@ -216,6 +216,18 @@
     },
     {
       "d": "2026-12-12",
+      "b": "girl-new-month",
+      "r": 16,
+      "h": 474000
+    },
+    {
+      "d": "2026-12-13",
+      "b": "girl-new-date",
+      "r": 17,
+      "h": 20000
+    },
+    {
+      "d": "2026-12-13",
       "b": "girl-new-month",
       "r": 16,
       "h": 474000

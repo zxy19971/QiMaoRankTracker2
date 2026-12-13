@@ -8,7 +8,7 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "category": {
     "name": "王朝争霸",
     "major": "玄幻奇幻",
@@ -27,19 +27,13 @@
         }
       ],
       "top_fallers": [],
-      "heat_leaders": [
-        {
-          "title": "大周第一武夫",
-          "book_id": 2074426,
-          "heat_change": -7000
-        }
-      ],
-      "summary": "「王朝争霸」《大周第一武夫》上升1位领涨；《大周第一武夫》热度-7000。",
+      "heat_leaders": [],
+      "summary": "「王朝争霸」《大周第一武夫》上升1位领涨。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 11,
+        "rank": 10,
         "title": "大周第一武夫",
         "book_id": 2074426,
         "url": "https://www.qimao.com/shuku/2074426/",
@@ -51,17 +45,17 @@
         "minor_id": 218,
         "minor_url": "https://www.qimao.com/shuku/a-202-218-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "274.1万字",
-        "word_count": 2741000,
+        "word_count_text": "274.56万字",
+        "word_count": 2745600,
         "heat": 263000,
-        "platform_trend": "drop",
+        "platform_trend": "rise",
         "badge": "",
         "intro": "穿越大周，本是将军府后厨杂役的陈玄，从将军府大夫人的床上醒来。\n　　看着这弱肉强食，落魄飘摇的大周，陈玄决定将这世道变他一变！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/895/2684970_360x480.jpg?time=1778644008",
-        "latest_chapter": " 第1262章  特殊之地",
-        "updated_at": "2026-12-12 18:02:11",
+        "latest_chapter": " 第1264章  升仙楼的人？",
+        "updated_at": "2026-12-12 20:21:11",
         "rank_change": 1,
-        "heat_change": -7000,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,

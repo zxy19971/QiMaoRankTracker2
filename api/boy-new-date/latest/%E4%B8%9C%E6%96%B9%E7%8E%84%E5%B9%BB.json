@@ -8,54 +8,38 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "category": {
     "name": "东方玄幻",
     "major": "玄幻奇幻",
-    "count": 2,
-    "total_heat": 29000,
+    "count": 1,
+    "total_heat": 15000,
     "trend": {
       "new_count": 0,
       "dropped_count": 1,
       "new_books": [],
       "dropped_books": [
         {
-          "title": "老夫一百岁，今日踏仙途",
-          "book_id": 13744791,
-          "intro": "八十年前，未婚妻林雪鸢测出灵根，丢下一句：“仙凡有别”悔婚而去，将陈青山的母亲气得一病不起。\n时光荏苒，岁月匆匆。\n已达百岁高龄的陈青山却被意外测出身怀上古神根——空灵根。\n陈青山：\n空灵根？\n百岁，"
+          "title": "凡人修仙：功法不对劲？这是好事啊！",
+          "book_id": 13735752,
+          "intro": "【功法不对劲】+【这是好事啊！】+【凡人逆袭修仙爽文】+【搞笑】\n五行杂灵根的郭祥，天煞孤星，被县里当成祭品烧死，青梅竹马的妹妹却被冷月宗仙人一眼看中带走。\n为活命，他被迫修炼龟甲诀。可这功法越练越不"
         }
       ],
       "top_risers": [],
       "top_fallers": [
         {
-          "title": "凡人修仙：功法不对劲？这是好事啊！",
-          "book_id": 13735752,
-          "rank_change": -9
-        },
-        {
           "title": "纯阳剑仙：我的老婆是女帝",
           "book_id": 13560672,
-          "rank_change": -4
+          "rank_change": -1
         }
       ],
-      "heat_leaders": [
-        {
-          "title": "凡人修仙：功法不对劲？这是好事啊！",
-          "book_id": 13735752,
-          "heat_change": -4000
-        },
-        {
-          "title": "纯阳剑仙：我的老婆是女帝",
-          "book_id": 13560672,
-          "heat_change": -2000
-        }
-      ],
-      "summary": "「东方玄幻」《老夫一百岁，今日踏仙途》 掉出榜单；《凡人修仙：功法不对劲？这是好事啊！》下滑9位；《凡人修仙：功法不对劲？这是好事啊！》热度-4000。",
+      "heat_leaders": [],
+      "summary": "「东方玄幻」《凡人修仙：功法不对劲？这是好事啊！》 掉出榜单；《纯阳剑仙：我的老婆是女帝》下滑1位。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 17,
+        "rank": 18,
         "title": "纯阳剑仙：我的老婆是女帝",
         "book_id": 13560672,
         "url": "https://www.qimao.com/shuku/13560672/",
@@ -67,46 +51,17 @@
         "minor_id": 37,
         "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "29.36万字",
-        "word_count": 293600,
+        "word_count_text": "30万字",
+        "word_count": 300000,
         "heat": 15000,
         "platform_trend": "drop",
         "badge": "",
         "intro": "在一个月黑风高的夜晚，两名身中剧毒的绝色女帝先后钻进林烬屋子，让林烬帮她们解毒。\n林烬费尽全身精力帮她们解毒之后，她们竟都让林烬帮忙镇压对方。\n林烬很懵逼，有没有搞错？我废柴一个，哪能镇压你们这两个威震万界的绝世大佬啊？\n两名女帝各自赐予林烬惊天动地的大帝传承，让林烬迅速修炼变强。\n多年后，林烬终于修到至强，脚踏乾坤，登临万界之巅。\n两名女帝再次要求，让林烬帮忙镇压对方。\n林烬冷笑，反手就将两名女帝霸道地拥入怀中。\n帮你们镇压对方？开玩笑呢！\n俗话说，家和才能万事兴，我连诸天万界都能执掌，还掌握不了你们？\n来来来，都乖乖给为夫生孩子，生他个十个八个的，都给为夫好好相处！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4521/13560672_360x480.jpg?time=1790210139",
-        "latest_chapter": " 第138章  击败齐麟、楚云峥！",
-        "updated_at": "2026-12-12 00:00:09",
-        "rank_change": -4,
-        "heat_change": -2000,
-        "is_new": false,
-        "boards_count": 1,
-        "stale_update": false,
-        "category": "东方玄幻"
-      },
-      {
-        "rank": 20,
-        "title": "凡人修仙：功法不对劲？这是好事啊！",
-        "book_id": 13735752,
-        "url": "https://www.qimao.com/shuku/13735752/",
-        "author": "一头胖龙猫",
-        "author_url": "https://www.qimao.com/zuozhe/%E4%B8%80%E5%A4%B4%E8%83%96%E9%BE%99%E7%8C%AB_14/",
-        "major": "玄幻奇幻",
-        "minor": "东方玄幻",
-        "major_id": 202,
-        "minor_id": 37,
-        "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
-        "status": "连载中",
-        "word_count_text": "47.38万字",
-        "word_count": 473800,
-        "heat": 14000,
-        "platform_trend": "drop",
-        "badge": "",
-        "intro": "【功法不对劲】+【这是好事啊！】+【凡人逆袭修仙爽文】+【搞笑】\n五行杂灵根的郭祥，天煞孤星，被县里当成祭品烧死，青梅竹马的妹妹却被冷月宗仙人一眼看中带走。\n为活命，他被迫修炼龟甲诀。可这功法越练越不对劲：\n虚空一炼，灵气运转快十倍！\n虚空百炼，木桶药泥尽数吞尽，先天境巅峰指日可成！\n当他将这“不对劲”的修炼方式，用在所有功法上时：\n御剑术炼万次，一剑破万法！\n炼丹术炼十万次，废丹化极品！\n阵法炼百万次，一念成阵，仙神皆困！\n郭祥从此打破五灵根桎梏，从替死鬼一路炼到强者巅峰……",
-        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4579/13735752_360x480.jpg?time=1791897326",
-        "latest_chapter": " 第231章  还真是一点也没变",
-        "updated_at": "2026-12-11 21:04:04",
-        "rank_change": -9,
-        "heat_change": -4000,
+        "latest_chapter": " 第141章  内门四大弟子！",
+        "updated_at": "2026-12-13 15:52:03",
+        "rank_change": -1,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,
