@@ -8,33 +8,32 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "category": {
     "name": "都市生活",
     "major": "都市",
-    "count": 1,
-    "total_heat": 80000,
+    "count": 2,
+    "total_heat": 107000,
     "trend": {
-      "new_count": 0,
+      "new_count": 1,
       "dropped_count": 0,
-      "new_books": [],
-      "dropped_books": [],
-      "top_risers": [
+      "new_books": [
         {
-          "title": "高高在上不给碰，我换亲你哭什么",
-          "book_id": 13938639,
-          "rank_change": 2
+          "title": "南下往事：江湖风云二十年",
+          "book_id": 13767120
         }
       ],
+      "dropped_books": [],
+      "top_risers": [],
       "top_fallers": [],
       "heat_leaders": [
         {
           "title": "高高在上不给碰，我换亲你哭什么",
           "book_id": 13938639,
-          "heat_change": 33000
+          "heat_change": 12000
         }
       ],
-      "summary": "「都市生活」《高高在上不给碰，我换亲你哭什么》上升2位领涨；《高高在上不给碰，我换亲你哭什么》热度+33000。",
+      "summary": "「都市生活」新上榜 《南下往事：江湖风云二十年》；《高高在上不给碰，我换亲你哭什么》热度+12000。",
       "ai_source": "rule"
     },
     "books": [
@@ -51,19 +50,48 @@
         "minor_id": 223,
         "minor_url": "https://www.qimao.com/shuku/a-203-223-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "30.47万字",
-        "word_count": 304700,
-        "heat": 80000,
+        "word_count_text": "31.68万字",
+        "word_count": 316800,
+        "heat": 92000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "卖掉老婆，换来小姨子？\n全村人等着看林诚的笑话！\n彩礼被贪、外债压身、饥荒肆虐，林诚开局就是地狱模式！\n这一世，他要带着小媳妇，在饥荒年里靠赶海杀疯了！\n大青蟹、大黄鱼、极品鲍鱼堆满仓！\n当全村人饿得两眼发绿时，林诚家却飘出了红烧肉的香气，前妻一家肠子都悔青了……",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4647/13938639_360x480.jpg?time=1793239938",
-        "latest_chapter": " 第146章  周秀兰感动不已",
-        "updated_at": "2026-12-12 05:32:02",
-        "rank_change": 2,
-        "heat_change": 33000,
+        "latest_chapter": " 第152章  实在情难自禁",
+        "updated_at": "2026-12-14 06:42:02",
+        "rank_change": 0,
+        "heat_change": 12000,
         "is_new": false,
         "boards_count": 2,
+        "stale_update": false,
+        "category": "都市生活"
+      },
+      {
+        "rank": 18,
+        "title": "南下往事：江湖风云二十年",
+        "book_id": 13767120,
+        "url": "https://www.qimao.com/shuku/13767120/",
+        "author": "十年磨一剑",
+        "author_url": "https://www.qimao.com/zuozhe/%E5%8D%81%E5%B9%B4%E7%A3%A8%E4%B8%80%E5%89%91_14/",
+        "major": "都市",
+        "minor": "都市生活",
+        "major_id": 203,
+        "minor_id": 223,
+        "minor_url": "https://www.qimao.com/shuku/a-203-223-a-a-a-a-click-1/",
+        "status": "连载中",
+        "word_count_text": "21.02万字",
+        "word_count": 210200,
+        "heat": 15000,
+        "platform_trend": "rise",
+        "badge": "飙升10名",
+        "intro": "我这辈子，辉煌过，也落魄过，但却从来没缺过女人。\n上到歌星演员，下到厂妹，我都交往过。\n但让我至今难忘的，有且只有两个女人。\n一个是跟我没血缘关系的小姨，她让我第一次尝到了女人的滋味。\n另一个，则是我的初恋，也是我人生中的贵人。",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4590/13767120_360x480.jpg?time=1796891594",
+        "latest_chapter": " 第82章  准备立威",
+        "updated_at": "2026-12-14 00:51:02",
+        "rank_change": 0,
+        "heat_change": 0,
+        "is_new": true,
+        "boards_count": 1,
         "stale_update": false,
         "category": "都市生活"
       }

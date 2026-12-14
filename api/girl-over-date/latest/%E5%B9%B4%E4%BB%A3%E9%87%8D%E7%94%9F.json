@@ -8,25 +8,29 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "category": {
     "name": "年代重生",
     "major": "现代言情",
-    "count": 2,
-    "total_heat": 148000,
+    "count": 3,
+    "total_heat": 296000,
     "trend": {
-      "new_count": 0,
+      "new_count": 1,
       "dropped_count": 0,
-      "new_books": [],
+      "new_books": [
+        {
+          "title": "飒美小神医虐渣忙，随军误撩首长被疯宠",
+          "book_id": 2086561
+        }
+      ],
       "dropped_books": [],
-      "top_risers": [
+      "top_risers": [],
+      "top_fallers": [
         {
           "title": "小娇媳要随军，禁欲指挥官心慌慌",
           "book_id": 1952077,
-          "rank_change": 1
-        }
-      ],
-      "top_fallers": [
+          "rank_change": -3
+        },
         {
           "title": "大院来了个带空间的小萌宝",
           "book_id": 10152036,
@@ -37,20 +41,44 @@
         {
           "title": "大院来了个带空间的小萌宝",
           "book_id": 10152036,
-          "heat_change": -8000
-        },
-        {
-          "title": "小娇媳要随军，禁欲指挥官心慌慌",
-          "book_id": 1952077,
-          "heat_change": -7000
+          "heat_change": -3000
         }
       ],
-      "summary": "「年代重生」《小娇媳要随军，禁欲指挥官心慌慌》上升1位领涨；《大院来了个带空间的小萌宝》下滑2位；《大院来了个带空间的小萌宝》热度-8000。",
+      "summary": "「年代重生」新上榜 《飒美小神医虐渣忙，随军误撩首长被疯宠》；《小娇媳要随军，禁欲指挥官心慌慌》下滑3位；《大院来了个带空间的小萌宝》热度-3000。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 12,
+        "rank": 5,
+        "title": "飒美小神医虐渣忙，随军误撩首长被疯宠",
+        "book_id": 2086561,
+        "url": "https://www.qimao.com/shuku/2086561/",
+        "author": "逍遥的妖",
+        "author_url": "https://www.qimao.com/zuozhe/%E9%80%8D%E9%81%A5%E7%9A%84%E5%A6%96_14/",
+        "major": "现代言情",
+        "minor": "年代重生",
+        "major_id": 1,
+        "minor_id": 278,
+        "minor_url": "https://www.qimao.com/shuku/a-1-278-a-a-a-a-click-1/",
+        "status": "连载中",
+        "word_count_text": "174.88万字",
+        "word_count": 1748800,
+        "heat": 151000,
+        "platform_trend": "drop",
+        "badge": "最新上榜",
+        "intro": "【痞帅忠犬团长×飒美霸道医生】【双强CP+智商在线+悬疑+爽文】\n宋凝车祸穿越七零，开局就是地狱难度：被逼婚，遭拐卖、遇劫匪、还要跟一个痞帅的扫黑队长顾铮联手杀敌！\n她本以为只是意外，谁知再次相见，他是铁血团长，她是随军医生，他看她的眼神，比子弹还烫。\n所有人都以为她是个不幸被拐的弱女子。\n只有顾铮知道，这女人有多野：\n斗白莲，虐渣亲，抓敌特，搞事业，一路混得风生水起。\n顾铮对女人向来冷脸，唯独对她却“病”了：\n眼睛长在她身上，心悬在她身上。\n可她，却是战友没过门的未婚妻。\n终于有一天，他把人圈进怀里，咬牙切齿：“既然没过门，那就别过了！”\n然而，宋凝心中藏着一个惊天秘密：\n她不仅是为了在这个年代活得精彩，更是为了阻止一场五十年后仍未破获的悬案。\n既然她来了，既然案发前夜就在眼前……\n这一次，她要亲手把凶手，送进地狱！",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/914/2741722_360x480.jpg?time=1766338615",
+        "latest_chapter": " 第803章  很雍容的气质。",
+        "updated_at": "2026-12-13 22:51:07",
+        "rank_change": 0,
+        "heat_change": 0,
+        "is_new": true,
+        "boards_count": 2,
+        "stale_update": false,
+        "category": "年代重生"
+      },
+      {
+        "rank": 15,
         "title": "小娇媳要随军，禁欲指挥官心慌慌",
         "book_id": 1952077,
         "url": "https://www.qimao.com/shuku/1952077/",
@@ -71,15 +99,15 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/663/1987062_360x480.jpg?time=1766391721",
         "latest_chapter": " 第540章  大结局",
         "updated_at": "2026-01-30 22:39:12",
-        "rank_change": 1,
-        "heat_change": -7000,
+        "rank_change": -3,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
         "stale_update": true,
         "category": "年代重生"
       },
       {
-        "rank": 17,
+        "rank": 19,
         "title": "大院来了个带空间的小萌宝",
         "book_id": 10152036,
         "url": "https://www.qimao.com/shuku/10152036/",
@@ -93,7 +121,7 @@
         "status": "已完结",
         "word_count_text": "108.26万字",
         "word_count": 1082600,
-        "heat": 71000,
+        "heat": 68000,
         "platform_trend": "drop",
         "badge": "",
         "intro": "姜安安六岁就被极品亲戚算计——\n堂姐顶替她被大院军官收养，三姑把她给痴傻继子当童养媳。\n全村都觉得这丫头完了，没爹没妈，命比黄连苦。\n重生回来，姜安安当着全村的面掀了桌子。\n秦家这才发现——被骗了。\n真正的姜安安，瘦小得像只病猫，眼神却凶得像狼崽。\n军官小叔连夜追到村里，沉默几秒，脱下军大衣，把她从头裹到脚。\n后来整个大院都在传，秦家捡了个宝贝——\n小小年纪，辅导谁谁开窍，大院孩子围着她叫小老师。\n姜安安苟住发育，靠辅导作业攒空间返利，发家致富。\n救秦老爷子于生死一线。\n帮恋爱脑大姐踹掉凤凰男。\n给傻白甜二姐牵红线搭鹊桥。\n连最皮的秦壮壮也成了她的跟屁虫。\n秦家养父母更是把她当亲闺女疼。\n只有秦屿知道，这个软乎乎的小团宠，对他私下藏了多少爪子。\n终于，在多年后，把人堵在书桌前，嗓音低哑：\n“姜安安，你帮了所有人。”\n“什么时候——帮帮我？”",
@@ -101,7 +129,7 @@
         "latest_chapter": " 第505章  番外终章",
         "updated_at": "2026-11-20 03:36:07",
         "rank_change": -2,
-        "heat_change": -8000,
+        "heat_change": -3000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": true,

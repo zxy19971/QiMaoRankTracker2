@@ -8,32 +8,38 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "category": {
     "name": "末世危机",
     "major": "科幻",
     "count": 1,
-    "total_heat": 0,
+    "total_heat": 3,
     "trend": {
       "new_count": 0,
       "dropped_count": 0,
       "new_books": [],
       "dropped_books": [],
-      "top_risers": [],
+      "top_risers": [
+        {
+          "title": "海洋末日，我靠海水过滤器暴富",
+          "book_id": 13783812,
+          "rank_change": 3
+        }
+      ],
       "top_fallers": [],
       "heat_leaders": [
         {
           "title": "海洋末日，我靠海水过滤器暴富",
           "book_id": 13783812,
-          "heat_change": -1
+          "heat_change": 3
         }
       ],
-      "summary": "「末世危机」《海洋末日，我靠海水过滤器暴富》热度-1。",
+      "summary": "「末世危机」《海洋末日，我靠海水过滤器暴富》上升3位领涨；《海洋末日，我靠海水过滤器暴富》热度+3。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 18,
+        "rank": 15,
         "title": "海洋末日，我靠海水过滤器暴富",
         "book_id": 13783812,
         "url": "https://www.qimao.com/shuku/13783812/",
@@ -45,17 +51,17 @@
         "minor_id": 66,
         "minor_url": "https://www.qimao.com/shuku/a-64-66-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "53.49万字",
-        "word_count": 534900,
-        "heat": 0,
-        "platform_trend": "",
+        "word_count_text": "54.93万字",
+        "word_count": 549300,
+        "heat": 3,
+        "platform_trend": "rise",
         "badge": "",
         "intro": "【全民求生＋海洋末日＋万物过滤＋杀怪爆装＋天赋唯一＋庇护所升级＋资源暴富】如果全球百亿人穿越海洋末日，开局六选一。你会选择什么？加班回家的周野，鬼使神差地选择了所有人都嫌弃的海水过滤器。“广告里天天捞过滤器，我就赌这一次！”所有人都觉得他疯了。然而，他们不知道，周野竟然获得了全服唯一的成长型神器——万物过滤器！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4595/13783812_360x480.jpg?time=1792398612",
-        "latest_chapter": " 第116章  升级材料明明就在眼前，过滤器却说不合格？",
-        "updated_at": "2026-12-13 08:50:03",
-        "rank_change": 0,
-        "heat_change": -1,
+        "latest_chapter": " 第118章  海底排污管还在往外冒黑水？",
+        "updated_at": "2026-12-14 09:22:03",
+        "rank_change": 3,
+        "heat_change": 3,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,

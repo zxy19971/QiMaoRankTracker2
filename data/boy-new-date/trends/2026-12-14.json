@@ -1,0 +1,339 @@
+{
+  "date": "2026-12-14",
+  "board": "boy-new-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 2,
+    "dropped_count": 2,
+    "avg_heat": 50200,
+    "total_heat": 1004000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "都市高武",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "离婚后，总裁姐姐非要嫁给我",
+            "book_id": 14316009,
+            "rank_change": 6
+          },
+          {
+            "title": "步步登峰：从救下美女总裁开始！",
+            "book_id": 13558608,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "诡异降临：离婚后无我镇命，她全家慌了",
+            "book_id": 13734438,
+            "heat_change": 165000
+          },
+          {
+            "title": "离婚后，总裁姐姐非要嫁给我",
+            "book_id": 14316009,
+            "heat_change": 12000
+          },
+          {
+            "title": "我医武双绝，体内有尊神农鼎",
+            "book_id": 13674141,
+            "heat_change": -1000
+          }
+        ],
+        "summary": "「都市高武」《离婚后，总裁姐姐非要嫁给我》上升6位领涨；《诡异降临：离婚后无我镇命，她全家慌了》热度+165000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "架空历史",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "状元，诗仙，女帝相好的！",
+            "book_id": 13767324
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "本侍卫只想躺平，皇后娘娘求我君临天下",
+            "book_id": 13695813,
+            "rank_change": 2
+          },
+          {
+            "title": "边关暴雪，绝美青梅求拯救",
+            "book_id": 14095146,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "本侍卫只想躺平，皇后娘娘求我君临天下",
+            "book_id": 13695813,
+            "heat_change": 3000
+          },
+          {
+            "title": "边关第一杀神",
+            "book_id": 13428687,
+            "heat_change": 1000
+          }
+        ],
+        "summary": "「架空历史」新上榜 《状元，诗仙，女帝相好的！》；《本侍卫只想躺平，皇后娘娘求我君临天下》上升2位领涨；《本侍卫只想躺平，皇后娘娘求我君临天下》热度+3000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市生活",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "南下往事：江湖风云二十年",
+            "book_id": 13767120
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "高高在上不给碰，我换亲你哭什么",
+            "book_id": 13938639,
+            "heat_change": 12000
+          }
+        ],
+        "summary": "「都市生活」新上榜 《南下往事：江湖风云二十年》；《高高在上不给碰，我换亲你哭什么》热度+12000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "乡村生活",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "重生1976：开局救下高干千金",
+            "book_id": 13462677,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "重生70：断亲入赘，三枪轰出万元户",
+            "book_id": 13780857,
+            "heat_change": 8000
+          },
+          {
+            "title": "重生1976：开局救下高干千金",
+            "book_id": 13462677,
+            "heat_change": -1000
+          }
+        ],
+        "summary": "「乡村生活」《重生1976：开局救下高干千金》下滑2位；《重生70：断亲入赘，三枪轰出万元户》热度+8000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "幻想修真",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "凡人：让你看守废书楼，你却偷偷成仙了",
+            "book_id": 13437552,
+            "rank_change": 4
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "凡人：让你看守废书楼，你却偷偷成仙了",
+            "book_id": 13437552,
+            "heat_change": 6000
+          },
+          {
+            "title": "废丹房老头，被仙子逼婚了",
+            "book_id": 13608798,
+            "heat_change": 3000
+          }
+        ],
+        "summary": "「幻想修真」《凡人：让你看守废书楼，你却偷偷成仙了》上升4位领涨；《凡人：让你看守废书楼，你却偷偷成仙了》热度+6000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "虚拟网游",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "游戏入侵，从冒充原住民开始",
+            "book_id": 13735158,
+            "heat_change": 3000
+          }
+        ],
+        "summary": "「虚拟网游」《游戏入侵，从冒充原住民开始》热度+3000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古典仙侠",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "大道仙炉",
+            "book_id": 13309743,
+            "intro": "一朝穿成苍云宗杂役，随时都会被杀，偏遇上疯批师姐　，甩锅杀人不眨眼……\n李元最大的梦想，是早日晋升正式弟子　，像人一样活着，奈何资质平庸，缺乏资源。\n偶然发现神秘小黑罐，废丹放进去，转眼变成极品丹药…"
+          }
+        ],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "长生隐仙",
+            "book_id": 13425288,
+            "rank_change": -4
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "长生隐仙",
+            "book_id": 13425288,
+            "heat_change": -6000
+          }
+        ],
+        "summary": "「古典仙侠」《大道仙炉》 掉出榜单；《长生隐仙》下滑4位；《长生隐仙》热度-6000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高手",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "医武狂龙：美女总裁非我不嫁",
+            "book_id": 13716609,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "医武狂龙：美女总裁非我不嫁",
+            "book_id": 13716609,
+            "heat_change": 1000
+          }
+        ],
+        "summary": "「都市高手」《医武狂龙：美女总裁非我不嫁》下滑1位；《医武狂龙：美女总裁非我不嫁》热度+1000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "穿越历史",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "大秦悍卒，从贱奴到横扫六国！",
+            "book_id": 14030451,
+            "rank_change": -4
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "大秦悍卒，从贱奴到横扫六国！",
+            "book_id": 14030451,
+            "heat_change": -1000
+          }
+        ],
+        "summary": "「穿越历史」《大秦悍卒，从贱奴到横扫六国！》下滑4位；《大秦悍卒，从贱奴到横扫六国！》热度-1000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "东方玄幻",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "纯阳剑仙：我的老婆是女帝",
+            "book_id": 13560672,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "纯阳剑仙：我的老婆是女帝",
+            "book_id": 13560672,
+            "heat_change": 2000
+          }
+        ],
+        "summary": "「东方玄幻」《纯阳剑仙：我的老婆是女帝》上升2位领涨；《纯阳剑仙：我的老婆是女帝》热度+2000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "奇门秘术",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "厌术神匠",
+            "book_id": 13342959,
+            "rank_change": 3
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "厌术神匠",
+            "book_id": 13342959,
+            "heat_change": 2000
+          }
+        ],
+        "summary": "「奇门秘术」《厌术神匠》上升3位领涨；《厌术神匠》热度+2000。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

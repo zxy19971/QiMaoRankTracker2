@@ -8,23 +8,17 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "category": {
     "name": "古代情缘",
     "major": "古代言情",
     "count": 1,
-    "total_heat": 50000,
+    "total_heat": 55000,
     "trend": {
       "new_count": 0,
-      "dropped_count": 1,
+      "dropped_count": 0,
       "new_books": [],
-      "dropped_books": [
-        {
-          "title": "给白月光腾位置，侯爷他悔疯了",
-          "book_id": 13397169,
-          "intro": "萧寄棠是个替身。\n因她夫君心中藏着一个爱而不得的白月光，她才凭借几分相似的眉眼高嫁。\n为此京中多有人嗤笑她，寄棠却从不在意。\n侯夫人有身份、有地位、有银钱，要什么男人真心？\n是以她尽职尽责，兢兢业业，"
-        }
-      ],
+      "dropped_books": [],
       "top_risers": [],
       "top_fallers": [],
       "heat_leaders": [
@@ -34,7 +28,7 @@
           "heat_change": 5000
         }
       ],
-      "summary": "「古代情缘」《给白月光腾位置，侯爷他悔疯了》 掉出榜单；《世子妃掐指一算，全京城百无禁忌》热度+5000。",
+      "summary": "「古代情缘」《世子妃掐指一算，全京城百无禁忌》热度+5000。",
       "ai_source": "rule"
     },
     "books": [
@@ -51,15 +45,15 @@
         "minor_id": 216,
         "minor_url": "https://www.qimao.com/shuku/a-2-216-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "35.48万字",
-        "word_count": 354800,
-        "heat": 50000,
+        "word_count_text": "35.92万字",
+        "word_count": 359200,
+        "heat": 55000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "玄学打脸，双强1v1，先婚后爱\n符沅沅重生了。\n曾经满京无人敢惹的玄门天骄，重生在六十年后一个出生就被姨娘抱错的小可怜后代身上。\n睁眼被逼和一只鸟拜堂，新郎还躺在棺材里？\n符沅沅抬手掀了对方棺材板，想让她当寡妇被人笑话，没门，都给我活！\n家人无情，只偏宠假嫡女？\n直接摘了符家牌匾再把人通通逐出族去！\n曾经的竹马一边伪装深情一边纳妾？\n“不好意思，你的小妾好像不是人。”\n靠着一手玄术，符沅沅将整个京城世家搅得天翻地覆。\n不曾想，六十年前跟在她屁股后头为非作歹的小豆芽们通通摇身一变，成了各方大佬，一个个哭着争着要给她当靠山。\n就连传说中的活死人丈夫，似乎也来历非凡？\n谁来告诉她，为什么说好的活死人不止活蹦乱跳，看她的眼神越来越古怪，甚至……还越来越黏人了？\n*\n谢北妄将人压在身下，谢北妄薄唇轻轻落在她的耳畔，低声呢喃，\n“祖宗，疼我，可好？”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4514/13539387_360x480.jpg?time=1796341904",
-        "latest_chapter": " 第164章  丑娘的生平",
-        "updated_at": "2026-12-13 00:02:25",
+        "latest_chapter": " 第166章  被挑衅了",
+        "updated_at": "2026-12-14 00:02:27",
         "rank_change": 0,
         "heat_change": 5000,
         "is_new": false,

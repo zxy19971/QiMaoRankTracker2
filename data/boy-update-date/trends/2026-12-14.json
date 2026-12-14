@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-14",
+  "board": "boy-update-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 0,
+    "dropped_count": 0,
+    "avg_heat": 0,
+    "total_heat": 18,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "东方玄幻",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "开局自曝系统，家族助我娶妻成仙！",
+            "book_id": 12138936,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "妻为夫纲三百条？真当本圣子舔狗呀！",
+            "book_id": 13455348,
+            "rank_change": -1
+          },
+          {
+            "title": "吞天神体",
+            "book_id": 1880008,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "开局自曝系统，家族助我娶妻成仙！",
+            "book_id": 12138936,
+            "heat_change": -3
+          },
+          {
+            "title": "妻为夫纲三百条？真当本圣子舔狗呀！",
+            "book_id": 13455348,
+            "heat_change": -1
+          },
+          {
+            "title": "鸿蒙霸体诀",
+            "book_id": 1655407,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「东方玄幻」《开局自曝系统，家族助我娶妻成仙！》上升1位领涨；《妻为夫纲三百条？真当本圣子舔狗呀！》下滑1位；《开局自曝系统，家族助我娶妻成仙！》热度-3。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "幻想修真",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "乾坤造化诀",
+            "book_id": 12897039,
+            "rank_change": -6
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "乾坤造化诀",
+            "book_id": 12897039,
+            "heat_change": 5
+          },
+          {
+            "title": "修仙从神秘小鼎开始",
+            "book_id": 1800823,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「幻想修真」《乾坤造化诀》下滑6位；《乾坤造化诀》热度+5。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "架空历史",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "开局发配边疆，我杀敌爆经验，君临天下",
+            "book_id": 13719996,
+            "rank_change": 3
+          },
+          {
+            "title": "让你当个纨绔，你咋毒谋天下",
+            "book_id": 13400022,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "开局发配边疆，我杀敌爆经验，君临天下",
+            "book_id": 13719996,
+            "heat_change": 2
+          },
+          {
+            "title": "太监凶猛",
+            "book_id": 11674809,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「架空历史」《开局发配边疆，我杀敌爆经验，君临天下》上升3位领涨；《开局发配边疆，我杀敌爆经验，君临天下》热度+2。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高手",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「都市高手」榜单结构稳定，无明显变动。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高武",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「都市高武」榜单结构稳定，无明显变动。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "末世危机",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "海洋末日，我靠海水过滤器暴富",
+            "book_id": 13783812,
+            "rank_change": 3
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "海洋末日，我靠海水过滤器暴富",
+            "book_id": 13783812,
+            "heat_change": 3
+          }
+        ],
+        "summary": "「末世危机」《海洋末日，我靠海水过滤器暴富》上升3位领涨；《海洋末日，我靠海水过滤器暴富》热度+3。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "商战职场",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "野性攀登",
+            "book_id": 13408218,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「商战职场」《野性攀登》上升1位领涨。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "奇门秘术",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "天黑请点灯",
+            "book_id": 1982358,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [],
+        "summary": "「奇门秘术」《天黑请点灯》下滑1位。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "恐怖灵异",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「恐怖灵异」榜单结构稳定，无明显变动。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

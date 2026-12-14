@@ -8,61 +8,54 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-11-07",
+  "date": "2026-12-14",
   "category": {
     "name": "种田经商",
     "major": "古代言情",
     "count": 1,
-    "total_heat": 1,
+    "total_heat": 5,
     "trend": {
-      "new_count": 0,
+      "new_count": 1,
       "dropped_count": 0,
-      "new_books": [],
+      "new_books": [
+        {
+          "title": "摆摊开饭馆，她惊动满朝文武等开饭",
+          "book_id": 13568625
+        }
+      ],
       "dropped_books": [],
-      "top_risers": [
-        {
-          "title": "大雪封山闹饥荒，福宝开挂富全村",
-          "book_id": 13264440,
-          "rank_change": 1
-        }
-      ],
+      "top_risers": [],
       "top_fallers": [],
-      "heat_leaders": [
-        {
-          "title": "大雪封山闹饥荒，福宝开挂富全村",
-          "book_id": 13264440,
-          "heat_change": -1
-        }
-      ],
-      "summary": "「种田经商」《大雪封山闹饥荒，福宝开挂富全村》上升1位领涨；《大雪封山闹饥荒，福宝开挂富全村》热度-1。",
+      "heat_leaders": [],
+      "summary": "「种田经商」新上榜 《摆摊开饭馆，她惊动满朝文武等开饭》。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 11,
-        "title": "大雪封山闹饥荒，福宝开挂富全村",
-        "book_id": 13264440,
-        "url": "https://www.qimao.com/shuku/13264440/",
-        "author": "鲜奶啾啾",
-        "author_url": "https://www.qimao.com/zuozhe/%E9%B2%9C%E5%A5%B6%E5%95%BE%E5%95%BE_14/",
+        "rank": 20,
+        "title": "摆摊开饭馆，她惊动满朝文武等开饭",
+        "book_id": 13568625,
+        "url": "https://www.qimao.com/shuku/13568625/",
+        "author": "千秋娑",
+        "author_url": "https://www.qimao.com/zuozhe/%E5%8D%83%E7%A7%8B%E5%A8%91_14/",
         "major": "古代言情",
         "minor": "种田经商",
         "major_id": 2,
         "minor_id": 16,
         "minor_url": "https://www.qimao.com/shuku/a-2-16-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "41.84万字",
-        "word_count": 418400,
-        "heat": 1,
+        "word_count_text": "49.06万字",
+        "word_count": 490600,
+        "heat": 5,
         "platform_trend": "rise",
         "badge": "",
-        "intro": "【治愈温馨+家长里短+非情绪流+美食+全村逆袭+认亲】\n大雪封山，又遭山崩断路，清露村彻底断了与外界的联系。\n小糯糯在山神庙祈福，被山神爷爷赋予“神力”，她穿梭两界卖野菜买米肉，把早就空了粮仓的村子盘活了。\n糯糯脚踩小凳子，声音奶呼呼的：“咱们吃饱了有力气，不能坐以待毙！”\n“没糯糯大家都活不成，听糯糯的。”\n“糯糯就是咱们村的小福星，她说什么就是什么。大家伙儿支棱起来，咱们耕地修路！”\n后来最宠糯糯的村长家哥哥谢寻，被送到镇上读书了，多年后再见时，他成熟稳重，将她护在身后，有求必应，糯糯不知道，谢寻哥哥早就是她的毒唯了！",
-        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4422/13264440_360x480.jpg?time=1791771814",
-        "latest_chapter": " 第80章  糯糯关心山神爷爷！",
-        "updated_at": "2026-11-06 23:07:02",
-        "rank_change": 1,
-        "heat_change": -1,
-        "is_new": false,
+        "intro": "【1v5雄竞修罗场+美食种田+经营+团宠】\n一朝穿越，美食博主姜宜酥穿成炮灰女配，注定要被妹妹拖累，全家死在流放路上。\n看着一心跟她雌竞的妹、作妖的继母，姜宜酥脑子一扔开始做饭！\n不管了！赚钱带着她那毒舌爹跑路就行！\n姜宜酥本想以怀柔手段用美食收服大臣的胃，怎想男主们的爹妈长辈一个个找上门来了？\n威武大将军年四十，好美食，拍拍姜宜酥肩膀：“你做饭咋这么好吃？这样，我收你当义妹，以后我家小子要是想娶你，他喊你娘子，你叫他侄儿，你俩各论各的。”\n姜宜酥：？\n心机老侯爷擅坑人：“犬子配不上姜姑娘，我看你身边缺个算账的，他十三岁高中状元，学识尚可，你要觉得行每月给他一钱银子便可。”\n姜宜酥：？？\n当朝国父德高望重，摸着胡须感慨：“宜酥心灵手巧，乃国之宝物啊，内子已年近三旬，年纪大了些，可以做大房，你每日初一十五临幸他一回便是了。”\n姜宜酥：？？？\n当今陛下、太后娘娘也吻了上来，追着要将自家崽儿赘给姜宜酥。\n姜宜酥：不要啊！她不就是个小炮灰吗？\n彼时早就成为女儿奴的毒舌御史大夫：“我呸！老子就算再喷抄家流放一次，你们也别想祸害我女儿！”",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4523/13568625_360x480.jpg?time=1790244697",
+        "latest_chapter": " 第235章  还你想当男朋友 难道我不想吗？！",
+        "updated_at": "2026-12-14 01:35:04",
+        "rank_change": 0,
+        "heat_change": 0,
+        "is_new": true,
         "boards_count": 1,
         "stale_update": false,
         "category": "种田经商"
