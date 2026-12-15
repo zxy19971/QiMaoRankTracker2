@@ -8,7 +8,7 @@
     "period": "month",
     "period_name": "月榜"
   },
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "category": {
     "name": "职场情缘",
     "major": "现代言情",
@@ -19,15 +19,21 @@
       "dropped_count": 0,
       "new_books": [],
       "dropped_books": [],
-      "top_risers": [],
+      "top_risers": [
+        {
+          "title": "南音无尽夏",
+          "book_id": 13913373,
+          "rank_change": 2
+        }
+      ],
       "top_fallers": [],
       "heat_leaders": [],
-      "summary": "「职场情缘」榜单结构稳定，无明显变动。",
+      "summary": "「职场情缘」《南音无尽夏》上升2位领涨。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 15,
+        "rank": 13,
         "title": "南音无尽夏",
         "book_id": 13913373,
         "url": "https://www.qimao.com/shuku/13913373/",
@@ -48,7 +54,7 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4638/13913373_360x480.jpg?time=1793069457",
         "latest_chapter": " 第85章  挽回 下",
         "updated_at": "2026-12-13 23:55:04",
-        "rank_change": 0,
+        "rank_change": 2,
         "heat_change": 0,
         "is_new": false,
         "boards_count": 1,

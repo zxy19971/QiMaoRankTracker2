@@ -1,0 +1,277 @@
+{
+  "date": "2026-12-15",
+  "board": "girl-update-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 3,
+    "dropped_count": 3,
+    "avg_heat": 1,
+    "total_heat": 37,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "宫闱宅斗",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "窃春恩",
+            "book_id": 13537935
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "守寡后重生，冷戾夫君被我驯服了",
+            "book_id": 13904949,
+            "intro": "前世，云窈出身顶级世家，样貌才情冠绝天下，有情投意合的未婚夫。\n可天下大乱，群雄逐鹿，她被父亲献给枭雄贺励骋。\n她嫌弃贺励骋是泥腿子、莽夫，沉闷不解风情，更怕他在床笫之间的体力和那些变态嗜好。\n八年夫"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "长兄万福",
+            "book_id": 13984338,
+            "rank_change": 2
+          },
+          {
+            "title": "凰命错",
+            "book_id": 13123386,
+            "rank_change": 1
+          },
+          {
+            "title": "皇叔借点功德，王妃把符画猛了",
+            "book_id": 1803283,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "侯爷绝嗣？好孕丫鬟又又又是喜脉",
+            "book_id": 12583887,
+            "rank_change": -2
+          },
+          {
+            "title": "母凭女贵",
+            "book_id": 12800205,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "凰命错",
+            "book_id": 13123386,
+            "heat_change": -2
+          },
+          {
+            "title": "侯爷绝嗣？好孕丫鬟又又又是喜脉",
+            "book_id": 12583887,
+            "heat_change": 2
+          },
+          {
+            "title": "母凭女贵",
+            "book_id": 12800205,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「宫闱宅斗」新上榜 《窃春恩》；《守寡后重生，冷戾夫君被我驯服了》 掉出榜单；《长兄万福》上升2位领涨；《侯爷绝嗣？好孕丫鬟又又又是喜脉》下滑2位；《凰命错》热度-2。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "总裁豪门",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "她玩火",
+            "book_id": 12264417,
+            "rank_change": 3
+          },
+          {
+            "title": "离婚后她惊艳了世界",
+            "book_id": 222767,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "霍二爷，新婚请克制！",
+            "book_id": 10373634,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "离婚后她惊艳了世界",
+            "book_id": 222767,
+            "heat_change": 1
+          },
+          {
+            "title": "她玩火",
+            "book_id": 12264417,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「总裁豪门」《她玩火》上升3位领涨；《霍二爷，新婚请克制！》下滑1位；《离婚后她惊艳了世界》热度+1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古代情缘",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "娇软美人出嫁后",
+            "book_id": 12985077,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "王妃她是引渡人",
+            "book_id": 12507633,
+            "heat_change": -1
+          },
+          {
+            "title": "娇软美人出嫁后",
+            "book_id": 12985077,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「古代情缘」《娇软美人出嫁后》下滑1位；《王妃她是引渡人》热度-1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "年代重生",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "虎宝宝带妈随军，糙汉首长又又又沦陷了",
+            "book_id": 14042745
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "带着空间去下乡，生财暴富撩糙汉！",
+            "book_id": 13470801,
+            "intro": "【专心向钱女知青×爹系糙汉护林员】\n【甜宠+东北林场+年龄差+追妻+大女主+挣钱暴富】\n穿到1971年，沈鹊应成了被迫下乡的林场知青。\n开局被分到公分最低的五七队，其他人都等着看热闹。\n谁知道，这个城"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "穿成九零年代文后妈，靠弹幕致富养女主",
+            "book_id": 13916841,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "穿成九零年代文后妈，靠弹幕致富养女主",
+            "book_id": 13916841,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「年代重生」新上榜 《虎宝宝带妈随军，糙汉首长又又又沦陷了》；《带着空间去下乡，生财暴富撩糙汉！》 掉出榜单；《穿成九零年代文后妈，靠弹幕致富养女主》上升1位领涨；《穿成九零年代文后妈，靠弹幕致富养女主》热度-1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "种田经商",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "摆摊开饭馆，她惊动满朝文武等开饭",
+            "book_id": 13568625,
+            "rank_change": 4
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "摆摊开饭馆，她惊动满朝文武等开饭",
+            "book_id": 13568625,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「种田经商」《摆摊开饭馆，她惊动满朝文武等开饭》上升4位领涨；《摆摊开饭馆，她惊动满朝文武等开饭》热度-1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市奇幻",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "家有玄妻，百邪不侵！",
+            "book_id": 11820759
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「都市奇幻」新上榜 《家有玄妻，百邪不侵！》。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "现实生活",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "爹残娘病弟饿哭，六岁福宝赶山养全家",
+            "book_id": 13965717,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "爹残娘病弟饿哭，六岁福宝赶山养全家",
+            "book_id": 13965717,
+            "heat_change": 2
+          }
+        ],
+        "summary": "「现实生活」《爹残娘病弟饿哭，六岁福宝赶山养全家》上升2位领涨；《爹残娘病弟饿哭，六岁福宝赶山养全家》热度+2。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "娱乐明星",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「娱乐明星」榜单结构稳定，无明显变动。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

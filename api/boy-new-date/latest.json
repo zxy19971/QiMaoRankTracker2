@@ -8,7 +8,7 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "types": [
     {
       "name": "全部",
@@ -23,10 +23,6 @@
       "url": "api/boy-new-date/latest/%E6%9E%B6%E7%A9%BA%E5%8E%86%E5%8F%B2.json"
     },
     {
-      "name": "都市生活",
-      "url": "api/boy-new-date/latest/%E9%83%BD%E5%B8%82%E7%94%9F%E6%B4%BB.json"
-    },
-    {
       "name": "乡村生活",
       "url": "api/boy-new-date/latest/%E4%B9%A1%E6%9D%91%E7%94%9F%E6%B4%BB.json"
     },
@@ -35,12 +31,12 @@
       "url": "api/boy-new-date/latest/%E5%B9%BB%E6%83%B3%E4%BF%AE%E7%9C%9F.json"
     },
     {
-      "name": "虚拟网游",
-      "url": "api/boy-new-date/latest/%E8%99%9A%E6%8B%9F%E7%BD%91%E6%B8%B8.json"
+      "name": "都市生活",
+      "url": "api/boy-new-date/latest/%E9%83%BD%E5%B8%82%E7%94%9F%E6%B4%BB.json"
     },
     {
-      "name": "古典仙侠",
-      "url": "api/boy-new-date/latest/%E5%8F%A4%E5%85%B8%E4%BB%99%E4%BE%A0.json"
+      "name": "虚拟网游",
+      "url": "api/boy-new-date/latest/%E8%99%9A%E6%8B%9F%E7%BD%91%E6%B8%B8.json"
     },
     {
       "name": "都市高手",
@@ -49,6 +45,10 @@
     {
       "name": "穿越历史",
       "url": "api/boy-new-date/latest/%E7%A9%BF%E8%B6%8A%E5%8E%86%E5%8F%B2.json"
+    },
+    {
+      "name": "古典仙侠",
+      "url": "api/boy-new-date/latest/%E5%8F%A4%E5%85%B8%E4%BB%99%E4%BE%A0.json"
     },
     {
       "name": "东方玄幻",

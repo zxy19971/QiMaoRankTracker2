@@ -8,21 +8,43 @@
     "period": "month",
     "period_name": "月榜"
   },
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "category": {
     "name": "总裁豪门",
     "major": "现代言情",
-    "count": 9,
-    "total_heat": 37920000,
+    "count": 8,
+    "total_heat": 35787000,
     "trend": {
       "new_count": 0,
-      "dropped_count": 0,
+      "dropped_count": 1,
       "new_books": [],
-      "dropped_books": [],
+      "dropped_books": [
+        {
+          "title": "惯坏她",
+          "book_id": 10034568,
+          "intro": "清醒小白花+年上爹系大佬\n/先婚后爱/上位者低头/蓄谋已久/\n恋爱六年，快结婚时，男友一句“我爸不会让你这种背景进门”，虞妍就被分手了。\n虞妍心底讽刺，她知道，贺凡的白月光回来了，她该让位了。\n失魂落"
+        }
+      ],
       "top_risers": [],
-      "top_fallers": [],
+      "top_fallers": [
+        {
+          "title": "六年后，我携四个幼崽炸翻前夫家",
+          "book_id": 1658048,
+          "rank_change": -1
+        },
+        {
+          "title": "婚后上瘾",
+          "book_id": 1994117,
+          "rank_change": -1
+        },
+        {
+          "title": "形婚两年不同房，改嫁大佬被宠坏",
+          "book_id": 11539740,
+          "rank_change": -1
+        }
+      ],
       "heat_leaders": [],
-      "summary": "「总裁豪门」榜单结构稳定，无明显变动。",
+      "summary": "「总裁豪门」《惯坏她》 掉出榜单；《六年后，我携四个幼崽炸翻前夫家》下滑1位。",
       "ai_source": "rule"
     },
     "books": [
@@ -56,7 +78,7 @@
         "category": "总裁豪门"
       },
       {
-        "rank": 5,
+        "rank": 6,
         "title": "六年后，我携四个幼崽炸翻前夫家",
         "book_id": 1658048,
         "url": "https://www.qimao.com/shuku/1658048/",
@@ -77,7 +99,7 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/92/275615_1659923211_360x480.jpg",
         "latest_chapter": " 第3020章  我都能给你",
         "updated_at": "2026-02-13 22:05:28",
-        "rank_change": 0,
+        "rank_change": -1,
         "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
@@ -85,7 +107,7 @@
         "category": "总裁豪门"
       },
       {
-        "rank": 6,
+        "rank": 7,
         "title": "婚后上瘾",
         "book_id": 1994117,
         "url": "https://www.qimao.com/shuku/1994117/",
@@ -106,7 +128,7 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/772/2315755_360x480.jpg?time=1768286147",
         "latest_chapter": " 第633章  全剧终✿ヽ(°▽°)ノ✿",
         "updated_at": "2026-03-05 07:01:09",
-        "rank_change": 0,
+        "rank_change": -1,
         "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
@@ -114,7 +136,7 @@
         "category": "总裁豪门"
       },
       {
-        "rank": 8,
+        "rank": 9,
         "title": "形婚两年不同房，改嫁大佬被宠坏",
         "book_id": 11539740,
         "url": "https://www.qimao.com/shuku/11539740/",
@@ -135,7 +157,7 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3847/11539740_360x480.jpg?time=1792518363",
         "latest_chapter": " 第474章  十分感谢",
         "updated_at": "2026-11-05 00:02:08",
-        "rank_change": 0,
+        "rank_change": -1,
         "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
@@ -143,7 +165,7 @@
         "category": "总裁豪门"
       },
       {
-        "rank": 9,
+        "rank": 10,
         "title": "分手六年，贺律师又沦陷了",
         "book_id": 2094083,
         "url": "https://www.qimao.com/shuku/2094083/",
@@ -164,7 +186,7 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/925/2772564_360x480.jpg?time=1764931857",
         "latest_chapter": " 第544章  各有幸福的归宿（大结局）",
         "updated_at": "2026-12-11 06:17:31",
-        "rank_change": 0,
+        "rank_change": -1,
         "heat_change": 0,
         "is_new": false,
         "boards_count": 1,
@@ -172,7 +194,7 @@
         "category": "总裁豪门"
       },
       {
-        "rank": 13,
+        "rank": 14,
         "title": "去父留子后才知，前夫爱的人竟是我",
         "book_id": 1979346,
         "url": "https://www.qimao.com/shuku/1979346/",
@@ -193,7 +215,7 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/753/2258211_360x480.jpg?time=1744859363",
         "latest_chapter": " 第898章  番外:奔向各自的幸福",
         "updated_at": "2026-12-07 13:31:08",
-        "rank_change": 0,
+        "rank_change": -1,
         "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
@@ -201,7 +223,7 @@
         "category": "总裁豪门"
       },
       {
-        "rank": 14,
+        "rank": 15,
         "title": "大佬归来，假千金她不装了",
         "book_id": 1699328,
         "url": "https://www.qimao.com/shuku/1699328/",
@@ -222,7 +244,7 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/410/1229482_360x480.jpg?time=1683772413",
         "latest_chapter": " 第1284章  番外：大婚（完）",
         "updated_at": "2025-02-07 02:05:33",
-        "rank_change": 0,
+        "rank_change": -1,
         "heat_change": 0,
         "is_new": false,
         "boards_count": 3,
@@ -230,7 +252,7 @@
         "category": "总裁豪门"
       },
       {
-        "rank": 15,
+        "rank": 16,
         "title": "八年冷淡你提离婚，我签字你疯什么",
         "book_id": 2067317,
         "url": "https://www.qimao.com/shuku/2067317/",
@@ -251,39 +273,10 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/888/2661763_360x480.jpg?time=1767668788",
         "latest_chapter": " 第657章  人间幸福，不过如此",
         "updated_at": "2026-09-28 19:41:06",
-        "rank_change": 0,
+        "rank_change": -1,
         "heat_change": 0,
         "is_new": false,
-        "boards_count": 2,
-        "stale_update": true,
-        "category": "总裁豪门"
-      },
-      {
-        "rank": 20,
-        "title": "惯坏她",
-        "book_id": 10034568,
-        "url": "https://www.qimao.com/shuku/10034568/",
-        "author": "再寻再寻",
-        "author_url": "https://www.qimao.com/zuozhe/%E5%86%8D%E5%AF%BB%E5%86%8D%E5%AF%BB_14/",
-        "major": "现代言情",
-        "minor": "总裁豪门",
-        "major_id": 1,
-        "minor_id": 8,
-        "minor_url": "https://www.qimao.com/shuku/a-1-8-a-a-a-a-click-1/",
-        "status": "已完结",
-        "word_count_text": "60.61万字",
-        "word_count": 606100,
-        "heat": 2133000,
-        "platform_trend": "drop",
-        "badge": "",
-        "intro": "清醒小白花+年上爹系大佬\n/先婚后爱/上位者低头/蓄谋已久/\n恋爱六年，快结婚时，男友一句“我爸不会让你这种背景进门”，虞妍就被分手了。\n虞妍心底讽刺，她知道，贺凡的白月光回来了，她该让位了。\n失魂落魄之际，贺氏真正的掌权人，陵城钻石单身汉贺迟延，向她递来一份结婚协议。\n“嫁给我，能得到你想要的一切，还能报复他。”\n好消息：每月零花钱一千万，丰厚资源支持，老公常年出差，互不打扰，还能拿辈分碾压前男友。\n坏消息：老公常年出差是假的，互不打扰也是假的，领证当晚就把她压在床上亲到缺氧，夜夜回家，对夫妻生活异常热衷。\n后来，贺凡当众下跪求她回头，贺迟延揽着她的腰，“贺凡，再说一句疯话，你就滚出贺家。”\n夜深人静，贺迟延埋首在虞妍颈侧：“虞妍，忘了别人，爱我好不好？”\n“虞妍，你心里在想谁？”\n“虞妍，你只能想我。”\n“虞妍，我们要一个宝宝好吗？”\n……\n虞妍一直以为她和贺迟延之间只是一场各取所需的交易，迟迟不敢交付真心。\n直到真相揭开，原来，这场拯救她于水火的婚姻，是他处心积虑，预谋六年的结果。\n（双洁，年龄差十岁，长嘴型男主，不虐女，不憋屈，乳腺友好）",
-        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3345/10034568_360x480.jpg?time=1776046465",
-        "latest_chapter": " 第290章  冰山会为你哗然（完）",
-        "updated_at": "2026-07-01 08:01:07",
-        "rank_change": 0,
-        "heat_change": 0,
-        "is_new": false,
-        "boards_count": 2,
+        "boards_count": 1,
         "stale_update": true,
         "category": "总裁豪门"
       }

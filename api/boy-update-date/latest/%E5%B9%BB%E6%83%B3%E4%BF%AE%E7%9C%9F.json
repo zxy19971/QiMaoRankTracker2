@@ -8,12 +8,12 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "category": {
     "name": "幻想修真",
     "major": "武侠仙侠",
     "count": 3,
-    "total_heat": 6,
+    "total_heat": 1,
     "trend": {
       "new_count": 0,
       "dropped_count": 0,
@@ -22,24 +22,24 @@
       "top_risers": [],
       "top_fallers": [
         {
-          "title": "乾坤造化诀",
-          "book_id": 12897039,
-          "rank_change": -6
+          "title": "修仙从神秘小鼎开始",
+          "book_id": 1800823,
+          "rank_change": -1
         }
       ],
       "heat_leaders": [
         {
           "title": "乾坤造化诀",
           "book_id": 12897039,
-          "heat_change": 5
+          "heat_change": -6
         },
         {
           "title": "修仙从神秘小鼎开始",
           "book_id": 1800823,
-          "heat_change": -1
+          "heat_change": 1
         }
       ],
-      "summary": "「幻想修真」《乾坤造化诀》下滑6位；《乾坤造化诀》热度+5。",
+      "summary": "「幻想修真」《修仙从神秘小鼎开始》下滑1位；《乾坤造化诀》热度-6。",
       "ai_source": "rule"
     },
     "books": [
@@ -56,15 +56,15 @@
         "minor_id": 225,
         "minor_url": "https://www.qimao.com/shuku/a-205-225-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "89.15万字",
-        "word_count": 891500,
+        "word_count_text": "89.38万字",
+        "word_count": 893800,
         "heat": 0,
         "platform_trend": "",
         "badge": "",
         "intro": "李源穿越到了一个光怪陆离的神魔大唐，成为被抛弃的侍郎之子，睁眼便是吃人的世界。\n\n　　没关系，开局就匿名举报生父下狱，再套出其藏银，怀揣着异世的第一桶金。\n\n　　觉醒日，七色虹光耀长安，九级天赋惊天下，识海里还藏着一座来自深海的青铜宫殿。\n\n　　入神武，斩妖魔，抗暗阁，以天才绝艳之名加入镇妖司后，他直接杀疯了。\n\n　　这朝堂的妖，与人间的魔，到底哪个更该杀？\n\n　　他横刀向天，“我李源此生，不求仙，不问道，只愿以手中刀，为这疮痍满目的大唐，镇妖、除魔、正人心。”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3972/11913075_360x480.jpg?time=1778064827",
-        "latest_chapter": " 第403章  域外神魔",
-        "updated_at": "2026-12-14 09:25:05",
+        "latest_chapter": " 第404章  陛下，你好狠！",
+        "updated_at": "2026-12-15 10:45:06",
         "rank_change": 0,
         "heat_change": 0,
         "is_new": false,
@@ -73,7 +73,7 @@
         "category": "幻想修真"
       },
       {
-        "rank": 9,
+        "rank": 10,
         "title": "修仙从神秘小鼎开始",
         "book_id": 1800823,
         "url": "https://www.qimao.com/shuku/1800823/",
@@ -85,17 +85,17 @@
         "minor_id": 225,
         "minor_url": "https://www.qimao.com/shuku/a-205-225-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "498.07万字",
-        "word_count": 4980700,
-        "heat": 0,
-        "platform_trend": "",
+        "word_count_text": "498.59万字",
+        "word_count": 4985900,
+        "heat": 1,
+        "platform_trend": "drop",
         "badge": "",
         "intro": "梧桐村少年，用一本小人书换来一个神秘小鼎，虽灵根不堪，幸得小鼎相助，崛起微末，凭着坚毅的意志一步一步在弱肉强食尔虞我诈的修仙界愈来愈强。\n筑天道之基，掌雷霆清微，脚踏圣地，剑斩古族，登顶天地之巅，渡劫飞升，屹立万古之上，拟大道无涯。\n回过头来，谁能想到他曾经只是个山野少年？",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/505/1512118_360x480.jpg?time=1711704309",
-        "latest_chapter": " 第2015章  谨遵青皇之令",
-        "updated_at": "2026-12-13 20:37:14",
-        "rank_change": 0,
-        "heat_change": -1,
+        "latest_chapter": " 第2017章  妖云滚滚",
+        "updated_at": "2026-12-14 22:24:16",
+        "rank_change": -1,
+        "heat_change": 1,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,
@@ -114,17 +114,17 @@
         "minor_id": 225,
         "minor_url": "https://www.qimao.com/shuku/a-205-225-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "123.14万字",
-        "word_count": 1231400,
-        "heat": 6,
-        "platform_trend": "drop",
+        "word_count_text": "124.16万字",
+        "word_count": 1241600,
+        "heat": 0,
+        "platform_trend": "",
         "badge": "",
         "intro": "我是望仙宗最不起眼的杂役。\n直到那天，宗主被人追杀，身中情毒，从天而降。\n我只是好心救人，却差点被她活活吸干。\n濒死之际，沉寂已久的乾坤诀终于觉醒。\n一夜之间，我连破数境。\n从今日起，我不再认命。\n假灵根又如何？杂役又如何？\n这一世，我偏要叩开仙门！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4300/12897039_360x480.jpg?time=1785867415",
-        "latest_chapter": " 第492章  两女斩魔",
-        "updated_at": "2026-12-14 16:28:05",
-        "rank_change": -6,
-        "heat_change": 5,
+        "latest_chapter": " 第496章  合体境算什么高手？",
+        "updated_at": "2026-12-15 15:20:11",
+        "rank_change": 0,
+        "heat_change": -6,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,

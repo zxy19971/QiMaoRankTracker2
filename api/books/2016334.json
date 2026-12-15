@@ -11,8 +11,8 @@
     {
       "board": "girl-over-date",
       "board_name": "女生完结日榜",
-      "rank": 13,
-      "heat": 79000
+      "rank": 12,
+      "heat": 84000
     }
   ],
   "history": [
@@ -57,6 +57,12 @@
       "b": "girl-over-date",
       "r": 13,
       "h": 79000
+    },
+    {
+      "d": "2026-12-15",
+      "b": "girl-over-date",
+      "r": 12,
+      "h": 84000
     }
   ]
 }
