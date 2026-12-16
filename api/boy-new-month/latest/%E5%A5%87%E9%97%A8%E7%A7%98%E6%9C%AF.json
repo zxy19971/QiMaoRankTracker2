@@ -8,32 +8,27 @@
     "period": "month",
     "period_name": "月榜"
   },
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "category": {
     "name": "奇门秘术",
     "major": "奇闻异事",
     "count": 2,
     "total_heat": 583000,
     "trend": {
-      "new_count": 1,
+      "new_count": 0,
       "dropped_count": 0,
-      "new_books": [
-        {
-          "title": "一身吞鬼术，杀遍世间敌！",
-          "book_id": 12678867
-        }
-      ],
+      "new_books": [],
       "dropped_books": [],
       "top_risers": [
         {
-          "title": "厌术神匠",
-          "book_id": 13342959,
-          "rank_change": 2
+          "title": "一身吞鬼术，杀遍世间敌！",
+          "book_id": 12678867,
+          "rank_change": 1
         }
       ],
       "top_fallers": [],
       "heat_leaders": [],
-      "summary": "「奇门秘术」新上榜 《一身吞鬼术，杀遍世间敌！》；《厌术神匠》上升2位领涨。",
+      "summary": "「奇门秘术」《一身吞鬼术，杀遍世间敌！》上升1位领涨。",
       "ai_source": "rule"
     },
     "books": [
@@ -59,7 +54,7 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4448/13342959_360x480.jpg?time=1791431635",
         "latest_chapter": " 第217章  八仙局",
         "updated_at": "2026-12-15 20:32:06",
-        "rank_change": 2,
+        "rank_change": 0,
         "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
@@ -67,7 +62,7 @@
         "category": "奇门秘术"
       },
       {
-        "rank": 20,
+        "rank": 19,
         "title": "一身吞鬼术，杀遍世间敌！",
         "book_id": 12678867,
         "url": "https://www.qimao.com/shuku/12678867/",
@@ -79,18 +74,18 @@
         "minor_id": 231,
         "minor_url": "https://www.qimao.com/shuku/a-204-231-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "48.75万字",
-        "word_count": 487500,
+        "word_count_text": "48.99万字",
+        "word_count": 489900,
         "heat": 161000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "南方人好拜神，拜神之地名为神堂，立堂口的大师傅称为坐馆。\n十五岁那年，我被杀爷收为徒弟。\n杀爷传我吞鬼之法。\n此后三十年，我吞鬼修道，与天下邪修斗法，终成玄门最强坐馆。",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4227/12678867_360x480.jpg?time=1787913387",
-        "latest_chapter": " 第200章  ，神像诡虫",
-        "updated_at": "2026-12-15 13:19:03",
-        "rank_change": 0,
+        "latest_chapter": " 第201章  ，造梦",
+        "updated_at": "2026-12-16 11:14:03",
+        "rank_change": 1,
         "heat_change": 0,
-        "is_new": true,
+        "is_new": false,
         "boards_count": 1,
         "stale_update": false,
         "category": "奇门秘术"

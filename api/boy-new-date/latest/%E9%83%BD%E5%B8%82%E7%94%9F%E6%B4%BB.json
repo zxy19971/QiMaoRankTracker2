@@ -8,33 +8,27 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "category": {
     "name": "都市生活",
     "major": "都市",
     "count": 1,
-    "total_heat": 104000,
+    "total_heat": 108000,
     "trend": {
       "new_count": 0,
-      "dropped_count": 1,
+      "dropped_count": 0,
       "new_books": [],
-      "dropped_books": [
-        {
-          "title": "南下往事：江湖风云二十年",
-          "book_id": 13767120,
-          "intro": "我这辈子，辉煌过，也落魄过，但却从来没缺过女人。\n上到歌星演员，下到厂妹，我都交往过。\n但让我至今难忘的，有且只有两个女人。\n一个是跟我没血缘关系的小姨，她让我第一次尝到了女人的滋味。\n另一个，则是我"
-        }
-      ],
+      "dropped_books": [],
       "top_risers": [],
       "top_fallers": [],
       "heat_leaders": [
         {
           "title": "高高在上不给碰，我换亲你哭什么",
           "book_id": 13938639,
-          "heat_change": 12000
+          "heat_change": 4000
         }
       ],
-      "summary": "「都市生活」《南下往事：江湖风云二十年》 掉出榜单；《高高在上不给碰，我换亲你哭什么》热度+12000。",
+      "summary": "「都市生活」《高高在上不给碰，我换亲你哭什么》热度+4000。",
       "ai_source": "rule"
     },
     "books": [
@@ -53,7 +47,7 @@
         "status": "连载中",
         "word_count_text": "32.67万字",
         "word_count": 326700,
-        "heat": 104000,
+        "heat": 108000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "卖掉老婆，换来小姨子？\n全村人等着看林诚的笑话！\n彩礼被贪、外债压身、饥荒肆虐，林诚开局就是地狱模式！\n这一世，他要带着小媳妇，在饥荒年里靠赶海杀疯了！\n大青蟹、大黄鱼、极品鲍鱼堆满仓！\n当全村人饿得两眼发绿时，林诚家却飘出了红烧肉的香气，前妻一家肠子都悔青了……",
@@ -61,7 +55,7 @@
         "latest_chapter": " 第156章  出海",
         "updated_at": "2026-12-15 22:07:05",
         "rank_change": 0,
-        "heat_change": 12000,
+        "heat_change": 4000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,

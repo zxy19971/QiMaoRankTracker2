@@ -11,8 +11,8 @@
     {
       "board": "girl-new-date",
       "board_name": "女生新书日榜",
-      "rank": 16,
-      "heat": 26000
+      "rank": 15,
+      "heat": 28000
     }
   ],
   "history": [
@@ -33,6 +33,12 @@
       "b": "girl-new-date",
       "r": 16,
       "h": 26000
+    },
+    {
+      "d": "2026-12-16",
+      "b": "girl-new-date",
+      "r": 15,
+      "h": 28000
     }
   ]
 }

@@ -11,17 +11,11 @@
     {
       "board": "girl-update-date",
       "board_name": "女生更新日榜",
-      "rank": 9,
-      "heat": 0
+      "rank": 8,
+      "heat": 1
     }
   ],
   "history": [
-    {
-      "d": "2026-09-16",
-      "b": "girl-new-date",
-      "r": 15,
-      "h": 26000
-    },
     {
       "d": "2026-09-17",
       "b": "girl-new-date",
@@ -213,6 +207,12 @@
       "b": "girl-update-date",
       "r": 9,
       "h": 0
+    },
+    {
+      "d": "2026-12-16",
+      "b": "girl-update-date",
+      "r": 8,
+      "h": 1
     }
   ]
 }

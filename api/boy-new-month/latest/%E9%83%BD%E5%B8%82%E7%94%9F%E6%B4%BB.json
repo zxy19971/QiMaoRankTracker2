@@ -8,7 +8,7 @@
     "period": "month",
     "period_name": "月榜"
   },
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "category": {
     "name": "都市生活",
     "major": "都市",
@@ -19,26 +19,10 @@
       "dropped_count": 0,
       "new_books": [],
       "dropped_books": [],
-      "top_risers": [
-        {
-          "title": "穿越70：娶美女知青，狩猎兴安岭",
-          "book_id": 13399662,
-          "rank_change": 2
-        },
-        {
-          "title": "你捧你的干弟弟，我离我的婚",
-          "book_id": 13458249,
-          "rank_change": 2
-        },
-        {
-          "title": "高高在上不给碰，我换亲你哭什么",
-          "book_id": 13938639,
-          "rank_change": 1
-        }
-      ],
+      "top_risers": [],
       "top_fallers": [],
       "heat_leaders": [],
-      "summary": "「都市生活」《穿越70：娶美女知青，狩猎兴安岭》上升2位领涨。",
+      "summary": "「都市生活」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
@@ -64,7 +48,7 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4647/13938639_360x480.jpg?time=1793239938",
         "latest_chapter": " 第156章  出海",
         "updated_at": "2026-12-15 22:07:05",
-        "rank_change": 1,
+        "rank_change": 0,
         "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
@@ -93,7 +77,7 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4467/13399662_360x480.jpg?time=1788804008",
         "latest_chapter": " 第195章  二比零完胜",
         "updated_at": "2026-12-15 19:09:03",
-        "rank_change": 2,
+        "rank_change": 0,
         "heat_change": 0,
         "is_new": false,
         "boards_count": 1,
@@ -113,16 +97,16 @@
         "minor_id": 223,
         "minor_url": "https://www.qimao.com/shuku/a-203-223-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "43.06万字",
-        "word_count": 430600,
+        "word_count_text": "43.72万字",
+        "word_count": 437200,
         "heat": 186000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "【无绿帽+无重生+无系统+追夫火葬场+多女主】\n沈砚和总裁老婆姜澜结婚三年，为了支持妻子事业，他选择照顾家庭。\n从校园到婚姻，沈砚一直以为自己有一段完美的婚姻\n可自从妻子公司来了个练习生后，一切都变了。\n妻子认他当干弟弟。\n为了干弟弟，妻子频频放他的鸽子。\n沈砚一忍再忍，然而......\n一次车祸，他性命垂危，妻子却陪着干弟弟，还答应装他的女朋友。\n沈砚终于心灰意冷，选择离婚。\n只是后来，前妻怎么就后悔了呢？",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4487/13458249_360x480.jpg?time=1789984612",
-        "latest_chapter": " 第194章  一身反骨的姜澜",
-        "updated_at": "2026-12-15 08:12:04",
-        "rank_change": 2,
+        "latest_chapter": " 第197章  各方反应",
+        "updated_at": "2026-12-16 11:38:03",
+        "rank_change": 0,
         "heat_change": 0,
         "is_new": false,
         "boards_count": 1,

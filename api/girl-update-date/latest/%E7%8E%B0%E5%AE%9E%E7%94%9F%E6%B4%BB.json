@@ -8,12 +8,12 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "category": {
     "name": "现实生活",
     "major": "现代言情",
     "count": 1,
-    "total_heat": 2,
+    "total_heat": 1,
     "trend": {
       "new_count": 0,
       "dropped_count": 0,
@@ -23,7 +23,7 @@
         {
           "title": "爹残娘病弟饿哭，六岁福宝赶山养全家",
           "book_id": 13965717,
-          "rank_change": 2
+          "rank_change": 1
         }
       ],
       "top_fallers": [],
@@ -31,15 +31,15 @@
         {
           "title": "爹残娘病弟饿哭，六岁福宝赶山养全家",
           "book_id": 13965717,
-          "heat_change": 2
+          "heat_change": -1
         }
       ],
-      "summary": "「现实生活」《爹残娘病弟饿哭，六岁福宝赶山养全家》上升2位领涨；《爹残娘病弟饿哭，六岁福宝赶山养全家》热度+2。",
+      "summary": "「现实生活」《爹残娘病弟饿哭，六岁福宝赶山养全家》上升1位领涨；《爹残娘病弟饿哭，六岁福宝赶山养全家》热度-1。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 15,
+        "rank": 14,
         "title": "爹残娘病弟饿哭，六岁福宝赶山养全家",
         "book_id": 13965717,
         "url": "https://www.qimao.com/shuku/13965717/",
@@ -51,17 +51,17 @@
         "minor_id": 274,
         "minor_url": "https://www.qimao.com/shuku/a-1-274-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "29.28万字",
-        "word_count": 292800,
-        "heat": 2,
+        "word_count_text": "30.12万字",
+        "word_count": 301200,
+        "heat": 1,
         "platform_trend": "rise",
         "badge": "",
         "intro": "【萌娃】【赶山】【福宝】【种田致富】【团宠温情】\n父亲工伤断腿急需巨额手术费，母亲产后虚弱卧床，双胞胎弟弟饿得嗷嗷直哭，奶粉罐彻底见底！\n面对即将家破人亡的绝境，七十岁奶奶绝望瘫软，六岁的小云朵却默默抹去眼泪。\n她穿上破草鞋，背起比自己还高的旧竹篓，提起生锈小药锄，一头扎进了凶险莫测的荒山！\n全村人都笑她不知死活，断言她半天就得哭着爬回来。\n可谁也没想到，小短腿一滑，竟一屁股坐出漫山遍野的极品红托竹荪！再一挪脚，连几十年难得一见的老山鸡枞王都乖乖垫在她屁股底下！\n老猎户看傻了，村民们眼红了！\n小小的肩膀扛起整个家，从换奶粉到包圆手术费，六岁福宝赶山逆天改命，带着濒死全家一路暴富！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4656/13965717_360x480.jpg?time=1793675802",
-        "latest_chapter": " 第123章  护菌规矩惊老猎",
-        "updated_at": "2026-12-14 20:38:03",
-        "rank_change": 2,
-        "heat_change": 2,
+        "latest_chapter": " 第126章  钱刚焐热，法院传票深夜砸来",
+        "updated_at": "2026-12-15 22:40:10",
+        "rank_change": 1,
+        "heat_change": -1,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,

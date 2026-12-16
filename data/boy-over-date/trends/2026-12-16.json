@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-16",
+  "board": "boy-over-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 0,
+    "dropped_count": 0,
+    "avg_heat": 142050,
+    "total_heat": 2841000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "东方玄幻",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "炼神鼎",
+            "book_id": 1850695,
+            "rank_change": 1
+          },
+          {
+            "title": "吞天圣帝",
+            "book_id": 208594,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "极道剑尊",
+            "book_id": 219040,
+            "heat_change": 5000
+          },
+          {
+            "title": "荒古武神",
+            "book_id": 216404,
+            "heat_change": -3000
+          },
+          {
+            "title": "炼神鼎",
+            "book_id": 1850695,
+            "heat_change": 2000
+          }
+        ],
+        "summary": "「东方玄幻」《炼神鼎》上升1位领涨；《极道剑尊》热度+5000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "架空历史",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "逍遥四公子",
+            "book_id": 1809361,
+            "heat_change": -6000
+          },
+          {
+            "title": "帝国皇太子，老子不干了！",
+            "book_id": 1801623,
+            "heat_change": 2000
+          },
+          {
+            "title": "无敌六皇子",
+            "book_id": 1747899,
+            "heat_change": -1000
+          }
+        ],
+        "summary": "「架空历史」《逍遥四公子》热度-6000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高武",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「都市高武」榜单结构稳定，无明显变动。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "幻想修真",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "师叔，你的法宝太不正经了",
+            "book_id": 1867139,
+            "heat_change": 1000
+          }
+        ],
+        "summary": "「幻想修真」《师叔，你的法宝太不正经了》热度+1000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "商战职场",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "男人野性",
+            "book_id": 2023697,
+            "heat_change": -3000
+          }
+        ],
+        "summary": "「商战职场」《男人野性》热度-3000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高手",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "妙手大仙医",
+            "book_id": 1724453,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "妙手大仙医",
+            "book_id": 1724453,
+            "heat_change": 1000
+          }
+        ],
+        "summary": "「都市高手」《妙手大仙医》下滑1位；《妙手大仙医》热度+1000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "穿越历史",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "我率秦军三百万，为秦续命万万年",
+            "book_id": 9464730,
+            "heat_change": 1000
+          }
+        ],
+        "summary": "「穿越历史」《我率秦军三百万，为秦续命万万年》热度+1000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "奇门秘术",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "民间诡闻实录",
+            "book_id": 197091,
+            "heat_change": -1000
+          }
+        ],
+        "summary": "「奇门秘术」《民间诡闻实录》热度-1000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "末世危机",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "全球灾变之末日游戏",
+            "book_id": 219542,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "全球灾变之末日游戏",
+            "book_id": 219542,
+            "heat_change": -1000
+          }
+        ],
+        "summary": "「末世危机」《全球灾变之末日游戏》下滑1位；《全球灾变之末日游戏》热度-1000。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

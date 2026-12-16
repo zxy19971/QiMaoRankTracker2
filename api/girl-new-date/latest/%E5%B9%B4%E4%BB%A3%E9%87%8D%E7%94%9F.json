@@ -8,38 +8,43 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "category": {
     "name": "年代重生",
     "major": "现代言情",
     "count": 3,
-    "total_heat": 202000,
+    "total_heat": 207000,
     "trend": {
       "new_count": 0,
       "dropped_count": 0,
       "new_books": [],
       "dropped_books": [],
-      "top_risers": [],
-      "top_fallers": [
+      "top_risers": [
         {
-          "title": "六零随军：大小姐她美貌动人",
-          "book_id": 13776792,
-          "rank_change": -1
+          "title": "养错孩子嫁错郎！重生七零她翻身嫁首长",
+          "book_id": 13356918,
+          "rank_change": 2
         }
       ],
+      "top_fallers": [],
       "heat_leaders": [
-        {
-          "title": "六零随军：大小姐她美貌动人",
-          "book_id": 13776792,
-          "heat_change": 6000
-        },
         {
           "title": "八零媳妇太勾人，裴教授每天都在破防",
           "book_id": 13716891,
-          "heat_change": 2000
+          "heat_change": 3000
+        },
+        {
+          "title": "六零随军：大小姐她美貌动人",
+          "book_id": 13776792,
+          "heat_change": 1000
+        },
+        {
+          "title": "养错孩子嫁错郎！重生七零她翻身嫁首长",
+          "book_id": 13356918,
+          "heat_change": 1000
         }
       ],
-      "summary": "「年代重生」《六零随军：大小姐她美貌动人》下滑1位；《六零随军：大小姐她美貌动人》热度+6000。",
+      "summary": "「年代重生」《养错孩子嫁错郎！重生七零她翻身嫁首长》上升2位领涨；《八零媳妇太勾人，裴教授每天都在破防》热度+3000。",
       "ai_source": "rule"
     },
     "books": [
@@ -56,17 +61,17 @@
         "minor_id": 278,
         "minor_url": "https://www.qimao.com/shuku/a-1-278-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "26.29万字",
-        "word_count": 262900,
-        "heat": 149000,
+        "word_count_text": "26.7万字",
+        "word_count": 267000,
+        "heat": 152000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "裴桢一直坚定的认为，沈玉姝此女爱慕虚荣、攀附权势，不是好女人。\n但他还坚定认为，睡了他就是他的人，想和其他男人在一起，除非他死。\n沈玉姝：“知道我不是好女人，你也要娶？”\n裴桢：“权势随你用，我只有一个要求。”\n沈玉姝：“什么？”\n裴桢：“和我结婚后，必须履行夫妻义务，一周七次。”\n沈玉姝：“……”\n当初是谁骂她是女妖精，让她拿钱滚出京北？\n高冷之花逐渐发疯，恨她太美太勾人，更恨明月高悬不独照我。",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4573/13716891_360x480.jpg?time=1792767790",
-        "latest_chapter": " 第124章  蛇蝎美人吗",
-        "updated_at": "2026-12-15 08:02:08",
+        "latest_chapter": " 第126章  裴教授是真醉了",
+        "updated_at": "2026-12-16 08:02:08",
         "rank_change": 0,
-        "heat_change": 2000,
+        "heat_change": 3000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
@@ -85,24 +90,24 @@
         "minor_id": 278,
         "minor_url": "https://www.qimao.com/shuku/a-1-278-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "25.69万字",
-        "word_count": 256900,
-        "heat": 35000,
+        "word_count_text": "26.1万字",
+        "word_count": 261000,
+        "heat": 36000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "娇软端庄美腻大小姐VS粗野痞帅糙汉军官\n温漾为求庇护千里奔赴海岛履行婚约，没成想娃娃亲对象被重生女截胡了。\n正打算无功而返，谁曾想娃娃亲的死对头对她一见钟情，又争又抢。\n“结婚吗？老子不抽烟不喝酒工作上进婚姻忠诚，唯一的缺点就是太疼媳妇。”\n原以为只是一场交易，他图她身子，她谋他庇护。\n谁知婚后他还真将她宠上了天，在这风雨飘摇的年代，护她一世周全，予她一生幸福。\n就是这糙汉，糙了点，也粗了点，她有些吃不消。",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4593/13776792_360x480.jpg?time=1792247918",
-        "latest_chapter": " 第120章  赶紧送走！",
-        "updated_at": "2026-12-15 00:43:03",
-        "rank_change": -1,
-        "heat_change": 6000,
+        "latest_chapter": " 第122章  老子就知道你们这些人看不得我好！",
+        "updated_at": "2026-12-16 00:25:04",
+        "rank_change": 0,
+        "heat_change": 1000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
         "category": "年代重生"
       },
       {
-        "rank": 20,
+        "rank": 18,
         "title": "养错孩子嫁错郎！重生七零她翻身嫁首长",
         "book_id": 13356918,
         "url": "https://www.qimao.com/shuku/13356918/",
@@ -114,17 +119,17 @@
         "minor_id": 278,
         "minor_url": "https://www.qimao.com/shuku/a-1-278-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "40.5万字",
-        "word_count": 405000,
-        "heat": 18000,
-        "platform_trend": "drop",
+        "word_count_text": "40.7万字",
+        "word_count": 407000,
+        "heat": 19000,
+        "platform_trend": "rise",
         "badge": "",
         "intro": "上辈子，父母被人算计下放前，为了护住她，\n把她匆匆塞给早有婚约的陆宸屿。都以为那是绝境里她唯一的出路，却不知道那是另一条死路，\n陆宸屿心里装的是寡嫂林念慈。\n结婚前，他逼她让出刚考上的酒厂工作，\n结婚后，他让林念慈生下两个孩子，塞到她怀里，骗她养了三十年。\n她伺候公婆，操持家务，掏空自己，为了这个家奉献了一辈子，\n直到死她才知道，自己这辈子活成了一个笑话。\n再睁眼，回到结婚前一周，\n陆宸屿正站在她面前，理直气壮的让她把工作让出来。\n孟晚晴抬手就给了他一巴掌。\n这一世，工作她不让。房子她不给。那个骗了她一辈子的男人，她一脚踹开。\n祖传的玉葫芦空间里，藏着灵泉医书和孟家几代人攒下的底牌。\n她用灵泉水种药材，考大学，一步步把下放的父母接回身边，把被陆家霸占的东西一件件抢回来。\n嫁给上辈子错过的白月光。\n这一世，属于她的，谁也别想拿走。",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4453/13356918_360x480.jpg?time=1788672853",
-        "latest_chapter": " 第195章  计划生育",
-        "updated_at": "2026-12-15 19:34:04",
-        "rank_change": 0,
-        "heat_change": 0,
+        "latest_chapter": " 第196章  自知之明",
+        "updated_at": "2026-12-16 00:12:13",
+        "rank_change": 2,
+        "heat_change": 1000,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,
