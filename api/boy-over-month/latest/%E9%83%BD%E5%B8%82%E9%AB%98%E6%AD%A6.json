@@ -8,21 +8,33 @@
     "period": "month",
     "period_name": "月榜"
   },
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "category": {
     "name": "都市高武",
     "major": "都市",
-    "count": 4,
-    "total_heat": 9560000,
+    "count": 3,
+    "total_heat": 7811000,
     "trend": {
       "new_count": 0,
-      "dropped_count": 0,
+      "dropped_count": 1,
       "new_books": [],
-      "dropped_books": [],
+      "dropped_books": [
+        {
+          "title": "我在都市修了个野仙",
+          "book_id": 2078908,
+          "intro": "（新书：都市纯阳野仙，欢迎小伙伴们的支持）林子东遭女友背叛，侥幸得到修仙传承，他幻想中的修仙是小说中那般神挡杀神佛挡杀佛，逍遥世间，怎么到了自己这里全是美人关？"
+        }
+      ],
       "top_risers": [],
-      "top_fallers": [],
+      "top_fallers": [
+        {
+          "title": "警报！龙国出现SSS级修仙者！",
+          "book_id": 1812053,
+          "rank_change": -1
+        }
+      ],
       "heat_leaders": [],
-      "summary": "「都市高武」榜单结构稳定，无明显变动。",
+      "summary": "「都市高武」《我在都市修了个野仙》 掉出榜单；《警报！龙国出现SSS级修仙者！》下滑1位。",
       "ai_source": "rule"
     },
     "books": [
@@ -85,7 +97,7 @@
         "category": "都市高武"
       },
       {
-        "rank": 19,
+        "rank": 20,
         "title": "警报！龙国出现SSS级修仙者！",
         "book_id": 1812053,
         "url": "https://www.qimao.com/shuku/1812053/",
@@ -106,39 +118,10 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/522/1565527_360x480.jpg?time=1747072818",
         "latest_chapter": " 第2448章  终战:时空圆满",
         "updated_at": "2026-10-01 00:02:31",
-        "rank_change": 0,
+        "rank_change": -1,
         "heat_change": 0,
         "is_new": false,
         "boards_count": 1,
-        "stale_update": true,
-        "category": "都市高武"
-      },
-      {
-        "rank": 20,
-        "title": "我在都市修了个野仙",
-        "book_id": 2078908,
-        "url": "https://www.qimao.com/shuku/2078908/",
-        "author": "大温柔",
-        "author_url": "https://www.qimao.com/zuozhe/%E5%A4%A7%E6%B8%A9%E6%9F%94_14/",
-        "major": "都市",
-        "minor": "都市高武",
-        "major_id": 203,
-        "minor_id": 219,
-        "minor_url": "https://www.qimao.com/shuku/a-203-219-a-a-a-a-click-1/",
-        "status": "已完结",
-        "word_count_text": "309.56万字",
-        "word_count": 3095600,
-        "heat": 1749000,
-        "platform_trend": "drop",
-        "badge": "",
-        "intro": "（新书：都市纯阳野仙，欢迎小伙伴们的支持）林子东遭女友背叛，侥幸得到修仙传承，他幻想中的修仙是小说中那般神挡杀神佛挡杀佛，逍遥世间，怎么到了自己这里全是美人关？",
-        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/907/2718192_360x480.jpg?time=1770139124",
-        "latest_chapter": " 第1491章  大婚（大结局）",
-        "updated_at": "2026-11-30 06:12:12",
-        "rank_change": 0,
-        "heat_change": 0,
-        "is_new": false,
-        "boards_count": 2,
         "stale_update": true,
         "category": "都市高武"
       }

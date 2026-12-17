@@ -8,7 +8,7 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "category": {
     "name": "末世危机",
     "major": "科幻",
@@ -21,14 +21,8 @@
       "dropped_books": [],
       "top_risers": [],
       "top_fallers": [],
-      "heat_leaders": [
-        {
-          "title": "海洋末日，我靠海水过滤器暴富",
-          "book_id": 13783812,
-          "heat_change": -3
-        }
-      ],
-      "summary": "「末世危机」《海洋末日，我靠海水过滤器暴富》热度-3。",
+      "heat_leaders": [],
+      "summary": "「末世危机」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
@@ -55,7 +49,7 @@
         "latest_chapter": " 第121章  刚找到深海宝库，别人就来抢？",
         "updated_at": "2026-12-16 08:39:03",
         "rank_change": 0,
-        "heat_change": -3,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,

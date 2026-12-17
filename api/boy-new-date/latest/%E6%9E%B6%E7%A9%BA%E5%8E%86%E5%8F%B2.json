@@ -8,7 +8,7 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "category": {
     "name": "架空历史",
     "major": "历史",
@@ -19,37 +19,10 @@
       "dropped_count": 0,
       "new_books": [],
       "dropped_books": [],
-      "top_risers": [
-        {
-          "title": "状元，诗仙，女帝相好的！",
-          "book_id": 13767324,
-          "rank_change": 2
-        },
-        {
-          "title": "边关暴雪，绝美青梅求拯救",
-          "book_id": 14095146,
-          "rank_change": 1
-        }
-      ],
+      "top_risers": [],
       "top_fallers": [],
-      "heat_leaders": [
-        {
-          "title": "本侍卫只想躺平，皇后娘娘求我君临天下",
-          "book_id": 13695813,
-          "heat_change": 3000
-        },
-        {
-          "title": "边关暴雪，绝美青梅求拯救",
-          "book_id": 14095146,
-          "heat_change": 3000
-        },
-        {
-          "title": "状元，诗仙，女帝相好的！",
-          "book_id": 13767324,
-          "heat_change": 3000
-        }
-      ],
-      "summary": "「架空历史」《状元，诗仙，女帝相好的！》上升2位领涨；《本侍卫只想躺平，皇后娘娘求我君临天下》热度+3000。",
+      "heat_leaders": [],
+      "summary": "「架空历史」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
@@ -76,7 +49,7 @@
         "latest_chapter": " 第178章  苍狼王撤兵，徐虎迷路了！",
         "updated_at": "2026-12-16 10:02:06",
         "rank_change": 0,
-        "heat_change": 2000,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
@@ -95,17 +68,17 @@
         "minor_id": 58,
         "minor_url": "https://www.qimao.com/shuku/a-56-58-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "47.43万字",
-        "word_count": 474300,
+        "word_count_text": "48.06万字",
+        "word_count": 480600,
         "heat": 31000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "沈重穿越古代，本想做个冷宫小侍卫混日子，没想皇后仗着自己修为高强行和自己生孩子！贵妃娘娘为了拉拢自己也愿意以身相许……",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4566/13695813_360x480.jpg?time=1791613604",
-        "latest_chapter": " 第215章  这不乱了嘛",
-        "updated_at": "2026-12-15 23:00:12",
+        "latest_chapter": " 第218章  送信",
+        "updated_at": "2026-12-16 17:41:04",
         "rank_change": 0,
-        "heat_change": 3000,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
@@ -124,17 +97,17 @@
         "minor_id": 58,
         "minor_url": "https://www.qimao.com/shuku/a-56-58-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "21.06万字",
-        "word_count": 210600,
+        "word_count_text": "21.47万字",
+        "word_count": 214700,
         "heat": 26000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "21世纪最强兵王魂穿大曜王朝，成了一名边军的窝囊士卒。\n恰逢百年罕见的雪灾，胡奴南下侵袭。\n林安面对胡人的威胁，上级的压榨，可以杀人的雪灾中。\n以铁血手腕，杀胡人，整顿边军军纪，将一盘散沙的边军，训成了一群嗷嗷叫的狼。\n当天下权柄尽在他的掌握中时，他对天下人说：当时，我只是想带着自己的女人，活下来，真的。",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4699/14095146_360x480.jpg?time=1794902548",
-        "latest_chapter": " 第99章  不抵抗，一味地跑",
-        "updated_at": "2026-12-16 01:38:02",
-        "rank_change": 1,
-        "heat_change": 3000,
+        "latest_chapter": " 第101章  提高冶炼技术",
+        "updated_at": "2026-12-16 22:56:02",
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,
@@ -162,8 +135,8 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4590/13767324_360x480.jpg?time=1792145502",
         "latest_chapter": " 第107章  少爷赔出幻觉了",
         "updated_at": "2026-12-16 15:56:02",
-        "rank_change": 2,
-        "heat_change": 3000,
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,

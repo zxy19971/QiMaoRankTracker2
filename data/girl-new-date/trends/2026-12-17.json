@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-17",
+  "board": "girl-new-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 1,
+    "dropped_count": 1,
+    "avg_heat": 58000,
+    "total_heat": 1160000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "总裁豪门",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "谢总，夫人已改嫁，让你跪远点",
+            "book_id": 13156719,
+            "intro": "船翻那一刻，谢执川一把夺走段疏手里的救生衣，穿在谢韵身上，救走了谢韵。\n段疏被卷入海中，获救时，堪堪保住一条命。\n事后，谢执川看着不哭不闹的段疏，不解道:“疏疏，结婚三年，没见你跟我闹过。”\n段疏问，"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "霍总别跪了，你老婆在参加国宴",
+            "book_id": 13614846,
+            "rank_change": 1
+          },
+          {
+            "title": "半婚，贪欢",
+            "book_id": 13844517,
+            "rank_change": 1
+          },
+          {
+            "title": "陷落婚情",
+            "book_id": 13536462,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「总裁豪门」《谢总，夫人已改嫁，让你跪远点》 掉出榜单；《霍总别跪了，你老婆在参加国宴》上升1位领涨。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "宫闱宅斗",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "小通房又又又跑路，清冷世子疯魔了",
+            "book_id": 13481988
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "守寡后重生，冷戾夫君被我驯服了",
+            "book_id": 13904949,
+            "rank_change": 1
+          },
+          {
+            "title": "嫡女又茶又媚，勾权臣，谋上位",
+            "book_id": 13408986,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「宫闱宅斗」新上榜 《小通房又又又跑路，清冷世子疯魔了》；《守寡后重生，冷戾夫君被我驯服了》上升1位领涨。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "年代重生",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "六零随军：大小姐她美貌动人",
+            "book_id": 13776792,
+            "rank_change": 1
+          },
+          {
+            "title": "养错孩子嫁错郎！重生七零她翻身嫁首长",
+            "book_id": 13356918,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「年代重生」《六零随军：大小姐她美貌动人》上升1位领涨。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古代情缘",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "世子妃掐指一算，全京城百无禁忌",
+            "book_id": 13539387,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「古代情缘」《世子妃掐指一算，全京城百无禁忌》上升1位领涨。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

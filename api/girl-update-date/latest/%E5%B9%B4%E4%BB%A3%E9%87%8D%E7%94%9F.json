@@ -8,48 +8,39 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "category": {
     "name": "年代重生",
     "major": "现代言情",
-    "count": 3,
-    "total_heat": 8,
+    "count": 2,
+    "total_heat": 6,
     "trend": {
-      "new_count": 1,
-      "dropped_count": 0,
-      "new_books": [
+      "new_count": 0,
+      "dropped_count": 1,
+      "new_books": [],
+      "dropped_books": [
         {
           "title": "带着空间去下乡，生财暴富撩糙汉！",
-          "book_id": 13470801
+          "book_id": 13470801,
+          "intro": "【专心向钱女知青×爹系糙汉护林员】\n【甜宠+东北林场+年龄差+追妻+大女主+挣钱暴富】\n穿到1971年，沈鹊应成了被迫下乡的林场知青。\n开局被分到公分最低的五七队，其他人都等着看热闹。\n谁知道，这个城"
         }
       ],
-      "dropped_books": [],
       "top_risers": [],
       "top_fallers": [
         {
-          "title": "穿成九零年代文后妈，靠弹幕致富养女主",
-          "book_id": 13916841,
-          "rank_change": -3
-        },
-        {
           "title": "虎宝宝带妈随军，糙汉首长又又又沦陷了",
           "book_id": 14042745,
-          "rank_change": -1
+          "rank_change": -2
         }
       ],
       "heat_leaders": [
         {
           "title": "虎宝宝带妈随军，糙汉首长又又又沦陷了",
           "book_id": 14042745,
-          "heat_change": -11
-        },
-        {
-          "title": "穿成九零年代文后妈，靠弹幕致富养女主",
-          "book_id": 13916841,
           "heat_change": 2
         }
       ],
-      "summary": "「年代重生」新上榜 《带着空间去下乡，生财暴富撩糙汉！》；《穿成九零年代文后妈，靠弹幕致富养女主》下滑3位；《虎宝宝带妈随军，糙汉首长又又又沦陷了》热度-11。",
+      "summary": "「年代重生」《带着空间去下乡，生财暴富撩糙汉！》 掉出榜单；《虎宝宝带妈随军，糙汉首长又又又沦陷了》下滑2位；《虎宝宝带妈随军，糙汉首长又又又沦陷了》热度+2。",
       "ai_source": "rule"
     },
     "books": [
@@ -75,15 +66,15 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4639/13916841_360x480.jpg?time=1793614422",
         "latest_chapter": " 第124章  大结局",
         "updated_at": "2026-12-08 07:02:03",
-        "rank_change": -3,
-        "heat_change": 2,
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 1,
         "stale_update": true,
         "category": "年代重生"
       },
       {
-        "rank": 18,
+        "rank": 20,
         "title": "虎宝宝带妈随军，糙汉首长又又又沦陷了",
         "book_id": 14042745,
         "url": "https://www.qimao.com/shuku/14042745/",
@@ -95,47 +86,18 @@
         "minor_id": 278,
         "minor_url": "https://www.qimao.com/shuku/a-1-278-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "26.53万字",
-        "word_count": 265300,
-        "heat": 1,
+        "word_count_text": "26.73万字",
+        "word_count": 267300,
+        "heat": 3,
         "platform_trend": "drop",
         "badge": "",
         "intro": "【虎头虎脑团宠小女主VS身娇体弱酷似林妹妹的妈VS糙到没边酷似鲁智深的爸】\n东北虎王妞妞穿成三岁奶团子，睁眼就看见亲妈在上吊，黑心爷奶两头造谣，拆散她爹娘，虎虎有的是力气和手段收拾她们，直接掏空顾家老巢，带妈随军！\n回到小兴安岭老家的虎虎简直如鱼得水。\n打遍家属院无敌手，一跃成为孩子王，骑野猪抓间谍搞养殖，偷偷暴富后惊艳所有人！\n随手捡的小哥哥都是修真界老祖，军区首长金尊玉贵的小孙子，运气简直好到爆！\n坏姑姑追来想要破坏爸妈？干就完了！\n隔壁坏姨姨冒认妈妈身份骗婚？虎虎直接让她身败名裂滚回老家。\n糙汉爹壮得像头熊不喜欢妈妈？那不能够的，小虎宝直接给妈妈找了备胎一号二号三号四号……真是孝得够够的！\n糙汉爹气得把虎宝妈按床上哭唧唧，媳妇不要离开我呜呜呜……",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4681/14042745_360x480.jpg?time=1793868714",
-        "latest_chapter": " 第125章  吃！都吃！",
-        "updated_at": "2026-12-16 13:32:04",
-        "rank_change": -1,
-        "heat_change": -11,
+        "latest_chapter": " 第126章  干啥不是干呢",
+        "updated_at": "2026-12-16 18:42:02",
+        "rank_change": -2,
+        "heat_change": 2,
         "is_new": false,
-        "boards_count": 1,
-        "stale_update": false,
-        "category": "年代重生"
-      },
-      {
-        "rank": 20,
-        "title": "带着空间去下乡，生财暴富撩糙汉！",
-        "book_id": 13470801,
-        "url": "https://www.qimao.com/shuku/13470801/",
-        "author": "钧壤",
-        "author_url": "https://www.qimao.com/zuozhe/%E9%92%A7%E5%A3%A4_14/",
-        "major": "现代言情",
-        "minor": "年代重生",
-        "major_id": 1,
-        "minor_id": 278,
-        "minor_url": "https://www.qimao.com/shuku/a-1-278-a-a-a-a-click-1/",
-        "status": "连载中",
-        "word_count_text": "59.25万字",
-        "word_count": 592500,
-        "heat": 4,
-        "platform_trend": "rise",
-        "badge": "",
-        "intro": "【专心向钱女知青×爹系糙汉护林员】\n【甜宠+东北林场+年龄差+追妻+大女主+挣钱暴富】\n穿到1971年，沈鹊应成了被迫下乡的林场知青。\n开局被分到公分最低的五七队，其他人都等着看热闹。\n谁知道，这个城里来的姑娘，居然盯上了整座山！\n桦树皮能作画，废木段能种木耳，林下能养蜂...\n别人眼里的穷山沟，在她眼里全是钱！\n拿到分红的时候，所有人看她的眼神都变了。\n那个从不正眼看人的护林队长谢惟锋，也开始每天路过她门口。\n沈鹊应：搞钱要紧，恋爱往后排。\n谢惟锋：那沈云舟凭什么能靠近你？\n沈鹊应：拜托，他是我哥！",
-        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4491/13470801_360x480.jpg?time=1793108192",
-        "latest_chapter": " 第193章  单纯还是单蠢（求好评）",
-        "updated_at": "2026-12-16 08:04:03",
-        "rank_change": 0,
-        "heat_change": 0,
-        "is_new": true,
         "boards_count": 1,
         "stale_update": false,
         "category": "年代重生"

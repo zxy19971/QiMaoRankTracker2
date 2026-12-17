@@ -8,7 +8,7 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "category": {
     "name": "穿越历史",
     "major": "历史",
@@ -20,21 +20,9 @@
       "new_books": [],
       "dropped_books": [],
       "top_risers": [],
-      "top_fallers": [
-        {
-          "title": "大秦悍卒，从贱奴到横扫六国！",
-          "book_id": 14030451,
-          "rank_change": -5
-        }
-      ],
-      "heat_leaders": [
-        {
-          "title": "大秦悍卒，从贱奴到横扫六国！",
-          "book_id": 14030451,
-          "heat_change": -5000
-        }
-      ],
-      "summary": "「穿越历史」《大秦悍卒，从贱奴到横扫六国！》下滑5位；《大秦悍卒，从贱奴到横扫六国！》热度-5000。",
+      "top_fallers": [],
+      "heat_leaders": [],
+      "summary": "「穿越历史」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
@@ -51,17 +39,17 @@
         "minor_id": 57,
         "minor_url": "https://www.qimao.com/shuku/a-56-57-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "16.36万字",
-        "word_count": 163600,
+        "word_count_text": "16.8万字",
+        "word_count": 168000,
         "heat": 19000,
         "platform_trend": "drop",
         "badge": "",
         "intro": "开局被奸计陷害！？\n身为前世最传奇的运动员，秦锐来到尚未统一天下的大秦，身份是最卑贱的贱奴。\n结果被陷害私通！死罪！\n怂？逃？认命？\n不！\n贱奴出身又如何？\n就是干！\n杀人夺身，降服女将！\n横扫六国，一统天下！\n我就是要一步一步一步登到最高！\n六国王妃皆入我手！\n天下权柄尽在我身！\n贱奴，也能称王！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4677/14030451_360x480.jpg?time=1795083460",
-        "latest_chapter": " 第74章  大！就是好！",
-        "updated_at": "2026-12-15 16:18:02",
-        "rank_change": -5,
-        "heat_change": -5000,
+        "latest_chapter": " 第76章  用力过猛了！",
+        "updated_at": "2026-12-16 21:52:03",
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,

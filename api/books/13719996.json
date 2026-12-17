@@ -11,8 +11,8 @@
     {
       "board": "boy-update-date",
       "board_name": "男生更新日榜",
-      "rank": 14,
-      "heat": 2
+      "rank": 11,
+      "heat": 5
     },
     {
       "board": "boy-new-month",
@@ -105,6 +105,18 @@
       "b": "boy-update-date",
       "r": 14,
       "h": 2
+    },
+    {
+      "d": "2026-12-17",
+      "b": "boy-new-month",
+      "r": 17,
+      "h": 167000
+    },
+    {
+      "d": "2026-12-17",
+      "b": "boy-update-date",
+      "r": 11,
+      "h": 5
     }
   ]
 }

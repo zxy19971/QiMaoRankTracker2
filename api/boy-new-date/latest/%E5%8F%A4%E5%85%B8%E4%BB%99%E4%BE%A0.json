@@ -8,7 +8,7 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "category": {
     "name": "古典仙侠",
     "major": "武侠仙侠",
@@ -21,14 +21,8 @@
       "dropped_books": [],
       "top_risers": [],
       "top_fallers": [],
-      "heat_leaders": [
-        {
-          "title": "长生隐仙",
-          "book_id": 13425288,
-          "heat_change": -2000
-        }
-      ],
-      "summary": "「古典仙侠」《长生隐仙》热度-2000。",
+      "heat_leaders": [],
+      "summary": "「古典仙侠」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
@@ -55,7 +49,7 @@
         "latest_chapter": " 第205章  心情不爽，打死个人",
         "updated_at": "2026-12-16 08:58:04",
         "rank_change": 0,
-        "heat_change": -2000,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,

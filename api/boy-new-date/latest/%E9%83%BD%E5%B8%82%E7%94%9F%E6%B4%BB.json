@@ -8,7 +8,7 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "category": {
     "name": "都市生活",
     "major": "都市",
@@ -21,14 +21,8 @@
       "dropped_books": [],
       "top_risers": [],
       "top_fallers": [],
-      "heat_leaders": [
-        {
-          "title": "高高在上不给碰，我换亲你哭什么",
-          "book_id": 13938639,
-          "heat_change": 4000
-        }
-      ],
-      "summary": "「都市生活」《高高在上不给碰，我换亲你哭什么》热度+4000。",
+      "heat_leaders": [],
+      "summary": "「都市生活」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
@@ -45,17 +39,17 @@
         "minor_id": 223,
         "minor_url": "https://www.qimao.com/shuku/a-203-223-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "32.67万字",
-        "word_count": 326700,
+        "word_count_text": "33.5万字",
+        "word_count": 335000,
         "heat": 108000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "卖掉老婆，换来小姨子？\n全村人等着看林诚的笑话！\n彩礼被贪、外债压身、饥荒肆虐，林诚开局就是地狱模式！\n这一世，他要带着小媳妇，在饥荒年里靠赶海杀疯了！\n大青蟹、大黄鱼、极品鲍鱼堆满仓！\n当全村人饿得两眼发绿时，林诚家却飘出了红烧肉的香气，前妻一家肠子都悔青了……",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4647/13938639_360x480.jpg?time=1793239938",
-        "latest_chapter": " 第156章  出海",
-        "updated_at": "2026-12-15 22:07:05",
+        "latest_chapter": " 第160章  送东西去了！",
+        "updated_at": "2026-12-16 22:45:03",
         "rank_change": 0,
-        "heat_change": 4000,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,

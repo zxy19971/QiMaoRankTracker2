@@ -1,0 +1,258 @@
+{
+  "date": "2026-12-17",
+  "board": "girl-update-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 1,
+    "dropped_count": 1,
+    "avg_heat": 1,
+    "total_heat": 34,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "宫闱宅斗",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "窃春恩",
+            "book_id": 13537935
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "凰宫梦",
+            "book_id": 1836527,
+            "rank_change": 1
+          },
+          {
+            "title": "芙蓉帐下",
+            "book_id": 13507191,
+            "rank_change": 1
+          },
+          {
+            "title": "凰命错",
+            "book_id": 13123386,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "娇奴不驯",
+            "book_id": 13778145,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "凰宫梦",
+            "book_id": 1836527,
+            "heat_change": 1
+          },
+          {
+            "title": "芙蓉帐下",
+            "book_id": 13507191,
+            "heat_change": 1
+          },
+          {
+            "title": "凰命错",
+            "book_id": 13123386,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「宫闱宅斗」新上榜 《窃春恩》；《凰宫梦》上升1位领涨；《娇奴不驯》下滑1位；《凰宫梦》热度+1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "总裁豪门",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "霍二爷，新婚请克制！",
+            "book_id": 10373634,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "霍二爷，新婚请克制！",
+            "book_id": 10373634,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「总裁豪门」《霍二爷，新婚请克制！》下滑1位；《霍二爷，新婚请克制！》热度-1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古代情缘",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "王妃她是引渡人",
+            "book_id": 12507633,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "折婢骨",
+            "book_id": 12107619,
+            "rank_change": -5
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "折婢骨",
+            "book_id": 12107619,
+            "heat_change": 5
+          },
+          {
+            "title": "王妃她是引渡人",
+            "book_id": 12507633,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「古代情缘」《王妃她是引渡人》上升1位领涨；《折婢骨》下滑5位；《折婢骨》热度+5。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "年代重生",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "带着空间去下乡，生财暴富撩糙汉！",
+            "book_id": 13470801,
+            "intro": "【专心向钱女知青×爹系糙汉护林员】\n【甜宠+东北林场+年龄差+追妻+大女主+挣钱暴富】\n穿到1971年，沈鹊应成了被迫下乡的林场知青。\n开局被分到公分最低的五七队，其他人都等着看热闹。\n谁知道，这个城"
+          }
+        ],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "虎宝宝带妈随军，糙汉首长又又又沦陷了",
+            "book_id": 14042745,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "虎宝宝带妈随军，糙汉首长又又又沦陷了",
+            "book_id": 14042745,
+            "heat_change": 2
+          }
+        ],
+        "summary": "「年代重生」《带着空间去下乡，生财暴富撩糙汉！》 掉出榜单；《虎宝宝带妈随军，糙汉首长又又又沦陷了》下滑2位；《虎宝宝带妈随军，糙汉首长又又又沦陷了》热度+2。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "娱乐明星",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "影帝被鬼索命，五岁幼崽拿剑劈瓜",
+            "book_id": 13758519,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "影帝被鬼索命，五岁幼崽拿剑劈瓜",
+            "book_id": 13758519,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「娱乐明星」《影帝被鬼索命，五岁幼崽拿剑劈瓜》上升1位领涨；《影帝被鬼索命，五岁幼崽拿剑劈瓜》热度+1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "现实生活",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「现实生活」榜单结构稳定，无明显变动。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "种田经商",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "摆摊开饭馆，她惊动满朝文武等开饭",
+            "book_id": 13568625,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "摆摊开饭馆，她惊动满朝文武等开饭",
+            "book_id": 13568625,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「种田经商」《摆摊开饭馆，她惊动满朝文武等开饭》上升1位领涨；《摆摊开饭馆，她惊动满朝文武等开饭》热度+1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市奇幻",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "家有玄妻，百邪不侵！",
+            "book_id": 11820759,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "家有玄妻，百邪不侵！",
+            "book_id": 11820759,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「都市奇幻」《家有玄妻，百邪不侵！》上升1位领涨；《家有玄妻，百邪不侵！》热度-1。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

@@ -8,7 +8,7 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "category": {
     "name": "幻想修真",
     "major": "武侠仙侠",
@@ -19,27 +19,10 @@
       "dropped_count": 0,
       "new_books": [],
       "dropped_books": [],
-      "top_risers": [
-        {
-          "title": "乾坤造化诀",
-          "book_id": 12897039,
-          "rank_change": 1
-        }
-      ],
+      "top_risers": [],
       "top_fallers": [],
-      "heat_leaders": [
-        {
-          "title": "修仙从神秘小鼎开始",
-          "book_id": 1800823,
-          "heat_change": -1
-        },
-        {
-          "title": "乾坤造化诀",
-          "book_id": 12897039,
-          "heat_change": 1
-        }
-      ],
-      "summary": "「幻想修真」《乾坤造化诀》上升1位领涨；《修仙从神秘小鼎开始》热度-1。",
+      "heat_leaders": [],
+      "summary": "「幻想修真」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
@@ -85,17 +68,17 @@
         "minor_id": 225,
         "minor_url": "https://www.qimao.com/shuku/a-205-225-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "499.11万字",
-        "word_count": 4991100,
+        "word_count_text": "499.61万字",
+        "word_count": 4996100,
         "heat": 0,
         "platform_trend": "",
         "badge": "",
         "intro": "梧桐村少年，用一本小人书换来一个神秘小鼎，虽灵根不堪，幸得小鼎相助，崛起微末，凭着坚毅的意志一步一步在弱肉强食尔虞我诈的修仙界愈来愈强。\n筑天道之基，掌雷霆清微，脚踏圣地，剑斩古族，登顶天地之巅，渡劫飞升，屹立万古之上，拟大道无涯。\n回过头来，谁能想到他曾经只是个山野少年？",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/505/1512118_360x480.jpg?time=1711704309",
-        "latest_chapter": " 第2019章  战起",
-        "updated_at": "2026-12-15 23:34:14",
+        "latest_chapter": " 第2021章  法相显，战双妖",
+        "updated_at": "2026-12-16 21:12:16",
         "rank_change": 0,
-        "heat_change": -1,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,
@@ -123,8 +106,8 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4300/12897039_360x480.jpg?time=1785867415",
         "latest_chapter": " 第500章  小仙界？",
         "updated_at": "2026-12-16 16:00:08",
-        "rank_change": 1,
-        "heat_change": 1,
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,

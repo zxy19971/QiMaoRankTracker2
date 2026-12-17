@@ -8,43 +8,38 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "category": {
     "name": "总裁豪门",
     "major": "现代言情",
     "count": 3,
-    "total_heat": 1,
+    "total_heat": 0,
     "trend": {
       "new_count": 0,
       "dropped_count": 0,
       "new_books": [],
       "dropped_books": [],
-      "top_risers": [
+      "top_risers": [],
+      "top_fallers": [
         {
           "title": "霍二爷，新婚请克制！",
           "book_id": 10373634,
-          "rank_change": 1
+          "rank_change": -1
         }
       ],
-      "top_fallers": [],
       "heat_leaders": [
         {
-          "title": "她玩火",
-          "book_id": 12264417,
-          "heat_change": -3
-        },
-        {
-          "title": "离婚后她惊艳了世界",
-          "book_id": 222767,
+          "title": "霍二爷，新婚请克制！",
+          "book_id": 10373634,
           "heat_change": -1
         }
       ],
-      "summary": "「总裁豪门」《霍二爷，新婚请克制！》上升1位领涨；《她玩火》热度-3。",
+      "summary": "「总裁豪门」《霍二爷，新婚请克制！》下滑1位；《霍二爷，新婚请克制！》热度-1。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 7,
+        "rank": 8,
         "title": "霍二爷，新婚请克制！",
         "book_id": 10373634,
         "url": "https://www.qimao.com/shuku/10373634/",
@@ -56,17 +51,17 @@
         "minor_id": 8,
         "minor_url": "https://www.qimao.com/shuku/a-1-8-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "145.93万字",
-        "word_count": 1459300,
-        "heat": 1,
-        "platform_trend": "rise",
+        "word_count_text": "146.54万字",
+        "word_count": 1465400,
+        "heat": 0,
+        "platform_trend": "",
         "badge": "",
         "intro": "原书名《都说霍二爷不行？其实会哄不会停》\n恢复听力那天，阮念念得知自己被绿，甩了渣男贱女几巴掌后，转头就答应替逃婚的姐姐嫁给那位传闻中阴戾狠辣的霍二爷。\n人人都说，霍凛重病缠身、性情暴戾，嫁过去就是守活寡。\n可新婚夜，男人掐着她的细腰按在落地窗前，“听说你觉得我不行？”\n之后的三天阮念念颤着腿软成春水才知传言误人……\n后来的宴会上，渣男红着眼纠缠求复合。\n霍凛慢条斯理地将几片药片扔进嘴里，齿间碾磨得嘎巴作响，“阿耀，找把刀来，老子现在犯病了，杀人不犯法！”\n——众人皆惧他疯魔，唯她知晓这滔天戾气下，是只为她沸腾的灼热爱意。\n【狠戾偏执占有欲爆棚男主×外柔内刚反撩达人女主，双强互撩，顶级暧昧拉扯】",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3458/10373634_360x480.jpg?time=1778484086",
-        "latest_chapter": " 第569章  醒来！",
-        "updated_at": "2026-12-15 23:57:06",
-        "rank_change": 1,
-        "heat_change": 0,
+        "latest_chapter": " 第571章  滚下楼梯！",
+        "updated_at": "2026-12-16 22:52:06",
+        "rank_change": -1,
+        "heat_change": -1,
         "is_new": false,
         "boards_count": 3,
         "stale_update": false,
@@ -95,7 +90,7 @@
         "latest_chapter": " 第151章  秦霄-魔鬼",
         "updated_at": "2026-12-16 14:31:31",
         "rank_change": 0,
-        "heat_change": -1,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 4,
         "stale_update": false,
@@ -114,17 +109,17 @@
         "minor_id": 8,
         "minor_url": "https://www.qimao.com/shuku/a-1-8-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "113.49万字",
-        "word_count": 1134900,
+        "word_count_text": "114.1万字",
+        "word_count": 1141000,
         "heat": 0,
         "platform_trend": "",
         "badge": "",
         "intro": "「生理性喜欢+见色起意」\n所有人都知道，童喻是霍放的秘密情人，她在锁骨处纹了他的名字，很显眼。\n只有霍放知道，这个女人是在利用他。\n这天，童喻被人抵在休息室的门板上，对方掐着她的腰，欲行不轨。\n“你当真敢动我？”童喻看着眼前担大的男人。\n“为什么不敢？”\n“我是霍二少的女人，你不怕他弄死你？”\n男人笑了，“所以，我动我自己的女人，不行？”\n。\n开始，他说：“童喻，我们说好，只是玩玩，不走心的。你别爱上我。”\n后来，童喻身边有了亲密对象。\n他又说：“童喻，回来爱我，好不好？”\n。\n霍放原本只是想跟童喻玩一阵子。\n后来，他想和她玩一辈子。",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4089/12264417_360x480.jpg?time=1782701378",
-        "latest_chapter": " 第556章  你是童喻，对吗？",
-        "updated_at": "2026-12-16 08:01:11",
+        "latest_chapter": " 第559章  背叛他了",
+        "updated_at": "2026-12-17 08:01:12",
         "rank_change": 0,
-        "heat_change": -3,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
