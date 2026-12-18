@@ -8,37 +8,59 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "category": {
     "name": "年代重生",
     "major": "现代言情",
     "count": 3,
-    "total_heat": 207000,
+    "total_heat": 222000,
     "trend": {
-      "new_count": 0,
-      "dropped_count": 0,
-      "new_books": [],
-      "dropped_books": [],
+      "new_count": 1,
+      "dropped_count": 1,
+      "new_books": [
+        {
+          "title": "重生辣妻夺灵泉，改嫁军官宠上天",
+          "book_id": 13599126
+        }
+      ],
+      "dropped_books": [
+        {
+          "title": "养错孩子嫁错郎！重生七零她翻身嫁首长",
+          "book_id": 13356918,
+          "intro": "上辈子，父母被人算计下放前，为了护住她，\n把她匆匆塞给早有婚约的陆宸屿。都以为那是绝境里她唯一的出路，却不知道那是另一条死路，\n陆宸屿心里装的是寡嫂林念慈。\n结婚前，他逼她让出刚考上的酒厂工作，\n结婚"
+        }
+      ],
       "top_risers": [
+        {
+          "title": "八零媳妇太勾人，裴教授每天都在破防",
+          "book_id": 13716891,
+          "rank_change": 1
+        },
         {
           "title": "六零随军：大小姐她美貌动人",
           "book_id": 13776792,
           "rank_change": 1
-        },
-        {
-          "title": "养错孩子嫁错郎！重生七零她翻身嫁首长",
-          "book_id": 13356918,
-          "rank_change": 1
         }
       ],
       "top_fallers": [],
-      "heat_leaders": [],
-      "summary": "「年代重生」《六零随军：大小姐她美貌动人》上升1位领涨。",
+      "heat_leaders": [
+        {
+          "title": "八零媳妇太勾人，裴教授每天都在破防",
+          "book_id": 13716891,
+          "heat_change": 15000
+        },
+        {
+          "title": "六零随军：大小姐她美貌动人",
+          "book_id": 13776792,
+          "heat_change": 1000
+        }
+      ],
+      "summary": "「年代重生」新上榜 《重生辣妻夺灵泉，改嫁军官宠上天》；《养错孩子嫁错郎！重生七零她翻身嫁首长》 掉出榜单；《八零媳妇太勾人，裴教授每天都在破防》上升1位领涨；《八零媳妇太勾人，裴教授每天都在破防》热度+15000。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 2,
+        "rank": 1,
         "title": "八零媳妇太勾人，裴教授每天都在破防",
         "book_id": 13716891,
         "url": "https://www.qimao.com/shuku/13716891/",
@@ -52,22 +74,22 @@
         "status": "连载中",
         "word_count_text": "27.11万字",
         "word_count": 271100,
-        "heat": 152000,
+        "heat": 167000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "裴桢一直坚定的认为，沈玉姝此女爱慕虚荣、攀附权势，不是好女人。\n但他还坚定认为，睡了他就是他的人，想和其他男人在一起，除非他死。\n沈玉姝：“知道我不是好女人，你也要娶？”\n裴桢：“权势随你用，我只有一个要求。”\n沈玉姝：“什么？”\n裴桢：“和我结婚后，必须履行夫妻义务，一周七次。”\n沈玉姝：“……”\n当初是谁骂她是女妖精，让她拿钱滚出京北？\n高冷之花逐渐发疯，恨她太美太勾人，更恨明月高悬不独照我。",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4573/13716891_360x480.jpg?time=1792767790",
         "latest_chapter": " 第128章  你会比我哭得更早",
         "updated_at": "2026-12-17 08:02:07",
-        "rank_change": 0,
-        "heat_change": 0,
+        "rank_change": 1,
+        "heat_change": 15000,
         "is_new": false,
-        "boards_count": 2,
+        "boards_count": 3,
         "stale_update": false,
         "category": "年代重生"
       },
       {
-        "rank": 13,
+        "rank": 12,
         "title": "六零随军：大小姐她美貌动人",
         "book_id": 13776792,
         "url": "https://www.qimao.com/shuku/13776792/",
@@ -79,48 +101,48 @@
         "minor_id": 278,
         "minor_url": "https://www.qimao.com/shuku/a-1-278-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "26.52万字",
-        "word_count": 265200,
-        "heat": 36000,
+        "word_count_text": "26.94万字",
+        "word_count": 269400,
+        "heat": 37000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "娇软端庄美腻大小姐VS粗野痞帅糙汉军官\n温漾为求庇护千里奔赴海岛履行婚约，没成想娃娃亲对象被重生女截胡了。\n正打算无功而返，谁曾想娃娃亲的死对头对她一见钟情，又争又抢。\n“结婚吗？老子不抽烟不喝酒工作上进婚姻忠诚，唯一的缺点就是太疼媳妇。”\n原以为只是一场交易，他图她身子，她谋他庇护。\n谁知婚后他还真将她宠上了天，在这风雨飘摇的年代，护她一世周全，予她一生幸福。\n就是这糙汉，糙了点，也粗了点，她有些吃不消。",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4593/13776792_360x480.jpg?time=1792247918",
-        "latest_chapter": " 第124章  卧槽，还好有我",
-        "updated_at": "2026-12-17 00:43:03",
+        "latest_chapter": " 第126章  吃完就躺，对身体不好",
+        "updated_at": "2026-12-18 00:37:02",
         "rank_change": 1,
-        "heat_change": 0,
+        "heat_change": 1000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
         "category": "年代重生"
       },
       {
-        "rank": 17,
-        "title": "养错孩子嫁错郎！重生七零她翻身嫁首长",
-        "book_id": 13356918,
-        "url": "https://www.qimao.com/shuku/13356918/",
-        "author": "奶油焗松饼",
-        "author_url": "https://www.qimao.com/zuozhe/%E5%A5%B6%E6%B2%B9%E7%84%97%E6%9D%BE%E9%A5%BC_14/",
+        "rank": 19,
+        "title": "重生辣妻夺灵泉，改嫁军官宠上天",
+        "book_id": 13599126,
+        "url": "https://www.qimao.com/shuku/13599126/",
+        "author": "秋秋雅",
+        "author_url": "https://www.qimao.com/zuozhe/%E7%A7%8B%E7%A7%8B%E9%9B%85_14/",
         "major": "现代言情",
         "minor": "年代重生",
         "major_id": 1,
         "minor_id": 278,
         "minor_url": "https://www.qimao.com/shuku/a-1-278-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "41.12万字",
-        "word_count": 411200,
-        "heat": 19000,
+        "word_count_text": "34.91万字",
+        "word_count": 349100,
+        "heat": 18000,
         "platform_trend": "rise",
-        "badge": "",
-        "intro": "上辈子，父母被人算计下放前，为了护住她，\n把她匆匆塞给早有婚约的陆宸屿。都以为那是绝境里她唯一的出路，却不知道那是另一条死路，\n陆宸屿心里装的是寡嫂林念慈。\n结婚前，他逼她让出刚考上的酒厂工作，\n结婚后，他让林念慈生下两个孩子，塞到她怀里，骗她养了三十年。\n她伺候公婆，操持家务，掏空自己，为了这个家奉献了一辈子，\n直到死她才知道，自己这辈子活成了一个笑话。\n再睁眼，回到结婚前一周，\n陆宸屿正站在她面前，理直气壮的让她把工作让出来。\n孟晚晴抬手就给了他一巴掌。\n这一世，工作她不让。房子她不给。那个骗了她一辈子的男人，她一脚踹开。\n祖传的玉葫芦空间里，藏着灵泉医书和孟家几代人攒下的底牌。\n她用灵泉水种药材，考大学，一步步把下放的父母接回身边，把被陆家霸占的东西一件件抢回来。\n嫁给上辈子错过的白月光。\n这一世，属于她的，谁也别想拿走。",
-        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4453/13356918_360x480.jpg?time=1788672853",
-        "latest_chapter": " 第198章  穿搭",
-        "updated_at": "2026-12-17 00:43:03",
-        "rank_change": 1,
+        "badge": "飙升24名",
+        "intro": "【极品火葬场+抢走灵泉搞事业+虐渣打脸+糙汉首长独宠】\n“沈霜宁，离婚后，你就是个二婚的烂货，除了我周家，谁还要你？”\n前夫周淮之自以为能拿捏深爱自己的沈霜宁，想要在全大院面前耀武扬威。\n谁曾想，沈霜宁抬当场撕开他和小青梅私生子的遮羞布，收回房产，把这群吸血虫全踹进臭水沟！\n离婚前她顺走绿茶的灵泉空间，专治各种不服。\n灵泉浇灌大棚菜，培育的名贵药材千金难求，一跃成为名震全国的八零女首富。\n曾经嫌弃她的极品前夫跪求复合，沈霜宁转身投入军二代谢旭珩的怀抱里\n……\n谢旭珩，军区人人敬畏的铁血阎王，冷情禁欲，更背负着天生绝嗣的克妻名声。\n外人皆传，沈霜宁二婚攀高枝，迟早要在冷板凳上冻死。\n然而，这位不苟言笑的硬汉却日日跪在她面前卑微求名分：“利用我撕了前夫，转头就想跑？沈霜宁，你当谢某是做慈善的？”\n沈霜宁：“谢团长，我们只是革命友谊……”\n他低头吻住她的唇，粗粝指腹擦过她微颤的眼尾：“可你在我这里，却不只是革命友谊。”\n婚后，沈霜宁的肚子一天天大了起来。\n当产房护士抱出白白胖胖的三胞胎时，瞬间轰动整个京圈高层。\n说好的不近女色？说好的终生绝嗣呢？",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4534/13599126_360x480.jpg?time=1790580789",
+        "latest_chapter": " 第164章  居然是不可多得的人才",
+        "updated_at": "2026-12-17 14:10:10",
+        "rank_change": 0,
         "heat_change": 0,
-        "is_new": false,
-        "boards_count": 1,
+        "is_new": true,
+        "boards_count": 2,
         "stale_update": false,
         "category": "年代重生"
       }

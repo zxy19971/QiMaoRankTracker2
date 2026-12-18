@@ -8,26 +8,38 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "category": {
     "name": "末世危机",
     "major": "科幻",
     "count": 1,
-    "total_heat": 0,
+    "total_heat": 1,
     "trend": {
       "new_count": 0,
       "dropped_count": 0,
       "new_books": [],
       "dropped_books": [],
-      "top_risers": [],
+      "top_risers": [
+        {
+          "title": "海洋末日，我靠海水过滤器暴富",
+          "book_id": 13783812,
+          "rank_change": 1
+        }
+      ],
       "top_fallers": [],
-      "heat_leaders": [],
-      "summary": "「末世危机」榜单结构稳定，无明显变动。",
+      "heat_leaders": [
+        {
+          "title": "海洋末日，我靠海水过滤器暴富",
+          "book_id": 13783812,
+          "heat_change": 1
+        }
+      ],
+      "summary": "「末世危机」《海洋末日，我靠海水过滤器暴富》上升1位领涨；《海洋末日，我靠海水过滤器暴富》热度+1。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 18,
+        "rank": 17,
         "title": "海洋末日，我靠海水过滤器暴富",
         "book_id": 13783812,
         "url": "https://www.qimao.com/shuku/13783812/",
@@ -41,15 +53,15 @@
         "status": "已完结",
         "word_count_text": "57万字",
         "word_count": 570000,
-        "heat": 0,
-        "platform_trend": "",
+        "heat": 1,
+        "platform_trend": "rise",
         "badge": "",
         "intro": "【全民求生＋海洋末日＋万物过滤＋杀怪爆装＋天赋唯一＋庇护所升级＋资源暴富】如果全球百亿人穿越海洋末日，开局六选一。你会选择什么？加班回家的周野，鬼使神差地选择了所有人都嫌弃的海水过滤器。“广告里天天捞过滤器，我就赌这一次！”所有人都觉得他疯了。然而，他们不知道，周野竟然获得了全服唯一的成长型神器——万物过滤器！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4595/13783812_360x480.jpg?time=1792398612",
         "latest_chapter": " 第121章  刚找到深海宝库，别人就来抢？",
         "updated_at": "2026-12-16 08:39:03",
-        "rank_change": 0,
-        "heat_change": 0,
+        "rank_change": 1,
+        "heat_change": 1,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,

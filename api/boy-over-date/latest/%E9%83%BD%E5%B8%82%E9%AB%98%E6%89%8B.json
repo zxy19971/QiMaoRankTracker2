@@ -8,26 +8,38 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "category": {
     "name": "都市高手",
     "major": "都市",
     "count": 1,
-    "total_heat": 132000,
+    "total_heat": 144000,
     "trend": {
       "new_count": 0,
       "dropped_count": 0,
       "new_books": [],
       "dropped_books": [],
-      "top_risers": [],
+      "top_risers": [
+        {
+          "title": "妙手大仙医",
+          "book_id": 1724453,
+          "rank_change": 1
+        }
+      ],
       "top_fallers": [],
-      "heat_leaders": [],
-      "summary": "「都市高手」榜单结构稳定，无明显变动。",
+      "heat_leaders": [
+        {
+          "title": "妙手大仙医",
+          "book_id": 1724453,
+          "heat_change": 12000
+        }
+      ],
+      "summary": "「都市高手」《妙手大仙医》上升1位领涨；《妙手大仙医》热度+12000。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 8,
+        "rank": 7,
         "title": "妙手大仙医",
         "book_id": 1724453,
         "url": "https://www.qimao.com/shuku/1724453/",
@@ -41,15 +53,15 @@
         "status": "已完结",
         "word_count_text": "521.59万字",
         "word_count": 5215900,
-        "heat": 132000,
+        "heat": 144000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "陈万里获得仙人传承，一朝觉醒，便如龙飞九天。\n一手握惊世医术，活死人肉白骨，达官显贵尽低头！一手持杀人利剑，斩破虚空，举世强者亦折服！\n从此红颜相伴，兄弟相随，纵情都市……",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/438/1311684_360x480.jpg?time=1689903101",
         "latest_chapter": " 第2121章  同归天地，仙途重开！",
         "updated_at": "2026-12-07 01:57:16",
-        "rank_change": 0,
-        "heat_change": 0,
+        "rank_change": 1,
+        "heat_change": 12000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": true,

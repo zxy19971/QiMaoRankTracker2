@@ -8,7 +8,7 @@
     "period": "month",
     "period_name": "月榜"
   },
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "category": {
     "name": "都市高武",
     "major": "都市",
@@ -16,25 +16,13 @@
     "total_heat": 7811000,
     "trend": {
       "new_count": 0,
-      "dropped_count": 1,
+      "dropped_count": 0,
       "new_books": [],
-      "dropped_books": [
-        {
-          "title": "我在都市修了个野仙",
-          "book_id": 2078908,
-          "intro": "（新书：都市纯阳野仙，欢迎小伙伴们的支持）林子东遭女友背叛，侥幸得到修仙传承，他幻想中的修仙是小说中那般神挡杀神佛挡杀佛，逍遥世间，怎么到了自己这里全是美人关？"
-        }
-      ],
+      "dropped_books": [],
       "top_risers": [],
-      "top_fallers": [
-        {
-          "title": "警报！龙国出现SSS级修仙者！",
-          "book_id": 1812053,
-          "rank_change": -1
-        }
-      ],
+      "top_fallers": [],
       "heat_leaders": [],
-      "summary": "「都市高武」《我在都市修了个野仙》 掉出榜单；《警报！龙国出现SSS级修仙者！》下滑1位。",
+      "summary": "「都市高武」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
@@ -118,7 +106,7 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/522/1565527_360x480.jpg?time=1747072818",
         "latest_chapter": " 第2448章  终战:时空圆满",
         "updated_at": "2026-10-01 00:02:31",
-        "rank_change": -1,
+        "rank_change": 0,
         "heat_change": 0,
         "is_new": false,
         "boards_count": 1,

@@ -8,26 +8,21 @@
     "period": "month",
     "period_name": "月榜"
   },
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "category": {
     "name": "都市高手",
     "major": "都市",
     "count": 2,
     "total_heat": 6494000,
     "trend": {
-      "new_count": 1,
+      "new_count": 0,
       "dropped_count": 0,
-      "new_books": [
-        {
-          "title": "爷爷托梦后，我靠戒指掌控万界",
-          "book_id": 12357096
-        }
-      ],
+      "new_books": [],
       "dropped_books": [],
       "top_risers": [],
       "top_fallers": [],
       "heat_leaders": [],
-      "summary": "「都市高手」新上榜 《爷爷托梦后，我靠戒指掌控万界》。",
+      "summary": "「都市高手」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
@@ -84,7 +79,7 @@
         "updated_at": "2026-12-16 08:17:08",
         "rank_change": 0,
         "heat_change": 0,
-        "is_new": true,
+        "is_new": false,
         "boards_count": 1,
         "stale_update": false,
         "category": "都市高手"

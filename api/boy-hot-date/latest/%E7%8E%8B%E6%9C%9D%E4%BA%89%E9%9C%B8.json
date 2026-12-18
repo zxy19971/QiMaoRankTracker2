@@ -8,12 +8,12 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "category": {
     "name": "王朝争霸",
     "major": "玄幻奇幻",
     "count": 1,
-    "total_heat": 258000,
+    "total_heat": 255000,
     "trend": {
       "new_count": 0,
       "dropped_count": 0,
@@ -21,8 +21,14 @@
       "dropped_books": [],
       "top_risers": [],
       "top_fallers": [],
-      "heat_leaders": [],
-      "summary": "「王朝争霸」榜单结构稳定，无明显变动。",
+      "heat_leaders": [
+        {
+          "title": "大周第一武夫",
+          "book_id": 2074426,
+          "heat_change": -3000
+        }
+      ],
+      "summary": "「王朝争霸」《大周第一武夫》热度-3000。",
       "ai_source": "rule"
     },
     "books": [
@@ -39,17 +45,17 @@
         "minor_id": 218,
         "minor_url": "https://www.qimao.com/shuku/a-202-218-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "277.24万字",
-        "word_count": 2772400,
-        "heat": 258000,
+        "word_count_text": "277.88万字",
+        "word_count": 2778800,
+        "heat": 255000,
         "platform_trend": "drop",
         "badge": "",
         "intro": "穿越大周，本是将军府后厨杂役的陈玄，从将军府大夫人的床上醒来。\n　　看着这弱肉强食，落魄飘摇的大周，陈玄决定将这世道变他一变！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/895/2684970_360x480.jpg?time=1778644008",
-        "latest_chapter": " 第1276章  小子，你也太黑心了",
-        "updated_at": "2026-12-16 19:57:10",
+        "latest_chapter": " 第1279章  大变将至",
+        "updated_at": "2026-12-17 20:31:01",
         "rank_change": 0,
-        "heat_change": 0,
+        "heat_change": -3000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,

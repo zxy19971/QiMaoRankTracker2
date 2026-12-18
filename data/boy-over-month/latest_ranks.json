@@ -8,8 +8,8 @@
     "period": "month",
     "period_name": "月榜"
   },
-  "date": "2026-12-17",
-  "prev_date": "2026-12-16",
+  "date": "2026-12-18",
+  "prev_date": "2026-12-17",
   "books": [
     {
       "rank": 1,
@@ -557,7 +557,7 @@
       "updated_at": "2026-12-16 08:17:08",
       "rank_change": 0,
       "heat_change": 0,
-      "is_new": true,
+      "is_new": false,
       "boards_count": 1,
       "stale_update": false,
       "category": "都市高手"
@@ -584,7 +584,7 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/522/1565527_360x480.jpg?time=1747072818",
       "latest_chapter": " 第2448章  终战:时空圆满",
       "updated_at": "2026-10-01 00:02:31",
-      "rank_change": -1,
+      "rank_change": 0,
       "heat_change": 0,
       "is_new": false,
       "boards_count": 1,
@@ -957,25 +957,13 @@
       "total_heat": 7811000,
       "trend": {
         "new_count": 0,
-        "dropped_count": 1,
+        "dropped_count": 0,
         "new_books": [],
-        "dropped_books": [
-          {
-            "title": "我在都市修了个野仙",
-            "book_id": 2078908,
-            "intro": "（新书：都市纯阳野仙，欢迎小伙伴们的支持）林子东遭女友背叛，侥幸得到修仙传承，他幻想中的修仙是小说中那般神挡杀神佛挡杀佛，逍遥世间，怎么到了自己这里全是美人关？"
-          }
-        ],
+        "dropped_books": [],
         "top_risers": [],
-        "top_fallers": [
-          {
-            "title": "警报！龙国出现SSS级修仙者！",
-            "book_id": 1812053,
-            "rank_change": -1
-          }
-        ],
+        "top_fallers": [],
         "heat_leaders": [],
-        "summary": "「都市高武」《我在都市修了个野仙》 掉出榜单；《警报！龙国出现SSS级修仙者！》下滑1位。",
+        "summary": "「都市高武」榜单结构稳定，无明显变动。",
         "ai_source": "rule"
       },
       "books": [
@@ -1059,7 +1047,7 @@
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/522/1565527_360x480.jpg?time=1747072818",
           "latest_chapter": " 第2448章  终战:时空圆满",
           "updated_at": "2026-10-01 00:02:31",
-          "rank_change": -1,
+          "rank_change": 0,
           "heat_change": 0,
           "is_new": false,
           "boards_count": 1,
@@ -1074,19 +1062,14 @@
       "count": 2,
       "total_heat": 6494000,
       "trend": {
-        "new_count": 1,
+        "new_count": 0,
         "dropped_count": 0,
-        "new_books": [
-          {
-            "title": "爷爷托梦后，我靠戒指掌控万界",
-            "book_id": 12357096
-          }
-        ],
+        "new_books": [],
         "dropped_books": [],
         "top_risers": [],
         "top_fallers": [],
         "heat_leaders": [],
-        "summary": "「都市高手」新上榜 《爷爷托梦后，我靠戒指掌控万界》。",
+        "summary": "「都市高手」榜单结构稳定，无明显变动。",
         "ai_source": "rule"
       },
       "books": [
@@ -1143,7 +1126,7 @@
           "updated_at": "2026-12-16 08:17:08",
           "rank_change": 0,
           "heat_change": 0,
-          "is_new": true,
+          "is_new": false,
           "boards_count": 1,
           "stale_update": false,
           "category": "都市高手"
@@ -1345,8 +1328,8 @@
   ],
   "stats": {
     "total_books": 20,
-    "new_count": 1,
-    "dropped_count": 1,
+    "new_count": 0,
+    "dropped_count": 0,
     "avg_heat": 4279950,
     "total_heat": 85599000,
     "first_day": false

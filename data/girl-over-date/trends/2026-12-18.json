@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-18",
+  "board": "girl-over-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 1,
+    "dropped_count": 1,
+    "avg_heat": 115550,
+    "total_heat": 2311000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "总裁豪门",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "深情失控，他服软低哄别离婚",
+            "book_id": 2016334,
+            "rank_change": 1
+          },
+          {
+            "title": "去父留子后才知，前夫爱的人竟是我",
+            "book_id": 1979346,
+            "rank_change": 1
+          },
+          {
+            "title": "大佬归来，假千金她不装了",
+            "book_id": 1699328,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "八年冷淡你提离婚，我签字你疯什么",
+            "book_id": 2067317,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "第五年重逢，驰先生再度失控",
+            "book_id": 2072940,
+            "heat_change": 11000
+          },
+          {
+            "title": "深情失控，他服软低哄别离婚",
+            "book_id": 2016334,
+            "heat_change": 6000
+          },
+          {
+            "title": "大佬归来，假千金她不装了",
+            "book_id": 1699328,
+            "heat_change": 4000
+          }
+        ],
+        "summary": "「总裁豪门」《深情失控，他服软低哄别离婚》上升1位领涨；《八年冷淡你提离婚，我签字你疯什么》下滑2位；《第五年重逢，驰先生再度失控》热度+11000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "宫闱宅斗",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "解春衫",
+            "book_id": 2065888,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "凤池生春",
+            "book_id": 1830569,
+            "rank_change": -1
+          },
+          {
+            "title": "随母改嫁旺新家，重生嫡女嘎嘎乱杀",
+            "book_id": 2019227,
+            "rank_change": -1
+          },
+          {
+            "title": "第一凤女",
+            "book_id": 1803136,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "被逼自刎，嫡女重生撕婚书覆皇朝",
+            "book_id": 2074363,
+            "heat_change": -4000
+          },
+          {
+            "title": "凤池生春",
+            "book_id": 1830569,
+            "heat_change": -4000
+          },
+          {
+            "title": "第一凤女",
+            "book_id": 1803136,
+            "heat_change": -4000
+          }
+        ],
+        "summary": "「宫闱宅斗」《解春衫》上升1位领涨；《凤池生春》下滑1位；《被逼自刎，嫡女重生撕婚书覆皇朝》热度-4000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "年代重生",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "大院来了个带空间的小萌宝",
+            "book_id": 10152036,
+            "intro": "姜安安六岁就被极品亲戚算计——\n堂姐顶替她被大院军官收养，三姑把她给痴傻继子当童养媳。\n全村都觉得这丫头完了，没爹没妈，命比黄连苦。\n重生回来，姜安安当着全村的面掀了桌子。\n秦家这才发现——被骗了。\n"
+          }
+        ],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "小娇媳要随军，禁欲指挥官心慌慌",
+            "book_id": 1952077,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "小娇媳要随军，禁欲指挥官心慌慌",
+            "book_id": 1952077,
+            "heat_change": -3000
+          },
+          {
+            "title": "飒美小神医虐渣忙，随军误撩首长被疯宠",
+            "book_id": 2086561,
+            "heat_change": 1000
+          }
+        ],
+        "summary": "「年代重生」《大院来了个带空间的小萌宝》 掉出榜单；《小娇媳要随军，禁欲指挥官心慌慌》下滑1位；《小娇媳要随军，禁欲指挥官心慌慌》热度-3000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "玄幻仙侠",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「玄幻仙侠」榜单结构稳定，无明显变动。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古代情缘",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "世子先别死，夫人有喜了",
+            "book_id": 1830570
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「古代情缘」新上榜 《世子先别死，夫人有喜了》。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市奇幻",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "阴当",
+            "book_id": 1979356,
+            "heat_change": 2000
+          }
+        ],
+        "summary": "「都市奇幻」《阴当》热度+2000。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}
