@@ -1,0 +1,334 @@
+{
+  "date": "2026-12-19",
+  "board": "boy-new-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 2,
+    "dropped_count": 2,
+    "avg_heat": 49900,
+    "total_heat": 998000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "都市高武",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "步步登峰：从救下美女总裁开始！",
+            "book_id": 13558608,
+            "rank_change": 2
+          },
+          {
+            "title": "离婚后，总裁姐姐非要嫁给我",
+            "book_id": 14316009,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "诡异降临：离婚后无我镇命，她全家慌了",
+            "book_id": 13734438,
+            "heat_change": 19000
+          },
+          {
+            "title": "步步登峰：从救下美女总裁开始！",
+            "book_id": 13558608,
+            "heat_change": 2000
+          }
+        ],
+        "summary": "「都市高武」《步步登峰：从救下美女总裁开始！》上升2位领涨；《诡异降临：离婚后无我镇命，她全家慌了》热度+19000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "架空历史",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "状元，诗仙，女帝相好的！",
+            "book_id": 13767324,
+            "rank_change": -4
+          },
+          {
+            "title": "边关暴雪，绝美青梅求拯救",
+            "book_id": 14095146,
+            "rank_change": -4
+          },
+          {
+            "title": "边关第一杀神",
+            "book_id": 13428687,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "边关第一杀神",
+            "book_id": 13428687,
+            "heat_change": -11000
+          },
+          {
+            "title": "边关暴雪，绝美青梅求拯救",
+            "book_id": 14095146,
+            "heat_change": -3000
+          },
+          {
+            "title": "状元，诗仙，女帝相好的！",
+            "book_id": 13767324,
+            "heat_change": -2000
+          }
+        ],
+        "summary": "「架空历史」《状元，诗仙，女帝相好的！》下滑4位；《边关第一杀神》热度-11000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市生活",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "穿书反派，病娇女主倒贴我！",
+            "book_id": 14015511
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "高高在上不给碰，我换亲你哭什么",
+            "book_id": 13938639,
+            "heat_change": 2000
+          }
+        ],
+        "summary": "「都市生活」新上榜 《穿书反派，病娇女主倒贴我！》；《高高在上不给碰，我换亲你哭什么》热度+2000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "幻想修真",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "废丹房老头，被仙子逼婚了",
+            "book_id": 13608798,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "凡人：让你看守废书楼，你却偷偷成仙了",
+            "book_id": 13437552,
+            "heat_change": -3000
+          },
+          {
+            "title": "废丹房老头，被仙子逼婚了",
+            "book_id": 13608798,
+            "heat_change": -2000
+          }
+        ],
+        "summary": "「幻想修真」《废丹房老头，被仙子逼婚了》下滑1位；《凡人：让你看守废书楼，你却偷偷成仙了》热度-3000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "乡村生活",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 2,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "重生1976：开局救下高干千金",
+            "book_id": 13462677,
+            "intro": "人活一世，太多无奈、太多遗憾。\n萧贺重回1976年爹自杀当天，面对残废老爹、堵门债主、如母嫂子，他毅然决然拿起了猎枪，救下了本该惨死熊口、香消玉殒的高干千金温书。\n从此，人生走上另一条路。\n老天既然让"
+          },
+          {
+            "title": "重回80：村霸赶海，顶美娇娘暴力宠",
+            "book_id": 13659135,
+            "intro": "【穿越年代+雷达赶海+纯爽致富路+老婆孩子热炕头】\n秦浩穿越八十年代小渔村！因原主恶习满盈不着家，还欠下高利贷，眼睁睁的看着妻女被高利贷找上门带走！\n但是.....既然他来了，那就摒弃恶习重新挺直腰杆"
+          }
+        ],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "重生70：断亲入赘，三枪轰出万元户",
+            "book_id": 13780857,
+            "heat_change": -8000
+          }
+        ],
+        "summary": "「乡村生活」《重生1976：开局救下高干千金》、《重回80：村霸赶海，顶美娇娘暴力宠》 掉出榜单；《重生70：断亲入赘，三枪轰出万元户》热度-8000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "东方玄幻",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "纯阳剑仙：我的老婆是女帝",
+            "book_id": 13560672,
+            "rank_change": 3
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "纯阳剑仙：我的老婆是女帝",
+            "book_id": 13560672,
+            "heat_change": 7000
+          }
+        ],
+        "summary": "「东方玄幻」《纯阳剑仙：我的老婆是女帝》上升3位领涨；《纯阳剑仙：我的老婆是女帝》热度+7000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "虚拟网游",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "游戏入侵，从冒充原住民开始",
+            "book_id": 13735158,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "游戏入侵，从冒充原住民开始",
+            "book_id": 13735158,
+            "heat_change": -11000
+          }
+        ],
+        "summary": "「虚拟网游」《游戏入侵，从冒充原住民开始》下滑2位；《游戏入侵，从冒充原住民开始》热度-11000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高手",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「都市高手」榜单结构稳定，无明显变动。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "奇门秘术",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "厌术神匠",
+            "book_id": 13342959,
+            "heat_change": 3000
+          }
+        ],
+        "summary": "「奇门秘术」《厌术神匠》热度+3000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古典仙侠",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "长生隐仙",
+            "book_id": 13425288,
+            "heat_change": -1000
+          }
+        ],
+        "summary": "「古典仙侠」《长生隐仙》热度-1000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "穿越历史",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "大秦悍卒，从贱奴到横扫六国！",
+            "book_id": 14030451,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "大秦悍卒，从贱奴到横扫六国！",
+            "book_id": 14030451,
+            "heat_change": 2000
+          }
+        ],
+        "summary": "「穿越历史」《大秦悍卒，从贱奴到横扫六国！》上升1位领涨；《大秦悍卒，从贱奴到横扫六国！》热度+2000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "异世大陆",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "人在边荒，永远比高冷女帝高六个境界",
+            "book_id": 14133603
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「异世大陆」新上榜 《人在边荒，永远比高冷女帝高六个境界》。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

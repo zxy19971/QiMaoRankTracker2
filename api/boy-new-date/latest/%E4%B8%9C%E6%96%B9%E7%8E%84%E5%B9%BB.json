@@ -8,12 +8,12 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "category": {
     "name": "东方玄幻",
     "major": "玄幻奇幻",
     "count": 1,
-    "total_heat": 38000,
+    "total_heat": 45000,
     "trend": {
       "new_count": 0,
       "dropped_count": 0,
@@ -23,7 +23,7 @@
         {
           "title": "纯阳剑仙：我的老婆是女帝",
           "book_id": 13560672,
-          "rank_change": 9
+          "rank_change": 3
         }
       ],
       "top_fallers": [],
@@ -31,15 +31,15 @@
         {
           "title": "纯阳剑仙：我的老婆是女帝",
           "book_id": 13560672,
-          "heat_change": 20000
+          "heat_change": 7000
         }
       ],
-      "summary": "「东方玄幻」《纯阳剑仙：我的老婆是女帝》上升9位领涨；《纯阳剑仙：我的老婆是女帝》热度+20000。",
+      "summary": "「东方玄幻」《纯阳剑仙：我的老婆是女帝》上升3位领涨；《纯阳剑仙：我的老婆是女帝》热度+7000。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 9,
+        "rank": 6,
         "title": "纯阳剑仙：我的老婆是女帝",
         "book_id": 13560672,
         "url": "https://www.qimao.com/shuku/13560672/",
@@ -51,17 +51,17 @@
         "minor_id": 37,
         "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "31.78万字",
-        "word_count": 317800,
-        "heat": 38000,
+        "word_count_text": "32.19万字",
+        "word_count": 321900,
+        "heat": 45000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "在一个月黑风高的夜晚，两名身中剧毒的绝色女帝先后钻进林烬屋子，让林烬帮她们解毒。\n林烬费尽全身精力帮她们解毒之后，她们竟都让林烬帮忙镇压对方。\n林烬很懵逼，有没有搞错？我废柴一个，哪能镇压你们这两个威震万界的绝世大佬啊？\n两名女帝各自赐予林烬惊天动地的大帝传承，让林烬迅速修炼变强。\n多年后，林烬终于修到至强，脚踏乾坤，登临万界之巅。\n两名女帝再次要求，让林烬帮忙镇压对方。\n林烬冷笑，反手就将两名女帝霸道地拥入怀中。\n帮你们镇压对方？开玩笑呢！\n俗话说，家和才能万事兴，我连诸天万界都能执掌，还掌握不了你们？\n来来来，都乖乖给为夫生孩子，生他个十个八个的，都给为夫好好相处！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4521/13560672_360x480.jpg?time=1790210139",
-        "latest_chapter": " 第150章  宗主受伤的原因",
-        "updated_at": "2026-12-18 00:02:19",
-        "rank_change": 9,
-        "heat_change": 20000,
+        "latest_chapter": " 第152章  三剑压齐冲！",
+        "updated_at": "2026-12-19 00:12:08",
+        "rank_change": 3,
+        "heat_change": 7000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,

@@ -8,27 +8,26 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-14",
+  "date": "2026-12-19",
   "category": {
     "name": "商战职场",
     "major": "都市",
     "count": 1,
-    "total_heat": 1,
+    "total_heat": 3,
     "trend": {
-      "new_count": 0,
+      "new_count": 1,
       "dropped_count": 0,
-      "new_books": [],
-      "dropped_books": [],
-      "top_risers": [
+      "new_books": [
         {
           "title": "野性攀登",
-          "book_id": 13408218,
-          "rank_change": 1
+          "book_id": 13408218
         }
       ],
+      "dropped_books": [],
+      "top_risers": [],
       "top_fallers": [],
       "heat_leaders": [],
-      "summary": "「商战职场」《野性攀登》上升1位领涨。",
+      "summary": "「商战职场」新上榜 《野性攀登》。",
       "ai_source": "rule"
     },
     "books": [
@@ -45,18 +44,18 @@
         "minor_id": 221,
         "minor_url": "https://www.qimao.com/shuku/a-203-221-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "78.74万字",
-        "word_count": 787400,
-        "heat": 1,
+        "word_count_text": "83.22万字",
+        "word_count": 832200,
+        "heat": 3,
         "platform_trend": "rise",
         "badge": "",
         "intro": "地产公司小职员陈爽，为凑巨额彩礼，夜跑代驾，被身份不凡的美女强征，被人误会有背景，从此踏上逆袭之路，上司极品老婆，温柔女领导，娇媚女下属，刁蛮小魔女，各路美女被命运安排，和陈爽走到一起\n被心爱女友背叛，陈爽彻底激发野性，和众美女携手，野性攀峰……",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4470/13408218_360x480.jpg?time=1792546689",
-        "latest_chapter": " 第357章  乖，姐送你一件大礼",
-        "updated_at": "2026-12-14 04:02:04",
-        "rank_change": 1,
+        "latest_chapter": " 第377章  今晚不谈工作,只谈爱！",
+        "updated_at": "2026-12-19 04:02:05",
+        "rank_change": 0,
         "heat_change": 0,
-        "is_new": false,
+        "is_new": true,
         "boards_count": 1,
         "stale_update": false,
         "category": "商战职场"
