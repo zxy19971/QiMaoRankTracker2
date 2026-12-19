@@ -8,61 +8,54 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-09-04",
+  "date": "2026-12-20",
   "category": {
     "name": "古代悬疑",
     "major": "古代言情",
     "count": 1,
-    "total_heat": 2,
+    "total_heat": 3,
     "trend": {
-      "new_count": 0,
+      "new_count": 1,
       "dropped_count": 0,
-      "new_books": [],
+      "new_books": [
+        {
+          "title": "和世子换身后，苏姑娘捉妖成团宠",
+          "book_id": 13927803
+        }
+      ],
       "dropped_books": [],
-      "top_risers": [
-        {
-          "title": "失忆仵作不好惹，高冷皇子追着跑",
-          "book_id": 12813846,
-          "rank_change": 2
-        }
-      ],
+      "top_risers": [],
       "top_fallers": [],
-      "heat_leaders": [
-        {
-          "title": "失忆仵作不好惹，高冷皇子追着跑",
-          "book_id": 12813846,
-          "heat_change": 1
-        }
-      ],
-      "summary": "**题材趋势**：悬疑探案类在古代言情细分赛道中表现平稳，目前市场竞争程度较低，单品统治力尚显不足。\n**读者偏好**：读者倾向于“现代法医+古代仵作”的职业设定，追求专业知识与古言情感的差异化碰撞。\n**变动解读**：本期仅有一本入榜且热度小幅回升，说明该小类处于存量竞争阶段，新作品供给与爆发力有待提升。\n**值得关注**：建议重点观察职业破案与高冷皇子类情感线的互动比例，这是目前该题材吸引读者的核心杠杆。",
-      "ai_source": "ai"
+      "heat_leaders": [],
+      "summary": "「古代悬疑」新上榜 《和世子换身后，苏姑娘捉妖成团宠》。",
+      "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 12,
-        "title": "失忆仵作不好惹，高冷皇子追着跑",
-        "book_id": 12813846,
-        "url": "https://www.qimao.com/shuku/12813846/",
-        "author": "女王躺平",
-        "author_url": "https://www.qimao.com/zuozhe/%E5%A5%B3%E7%8E%8B%E8%BA%BA%E5%B9%B3_14/",
+        "rank": 19,
+        "title": "和世子换身后，苏姑娘捉妖成团宠",
+        "book_id": 13927803,
+        "url": "https://www.qimao.com/shuku/13927803/",
+        "author": "阿桑",
+        "author_url": "https://www.qimao.com/zuozhe/%E9%98%BF%E6%A1%91_14/",
         "major": "古代言情",
         "minor": "古代悬疑",
         "major_id": 2,
         "minor_id": 311,
         "minor_url": "https://www.qimao.com/shuku/a-2-311-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "27.22万字",
-        "word_count": 272200,
-        "heat": 2,
+        "word_count_text": "23.75万字",
+        "word_count": 237500,
+        "heat": 3,
         "platform_trend": "rise",
         "badge": "",
-        "intro": "仵作朴月有个秘密，她是从现代穿来的法医。\n但她不记得原主任何事，只剩一身验尸断案的能力。\n女子入殓验尸，她遭尽世人鄙夷唾骂。\n皇子季骊，更是对她满眼嫌弃。\n怎料？\n旁人都看不出名堂的悬案，她全破了！\n还助季骊揪出结党乱政的三皇子，凭真才实学挣来他另眼相待。\n有了季骊的赏识，朴月以为自己终于能过上安生日子。\n没想到，一朝醒来。她发现权倾朝野、操控三皇子搅动朝堂的神秘教会教主，竟是失忆前的自己！\n季骊穷极半生追查的祸乱元凶，自己心心念念的心上人，一身罪孽皆由她而起。\n季骊：“你是......教主？”\n朴月：“我说过，有些事还不能说。但现在，可以了。”\n正邪对立，爱恨两难。\n一盘天下棋局，该如何落子收场？",
-        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4272/12813846_360x480.jpg?time=1784179404",
-        "latest_chapter": " 第132章  开胸验宠妃！她这一刀惊动九重宫阙",
-        "updated_at": "2026-09-03 13:40:05",
-        "rank_change": 2,
-        "heat_change": 1,
-        "is_new": false,
+        "intro": "【傲娇腹黑捉妖司司长VS病弱反骨世家小姐】\n【身体互换+爽文+双强+甜宠+追妻+捉妖】\n苏月章一觉醒来，发现自己从弱柳扶风的病秧子变成了捉妖司司长！\n还没等她回过神，下属就催她去捉妖。\n看着眼前比自己还高出两个头的妖怪，她手直哆嗦。\n“我......我不行啊。”\n她急匆匆跑回家，想找真正的司长纪庭柯。\n可那位司长已经成了三步一喘的病小姐。\n府中地位最低，从小受尽欺负！\n他堂堂司长可受不了这委屈。\n继母扮绿茶针对他？那他便捏着帕子哭得更惨。\n家中弟妹对他使绊子，他直接一脚就把人踹进河里。\n“得罪我可是有代价的。”\n两人身体互换，一个斩妖，一个斗后宅。\n等到苏月章学会斩杀妖魔，纪庭柯握住她的手，盈盈一笑。\n“我教了你这么多，苏娘子准备怎么报答我？”",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4643/13927803_360x480.jpg?time=1793585379",
+        "latest_chapter": " 第112章  病因",
+        "updated_at": "2026-12-19 22:40:08",
+        "rank_change": 0,
+        "heat_change": 0,
+        "is_new": true,
         "boards_count": 1,
         "stale_update": false,
         "category": "古代悬疑"

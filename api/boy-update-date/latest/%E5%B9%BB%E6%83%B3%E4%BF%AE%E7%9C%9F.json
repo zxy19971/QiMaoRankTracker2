@@ -8,12 +8,12 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "category": {
     "name": "幻想修真",
     "major": "武侠仙侠",
     "count": 3,
-    "total_heat": 3,
+    "total_heat": 6,
     "trend": {
       "new_count": 0,
       "dropped_count": 0,
@@ -21,40 +21,35 @@
       "dropped_books": [],
       "top_risers": [
         {
-          "title": "大唐镇妖司",
-          "book_id": 11913075,
-          "rank_change": 1
+          "title": "乾坤造化诀",
+          "book_id": 12897039,
+          "rank_change": 4
         },
         {
           "title": "修仙从神秘小鼎开始",
           "book_id": 1800823,
-          "rank_change": 1
-        },
-        {
-          "title": "乾坤造化诀",
-          "book_id": 12897039,
-          "rank_change": 1
+          "rank_change": 2
         }
       ],
       "top_fallers": [],
       "heat_leaders": [
         {
+          "title": "乾坤造化诀",
+          "book_id": 12897039,
+          "heat_change": 3
+        },
+        {
           "title": "大唐镇妖司",
           "book_id": 11913075,
-          "heat_change": 1
+          "heat_change": -1
         },
         {
           "title": "修仙从神秘小鼎开始",
           "book_id": 1800823,
           "heat_change": 1
-        },
-        {
-          "title": "乾坤造化诀",
-          "book_id": 12897039,
-          "heat_change": 1
         }
       ],
-      "summary": "「幻想修真」《大唐镇妖司》上升1位领涨；《大唐镇妖司》热度+1。",
+      "summary": "「幻想修真」《乾坤造化诀》上升4位领涨；《乾坤造化诀》热度+3。",
       "ai_source": "rule"
     },
     "books": [
@@ -71,24 +66,24 @@
         "minor_id": 225,
         "minor_url": "https://www.qimao.com/shuku/a-205-225-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "90.05万字",
-        "word_count": 900500,
-        "heat": 1,
-        "platform_trend": "rise",
-        "badge": "",
+        "word_count_text": "90.3万字",
+        "word_count": 903000,
+        "heat": 0,
+        "platform_trend": "",
+        "badge": "蝉联榜首",
         "intro": "李源穿越到了一个光怪陆离的神魔大唐，成为被抛弃的侍郎之子，睁眼便是吃人的世界。\n\n　　没关系，开局就匿名举报生父下狱，再套出其藏银，怀揣着异世的第一桶金。\n\n　　觉醒日，七色虹光耀长安，九级天赋惊天下，识海里还藏着一座来自深海的青铜宫殿。\n\n　　入神武，斩妖魔，抗暗阁，以天才绝艳之名加入镇妖司后，他直接杀疯了。\n\n　　这朝堂的妖，与人间的魔，到底哪个更该杀？\n\n　　他横刀向天，“我李源此生，不求仙，不问道，只愿以手中刀，为这疮痍满目的大唐，镇妖、除魔、正人心。”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3972/11913075_360x480.jpg?time=1778064827",
-        "latest_chapter": " 第407章  因果大道",
-        "updated_at": "2026-12-18 15:42:04",
-        "rank_change": 1,
-        "heat_change": 1,
+        "latest_chapter": " 第408章  追根溯源",
+        "updated_at": "2026-12-19 11:35:04",
+        "rank_change": 0,
+        "heat_change": -1,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,
         "category": "幻想修真"
       },
       {
-        "rank": 9,
+        "rank": 7,
         "title": "修仙从神秘小鼎开始",
         "book_id": 1800823,
         "url": "https://www.qimao.com/shuku/1800823/",
@@ -100,16 +95,16 @@
         "minor_id": 225,
         "minor_url": "https://www.qimao.com/shuku/a-205-225-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "500.63万字",
-        "word_count": 5006300,
-        "heat": 1,
+        "word_count_text": "501.14万字",
+        "word_count": 5011400,
+        "heat": 2,
         "platform_trend": "rise",
         "badge": "",
         "intro": "梧桐村少年，用一本小人书换来一个神秘小鼎，虽灵根不堪，幸得小鼎相助，崛起微末，凭着坚毅的意志一步一步在弱肉强食尔虞我诈的修仙界愈来愈强。\n筑天道之基，掌雷霆清微，脚踏圣地，剑斩古族，登顶天地之巅，渡劫飞升，屹立万古之上，拟大道无涯。\n回过头来，谁能想到他曾经只是个山野少年？",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/505/1512118_360x480.jpg?time=1711704309",
-        "latest_chapter": " 第2025章  镇杀",
-        "updated_at": "2026-12-18 21:57:14",
-        "rank_change": 1,
+        "latest_chapter": " 第2027章  是圣？是祖？",
+        "updated_at": "2026-12-19 23:01:15",
+        "rank_change": 2,
         "heat_change": 1,
         "is_new": false,
         "boards_count": 1,
@@ -117,7 +112,7 @@
         "category": "幻想修真"
       },
       {
-        "rank": 18,
+        "rank": 14,
         "title": "乾坤造化诀",
         "book_id": 12897039,
         "url": "https://www.qimao.com/shuku/12897039/",
@@ -129,17 +124,17 @@
         "minor_id": 225,
         "minor_url": "https://www.qimao.com/shuku/a-205-225-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "128.22万字",
-        "word_count": 1282200,
-        "heat": 1,
+        "word_count_text": "129.27万字",
+        "word_count": 1292700,
+        "heat": 4,
         "platform_trend": "rise",
         "badge": "",
         "intro": "我是望仙宗最不起眼的杂役。\n直到那天，宗主被人追杀，身中情毒，从天而降。\n我只是好心救人，却差点被她活活吸干。\n濒死之际，沉寂已久的乾坤诀终于觉醒。\n一夜之间，我连破数境。\n从今日起，我不再认命。\n假灵根又如何？杂役又如何？\n这一世，我偏要叩开仙门！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4300/12897039_360x480.jpg?time=1785867415",
-        "latest_chapter": " 第512章  急什么？还有呢！",
-        "updated_at": "2026-12-19 00:52:06",
-        "rank_change": 1,
-        "heat_change": 1,
+        "latest_chapter": " 第516章  草，妖王来了？",
+        "updated_at": "2026-12-20 00:52:06",
+        "rank_change": 4,
+        "heat_change": 3,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,

@@ -1,0 +1,289 @@
+{
+  "date": "2026-12-20",
+  "board": "girl-update-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 2,
+    "dropped_count": 2,
+    "avg_heat": 2,
+    "total_heat": 40,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "宫闱宅斗",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "窃春恩",
+            "book_id": 13537935,
+            "intro": "【公主×戏子，双洁×双向救赎】\n满京都传，杨澈床笫功夫一流，惯会拿捏火候，帐一落，他眼尾的胭脂就是勾人的蛊，一个贱籍能坐上官位，靠的全是腰上功夫。\n更传，赵清徽半副心神都落在他的帐中，人前还端着，转身"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "长兄万福",
+            "book_id": 13984338,
+            "rank_change": 3
+          },
+          {
+            "title": "侯爷绝嗣？好孕丫鬟又又又是喜脉",
+            "book_id": 12583887,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "母凭女贵",
+            "book_id": 12800205,
+            "rank_change": -9
+          },
+          {
+            "title": "芙蓉帐下",
+            "book_id": 13507191,
+            "rank_change": -7
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "母凭女贵",
+            "book_id": 12800205,
+            "heat_change": 9
+          },
+          {
+            "title": "芙蓉帐下",
+            "book_id": 13507191,
+            "heat_change": 7
+          },
+          {
+            "title": "皇叔借点功德，王妃把符画猛了",
+            "book_id": 1803283,
+            "heat_change": -3
+          }
+        ],
+        "summary": "「宫闱宅斗」《窃春恩》 掉出榜单；《长兄万福》上升3位领涨；《母凭女贵》下滑9位；《母凭女贵》热度+9。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "总裁豪门",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "霍二爷，新婚请克制！",
+            "book_id": 10373634,
+            "rank_change": 2
+          },
+          {
+            "title": "离婚后她惊艳了世界",
+            "book_id": 222767,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "她玩火",
+            "book_id": 12264417,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "她玩火",
+            "book_id": 12264417,
+            "heat_change": -2
+          },
+          {
+            "title": "离婚后她惊艳了世界",
+            "book_id": 222767,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「总裁豪门」《霍二爷，新婚请克制！》上升2位领涨；《她玩火》下滑1位；《她玩火》热度-2。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古代情缘",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "王妃她是引渡人",
+            "book_id": 12507633,
+            "rank_change": 2
+          },
+          {
+            "title": "折婢骨",
+            "book_id": 12107619,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「古代情缘」《王妃她是引渡人》上升2位领涨。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "种田经商",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "摆摊开饭馆，她惊动满朝文武等开饭",
+            "book_id": 13568625,
+            "rank_change": 4
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "摆摊开饭馆，她惊动满朝文武等开饭",
+            "book_id": 13568625,
+            "heat_change": 2
+          }
+        ],
+        "summary": "「种田经商」《摆摊开饭馆，她惊动满朝文武等开饭》上升4位领涨；《摆摊开饭馆，她惊动满朝文武等开饭》热度+2。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古代悬疑",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "和世子换身后，苏姑娘捉妖成团宠",
+            "book_id": 13927803
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「古代悬疑」新上榜 《和世子换身后，苏姑娘捉妖成团宠》。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "现代悬疑",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "能听见祂心声，我成了警局团宠",
+            "book_id": 14003166,
+            "rank_change": -3
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "能听见祂心声，我成了警局团宠",
+            "book_id": 14003166,
+            "heat_change": 3
+          }
+        ],
+        "summary": "「现代悬疑」《能听见祂心声，我成了警局团宠》下滑3位；《能听见祂心声，我成了警局团宠》热度+3。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "现实生活",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "爹残娘病弟饿哭，六岁福宝赶山养全家",
+            "book_id": 13965717,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「现实生活」《爹残娘病弟饿哭，六岁福宝赶山养全家》上升1位领涨。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "娱乐明星",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「娱乐明星」榜单结构稳定，无明显变动。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "年代重生",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "七零爹阵亡，三岁半的我扛起全家",
+            "book_id": 14000973
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "穿成九零年代文后妈，靠弹幕致富养女主",
+            "book_id": 13916841,
+            "intro": "季遥在二十五岁这年，只是一时好心，救了一个小孩，被车撞到了八九年的夏天，开局就遇到了家暴男，成了家暴男的二婚妻子，还附带一个继女，但弹幕居然说着女孩是这本小说未来的女主，还有锦鲤体质，为了这句话，季遥"
+          }
+        ],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「年代重生」新上榜 《七零爹阵亡，三岁半的我扛起全家》；《穿成九零年代文后妈，靠弹幕致富养女主》 掉出榜单。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市奇幻",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "家有玄妻，百邪不侵！",
+            "book_id": 11820759,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「都市奇幻」《家有玄妻，百邪不侵！》热度-1。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "categories": [
     {
       "name": "都市高武",
@@ -57,11 +57,6 @@
       "url": "api/categories/latest/%E8%99%9A%E6%8B%9F%E7%BD%91%E6%B8%B8.json"
     },
     {
-      "name": "奇门秘术",
-      "major": "奇闻异事",
-      "url": "api/categories/latest/%E5%A5%87%E9%97%A8%E7%A7%98%E6%9C%AF.json"
-    },
-    {
       "name": "穿越历史",
       "major": "历史",
       "url": "api/categories/latest/%E7%A9%BF%E8%B6%8A%E5%8E%86%E5%8F%B2.json"
@@ -70,6 +65,11 @@
       "name": "异世大陆",
       "major": "玄幻奇幻",
       "url": "api/categories/latest/%E5%BC%82%E4%B8%96%E5%A4%A7%E9%99%86.json"
+    },
+    {
+      "name": "奇门秘术",
+      "major": "奇闻异事",
+      "url": "api/categories/latest/%E5%A5%87%E9%97%A8%E7%A7%98%E6%9C%AF.json"
     },
     {
       "name": "衍生同人",
@@ -145,6 +145,11 @@
       "name": "现实生活",
       "major": "现代言情",
       "url": "api/categories/latest/%E7%8E%B0%E5%AE%9E%E7%94%9F%E6%B4%BB.json"
+    },
+    {
+      "name": "古代悬疑",
+      "major": "古代言情",
+      "url": "api/categories/latest/%E5%8F%A4%E4%BB%A3%E6%82%AC%E7%96%91.json"
     },
     {
       "name": "现代悬疑",

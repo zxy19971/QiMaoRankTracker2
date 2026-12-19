@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-20",
+  "board": "girl-over-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 1,
+    "dropped_count": 1,
+    "avg_heat": 111900,
+    "total_heat": 2238000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "总裁豪门",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "大佬归来，假千金她不装了",
+            "book_id": 1699328,
+            "rank_change": 2
+          },
+          {
+            "title": "婚后上瘾",
+            "book_id": 1994117,
+            "rank_change": 1
+          },
+          {
+            "title": "深情失控，他服软低哄别离婚",
+            "book_id": 2016334,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "去父留子后才知，前夫爱的人竟是我",
+            "book_id": 1979346,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "第五年重逢，驰先生再度失控",
+            "book_id": 2072940,
+            "heat_change": -13000
+          },
+          {
+            "title": "大佬归来，假千金她不装了",
+            "book_id": 1699328,
+            "heat_change": 13000
+          },
+          {
+            "title": "深情失控，他服软低哄别离婚",
+            "book_id": 2016334,
+            "heat_change": 6000
+          }
+        ],
+        "summary": "「总裁豪门」《大佬归来，假千金她不装了》上升2位领涨；《去父留子后才知，前夫爱的人竟是我》下滑1位；《第五年重逢，驰先生再度失控》热度-13000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "宫闱宅斗",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "裂春风",
+            "book_id": 10024089,
+            "rank_change": -1
+          },
+          {
+            "title": "第一凤女",
+            "book_id": 1803136,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "被逼自刎，嫡女重生撕婚书覆皇朝",
+            "book_id": 2074363,
+            "heat_change": -8000
+          },
+          {
+            "title": "裂春风",
+            "book_id": 10024089,
+            "heat_change": -7000
+          },
+          {
+            "title": "凤池生春",
+            "book_id": 1830569,
+            "heat_change": -5000
+          }
+        ],
+        "summary": "「宫闱宅斗」《裂春风》下滑1位；《被逼自刎，嫡女重生撕婚书覆皇朝》热度-8000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "年代重生",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "飒美小神医虐渣忙，随军误撩首长被疯宠",
+            "book_id": 2086561,
+            "heat_change": -2000
+          }
+        ],
+        "summary": "「年代重生」《飒美小神医虐渣忙，随军误撩首长被疯宠》热度-2000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "玄幻仙侠",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "第一瞳术师",
+            "book_id": 215243,
+            "heat_change": 1000
+          }
+        ],
+        "summary": "「玄幻仙侠」《第一瞳术师》热度+1000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市奇幻",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "阴当",
+            "book_id": 1979356,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "阴当",
+            "book_id": 1979356,
+            "heat_change": -1000
+          }
+        ],
+        "summary": "「都市奇幻」《阴当》下滑1位；《阴当》热度-1000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古代情缘",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "大景巡夜人",
+            "book_id": 1669963
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "世子先别死，夫人有喜了",
+            "book_id": 1830570,
+            "intro": "前世，沈桑宁被继妹换亲，嫁了纨绔，继妹成了世子夫人。\n可最终，世子早亡，反而纨绔浪子回头成了战神。\n重来一次，这回继妹要嫁纨绔，却不知前世沈桑宁私下苦心经营，才让纨绔功成名就。\n沈桑宁冷眼看继妹跳入火"
+          }
+        ],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「古代情缘」新上榜 《大景巡夜人》；《世子先别死，夫人有喜了》 掉出榜单。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}
