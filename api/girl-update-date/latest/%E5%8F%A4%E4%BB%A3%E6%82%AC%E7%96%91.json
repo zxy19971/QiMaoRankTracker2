@@ -8,31 +8,32 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "category": {
     "name": "古代悬疑",
     "major": "古代言情",
     "count": 1,
     "total_heat": 3,
     "trend": {
-      "new_count": 1,
+      "new_count": 0,
       "dropped_count": 0,
-      "new_books": [
+      "new_books": [],
+      "dropped_books": [],
+      "top_risers": [
         {
           "title": "和世子换身后，苏姑娘捉妖成团宠",
-          "book_id": 13927803
+          "book_id": 13927803,
+          "rank_change": 3
         }
       ],
-      "dropped_books": [],
-      "top_risers": [],
       "top_fallers": [],
       "heat_leaders": [],
-      "summary": "「古代悬疑」新上榜 《和世子换身后，苏姑娘捉妖成团宠》。",
+      "summary": "「古代悬疑」《和世子换身后，苏姑娘捉妖成团宠》上升3位领涨。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 19,
+        "rank": 16,
         "title": "和世子换身后，苏姑娘捉妖成团宠",
         "book_id": 13927803,
         "url": "https://www.qimao.com/shuku/13927803/",
@@ -44,18 +45,18 @@
         "minor_id": 311,
         "minor_url": "https://www.qimao.com/shuku/a-2-311-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "23.75万字",
-        "word_count": 237500,
+        "word_count_text": "24.39万字",
+        "word_count": 243900,
         "heat": 3,
         "platform_trend": "rise",
         "badge": "",
         "intro": "【傲娇腹黑捉妖司司长VS病弱反骨世家小姐】\n【身体互换+爽文+双强+甜宠+追妻+捉妖】\n苏月章一觉醒来，发现自己从弱柳扶风的病秧子变成了捉妖司司长！\n还没等她回过神，下属就催她去捉妖。\n看着眼前比自己还高出两个头的妖怪，她手直哆嗦。\n“我......我不行啊。”\n她急匆匆跑回家，想找真正的司长纪庭柯。\n可那位司长已经成了三步一喘的病小姐。\n府中地位最低，从小受尽欺负！\n他堂堂司长可受不了这委屈。\n继母扮绿茶针对他？那他便捏着帕子哭得更惨。\n家中弟妹对他使绊子，他直接一脚就把人踹进河里。\n“得罪我可是有代价的。”\n两人身体互换，一个斩妖，一个斗后宅。\n等到苏月章学会斩杀妖魔，纪庭柯握住她的手，盈盈一笑。\n“我教了你这么多，苏娘子准备怎么报答我？”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4643/13927803_360x480.jpg?time=1793585379",
-        "latest_chapter": " 第112章  病因",
-        "updated_at": "2026-12-19 22:40:08",
-        "rank_change": 0,
+        "latest_chapter": " 第115章  捉妖司的人出事了",
+        "updated_at": "2026-12-20 22:08:02",
+        "rank_change": 3,
         "heat_change": 0,
-        "is_new": true,
+        "is_new": false,
         "boards_count": 1,
         "stale_update": false,
         "category": "古代悬疑"

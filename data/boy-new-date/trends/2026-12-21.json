@@ -1,0 +1,351 @@
+{
+  "date": "2026-12-21",
+  "board": "boy-new-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 2,
+    "dropped_count": 2,
+    "avg_heat": 46000,
+    "total_heat": 920000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "架空历史",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "边军悍卒，只杀不渡！",
+            "book_id": 13767711
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "状元，诗仙，女帝相好的！",
+            "book_id": 13767324,
+            "intro": "大学生沈贞穿越成安国公世子，本该享尽荣华，　可他刚一睁眼，却发现自己已半只脚踩进了鬼门关。\n爷爷满朝政敌，前身却偏偏买了个进士！\n当着皇帝的面殿试，不是风光无限，而是杀机临门！\n满城都在等着看他掉脑袋"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "边关暴雪，绝美青梅求拯救",
+            "book_id": 14095146,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "本侍卫只想躺平，皇后娘娘求我君临天下",
+            "book_id": 13695813,
+            "rank_change": -5
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "本侍卫只想躺平，皇后娘娘求我君临天下",
+            "book_id": 13695813,
+            "heat_change": -12000
+          },
+          {
+            "title": "边关暴雪，绝美青梅求拯救",
+            "book_id": 14095146,
+            "heat_change": 4000
+          },
+          {
+            "title": "边关第一杀神",
+            "book_id": 13428687,
+            "heat_change": -1000
+          }
+        ],
+        "summary": "「架空历史」新上榜 《边军悍卒，只杀不渡！》；《状元，诗仙，女帝相好的！》 掉出榜单；《边关暴雪，绝美青梅求拯救》上升2位领涨；《本侍卫只想躺平，皇后娘娘求我君临天下》下滑5位；《本侍卫只想躺平，皇后娘娘求我君临天下》热度-12000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高武",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "我医武双绝，体内有尊神农鼎",
+            "book_id": 13674141,
+            "rank_change": 3
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "离婚后，总裁姐姐非要嫁给我",
+            "book_id": 14316009,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "我医武双绝，体内有尊神农鼎",
+            "book_id": 13674141,
+            "heat_change": 34000
+          },
+          {
+            "title": "诡异降临：离婚后无我镇命，她全家慌了",
+            "book_id": 13734438,
+            "heat_change": -9000
+          },
+          {
+            "title": "离婚后，总裁姐姐非要嫁给我",
+            "book_id": 14316009,
+            "heat_change": -4000
+          }
+        ],
+        "summary": "「都市高武」《我医武双绝，体内有尊神农鼎》上升3位领涨；《离婚后，总裁姐姐非要嫁给我》下滑2位；《我医武双绝，体内有尊神农鼎》热度+34000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市生活",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "南下往事：江湖风云二十年",
+            "book_id": 13767120
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "高高在上不给碰，我换亲你哭什么",
+            "book_id": 13938639,
+            "heat_change": -4000
+          },
+          {
+            "title": "穿书反派，病娇女主倒贴我！",
+            "book_id": 14015511,
+            "heat_change": -3000
+          }
+        ],
+        "summary": "「都市生活」新上榜 《南下往事：江湖风云二十年》；《高高在上不给碰，我换亲你哭什么》热度-4000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "幻想修真",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "凡人修仙：我画的宝物都能成真",
+            "book_id": 13604631,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "废丹房老头，被仙子逼婚了",
+            "book_id": 13608798,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "废丹房老头，被仙子逼婚了",
+            "book_id": 13608798,
+            "heat_change": -7000
+          },
+          {
+            "title": "凡人修仙：我画的宝物都能成真",
+            "book_id": 13604631,
+            "heat_change": 3000
+          },
+          {
+            "title": "凡人：让你看守废书楼，你却偷偷成仙了",
+            "book_id": 13437552,
+            "heat_change": -1000
+          }
+        ],
+        "summary": "「幻想修真」《凡人修仙：我画的宝物都能成真》上升1位领涨；《废丹房老头，被仙子逼婚了》下滑2位；《废丹房老头，被仙子逼婚了》热度-7000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "乡村生活",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "重生70：断亲入赘，三枪轰出万元户",
+            "book_id": 13780857,
+            "heat_change": 9000
+          }
+        ],
+        "summary": "「乡村生活」《重生70：断亲入赘，三枪轰出万元户》热度+9000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "东方玄幻",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "纯阳剑仙：我的老婆是女帝",
+            "book_id": 13560672,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "纯阳剑仙：我的老婆是女帝",
+            "book_id": 13560672,
+            "heat_change": 3000
+          }
+        ],
+        "summary": "「东方玄幻」《纯阳剑仙：我的老婆是女帝》上升1位领涨；《纯阳剑仙：我的老婆是女帝》热度+3000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高手",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "女神总裁的绝品大保安",
+            "book_id": 14216466,
+            "intro": "落魄富二代陈绍因体质特殊，被家族遗弃。\n临死之际，遇到同样体质特殊的美女总裁苏晚晴。\n二人阴差阳错......\n互补成功，\n陈绍从此走向人生巅峰。\n苏晚晴：“管好你的嘴！”\n林雪儿：“去，没羞没燥的。"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "医武狂龙：美女总裁非我不嫁",
+            "book_id": 13716609,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "医武狂龙：美女总裁非我不嫁",
+            "book_id": 13716609,
+            "heat_change": -1000
+          }
+        ],
+        "summary": "「都市高手」《女神总裁的绝品大保安》 掉出榜单；《医武狂龙：美女总裁非我不嫁》上升1位领涨；《医武狂龙：美女总裁非我不嫁》热度-1000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "虚拟网游",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "游戏入侵，从冒充原住民开始",
+            "book_id": 13735158,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「虚拟网游」《游戏入侵，从冒充原住民开始》上升1位领涨。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古典仙侠",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "长生隐仙",
+            "book_id": 13425288,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "长生隐仙",
+            "book_id": 13425288,
+            "heat_change": -1000
+          }
+        ],
+        "summary": "「古典仙侠」《长生隐仙》下滑1位；《长生隐仙》热度-1000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "异世大陆",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "人在边荒，永远比高冷女帝高六个境界",
+            "book_id": 14133603,
+            "heat_change": -1000
+          }
+        ],
+        "summary": "「异世大陆」《人在边荒，永远比高冷女帝高六个境界》热度-1000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "穿越历史",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "大秦悍卒，从贱奴到横扫六国！",
+            "book_id": 14030451,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "大秦悍卒，从贱奴到横扫六国！",
+            "book_id": 14030451,
+            "heat_change": -1000
+          }
+        ],
+        "summary": "「穿越历史」《大秦悍卒，从贱奴到横扫六国！》下滑2位；《大秦悍卒，从贱奴到横扫六国！》热度-1000。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

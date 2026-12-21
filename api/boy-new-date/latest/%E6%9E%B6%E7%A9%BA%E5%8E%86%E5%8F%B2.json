@@ -8,59 +8,60 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "category": {
     "name": "架空历史",
     "major": "历史",
     "count": 4,
-    "total_heat": 101000,
+    "total_heat": 96000,
     "trend": {
-      "new_count": 0,
-      "dropped_count": 0,
-      "new_books": [],
-      "dropped_books": [],
+      "new_count": 1,
+      "dropped_count": 1,
+      "new_books": [
+        {
+          "title": "边军悍卒，只杀不渡！",
+          "book_id": 13767711
+        }
+      ],
+      "dropped_books": [
+        {
+          "title": "状元，诗仙，女帝相好的！",
+          "book_id": 13767324,
+          "intro": "大学生沈贞穿越成安国公世子，本该享尽荣华，　可他刚一睁眼，却发现自己已半只脚踩进了鬼门关。\n爷爷满朝政敌，前身却偏偏买了个进士！\n当着皇帝的面殿试，不是风光无限，而是杀机临门！\n满城都在等着看他掉脑袋"
+        }
+      ],
       "top_risers": [
         {
           "title": "边关暴雪，绝美青梅求拯救",
           "book_id": 14095146,
-          "rank_change": 5
-        },
-        {
-          "title": "本侍卫只想躺平，皇后娘娘求我君临天下",
-          "book_id": 13695813,
-          "rank_change": 1
+          "rank_change": 2
         }
       ],
       "top_fallers": [
         {
-          "title": "边关第一杀神",
-          "book_id": 13428687,
-          "rank_change": -1
-        },
-        {
-          "title": "状元，诗仙，女帝相好的！",
-          "book_id": 13767324,
-          "rank_change": -1
+          "title": "本侍卫只想躺平，皇后娘娘求我君临天下",
+          "book_id": 13695813,
+          "rank_change": -5
         }
       ],
       "heat_leaders": [
         {
-          "title": "边关第一杀神",
-          "book_id": 13428687,
-          "heat_change": -8000
-        },
-        {
-          "title": "状元，诗仙，女帝相好的！",
-          "book_id": 13767324,
-          "heat_change": -4000
+          "title": "本侍卫只想躺平，皇后娘娘求我君临天下",
+          "book_id": 13695813,
+          "heat_change": -12000
         },
         {
           "title": "边关暴雪，绝美青梅求拯救",
           "book_id": 14095146,
-          "heat_change": 3000
+          "heat_change": 4000
+        },
+        {
+          "title": "边关第一杀神",
+          "book_id": 13428687,
+          "heat_change": -1000
         }
       ],
-      "summary": "「架空历史」《边关暴雪，绝美青梅求拯救》上升5位领涨；《边关第一杀神》下滑1位；《边关第一杀神》热度-8000。",
+      "summary": "「架空历史」新上榜 《边军悍卒，只杀不渡！》；《状元，诗仙，女帝相好的！》 掉出榜单；《边关暴雪，绝美青梅求拯救》上升2位领涨；《本侍卫只想躺平，皇后娘娘求我君临天下》下滑5位；《本侍卫只想躺平，皇后娘娘求我君临天下》热度-12000。",
       "ai_source": "rule"
     },
     "books": [
@@ -77,53 +78,24 @@
         "minor_id": 58,
         "minor_url": "https://www.qimao.com/shuku/a-56-58-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "43.03万字",
-        "word_count": 430300,
-        "heat": 33000,
+        "word_count_text": "43.55万字",
+        "word_count": 435500,
+        "heat": 32000,
         "platform_trend": "drop",
         "badge": "",
         "intro": "别人穿越，直接天胡起飞。\n　　而徐虎穿越，直接成了大雍王朝边疆痴傻的戊卒。\n　　天天被同伍士卒欺凌、霸占杀敌的军功不说，还特么睡朝廷赏赐给他的媳妇！\n　　真是叔叔可忍、婶婶不能忍！\n　　徐虎勃然大怒，先杀奸夫再杀淫妇。\n　　别人领兵打仗稳扎稳打，小爷打仗从来不按常理出牌！\n　　什长起步，一路高升。\n　　三头通吃，势力暴涨。\n　　士、农、工、商、军，通通一把抓。\n　　八百玄甲军硬撼北莽七千步卒，三千铁浮屠虐杀两万天狼铁骑。\n　　玉雄关对掏，谁输谁叛军！\n　　手持天龙戟，背负逐日弓，胯下追风马，怀中美佳人。\n　　徐虎横扫蛮夷，被大雍卸麻杀驴，一怒之下率军南下。\n　　可是打进皇宫，看到龙椅上那个与自己有八分相似的男孩时，徐虎有些懵了！\n　　这……\n　　反，还是不反？",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4477/13428687_360x480.jpg?time=1794896087",
-        "latest_chapter": " 第184章  你是个狠人啊！",
-        "updated_at": "2026-12-19 10:02:06",
-        "rank_change": -1,
-        "heat_change": -8000,
+        "latest_chapter": " 第186章  兴师问罪，神臂弩成！",
+        "updated_at": "2026-12-20 10:02:04",
+        "rank_change": 0,
+        "heat_change": -1000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
         "category": "架空历史"
       },
       {
-        "rank": 10,
-        "title": "本侍卫只想躺平，皇后娘娘求我君临天下",
-        "book_id": 13695813,
-        "url": "https://www.qimao.com/shuku/13695813/",
-        "author": "已根",
-        "author_url": "https://www.qimao.com/zuozhe/%E5%B7%B2%E6%A0%B9_14/",
-        "major": "历史",
-        "minor": "架空历史",
-        "major_id": 56,
-        "minor_id": 58,
-        "minor_url": "https://www.qimao.com/shuku/a-56-58-a-a-a-a-click-1/",
-        "status": "连载中",
-        "word_count_text": "49.96万字",
-        "word_count": 499600,
-        "heat": 32000,
-        "platform_trend": "drop",
-        "badge": "",
-        "intro": "沈重穿越古代，本想做个冷宫小侍卫混日子，没想皇后仗着自己修为高强行和自己生孩子！贵妃娘娘为了拉拢自己也愿意以身相许……",
-        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4566/13695813_360x480.jpg?time=1791613604",
-        "latest_chapter": " 第227章  赎身",
-        "updated_at": "2026-12-19 15:38:04",
-        "rank_change": 1,
-        "heat_change": 0,
-        "is_new": false,
-        "boards_count": 2,
-        "stale_update": false,
-        "category": "架空历史"
-      },
-      {
-        "rank": 14,
+        "rank": 12,
         "title": "边关暴雪，绝美青梅求拯救",
         "book_id": 14095146,
         "url": "https://www.qimao.com/shuku/14095146/",
@@ -135,47 +107,76 @@
         "minor_id": 58,
         "minor_url": "https://www.qimao.com/shuku/a-56-58-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "22.72万字",
-        "word_count": 227200,
-        "heat": 21000,
+        "word_count_text": "23.14万字",
+        "word_count": 231400,
+        "heat": 25000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "21世纪最强兵王魂穿大曜王朝，成了一名边军的窝囊士卒。\n恰逢百年罕见的雪灾，胡奴南下侵袭。\n林安面对胡人的威胁，上级的压榨，可以杀人的雪灾中。\n以铁血手腕，杀胡人，整顿边军军纪，将一盘散沙的边军，训成了一群嗷嗷叫的狼。\n当天下权柄尽在他的掌握中时，他对天下人说：当时，我只是想带着自己的女人，活下来，真的。",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4699/14095146_360x480.jpg?time=1794902548",
-        "latest_chapter": " 第107章  没认出我来，优势在我",
-        "updated_at": "2026-12-19 23:48:04",
-        "rank_change": 5,
-        "heat_change": 3000,
+        "latest_chapter": " 第109章  计划有变，准备灭口",
+        "updated_at": "2026-12-20 23:41:02",
+        "rank_change": 2,
+        "heat_change": 4000,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,
         "category": "架空历史"
       },
       {
-        "rank": 19,
-        "title": "状元，诗仙，女帝相好的！",
-        "book_id": 13767324,
-        "url": "https://www.qimao.com/shuku/13767324/",
-        "author": "张正经",
-        "author_url": "https://www.qimao.com/zuozhe/%E5%BC%A0%E6%AD%A3%E7%BB%8F_14/",
+        "rank": 15,
+        "title": "本侍卫只想躺平，皇后娘娘求我君临天下",
+        "book_id": 13695813,
+        "url": "https://www.qimao.com/shuku/13695813/",
+        "author": "已根",
+        "author_url": "https://www.qimao.com/zuozhe/%E5%B7%B2%E6%A0%B9_14/",
         "major": "历史",
         "minor": "架空历史",
         "major_id": 56,
         "minor_id": 58,
         "minor_url": "https://www.qimao.com/shuku/a-56-58-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "27.79万字",
-        "word_count": 277900,
-        "heat": 15000,
+        "word_count_text": "51.12万字",
+        "word_count": 511200,
+        "heat": 20000,
         "platform_trend": "drop",
         "badge": "",
-        "intro": "大学生沈贞穿越成安国公世子，本该享尽荣华，　可他刚一睁眼，却发现自己已半只脚踩进了鬼门关。\n爷爷满朝政敌，前身却偏偏买了个进士！\n当着皇帝的面殿试，不是风光无限，而是杀机临门！\n满城都在等着看他掉脑袋，可谁都没想到，这个人人看不起的纨绔世子，竟从一场诗会开始，步步翻盘！\n诗词惊世，文章镇国，权谋入局，搅动天下风云！\n女帝惊呼：“状元是你，秀衣门少主是你，就连反贼头目都是你相好的，说，还有什么瞒着朕的？”",
-        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4590/13767324_360x480.jpg?time=1792145502",
-        "latest_chapter": " 第113章  朕搬空国库也要干你！",
-        "updated_at": "2026-12-19 14:18:03",
-        "rank_change": -1,
-        "heat_change": -4000,
+        "intro": "沈重穿越古代，本想做个冷宫小侍卫混日子，没想皇后仗着自己修为高强行和自己生孩子！贵妃娘娘为了拉拢自己也愿意以身相许……",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4566/13695813_360x480.jpg?time=1791613604",
+        "latest_chapter": " 第232章  得加钱",
+        "updated_at": "2026-12-20 15:21:04",
+        "rank_change": -5,
+        "heat_change": -12000,
         "is_new": false,
+        "boards_count": 2,
+        "stale_update": false,
+        "category": "架空历史"
+      },
+      {
+        "rank": 16,
+        "title": "边军悍卒，只杀不渡！",
+        "book_id": 13767711,
+        "url": "https://www.qimao.com/shuku/13767711/",
+        "author": "长生第一人",
+        "author_url": "https://www.qimao.com/zuozhe/%E9%95%BF%E7%94%9F%E7%AC%AC%E4%B8%80%E4%BA%BA_14/",
+        "major": "历史",
+        "minor": "架空历史",
+        "major_id": 56,
+        "minor_id": 58,
+        "minor_url": "https://www.qimao.com/shuku/a-56-58-a-a-a-a-click-1/",
+        "status": "连载中",
+        "word_count_text": "39.07万字",
+        "word_count": 390700,
+        "heat": 19000,
+        "platform_trend": "rise",
+        "badge": "飙升20名",
+        "intro": "陆青穿越大雍边军，成了身份卑贱的马奴，开局大雪封山，从雪窝子里捡回来一个漂亮老婆。\n本想守着娘子，喂喂马，混口饭吃，安安稳稳过日子。\n奈何边关不太平，北狄铁骑犯境，军中弱肉强食。\n想活命。\n就得拿刀！\n此时，识海石碑觉醒。\n救一命，得一法。\n斩一敌，凝一煞。\n别人从军求军功，陆青从军只求活路。\n犯我边关者，杀！\n辱我袍泽者，杀！\n欺我妻儿者，杀！\n从马奴到悍卒，从悍卒到武圣。\n他曾救过垂死之人，也曾屠过满门仇敌。\n有人问他，手握救人医术，为何偏偏杀性如此之重？\n陆青提刀而立。\n这世道菩萨渡不了。\n那便我渡。\n只杀不‘渡’！",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4590/13767711_360x480.jpg?time=1794541845",
+        "latest_chapter": " 第112章  战医营扩招，全员都疯了",
+        "updated_at": "2026-12-20 23:59:03",
+        "rank_change": 0,
+        "heat_change": 0,
+        "is_new": true,
         "boards_count": 1,
         "stale_update": false,
         "category": "架空历史"

@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-21",
+  "board": "girl-update-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 2,
+    "dropped_count": 2,
+    "avg_heat": 2,
+    "total_heat": 59,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "宫闱宅斗",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 2,
+        "new_books": [
+          {
+            "title": "全家夺我军功，重生嫡女屠了满门",
+            "book_id": 1968910
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "芙蓉帐下",
+            "book_id": 13507191,
+            "intro": "【假端庄贵女×真隐忍权宦】\n【女非男C+兄弟背德+先欲后爱+极限拉扯+HE】\n出嫁前，沈知柠是出了名的温婉端庄。嫁入永宁侯府，更是旁人眼中循规蹈矩、恪守妇德的完美世家妇。\n成婚三载，夫君顾恒风流在外、"
+          },
+          {
+            "title": "母凭女贵",
+            "book_id": 12800205,
+            "intro": "前世被设计逼嫁入了安顺候府，季月如大半辈子都在替一双继子女擦屁股，给小姑子善后。\n       死后发现自己竟重回怀孕之时。\n      胎中五月便胎死腹中，死后的安安怨气丛生，以灵体跟在亲生母亲身边"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "侯爷绝嗣？好孕丫鬟又又又是喜脉",
+            "book_id": 12583887,
+            "rank_change": 6
+          },
+          {
+            "title": "娇奴不驯",
+            "book_id": 13778145,
+            "rank_change": 4
+          },
+          {
+            "title": "皇叔借点功德，王妃把符画猛了",
+            "book_id": 1803283,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "侯爷绝嗣？好孕丫鬟又又又是喜脉",
+            "book_id": 12583887,
+            "heat_change": 4
+          },
+          {
+            "title": "娇奴不驯",
+            "book_id": 13778145,
+            "heat_change": 4
+          },
+          {
+            "title": "长兄万福",
+            "book_id": 13984338,
+            "heat_change": -3
+          }
+        ],
+        "summary": "「宫闱宅斗」新上榜 《全家夺我军功，重生嫡女屠了满门》；《芙蓉帐下》、《母凭女贵》 掉出榜单；《侯爷绝嗣？好孕丫鬟又又又是喜脉》上升6位领涨；《侯爷绝嗣？好孕丫鬟又又又是喜脉》热度+4。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "总裁豪门",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "离婚后她惊艳了世界",
+            "book_id": 222767,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "霍二爷，新婚请克制！",
+            "book_id": 10373634,
+            "rank_change": -4
+          },
+          {
+            "title": "她玩火",
+            "book_id": 12264417,
+            "rank_change": -3
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "霍二爷，新婚请克制！",
+            "book_id": 10373634,
+            "heat_change": 2
+          },
+          {
+            "title": "她玩火",
+            "book_id": 12264417,
+            "heat_change": 2
+          }
+        ],
+        "summary": "「总裁豪门」《离婚后她惊艳了世界》上升2位领涨；《霍二爷，新婚请克制！》下滑4位；《霍二爷，新婚请克制！》热度+2。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "年代重生",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "虎宝宝带妈随军，糙汉首长又又又沦陷了",
+            "book_id": 14042745
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「年代重生」新上榜 《虎宝宝带妈随军，糙汉首长又又又沦陷了》。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古代情缘",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "王妃她是引渡人",
+            "book_id": 12507633,
+            "rank_change": -2
+          },
+          {
+            "title": "折婢骨",
+            "book_id": 12107619,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [],
+        "summary": "「古代情缘」《王妃她是引渡人》下滑2位。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "种田经商",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "摆摊开饭馆，她惊动满朝文武等开饭",
+            "book_id": 13568625,
+            "rank_change": -5
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "摆摊开饭馆，她惊动满朝文武等开饭",
+            "book_id": 13568625,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「种田经商」《摆摊开饭馆，她惊动满朝文武等开饭》下滑5位；《摆摊开饭馆，她惊动满朝文武等开饭》热度+1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古代悬疑",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "和世子换身后，苏姑娘捉妖成团宠",
+            "book_id": 13927803,
+            "rank_change": 3
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「古代悬疑」《和世子换身后，苏姑娘捉妖成团宠》上升3位领涨。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "现实生活",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "爹残娘病弟饿哭，六岁福宝赶山养全家",
+            "book_id": 13965717,
+            "rank_change": 3
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "爹残娘病弟饿哭，六岁福宝赶山养全家",
+            "book_id": 13965717,
+            "heat_change": 2
+          }
+        ],
+        "summary": "「现实生活」《爹残娘病弟饿哭，六岁福宝赶山养全家》上升3位领涨；《爹残娘病弟饿哭，六岁福宝赶山养全家》热度+2。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "现代悬疑",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "能听见祂心声，我成了警局团宠",
+            "book_id": 14003166,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "能听见祂心声，我成了警局团宠",
+            "book_id": 14003166,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「现代悬疑」《能听见祂心声，我成了警局团宠》上升2位领涨；《能听见祂心声，我成了警局团宠》热度-1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市奇幻",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "家有玄妻，百邪不侵！",
+            "book_id": 11820759,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "家有玄妻，百邪不侵！",
+            "book_id": 11820759,
+            "heat_change": 2
+          }
+        ],
+        "summary": "「都市奇幻」《家有玄妻，百邪不侵！》下滑2位；《家有玄妻，百邪不侵！》热度+2。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "娱乐明星",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「娱乐明星」榜单结构稳定，无明显变动。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

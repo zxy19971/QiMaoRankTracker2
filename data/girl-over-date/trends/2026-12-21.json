@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-21",
+  "board": "girl-over-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 4,
+    "dropped_count": 4,
+    "avg_heat": 109350,
+    "total_heat": 2187000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "总裁豪门",
+      "trend": {
+        "new_count": 2,
+        "dropped_count": 2,
+        "new_books": [
+          {
+            "title": "分手六年，贺律师又沦陷了",
+            "book_id": 2094083
+          },
+          {
+            "title": "他的瘾",
+            "book_id": 1814440
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "惯坏她",
+            "book_id": 10034568,
+            "intro": "清醒小白花+年上爹系大佬\n/先婚后爱/上位者低头/蓄谋已久/\n恋爱六年，快结婚时，男友一句“我爸不会让你这种背景进门”，虞妍就被分手了。\n虞妍心底讽刺，她知道，贺凡的白月光回来了，她该让位了。\n失魂落"
+          },
+          {
+            "title": "八年冷淡你提离婚，我签字你疯什么",
+            "book_id": 2067317,
+            "intro": "怀孕25周，容姝在产检时撞见丈夫出轨。\n她身形肥胖，样貌粗俗，艰难地捧着肚子，被丈夫年轻漂亮的情人称呼为阿姨，当众被丈夫厌弃。\n可她和盛廷琛的第一次见面，也是风光无限受人追捧的存在。\n认定她爬床上位的"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "去父留子后才知，前夫爱的人竟是我",
+            "book_id": 1979346,
+            "rank_change": 2
+          },
+          {
+            "title": "大佬归来，假千金她不装了",
+            "book_id": 1699328,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "深情失控，他服软低哄别离婚",
+            "book_id": 2016334,
+            "rank_change": -4
+          },
+          {
+            "title": "形婚两年不同房，改嫁大佬被宠坏",
+            "book_id": 11539740,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "深情失控，他服软低哄别离婚",
+            "book_id": 2016334,
+            "heat_change": -19000
+          },
+          {
+            "title": "第五年重逢，驰先生再度失控",
+            "book_id": 2072940,
+            "heat_change": 8000
+          },
+          {
+            "title": "形婚两年不同房，改嫁大佬被宠坏",
+            "book_id": 11539740,
+            "heat_change": -6000
+          }
+        ],
+        "summary": "「总裁豪门」新上榜 《分手六年，贺律师又沦陷了》、《他的瘾》；《惯坏她》、《八年冷淡你提离婚，我签字你疯什么》 掉出榜单；《去父留子后才知，前夫爱的人竟是我》上升2位领涨；《深情失控，他服软低哄别离婚》下滑4位；《深情失控，他服软低哄别离婚》热度-19000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "宫闱宅斗",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "拒做通房后，高冷世子他疯魔了",
+            "book_id": 11767725
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "随母改嫁旺新家，重生嫡女嘎嘎乱杀",
+            "book_id": 2019227,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "凤池生春",
+            "book_id": 1830569,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "被逼自刎，嫡女重生撕婚书覆皇朝",
+            "book_id": 2074363,
+            "heat_change": -13000
+          },
+          {
+            "title": "凤池生春",
+            "book_id": 1830569,
+            "heat_change": -10000
+          },
+          {
+            "title": "解春衫",
+            "book_id": 2065888,
+            "heat_change": -8000
+          }
+        ],
+        "summary": "「宫闱宅斗」新上榜 《拒做通房后，高冷世子他疯魔了》；《随母改嫁旺新家，重生嫡女嘎嘎乱杀》上升1位领涨；《凤池生春》下滑1位；《被逼自刎，嫡女重生撕婚书覆皇朝》热度-13000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "年代重生",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "飒美小神医虐渣忙，随军误撩首长被疯宠",
+            "book_id": 2086561,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "飒美小神医虐渣忙，随军误撩首长被疯宠",
+            "book_id": 2086561,
+            "heat_change": 8000
+          },
+          {
+            "title": "小娇媳要随军，禁欲指挥官心慌慌",
+            "book_id": 1952077,
+            "heat_change": -5000
+          }
+        ],
+        "summary": "「年代重生」《飒美小神医虐渣忙，随军误撩首长被疯宠》上升1位领涨；《飒美小神医虐渣忙，随军误撩首长被疯宠》热度+8000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "玄幻仙侠",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "第一瞳术师",
+            "book_id": 215243,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "第一瞳术师",
+            "book_id": 215243,
+            "heat_change": 1000
+          }
+        ],
+        "summary": "「玄幻仙侠」《第一瞳术师》上升1位领涨；《第一瞳术师》热度+1000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古代情缘",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "世子先别死，夫人有喜了",
+            "book_id": 1830570
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "大景巡夜人",
+            "book_id": 1669963,
+            "intro": "【《奔跑吧》推荐，范丞丞在追的东方奇幻佳作。】\n大景漆色的黑夜中，\n除了才子佳人的旖旎浪漫，\n还有掩藏在冰凉夜色中的诡谲呢喃。\n阴尸配婚，狐女哭坟，白衣借命，赊刀人重新走在街头。\n漫漫长夜，人鬼同途。"
+          }
+        ],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「古代情缘」新上榜 《世子先别死，夫人有喜了》；《大景巡夜人》 掉出榜单。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

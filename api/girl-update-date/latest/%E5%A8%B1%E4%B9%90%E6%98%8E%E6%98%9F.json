@@ -8,7 +8,7 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "category": {
     "name": "娱乐明星",
     "major": "现代言情",
@@ -52,7 +52,7 @@
         "heat_change": 0,
         "is_new": false,
         "boards_count": 1,
-        "stale_update": false,
+        "stale_update": true,
         "category": "娱乐明星"
       }
     ]

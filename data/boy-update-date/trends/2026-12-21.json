@@ -1,0 +1,261 @@
+{
+  "date": "2026-12-21",
+  "board": "boy-update-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 2,
+    "dropped_count": 2,
+    "avg_heat": 1,
+    "total_heat": 30,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "东方玄幻",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "吞噬九重天",
+            "book_id": 1655967,
+            "rank_change": 3
+          },
+          {
+            "title": "鸿蒙霸体诀",
+            "book_id": 1655407,
+            "rank_change": 2
+          },
+          {
+            "title": "吞天神体",
+            "book_id": 1880008,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "穿成反派，开局迎娶主角未婚妻",
+            "book_id": 2060801,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "吞噬九重天",
+            "book_id": 1655967,
+            "heat_change": 3
+          },
+          {
+            "title": "鸿蒙霸体诀",
+            "book_id": 1655407,
+            "heat_change": 2
+          },
+          {
+            "title": "九脉被夺，我以魔种证无敌！",
+            "book_id": 9571465,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「东方玄幻」《吞噬九重天》上升3位领涨；《穿成反派，开局迎娶主角未婚妻》下滑1位；《吞噬九重天》热度+3。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "架空历史",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "太监凶猛",
+            "book_id": 11674809,
+            "rank_change": 2
+          },
+          {
+            "title": "让你当个纨绔，你咋毒谋天下",
+            "book_id": 13400022,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "开局发配边疆，我杀敌爆经验，君临天下",
+            "book_id": 13719996,
+            "rank_change": -1
+          },
+          {
+            "title": "护国十年后，举国上下将我驱逐",
+            "book_id": 2032963,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "护国十年后，举国上下将我驱逐",
+            "book_id": 2032963,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「架空历史」《太监凶猛》上升2位领涨；《开局发配边疆，我杀敌爆经验，君临天下》下滑1位；《护国十年后，举国上下将我驱逐》热度-1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "幻想修真",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "众仙俯首",
+            "book_id": 1971590
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "修仙从神秘小鼎开始",
+            "book_id": 1800823,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "乾坤造化诀",
+            "book_id": 12897039,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "乾坤造化诀",
+            "book_id": 12897039,
+            "heat_change": -3
+          },
+          {
+            "title": "修仙从神秘小鼎开始",
+            "book_id": 1800823,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「幻想修真」新上榜 《众仙俯首》；《修仙从神秘小鼎开始》上升1位领涨；《乾坤造化诀》下滑1位；《乾坤造化诀》热度-3。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高手",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "美女总裁，请上车",
+            "book_id": 2091347,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "美女总裁，请上车",
+            "book_id": 2091347,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「都市高手」《美女总裁，请上车》下滑2位；《美女总裁，请上车》热度-1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "商战职场",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "野性攀登",
+            "book_id": 13408218
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「商战职场」新上榜 《野性攀登》。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "奇门秘术",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "天黑请点灯",
+            "book_id": 1982358,
+            "rank_change": 4
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "天黑请点灯",
+            "book_id": 1982358,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「奇门秘术」《天黑请点灯》上升4位领涨；《天黑请点灯》热度+1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "恐怖灵异",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「恐怖灵异」榜单结构稳定，无明显变动。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高武",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "都市大猛仙",
+            "book_id": 12947607,
+            "intro": "陆玄，虽然因为太穷被女友甩了，可他却天赋异禀，自从觉醒了家族传承，修炼了阴阳秘术之后，身上散发出了更令异性着迷的气息……从此，他医武同修，无论是医术、修为、还是身为男人……他都勇猛无敌，总有美女慕名而"
+          }
+        ],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "高武严父，永远比儿子高五个境界",
+            "book_id": 12565608,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「都市高武」《都市大猛仙》 掉出榜单；《高武严父，永远比儿子高五个境界》热度-1。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}
