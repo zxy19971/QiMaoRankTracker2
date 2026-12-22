@@ -8,55 +8,54 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-09-07",
+  "date": "2026-12-22",
   "category": {
     "name": "青春校园",
     "major": "现代言情",
     "count": 1,
-    "total_heat": 0,
+    "total_heat": 1,
     "trend": {
-      "new_count": 0,
+      "new_count": 1,
       "dropped_count": 0,
-      "new_books": [],
+      "new_books": [
+        {
+          "title": "陷落池鱼",
+          "book_id": 14227074
+        }
+      ],
       "dropped_books": [],
       "top_risers": [],
       "top_fallers": [],
-      "heat_leaders": [
-        {
-          "title": "今日宜结婚",
-          "book_id": 12908187,
-          "heat_change": -1
-        }
-      ],
-      "summary": "**题材趋势** 青春校园类目整体表现平淡，榜单呈现单书存续状态，市场热度处于低位徘徊。\n**读者偏好** 读者对“久别重逢+先婚后爱+破镜重圆”的都市情感叙事仍有一定接受度，偏好强张力的情感冲突设定。\n**变动解读** 榜单稳定性极高但缺乏活力，热度出现微幅下滑，显示出存量作品对读者的留存效力正在减弱。\n**值得关注** 需警惕该细分赛道用户流失风险，建议观察是否有具备新颖人设或强情感钩子的新作打破僵局。",
-      "ai_source": "ai"
+      "heat_leaders": [],
+      "summary": "「青春校园」新上榜 《陷落池鱼》。",
+      "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 15,
-        "title": "今日宜结婚",
-        "book_id": 12908187,
-        "url": "https://www.qimao.com/shuku/12908187/",
-        "author": "知零",
-        "author_url": "https://www.qimao.com/zuozhe/%E7%9F%A5%E9%9B%B6_14/",
+        "rank": 18,
+        "title": "陷落池鱼",
+        "book_id": 14227074,
+        "url": "https://www.qimao.com/shuku/14227074/",
+        "author": "布鸽艺",
+        "author_url": "https://www.qimao.com/zuozhe/%E5%B8%83%E9%B8%BD%E8%89%BA_14/",
         "major": "现代言情",
         "minor": "青春校园",
         "major_id": 1,
         "minor_id": 275,
         "minor_url": "https://www.qimao.com/shuku/a-1-275-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "22.98万字",
-        "word_count": 229800,
-        "heat": 0,
-        "platform_trend": "",
+        "word_count_text": "22.63万字",
+        "word_count": 226300,
+        "heat": 1,
+        "platform_trend": "rise",
         "badge": "",
-        "intro": "许宛泱追周叙的时候，追到整个C大人尽皆知。\n可她怎么都捂不热那块冰。\n出国前，她借着酒劲干了这辈子最疯的事——\n“追不到，那就睡了他。”\n一夜荒唐。\n此后拉黑所有联系方式，飞英国。\n-\n周叙醒来，身边是空的。\n空气里还剩一点她的味道。\n桌上留了个钱包，里面塞着一张男明星的公式照。\n那张脸，跟他有几分像。\n他捏着照片，指节发白。\n“许宛泱，你他妈把我当替身。”\n-\n再重逢。\n他用一场蓄谋已久的闪婚将人留在身边。\n新婚夜，她钱包里照片本人的信息追了过来：\n“泱泱，你真的爱他吗？”\n后来，一贯冷静自持的男人，第一次失了态。\n他抵住她的脖颈，声音发颤：\n“许宛泱，我当初到底是不是替身？”\n“算了，我是想问，你到底爱不爱我？”\n-\n“蜉蝣蔽朝夕，我只想抓住你。”\n-\n【明媚小公主×闷骚腹黑男｜破镜重圆｜双c】\n· 无替身无白月光\n· 人设不完美\n· 穿插部分校园回忆",
-        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4303/12908187_360x480.jpg?time=1784965484",
-        "latest_chapter": " 第93章  “我想、亲一下”",
-        "updated_at": "2026-09-06 08:02:16",
+        "intro": "【清醒坚韧乖乖女 x 桀骜深情大少爷】\n【双向救赎 +  破镜重圆】\n\n池鱼活在重男轻女的泥潭里，习惯了被抛弃。\n直到那日深夜，她一头撞进了江聿铮的怀里。\n\n圈子里的人都知道，江家二少是个嚣张跋扈的混世魔王。\n可只有池鱼见过，他替她挡下所有的明枪暗箭，深夜笨拙地给她煮红糖姜茶。\n\n她以为，自己这烂泥一样的人生，终于等到了光。\n直到那场惨烈的车祸发生。\n\n一边是至亲的血海深仇，一边是她拼了命想护住的少年。\n面对电脑屏幕，池鱼颤抖着撕毁了他们“顶峰相见”的约定，远走他乡。\n\n墓园重逢，他红着眼将她逼近死角：“池鱼，当年你欠我的，打算怎么还？”\n \n她低着头，咬牙咽下所有委屈：“我会把命赔给你。”\n \n江聿铮：“谁要你的命，我要你。”\n \n真相抽丝剥茧，隐藏在身边的惊天阴谋浮出水面。\n最信任的人致命背叛，精心策划的致命杀局……\n \n江聿铮这才知道，当年那个被他护在身后的女孩，为了保全他，到底独自咽下了多少血泪。\n\n“池鱼，你给我听好了——”\n“这世上没人能再赶你走，老子也不行。”",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4743/14227074_360x480.jpg?time=1794884032",
+        "latest_chapter": " 第74章  好特别的顺路",
+        "updated_at": "2026-12-21 21:12:04",
         "rank_change": 0,
-        "heat_change": -1,
-        "is_new": false,
+        "heat_change": 0,
+        "is_new": true,
         "boards_count": 1,
         "stale_update": false,
         "category": "青春校园"

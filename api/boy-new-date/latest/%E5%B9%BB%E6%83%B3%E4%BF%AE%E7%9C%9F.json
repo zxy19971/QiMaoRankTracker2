@@ -8,54 +8,58 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "category": {
     "name": "幻想修真",
     "major": "武侠仙侠",
     "count": 3,
-    "total_heat": 99000,
+    "total_heat": 92000,
     "trend": {
       "new_count": 0,
       "dropped_count": 0,
       "new_books": [],
       "dropped_books": [],
-      "top_risers": [
+      "top_risers": [],
+      "top_fallers": [
         {
           "title": "凡人修仙：我画的宝物都能成真",
           "book_id": 13604631,
-          "rank_change": 1
-        }
-      ],
-      "top_fallers": [
+          "rank_change": -3
+        },
         {
           "title": "废丹房老头，被仙子逼婚了",
           "book_id": 13608798,
-          "rank_change": -2
+          "rank_change": -1
+        },
+        {
+          "title": "凡人：让你看守废书楼，你却偷偷成仙了",
+          "book_id": 13437552,
+          "rank_change": -1
         }
       ],
       "heat_leaders": [
         {
           "title": "废丹房老头，被仙子逼婚了",
           "book_id": 13608798,
-          "heat_change": -7000
+          "heat_change": -5000
         },
         {
           "title": "凡人修仙：我画的宝物都能成真",
           "book_id": 13604631,
-          "heat_change": 3000
+          "heat_change": -3000
         },
         {
           "title": "凡人：让你看守废书楼，你却偷偷成仙了",
           "book_id": 13437552,
-          "heat_change": -1000
+          "heat_change": 1000
         }
       ],
-      "summary": "「幻想修真」《凡人修仙：我画的宝物都能成真》上升1位领涨；《废丹房老头，被仙子逼婚了》下滑2位；《废丹房老头，被仙子逼婚了》热度-7000。",
+      "summary": "「幻想修真」《凡人修仙：我画的宝物都能成真》下滑3位；《废丹房老头，被仙子逼婚了》热度-5000。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 7,
+        "rank": 8,
         "title": "废丹房老头，被仙子逼婚了",
         "book_id": 13608798,
         "url": "https://www.qimao.com/shuku/13608798/",
@@ -67,24 +71,24 @@
         "minor_id": 225,
         "minor_url": "https://www.qimao.com/shuku/a-205-225-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "45.86万字",
-        "word_count": 458600,
-        "heat": 46000,
+        "word_count_text": "46.79万字",
+        "word_count": 467900,
+        "heat": 41000,
         "platform_trend": "drop",
         "badge": "",
         "intro": "【凡人流】　【传统玄幻】　【多女主】　【扮猪吃虎】【杀伐果断】\n玄天宗废丹峰杂役李凡，身怀废品五灵根，年入古稀行将就木之时，竟被宗门仙子沈婉凝逼婚！\n可成婚当晚，便被仙子做了炉鼎，濒死之时，竟唤醒了造化仙鼎。\n造化仙鼎可变废为宝！\n废丹顷刻便极品灵丹！\n不仅如此，兵器，符箓，甚至功法，都可晋升！\n而且，只要和女修结缘，造化仙鼎可晋升的品阶便越高，功能越多！\n只要结缘，就变强！\n自此，李凡于微末崛起，踏上长生路，奇遇不断。\n李凡：这仙好啊，这仙，得修！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4537/13608798_360x480.jpg?time=1791364816",
-        "latest_chapter": " 第183章  生祭大周，炼化天雷鹏！",
-        "updated_at": "2026-12-21 00:12:10",
-        "rank_change": -2,
-        "heat_change": -7000,
+        "latest_chapter": " 第186章  重返玄洲，结婴契机！？",
+        "updated_at": "2026-12-22 01:22:03",
+        "rank_change": -1,
+        "heat_change": -5000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
         "category": "幻想修真"
       },
       {
-        "rank": 9,
+        "rank": 10,
         "title": "凡人：让你看守废书楼，你却偷偷成仙了",
         "book_id": 13437552,
         "url": "https://www.qimao.com/shuku/13437552/",
@@ -96,24 +100,24 @@
         "minor_id": 225,
         "minor_url": "https://www.qimao.com/shuku/a-205-225-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "34.29万字",
-        "word_count": 342900,
-        "heat": 31000,
-        "platform_trend": "drop",
+        "word_count_text": "34.72万字",
+        "word_count": 347200,
+        "heat": 32000,
+        "platform_trend": "rise",
         "badge": "",
         "intro": "林砚本是云天宗的杂役弟子， 却因外门长老篡改他晋升外门弟子的名额意外获得一支破旧粗笔，自此以后，一位融合百家所长的妖孽天才就此诞生。\n\n　　丹道学识繁杂？\n\n　　我林砚有一笔可将单方药理烂熟于心！\n\n　　阵法玄妙无比？\n\n　　我林砚有一笔可令万千阵法化繁为简！\n\n　　修炼功法深奥难懂？\n\n　　我林砚有一笔可使无上道法瞬间领悟！\n\n　　……\n\n　　若干年后！\n\n　　林砚持一笔指点众生，最后在苍穹之上写下一行字：万古长夜，唯有大道永恒！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4480/13437552_360x480.jpg?time=1791804637",
-        "latest_chapter": " 第164章  一指破一剑",
-        "updated_at": "2026-12-21 00:04:05",
-        "rank_change": 0,
-        "heat_change": -1000,
+        "latest_chapter": " 第166章  以剑凝丹",
+        "updated_at": "2026-12-22 00:02:04",
+        "rank_change": -1,
+        "heat_change": 1000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
         "category": "幻想修真"
       },
       {
-        "rank": 14,
+        "rank": 17,
         "title": "凡人修仙：我画的宝物都能成真",
         "book_id": 13604631,
         "url": "https://www.qimao.com/shuku/13604631/",
@@ -125,17 +129,17 @@
         "minor_id": 225,
         "minor_url": "https://www.qimao.com/shuku/a-205-225-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "33.53万字",
-        "word_count": 335300,
-        "heat": 22000,
-        "platform_trend": "rise",
+        "word_count_text": "34.24万字",
+        "word_count": 342400,
+        "heat": 19000,
+        "platform_trend": "drop",
         "badge": "",
         "intro": "被病魔折磨了二十多年的李流尘最大的愿望只有两个，健康和长生。\n于是他带着一支捡来的神笔，穿越了。\n好消息是这里有仙人，有长生，有让他好奇的光怪陆离。坏消息是他乃是亿万中无一的空灵根，纯纯废物，天弃之人。\n正当他以为此生要碌碌无为蹉跎一世的时候，他发现他的笔画出来的任何东西都会成真！\n资质不行，资源来堆！\n灵石不够就画极品的！\n修炼丹药画九纹顶尖的！\n法宝神兵你有的，我看一眼我也有。\n顶级的修炼功法？你告诉我叫什么名字，我画本书把名字写上，功法这不就来了？\n修真界无数修炼天才哭着回家，爹，你不是说我的帝兵是天下唯一吗？\n外面有个叫李流尘的在搞批发！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4535/13604631_360x480.jpg?time=1790646921",
-        "latest_chapter": " 第156章  大采购",
-        "updated_at": "2026-12-20 13:28:03",
-        "rank_change": 1,
-        "heat_change": 3000,
+        "latest_chapter": " 第159章  力压秦无惧",
+        "updated_at": "2026-12-21 11:35:03",
+        "rank_change": -3,
+        "heat_change": -3000,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,

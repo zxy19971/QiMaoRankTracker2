@@ -8,35 +8,58 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "category": {
     "name": "古代情缘",
     "major": "古代言情",
-    "count": 1,
-    "total_heat": 61000,
+    "count": 2,
+    "total_heat": 126000,
     "trend": {
       "new_count": 1,
-      "dropped_count": 1,
+      "dropped_count": 0,
       "new_books": [
         {
-          "title": "世子先别死，夫人有喜了",
-          "book_id": 1830570
-        }
-      ],
-      "dropped_books": [
-        {
           "title": "大景巡夜人",
-          "book_id": 1669963,
-          "intro": "【《奔跑吧》推荐，范丞丞在追的东方奇幻佳作。】\n大景漆色的黑夜中，\n除了才子佳人的旖旎浪漫，\n还有掩藏在冰凉夜色中的诡谲呢喃。\n阴尸配婚，狐女哭坟，白衣借命，赊刀人重新走在街头。\n漫漫长夜，人鬼同途。"
+          "book_id": 1669963
         }
       ],
+      "dropped_books": [],
       "top_risers": [],
       "top_fallers": [],
       "heat_leaders": [],
-      "summary": "「古代情缘」新上榜 《世子先别死，夫人有喜了》；《大景巡夜人》 掉出榜单。",
+      "summary": "「古代情缘」新上榜 《大景巡夜人》。",
       "ai_source": "rule"
     },
     "books": [
+      {
+        "rank": 17,
+        "title": "大景巡夜人",
+        "book_id": 1669963,
+        "url": "https://www.qimao.com/shuku/1669963/",
+        "author": "藕池猫咪",
+        "author_url": "https://www.qimao.com/zuozhe/%E8%97%95%E6%B1%A0%E7%8C%AB%E5%92%AA_14/",
+        "major": "古代言情",
+        "minor": "古代情缘",
+        "major_id": 2,
+        "minor_id": 216,
+        "minor_url": "https://www.qimao.com/shuku/a-2-216-a-a-a-a-click-1/",
+        "status": "已完结",
+        "word_count_text": "236.25万字",
+        "word_count": 2362500,
+        "heat": 65000,
+        "platform_trend": "rise",
+        "badge": "",
+        "intro": "【《奔跑吧》推荐，范丞丞在追的东方奇幻佳作。】\n大景漆色的黑夜中，\n除了才子佳人的旖旎浪漫，\n还有掩藏在冰凉夜色中的诡谲呢喃。\n阴尸配婚，狐女哭坟，白衣借命，赊刀人重新走在街头。\n漫漫长夜，人鬼同途。\n诡道猖獗，谁可庇佑众生？\n……\n赵鲤从这世界醒来。\n建立巡夜司，成为巡夜人。\n巡守长夜，诛邪镇恶。\n在这鬼蜮中，她长刀所指之处，即是光之所在！\n----------------------------------\n轻松版简介\n灵气复苏世界玄学大佬穿越了。\n成为被嫌弃的真千金赵鲤。\n开局偏心老娘、狠毒兄长、冷漠老爹三连撕！\n困于窄小院落，家斗宅斗什么的才不要呢！\n赵鲤只想搞钱搞事业，过上简单低调有钱有闲的小日子。\n加入靖宁卫，建立巡夜司。\n新时代大景巡夜人的宗旨是──能动手绝不动口。\n横冲直撞破诡案，降妖魔。\n小河之鲤，终一跃成龙，自由翱翔天际！\n阴鸷狠辣指挥使：我就知道，阿鲤心悦于我！\n赵鲤：这事我知道吗？\n【穿越+灵异+大佬+甜宠+团宠+反套路】",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/99/294023_1666245051_360x480.jpg",
+        "latest_chapter": " 第1162章  人间烟火",
+        "updated_at": "2024-08-10 07:54:10",
+        "rank_change": 0,
+        "heat_change": 0,
+        "is_new": true,
+        "boards_count": 1,
+        "stale_update": true,
+        "category": "古代情缘"
+      },
       {
         "rank": 20,
         "title": "世子先别死，夫人有喜了",
@@ -61,7 +84,7 @@
         "updated_at": "2025-05-15 07:55:12",
         "rank_change": 0,
         "heat_change": 0,
-        "is_new": true,
+        "is_new": false,
         "boards_count": 1,
         "stale_update": true,
         "category": "古代情缘"

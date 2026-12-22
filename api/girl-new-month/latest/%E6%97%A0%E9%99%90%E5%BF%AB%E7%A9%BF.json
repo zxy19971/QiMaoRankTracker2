@@ -1,0 +1,65 @@
+{
+  "board": {
+    "slug": "girl-new-month",
+    "name": "女生新书月榜",
+    "channel": "female",
+    "type": "new",
+    "type_name": "新书榜",
+    "period": "month",
+    "period_name": "月榜"
+  },
+  "date": "2026-12-22",
+  "category": {
+    "name": "无限快穿",
+    "major": "幻想言情",
+    "count": 1,
+    "total_heat": 245000,
+    "trend": {
+      "new_count": 1,
+      "dropped_count": 0,
+      "new_books": [
+        {
+          "title": "貌美女配怎么成无限流boss老婆了？",
+          "book_id": 13404579
+        }
+      ],
+      "dropped_books": [],
+      "top_risers": [],
+      "top_fallers": [],
+      "heat_leaders": [],
+      "summary": "「无限快穿」新上榜 《貌美女配怎么成无限流boss老婆了？》。",
+      "ai_source": "rule"
+    },
+    "books": [
+      {
+        "rank": 20,
+        "title": "貌美女配怎么成无限流boss老婆了？",
+        "book_id": 13404579,
+        "url": "https://www.qimao.com/shuku/13404579/",
+        "author": "张大鲸",
+        "author_url": "https://www.qimao.com/zuozhe/%E5%BC%A0%E5%A4%A7%E9%B2%B8_14/",
+        "major": "幻想言情",
+        "minor": "无限快穿",
+        "major_id": 4,
+        "minor_id": 283,
+        "minor_url": "https://www.qimao.com/shuku/a-4-283-a-a-a-a-click-1/",
+        "status": "连载中",
+        "word_count_text": "41.4万字",
+        "word_count": 414000,
+        "heat": 245000,
+        "platform_trend": "rise",
+        "badge": "",
+        "intro": "宁柚穿进低道德狗血文里，成了心机恶毒女配。\n只要完成任务就能活下去。\n然而她穿越出现了问题，穿进了令人闻风丧胆的恐怖无限流副本。\n【网恋】\n穿成网恋照骗的捞女，她不知道男主是已经去世的，怨气浓重的恶鬼。\n分手时，她坐上了喜轿，拜堂入洞房，被男主紧紧抱住。\n可是为什么他没有心跳？\n【出租屋】\n双眼短暂失明的宁柚将杀手当做男友，男友身上常常有血腥味，直到双眼终于能看见，她看到陌生人拖着真正男友的尸体进卫生间，熟练地处理尸体。\n陌生人一边处理一边用熟悉的声音说：“宝宝，等我一会儿，我在厕所杀鱼呢。”\n真的是杀鱼吗？",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4469/13404579_360x480.jpg?time=1788935247",
+        "latest_chapter": " 第194章  诡异公路：圣堂医院13",
+        "updated_at": "2026-12-21 11:01:03",
+        "rank_change": 0,
+        "heat_change": 0,
+        "is_new": true,
+        "boards_count": 1,
+        "stale_update": false,
+        "category": "无限快穿"
+      }
+    ]
+  }
+}

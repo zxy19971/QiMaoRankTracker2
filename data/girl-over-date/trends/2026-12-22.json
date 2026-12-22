@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-22",
+  "board": "girl-over-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 3,
+    "dropped_count": 3,
+    "avg_heat": 108800,
+    "total_heat": 2176000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "宫闱宅斗",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "替嫁高门后，贤德夫人捅破天",
+            "book_id": 12321330
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "拒做通房后，高冷世子他疯魔了",
+            "book_id": 11767725,
+            "intro": "【只想搞钱跑路社畜丫鬟 vs 偏要强取豪夺疯批世子】\n\n穿成永宁侯府丫鬟的第一天，社畜顾昭云和神秘男人春风一度，她只当被狗咬了，翻篇就忘。\n本来只想攒够银子赎身跑路，可那位表面光风霁月的世子爷不知怎么"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "第一凤女",
+            "book_id": 1803136,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "随母改嫁旺新家，重生嫡女嘎嘎乱杀",
+            "book_id": 2019227,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "被逼自刎，嫡女重生撕婚书覆皇朝",
+            "book_id": 2074363,
+            "heat_change": 3000
+          },
+          {
+            "title": "解春衫",
+            "book_id": 2065888,
+            "heat_change": 3000
+          },
+          {
+            "title": "凤池生春",
+            "book_id": 1830569,
+            "heat_change": 2000
+          }
+        ],
+        "summary": "「宫闱宅斗」新上榜 《替嫁高门后，贤德夫人捅破天》；《拒做通房后，高冷世子他疯魔了》 掉出榜单；《第一凤女》上升1位领涨；《随母改嫁旺新家，重生嫡女嘎嘎乱杀》下滑1位；《被逼自刎，嫡女重生撕婚书覆皇朝》热度+3000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "总裁豪门",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 2,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "深情失控，他服软低哄别离婚",
+            "book_id": 2016334,
+            "intro": "结婚三年，许言做最多的事情，就是帮周京延处理他的风流后事。\n直到又一次帮他处理完绯闻，直到听见他和外人一起嘲笑他们的婚姻。\n许言不想坚持了。\n拟好离婚协议递过去，周京延却凉薄地说：“许言，周家只有丧偶"
+          },
+          {
+            "title": "他的瘾",
+            "book_id": 1814440,
+            "intro": "【美强惨.腹黑偏执私生子x富家乖乖女】\n直到未婚夫梁牧之在订婚当天同人私奔，被抛下的许栀才幡然醒悟，真心未必能换得真心。\n她看向那个一直默默在她身后的男人。\n梁锦墨觉得自己已经习惯了黑暗，但许栀给了他"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "分手六年，贺律师又沦陷了",
+            "book_id": 2094083,
+            "rank_change": 7
+          },
+          {
+            "title": "去父留子后才知，前夫爱的人竟是我",
+            "book_id": 1979346,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "大佬归来，假千金她不装了",
+            "book_id": 1699328,
+            "rank_change": -3
+          },
+          {
+            "title": "形婚两年不同房，改嫁大佬被宠坏",
+            "book_id": 11539740,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "分手六年，贺律师又沦陷了",
+            "book_id": 2094083,
+            "heat_change": 18000
+          },
+          {
+            "title": "大佬归来，假千金她不装了",
+            "book_id": 1699328,
+            "heat_change": -9000
+          },
+          {
+            "title": "第五年重逢，驰先生再度失控",
+            "book_id": 2072940,
+            "heat_change": -7000
+          }
+        ],
+        "summary": "「总裁豪门」《深情失控，他服软低哄别离婚》、《他的瘾》 掉出榜单；《分手六年，贺律师又沦陷了》上升7位领涨；《大佬归来，假千金她不装了》下滑3位；《分手六年，贺律师又沦陷了》热度+18000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "年代重生",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "飒美小神医虐渣忙，随军误撩首长被疯宠",
+            "book_id": 2086561,
+            "heat_change": 6000
+          }
+        ],
+        "summary": "「年代重生」《飒美小神医虐渣忙，随军误撩首长被疯宠》热度+6000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古代情缘",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "大景巡夜人",
+            "book_id": 1669963
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「古代情缘」新上榜 《大景巡夜人》。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "玄幻仙侠",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "第一瞳术师",
+            "book_id": 215243,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "第一瞳术师",
+            "book_id": 215243,
+            "heat_change": -8000
+          }
+        ],
+        "summary": "「玄幻仙侠」《第一瞳术师》下滑1位；《第一瞳术师》热度-8000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市奇幻",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "阴当",
+            "book_id": 1979356
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「都市奇幻」新上榜 《阴当》。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

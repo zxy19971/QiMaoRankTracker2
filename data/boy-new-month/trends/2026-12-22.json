@@ -1,0 +1,269 @@
+{
+  "date": "2026-12-22",
+  "board": "boy-new-month",
+  "stats": {
+    "total_books": 20,
+    "new_count": 3,
+    "dropped_count": 3,
+    "avg_heat": 278850,
+    "total_heat": 5577000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "架空历史",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "本侍卫只想躺平，皇后娘娘求我君临天下",
+            "book_id": 13695813,
+            "intro": "沈重穿越古代，本想做个冷宫小侍卫混日子，没想皇后仗着自己修为高强行和自己生孩子！贵妃娘娘为了拉拢自己也愿意以身相许……"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "开局发配边疆，我杀敌爆经验，君临天下",
+            "book_id": 13719996,
+            "rank_change": 2
+          },
+          {
+            "title": "执弓，荡寇，扫八荒！",
+            "book_id": 13582923,
+            "rank_change": 2
+          },
+          {
+            "title": "开局一首洛神赋，郡主把我招进府",
+            "book_id": 13749162,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「架空历史」《本侍卫只想躺平，皇后娘娘求我君临天下》 掉出榜单；《开局发配边疆，我杀敌爆经验，君临天下》上升2位领涨。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高武",
+      "trend": {
+        "new_count": 2,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "步步登峰：从救下美女总裁开始！",
+            "book_id": 13558608
+          },
+          {
+            "title": "诡异降临：离婚后无我镇命，她全家慌了",
+            "book_id": 13734438
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「都市高武」新上榜 《步步登峰：从救下美女总裁开始！》、《诡异降临：离婚后无我镇命，她全家慌了》。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "幻想修真",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "凡人：让你看守废书楼，你却偷偷成仙了",
+            "book_id": 13437552,
+            "rank_change": 3
+          },
+          {
+            "title": "成仙",
+            "book_id": 13343910,
+            "rank_change": 3
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「幻想修真」《凡人：让你看守废书楼，你却偷偷成仙了》上升3位领涨。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市生活",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "你捧你的干弟弟，我离我的婚",
+            "book_id": 13458249,
+            "rank_change": 3
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「都市生活」《你捧你的干弟弟，我离我的婚》上升3位领涨。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高手",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "退役兵王想躺平，奈何女神太倾城",
+            "book_id": 13501665
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "医武狂龙：美女总裁非我不嫁",
+            "book_id": 13716609,
+            "rank_change": 3
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「都市高手」新上榜 《退役兵王想躺平，奈何女神太倾城》；《医武狂龙：美女总裁非我不嫁》上升3位领涨。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古典仙侠",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「古典仙侠」榜单结构稳定，无明显变动。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "衍生同人",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "四合院：杀禽抢房，战天斗地！",
+            "book_id": 13418244,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「衍生同人」《四合院：杀禽抢房，战天斗地！》上升2位领涨。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "乡村生活",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "重生70：断亲入赘，三枪轰出万元户",
+            "book_id": 13780857,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「乡村生活」《重生70：断亲入赘，三枪轰出万元户》上升2位领涨。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "东方玄幻",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "纯阳剑仙：我的老婆是女帝",
+            "book_id": 13560672,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「东方玄幻」《纯阳剑仙：我的老婆是女帝》上升2位领涨。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "奇门秘术",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "厌术神匠",
+            "book_id": 13342959,
+            "intro": "八岁那年，我撞破村支书和李寡妇在后山道观偷情。\n第二天，我便成了哑巴。\n十年后家里翻修旧房，房梁上钉着一条枯死的蛇干，蛇头正对着我的床头。\n老木匠说：“这是鲁班厌胜术，有人要你永远闭上嘴巴！”\n后来我"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "一身吞鬼术，杀遍世间敌！",
+            "book_id": 12678867,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「奇门秘术」《厌术神匠》 掉出榜单；《一身吞鬼术，杀遍世间敌！》上升2位领涨。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "末世危机",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "缆车求生：我能升级一切",
+            "book_id": 13279389,
+            "intro": "【全民求生】【缆车求生】【末世】【杀伐果断】【小副本】\n全球79亿人强制来到缆车求生世界，破旧缆车是唯一安全区。\n每日仅限一次落地，搜刮物资、猎杀丧尸妖兽，日落黑雾降临未归者直接抹杀。\n极寒、极热天灾"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "海洋求生：我的天赋无限增加！",
+            "book_id": 13678836,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「末世危机」《缆车求生：我能升级一切》 掉出榜单；《海洋求生：我的天赋无限增加！》上升2位领涨。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

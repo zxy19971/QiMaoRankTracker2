@@ -8,31 +8,44 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "category": {
     "name": "年代重生",
     "major": "现代言情",
-    "count": 2,
-    "total_heat": 17,
+    "count": 1,
+    "total_heat": 1,
     "trend": {
-      "new_count": 1,
-      "dropped_count": 0,
-      "new_books": [
+      "new_count": 0,
+      "dropped_count": 1,
+      "new_books": [],
+      "dropped_books": [
         {
-          "title": "虎宝宝带妈随军，糙汉首长又又又沦陷了",
-          "book_id": 14042745
+          "title": "七零爹阵亡，三岁半的我扛起全家",
+          "book_id": 14000973,
+          "intro": "“抚恤金三百二归我，赔钱货卖了，儿媳改嫁换彩礼。”\n1975年冬，阵亡通知书刚到手，恶婆婆就要把三岁的念念卖掉。\n软弱的娘被逼到角落，攥着镰刀的手直发抖。\n念念不哭了。\n因为她看见了一行别人看不到的字"
         }
       ],
-      "dropped_books": [],
       "top_risers": [],
-      "top_fallers": [],
-      "heat_leaders": [],
-      "summary": "「年代重生」新上榜 《虎宝宝带妈随军，糙汉首长又又又沦陷了》。",
+      "top_fallers": [
+        {
+          "title": "虎宝宝带妈随军，糙汉首长又又又沦陷了",
+          "book_id": 14042745,
+          "rank_change": -5
+        }
+      ],
+      "heat_leaders": [
+        {
+          "title": "虎宝宝带妈随军，糙汉首长又又又沦陷了",
+          "book_id": 14042745,
+          "heat_change": -16
+        }
+      ],
+      "summary": "「年代重生」《七零爹阵亡，三岁半的我扛起全家》 掉出榜单；《虎宝宝带妈随军，糙汉首长又又又沦陷了》下滑5位；《虎宝宝带妈随军，糙汉首长又又又沦陷了》热度-16。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 11,
+        "rank": 16,
         "title": "虎宝宝带妈随军，糙汉首长又又又沦陷了",
         "book_id": 14042745,
         "url": "https://www.qimao.com/shuku/14042745/",
@@ -44,46 +57,17 @@
         "minor_id": 278,
         "minor_url": "https://www.qimao.com/shuku/a-1-278-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "29.25万字",
-        "word_count": 292500,
-        "heat": 17,
-        "platform_trend": "rise",
+        "word_count_text": "30.09万字",
+        "word_count": 300900,
+        "heat": 1,
+        "platform_trend": "drop",
         "badge": "",
         "intro": "【虎头虎脑团宠小女主VS身娇体弱酷似林妹妹的妈VS糙到没边酷似鲁智深的爸】\n东北虎王妞妞穿成三岁奶团子，睁眼就看见亲妈在上吊，黑心爷奶两头造谣，拆散她爹娘，虎虎有的是力气和手段收拾她们，直接掏空顾家老巢，带妈随军！\n回到小兴安岭老家的虎虎简直如鱼得水。\n打遍家属院无敌手，一跃成为孩子王，骑野猪抓间谍搞养殖，偷偷暴富后惊艳所有人！\n随手捡的小哥哥都是修真界老祖，军区首长金尊玉贵的小孙子，运气简直好到爆！\n坏姑姑追来想要破坏爸妈？干就完了！\n隔壁坏姨姨冒认妈妈身份骗婚？虎虎直接让她身败名裂滚回老家。\n糙汉爹壮得像头熊不喜欢妈妈？那不能够的，小虎宝直接给妈妈找了备胎一号二号三号四号……真是孝得够够的！\n糙汉爹气得把虎宝妈按床上哭唧唧，媳妇不要离开我呜呜呜……",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4681/14042745_360x480.jpg?time=1793868714",
-        "latest_chapter": " 第138章  自己竟然早就暴露了",
-        "updated_at": "2026-12-20 18:42:03",
-        "rank_change": 0,
-        "heat_change": 0,
-        "is_new": true,
-        "boards_count": 1,
-        "stale_update": false,
-        "category": "年代重生"
-      },
-      {
-        "rank": 17,
-        "title": "七零爹阵亡，三岁半的我扛起全家",
-        "book_id": 14000973,
-        "url": "https://www.qimao.com/shuku/14000973/",
-        "author": "杨乐枫",
-        "author_url": "https://www.qimao.com/zuozhe/%E6%9D%A8%E4%B9%90%E6%9E%AB_14/",
-        "major": "现代言情",
-        "minor": "年代重生",
-        "major_id": 1,
-        "minor_id": 278,
-        "minor_url": "https://www.qimao.com/shuku/a-1-278-a-a-a-a-click-1/",
-        "status": "连载中",
-        "word_count_text": "31.67万字",
-        "word_count": 316700,
-        "heat": 0,
-        "platform_trend": "",
-        "badge": "",
-        "intro": "“抚恤金三百二归我，赔钱货卖了，儿媳改嫁换彩礼。”\n1975年冬，阵亡通知书刚到手，恶婆婆就要把三岁的念念卖掉。\n软弱的娘被逼到角落，攥着镰刀的手直发抖。\n念念不哭了。\n因为她看见了一行别人看不到的字\n【父亲沈卫国，状态：被困失温，剩余时间71小时。】\n爹没死。\n可没人信一个三岁小孩的话。\n没关系。\n她还看见了奶奶头顶飘着的那团黑雾\n三年津贴，四百多块，全藏在炕洞的饼干盒里。\n念念说出了藏钱的地点。一扒，一分不差。\n二婶半夜翻窗想偷走她？一陶罐砸得满脸开花。\n谁说三岁小孩好欺负？\n“谁动过我媳妇和闺女，自己站出来。”\n村口吉普车碾雪而来，那个所有人以为死了的男人，肩上多了一颗星，拄着拐一瘸一拐走进院子。\n全家极品吓得腿都软了。\n可念念趴在爹肩头，却看见他头顶的倒计时重新跳动\n【危机未解除。剩余29天。】",
-        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4667/14000973_360x480.jpg?time=1793604657",
-        "latest_chapter": " 第136章  谁做谁领钱",
-        "updated_at": "2026-12-21 00:22:06",
-        "rank_change": 0,
-        "heat_change": 0,
+        "latest_chapter": " 第142章  这帮人真是跟疯狗似的",
+        "updated_at": "2026-12-22 10:22:04",
+        "rank_change": -5,
+        "heat_change": -16,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,

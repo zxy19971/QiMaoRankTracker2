@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-22",
+  "board": "girl-new-month",
+  "stats": {
+    "total_books": 20,
+    "new_count": 4,
+    "dropped_count": 4,
+    "avg_heat": 668900,
+    "total_heat": 13378000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "总裁豪门",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 2,
+        "new_books": [
+          {
+            "title": "离婚才一年，霍总他怎么跪求复婚了？",
+            "book_id": 13562400
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "作精妹宝提分手，阴湿太子爷他失控了",
+            "book_id": 13192890,
+            "intro": "[出租屋小情侣+甜宠+双洁+炮灰觉醒]\n　　猫塑软甜小演员x高冷恋爱脑豪门真少\n　　姜姝眠骗了个极品男人回家做男朋友。\n　　裴烬之外冷心软，对她百依百顺，无比纵容。\n　　姜姝眠以为遇到真爱，渐渐被养得"
+          },
+          {
+            "title": "人前冷淡贺先生，领证当天亲不停",
+            "book_id": 13093773,
+            "intro": "订婚夜，宋滢被未婚夫亲手推进绑匪堆，只为换心上人平安。\n死里逃生后，她斩断过往，撕碎婚约。\n走投无路时，那位以冷戾寡情闻名的贺宗晏，却主动递来婚约，“大师说我们八字相合，天生一对。”\n起初宋滢只当这是"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "霍总别跪了，你老婆在参加国宴",
+            "book_id": 13614846,
+            "rank_change": 3
+          },
+          {
+            "title": "深吻，太太要离婚，陆总失控越界",
+            "book_id": 13546641,
+            "rank_change": 3
+          },
+          {
+            "title": "只是生理性喜欢，陆总怎么沦陷了",
+            "book_id": 13424436,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「总裁豪门」新上榜 《离婚才一年，霍总他怎么跪求复婚了？》；《作精妹宝提分手，阴湿太子爷他失控了》、《人前冷淡贺先生，领证当天亲不停》 掉出榜单；《霍总别跪了，你老婆在参加国宴》上升3位领涨。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "宫闱宅斗",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "夺凤命？重生嫡女屠尽渣渣满门",
+            "book_id": 13600971,
+            "rank_change": 4
+          },
+          {
+            "title": "嫡女又茶又媚，勾权臣，谋上位",
+            "book_id": 13408986,
+            "rank_change": 4
+          },
+          {
+            "title": "镇远侯家的寡嫂杀疯了",
+            "book_id": 13449312,
+            "rank_change": 3
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「宫闱宅斗」《夺凤命？重生嫡女屠尽渣渣满门》上升4位领涨。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "年代重生",
+      "trend": {
+        "new_count": 2,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "堂姐冒名顶替？重生九八我嘎嘎乱杀！",
+            "book_id": 13289898
+          },
+          {
+            "title": "八零：带崽上门，周团长他蓄谋已久",
+            "book_id": 13222098
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "七零：娇软知青闪婚冷面糙汉",
+            "book_id": 13162113,
+            "intro": "一场车祸，现代毕业生姜若兰穿越七零，成为命运坎坷的同名女知青。\n原主暂定结婚，避开下乡吃苦。\n谁料领证前夕，遭继妹和未婚夫双双背叛。\n逃不开下乡的命运，姜若兰远赴他乡。\n命运兜转，她遇到糙汉周建平，阴"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "六零随军：大小姐她美貌动人",
+            "book_id": 13776792,
+            "rank_change": 3
+          },
+          {
+            "title": "重生辣妻夺灵泉，改嫁军官宠上天",
+            "book_id": 13599126,
+            "rank_change": 3
+          },
+          {
+            "title": "八零媳妇太勾人，裴教授每天都在破防",
+            "book_id": 13716891,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「年代重生」新上榜 《堂姐冒名顶替？重生九八我嘎嘎乱杀！》、《八零：带崽上门，周团长他蓄谋已久》；《七零：娇软知青闪婚冷面糙汉》 掉出榜单；《六零随军：大小姐她美貌动人》上升3位领涨。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "职场情缘",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "南音无尽夏",
+            "book_id": 13913373,
+            "rank_change": 3
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「职场情缘」《南音无尽夏》上升3位领涨。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "种田经商",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "白捡七个崽，我摆摊成了全京首富",
+            "book_id": 13540389,
+            "rank_change": 3
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「种田经商」《白捡七个崽，我摆摊成了全京首富》上升3位领涨。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "无限快穿",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "貌美女配怎么成无限流boss老婆了？",
+            "book_id": 13404579
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「无限快穿」新上榜 《貌美女配怎么成无限流boss老婆了？》。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

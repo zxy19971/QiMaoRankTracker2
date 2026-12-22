@@ -8,44 +8,38 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "category": {
     "name": "都市高手",
     "major": "都市",
     "count": 1,
-    "total_heat": 29000,
+    "total_heat": 21000,
     "trend": {
       "new_count": 0,
-      "dropped_count": 1,
+      "dropped_count": 0,
       "new_books": [],
-      "dropped_books": [
-        {
-          "title": "女神总裁的绝品大保安",
-          "book_id": 14216466,
-          "intro": "落魄富二代陈绍因体质特殊，被家族遗弃。\n临死之际，遇到同样体质特殊的美女总裁苏晚晴。\n二人阴差阳错......\n互补成功，\n陈绍从此走向人生巅峰。\n苏晚晴：“管好你的嘴！”\n林雪儿：“去，没羞没燥的。"
-        }
-      ],
-      "top_risers": [
+      "dropped_books": [],
+      "top_risers": [],
+      "top_fallers": [
         {
           "title": "医武狂龙：美女总裁非我不嫁",
           "book_id": 13716609,
-          "rank_change": 1
+          "rank_change": -6
         }
       ],
-      "top_fallers": [],
       "heat_leaders": [
         {
           "title": "医武狂龙：美女总裁非我不嫁",
           "book_id": 13716609,
-          "heat_change": -1000
+          "heat_change": -8000
         }
       ],
-      "summary": "「都市高手」《女神总裁的绝品大保安》 掉出榜单；《医武狂龙：美女总裁非我不嫁》上升1位领涨；《医武狂龙：美女总裁非我不嫁》热度-1000。",
+      "summary": "「都市高手」《医武狂龙：美女总裁非我不嫁》下滑6位；《医武狂龙：美女总裁非我不嫁》热度-8000。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 10,
+        "rank": 16,
         "title": "医武狂龙：美女总裁非我不嫁",
         "book_id": 13716609,
         "url": "https://www.qimao.com/shuku/13716609/",
@@ -57,17 +51,17 @@
         "minor_id": 220,
         "minor_url": "https://www.qimao.com/shuku/a-203-220-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "42.33万字",
-        "word_count": 423300,
-        "heat": 29000,
+        "word_count_text": "42.84万字",
+        "word_count": 428400,
+        "heat": 21000,
         "platform_trend": "drop",
         "badge": "",
         "intro": "“昨晚的事烂在肚子里，这一百万拿着滚！”\n国际暗黑界至高主宰、天医门传人陈玄遭逢背叛身中奇毒，隐姓埋名归国，开局却在酒店被中药的冰山女总裁白清宵强行扑倒！\n为寻极阴宝物与百年灵药压制残毒，他转身入职天元集团，成了女总裁手下一名月薪十万的看门小保安。\n他本想低调养伤，奈何总有不长眼的蝼蚁跳出来找死！假神医招摇撞骗？一巴掌扇飞！豪门大少带百人堵门？谈笑间灰飞烟灭，反手勒索百亿巨资！暗网十亿美金悬赏？杀手头目见他当场吓尿下跪！\n省城武王、苗疆邪修、隐世古族、境外叛徒接踵而至。\n陈玄叼着烟，拎着黑漆棺材一路横推：“我这人最讲道理，你们是自己躺进去，还是我帮你们体面？”\n当阎罗马甲彻底曝光，全球震颤，众美环绕，谁敢不服？",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4573/13716609_360x480.jpg?time=1794388771",
-        "latest_chapter": " 第160章  深夜园林红颜伴，窗外金蚕低鸣抓苍蝇！",
-        "updated_at": "2026-12-20 23:02:03",
-        "rank_change": 1,
-        "heat_change": -1000,
+        "latest_chapter": " 第162章  万众直播当场喷射，华堂主这欢迎礼太冲了！",
+        "updated_at": "2026-12-21 23:02:07",
+        "rank_change": -6,
+        "heat_change": -8000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
