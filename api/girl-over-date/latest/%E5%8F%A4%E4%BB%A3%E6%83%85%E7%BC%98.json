@@ -8,26 +8,21 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "category": {
     "name": "古代情缘",
     "major": "古代言情",
     "count": 2,
     "total_heat": 126000,
     "trend": {
-      "new_count": 1,
+      "new_count": 0,
       "dropped_count": 0,
-      "new_books": [
-        {
-          "title": "大景巡夜人",
-          "book_id": 1669963
-        }
-      ],
+      "new_books": [],
       "dropped_books": [],
       "top_risers": [],
       "top_fallers": [],
       "heat_leaders": [],
-      "summary": "「古代情缘」新上榜 《大景巡夜人》。",
+      "summary": "「古代情缘」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
@@ -55,7 +50,7 @@
         "updated_at": "2024-08-10 07:54:10",
         "rank_change": 0,
         "heat_change": 0,
-        "is_new": true,
+        "is_new": false,
         "boards_count": 1,
         "stale_update": true,
         "category": "古代情缘"

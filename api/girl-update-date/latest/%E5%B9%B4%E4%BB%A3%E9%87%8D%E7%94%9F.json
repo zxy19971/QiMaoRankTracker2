@@ -8,7 +8,7 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "category": {
     "name": "年代重生",
     "major": "现代言情",
@@ -16,31 +16,13 @@
     "total_heat": 1,
     "trend": {
       "new_count": 0,
-      "dropped_count": 1,
+      "dropped_count": 0,
       "new_books": [],
-      "dropped_books": [
-        {
-          "title": "七零爹阵亡，三岁半的我扛起全家",
-          "book_id": 14000973,
-          "intro": "“抚恤金三百二归我，赔钱货卖了，儿媳改嫁换彩礼。”\n1975年冬，阵亡通知书刚到手，恶婆婆就要把三岁的念念卖掉。\n软弱的娘被逼到角落，攥着镰刀的手直发抖。\n念念不哭了。\n因为她看见了一行别人看不到的字"
-        }
-      ],
+      "dropped_books": [],
       "top_risers": [],
-      "top_fallers": [
-        {
-          "title": "虎宝宝带妈随军，糙汉首长又又又沦陷了",
-          "book_id": 14042745,
-          "rank_change": -5
-        }
-      ],
-      "heat_leaders": [
-        {
-          "title": "虎宝宝带妈随军，糙汉首长又又又沦陷了",
-          "book_id": 14042745,
-          "heat_change": -16
-        }
-      ],
-      "summary": "「年代重生」《七零爹阵亡，三岁半的我扛起全家》 掉出榜单；《虎宝宝带妈随军，糙汉首长又又又沦陷了》下滑5位；《虎宝宝带妈随军，糙汉首长又又又沦陷了》热度-16。",
+      "top_fallers": [],
+      "heat_leaders": [],
+      "summary": "「年代重生」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
@@ -57,17 +39,17 @@
         "minor_id": 278,
         "minor_url": "https://www.qimao.com/shuku/a-1-278-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "30.09万字",
-        "word_count": 300900,
+        "word_count_text": "30.51万字",
+        "word_count": 305100,
         "heat": 1,
         "platform_trend": "drop",
         "badge": "",
         "intro": "【虎头虎脑团宠小女主VS身娇体弱酷似林妹妹的妈VS糙到没边酷似鲁智深的爸】\n东北虎王妞妞穿成三岁奶团子，睁眼就看见亲妈在上吊，黑心爷奶两头造谣，拆散她爹娘，虎虎有的是力气和手段收拾她们，直接掏空顾家老巢，带妈随军！\n回到小兴安岭老家的虎虎简直如鱼得水。\n打遍家属院无敌手，一跃成为孩子王，骑野猪抓间谍搞养殖，偷偷暴富后惊艳所有人！\n随手捡的小哥哥都是修真界老祖，军区首长金尊玉贵的小孙子，运气简直好到爆！\n坏姑姑追来想要破坏爸妈？干就完了！\n隔壁坏姨姨冒认妈妈身份骗婚？虎虎直接让她身败名裂滚回老家。\n糙汉爹壮得像头熊不喜欢妈妈？那不能够的，小虎宝直接给妈妈找了备胎一号二号三号四号……真是孝得够够的！\n糙汉爹气得把虎宝妈按床上哭唧唧，媳妇不要离开我呜呜呜……",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4681/14042745_360x480.jpg?time=1793868714",
-        "latest_chapter": " 第142章  这帮人真是跟疯狗似的",
-        "updated_at": "2026-12-22 10:22:04",
-        "rank_change": -5,
-        "heat_change": -16,
+        "latest_chapter": " 第144章  娶妻不贤毁三代",
+        "updated_at": "2026-12-22 18:42:03",
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,

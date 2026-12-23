@@ -8,26 +8,21 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "category": {
     "name": "青春校园",
     "major": "现代言情",
     "count": 1,
     "total_heat": 1,
     "trend": {
-      "new_count": 1,
+      "new_count": 0,
       "dropped_count": 0,
-      "new_books": [
-        {
-          "title": "陷落池鱼",
-          "book_id": 14227074
-        }
-      ],
+      "new_books": [],
       "dropped_books": [],
       "top_risers": [],
       "top_fallers": [],
       "heat_leaders": [],
-      "summary": "「青春校园」新上榜 《陷落池鱼》。",
+      "summary": "「青春校园」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
@@ -44,18 +39,18 @@
         "minor_id": 275,
         "minor_url": "https://www.qimao.com/shuku/a-1-275-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "22.63万字",
-        "word_count": 226300,
+        "word_count_text": "23.25万字",
+        "word_count": 232500,
         "heat": 1,
         "platform_trend": "rise",
         "badge": "",
         "intro": "【清醒坚韧乖乖女 x 桀骜深情大少爷】\n【双向救赎 +  破镜重圆】\n\n池鱼活在重男轻女的泥潭里，习惯了被抛弃。\n直到那日深夜，她一头撞进了江聿铮的怀里。\n\n圈子里的人都知道，江家二少是个嚣张跋扈的混世魔王。\n可只有池鱼见过，他替她挡下所有的明枪暗箭，深夜笨拙地给她煮红糖姜茶。\n\n她以为，自己这烂泥一样的人生，终于等到了光。\n直到那场惨烈的车祸发生。\n\n一边是至亲的血海深仇，一边是她拼了命想护住的少年。\n面对电脑屏幕，池鱼颤抖着撕毁了他们“顶峰相见”的约定，远走他乡。\n\n墓园重逢，他红着眼将她逼近死角：“池鱼，当年你欠我的，打算怎么还？”\n \n她低着头，咬牙咽下所有委屈：“我会把命赔给你。”\n \n江聿铮：“谁要你的命，我要你。”\n \n真相抽丝剥茧，隐藏在身边的惊天阴谋浮出水面。\n最信任的人致命背叛，精心策划的致命杀局……\n \n江聿铮这才知道，当年那个被他护在身后的女孩，为了保全他，到底独自咽下了多少血泪。\n\n“池鱼，你给我听好了——”\n“这世上没人能再赶你走，老子也不行。”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4743/14227074_360x480.jpg?time=1794884032",
-        "latest_chapter": " 第74章  好特别的顺路",
-        "updated_at": "2026-12-21 21:12:04",
+        "latest_chapter": " 第76章  我不需要你保护",
+        "updated_at": "2026-12-22 19:34:03",
         "rank_change": 0,
         "heat_change": 0,
-        "is_new": true,
+        "is_new": false,
         "boards_count": 1,
         "stale_update": false,
         "category": "青春校园"

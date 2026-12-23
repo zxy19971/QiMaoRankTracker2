@@ -8,7 +8,7 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "category": {
     "name": "总裁豪门",
     "major": "现代言情",
@@ -16,62 +16,13 @@
     "total_heat": 797000,
     "trend": {
       "new_count": 0,
-      "dropped_count": 2,
+      "dropped_count": 0,
       "new_books": [],
-      "dropped_books": [
-        {
-          "title": "深情失控，他服软低哄别离婚",
-          "book_id": 2016334,
-          "intro": "结婚三年，许言做最多的事情，就是帮周京延处理他的风流后事。\n直到又一次帮他处理完绯闻，直到听见他和外人一起嘲笑他们的婚姻。\n许言不想坚持了。\n拟好离婚协议递过去，周京延却凉薄地说：“许言，周家只有丧偶"
-        },
-        {
-          "title": "他的瘾",
-          "book_id": 1814440,
-          "intro": "【美强惨.腹黑偏执私生子x富家乖乖女】\n直到未婚夫梁牧之在订婚当天同人私奔，被抛下的许栀才幡然醒悟，真心未必能换得真心。\n她看向那个一直默默在她身后的男人。\n梁锦墨觉得自己已经习惯了黑暗，但许栀给了他"
-        }
-      ],
-      "top_risers": [
-        {
-          "title": "分手六年，贺律师又沦陷了",
-          "book_id": 2094083,
-          "rank_change": 7
-        },
-        {
-          "title": "去父留子后才知，前夫爱的人竟是我",
-          "book_id": 1979346,
-          "rank_change": 1
-        }
-      ],
-      "top_fallers": [
-        {
-          "title": "大佬归来，假千金她不装了",
-          "book_id": 1699328,
-          "rank_change": -3
-        },
-        {
-          "title": "形婚两年不同房，改嫁大佬被宠坏",
-          "book_id": 11539740,
-          "rank_change": -1
-        }
-      ],
-      "heat_leaders": [
-        {
-          "title": "分手六年，贺律师又沦陷了",
-          "book_id": 2094083,
-          "heat_change": 18000
-        },
-        {
-          "title": "大佬归来，假千金她不装了",
-          "book_id": 1699328,
-          "heat_change": -9000
-        },
-        {
-          "title": "第五年重逢，驰先生再度失控",
-          "book_id": 2072940,
-          "heat_change": -7000
-        }
-      ],
-      "summary": "「总裁豪门」《深情失控，他服软低哄别离婚》、《他的瘾》 掉出榜单；《分手六年，贺律师又沦陷了》上升7位领涨；《大佬归来，假千金她不装了》下滑3位；《分手六年，贺律师又沦陷了》热度+18000。",
+      "dropped_books": [],
+      "top_risers": [],
+      "top_fallers": [],
+      "heat_leaders": [],
+      "summary": "「总裁豪门」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
@@ -98,7 +49,7 @@
         "latest_chapter": " 第418章  大结局",
         "updated_at": "2026-06-12 06:02:04",
         "rank_change": 0,
-        "heat_change": -7000,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 4,
         "stale_update": true,
@@ -127,7 +78,7 @@
         "latest_chapter": " 第3020章  我都能给你",
         "updated_at": "2026-02-13 22:05:28",
         "rank_change": 0,
-        "heat_change": 4000,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
         "stale_update": true,
@@ -156,7 +107,7 @@
         "latest_chapter": " 第633章  全剧终✿ヽ(°▽°)ノ✿",
         "updated_at": "2026-03-05 07:01:09",
         "rank_change": 0,
-        "heat_change": 1000,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
         "stale_update": true,
@@ -184,8 +135,8 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/753/2258211_360x480.jpg?time=1744859363",
         "latest_chapter": " 第898章  番外:奔向各自的幸福",
         "updated_at": "2026-12-07 13:31:08",
-        "rank_change": 1,
-        "heat_change": -1000,
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
         "stale_update": true,
@@ -213,8 +164,8 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/925/2772564_360x480.jpg?time=1764931857",
         "latest_chapter": " 第544章  各有幸福的归宿（大结局）",
         "updated_at": "2026-12-11 06:17:31",
-        "rank_change": 7,
-        "heat_change": 18000,
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
         "stale_update": true,
@@ -242,8 +193,8 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3847/11539740_360x480.jpg?time=1792518363",
         "latest_chapter": " 第474章  十分感谢",
         "updated_at": "2026-11-05 00:02:08",
-        "rank_change": -1,
-        "heat_change": -6000,
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
         "stale_update": true,
@@ -271,8 +222,8 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/410/1229482_360x480.jpg?time=1683772413",
         "latest_chapter": " 第1284章  番外：大婚（完）",
         "updated_at": "2025-02-07 02:05:33",
-        "rank_change": -3,
-        "heat_change": -9000,
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 3,
         "stale_update": true,

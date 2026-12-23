@@ -8,8 +8,8 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-22",
-  "prev_date": "2026-12-21",
+  "date": "2026-12-23",
+  "prev_date": "2026-12-22",
   "books": [
     {
       "rank": 1,
@@ -34,7 +34,7 @@
       "latest_chapter": " 第822章  终章",
       "updated_at": "2026-09-22 18:39:45",
       "rank_change": 0,
-      "heat_change": 3000,
+      "heat_change": 0,
       "is_new": false,
       "boards_count": 4,
       "stale_update": true,
@@ -63,7 +63,7 @@
       "latest_chapter": " 第418章  大结局",
       "updated_at": "2026-06-12 06:02:04",
       "rank_change": 0,
-      "heat_change": -7000,
+      "heat_change": 0,
       "is_new": false,
       "boards_count": 4,
       "stale_update": true,
@@ -92,7 +92,7 @@
       "latest_chapter": " 第762章  夫因妻显",
       "updated_at": "2026-08-19 08:02:20",
       "rank_change": 0,
-      "heat_change": 3000,
+      "heat_change": 0,
       "is_new": false,
       "boards_count": 4,
       "stale_update": true,
@@ -121,7 +121,7 @@
       "latest_chapter": " 第3020章  我都能给你",
       "updated_at": "2026-02-13 22:05:28",
       "rank_change": 0,
-      "heat_change": 4000,
+      "heat_change": 0,
       "is_new": false,
       "boards_count": 2,
       "stale_update": true,
@@ -150,7 +150,7 @@
       "latest_chapter": " 第815章  岁岁安康，年年圆满。",
       "updated_at": "2026-12-19 06:18:31",
       "rank_change": 0,
-      "heat_change": 6000,
+      "heat_change": 0,
       "is_new": false,
       "boards_count": 3,
       "stale_update": true,
@@ -179,7 +179,7 @@
       "latest_chapter": " 第1152章  ·终章",
       "updated_at": "2025-11-07 14:23:17",
       "rank_change": 0,
-      "heat_change": 2000,
+      "heat_change": 0,
       "is_new": false,
       "boards_count": 3,
       "stale_update": true,
@@ -208,7 +208,7 @@
       "latest_chapter": " 第633章  全剧终✿ヽ(°▽°)ノ✿",
       "updated_at": "2026-03-05 07:01:09",
       "rank_change": 0,
-      "heat_change": 1000,
+      "heat_change": 0,
       "is_new": false,
       "boards_count": 2,
       "stale_update": true,
@@ -237,7 +237,7 @@
       "latest_chapter": " 第485章  君王非我平生志---东里长安篇（6）",
       "updated_at": "2026-10-07 12:47:06",
       "rank_change": 0,
-      "heat_change": -1000,
+      "heat_change": 0,
       "is_new": false,
       "boards_count": 2,
       "stale_update": true,
@@ -265,8 +265,8 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/753/2258211_360x480.jpg?time=1744859363",
       "latest_chapter": " 第898章  番外:奔向各自的幸福",
       "updated_at": "2026-12-07 13:31:08",
-      "rank_change": 1,
-      "heat_change": -1000,
+      "rank_change": 0,
+      "heat_change": 0,
       "is_new": false,
       "boards_count": 2,
       "stale_update": true,
@@ -294,8 +294,8 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/73/216077_360x480.jpg?time=1638352861",
       "latest_chapter": " 第1903章  婚后番外（下）",
       "updated_at": "2025-11-11 17:12:29",
-      "rank_change": -1,
-      "heat_change": -8000,
+      "rank_change": 0,
+      "heat_change": 0,
       "is_new": false,
       "boards_count": 3,
       "stale_update": true,
@@ -323,8 +323,8 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/925/2772564_360x480.jpg?time=1764931857",
       "latest_chapter": " 第544章  各有幸福的归宿（大结局）",
       "updated_at": "2026-12-11 06:17:31",
-      "rank_change": 7,
-      "heat_change": 18000,
+      "rank_change": 0,
+      "heat_change": 0,
       "is_new": false,
       "boards_count": 2,
       "stale_update": true,
@@ -352,8 +352,8 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3847/11539740_360x480.jpg?time=1792518363",
       "latest_chapter": " 第474章  十分感谢",
       "updated_at": "2026-11-05 00:02:08",
-      "rank_change": -1,
-      "heat_change": -6000,
+      "rank_change": 0,
+      "heat_change": 0,
       "is_new": false,
       "boards_count": 2,
       "stale_update": true,
@@ -381,8 +381,8 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/801/2400937_360x480.jpg?time=1753811344",
       "latest_chapter": " 第493章  番外：是一见倾心，也是非你不可的坚定",
       "updated_at": "2026-02-08 23:58:06",
-      "rank_change": -1,
-      "heat_change": 1000,
+      "rank_change": 0,
+      "heat_change": 0,
       "is_new": false,
       "boards_count": 2,
       "stale_update": true,
@@ -439,8 +439,8 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/504/1510567_360x480.jpg?time=1728714692",
       "latest_chapter": " 第1130章  番外：如果有来生（全书完）",
       "updated_at": "2025-08-31 14:41:10",
-      "rank_change": 1,
-      "heat_change": 2000,
+      "rank_change": 0,
+      "heat_change": 0,
       "is_new": false,
       "boards_count": 2,
       "stale_update": true,
@@ -468,8 +468,8 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/410/1229482_360x480.jpg?time=1683772413",
       "latest_chapter": " 第1284章  番外：大婚（完）",
       "updated_at": "2025-02-07 02:05:33",
-      "rank_change": -3,
-      "heat_change": -9000,
+      "rank_change": 0,
+      "heat_change": 0,
       "is_new": false,
       "boards_count": 3,
       "stale_update": true,
@@ -499,7 +499,7 @@
       "updated_at": "2024-08-10 07:54:10",
       "rank_change": 0,
       "heat_change": 0,
-      "is_new": true,
+      "is_new": false,
       "boards_count": 1,
       "stale_update": true,
       "category": "古代情缘"
@@ -528,7 +528,7 @@
       "updated_at": "2026-07-19 00:07:14",
       "rank_change": 0,
       "heat_change": 0,
-      "is_new": true,
+      "is_new": false,
       "boards_count": 1,
       "stale_update": true,
       "category": "都市奇幻"
@@ -557,7 +557,7 @@
       "updated_at": "2026-11-28 06:52:03",
       "rank_change": 0,
       "heat_change": 0,
-      "is_new": true,
+      "is_new": false,
       "boards_count": 1,
       "stale_update": true,
       "category": "宫闱宅斗"
@@ -599,53 +599,14 @@
       "count": 7,
       "total_heat": 881000,
       "trend": {
-        "new_count": 1,
-        "dropped_count": 1,
-        "new_books": [
-          {
-            "title": "替嫁高门后，贤德夫人捅破天",
-            "book_id": 12321330
-          }
-        ],
-        "dropped_books": [
-          {
-            "title": "拒做通房后，高冷世子他疯魔了",
-            "book_id": 11767725,
-            "intro": "【只想搞钱跑路社畜丫鬟 vs 偏要强取豪夺疯批世子】\n\n穿成永宁侯府丫鬟的第一天，社畜顾昭云和神秘男人春风一度，她只当被狗咬了，翻篇就忘。\n本来只想攒够银子赎身跑路，可那位表面光风霁月的世子爷不知怎么"
-          }
-        ],
-        "top_risers": [
-          {
-            "title": "第一凤女",
-            "book_id": 1803136,
-            "rank_change": 1
-          }
-        ],
-        "top_fallers": [
-          {
-            "title": "随母改嫁旺新家，重生嫡女嘎嘎乱杀",
-            "book_id": 2019227,
-            "rank_change": -1
-          }
-        ],
-        "heat_leaders": [
-          {
-            "title": "被逼自刎，嫡女重生撕婚书覆皇朝",
-            "book_id": 2074363,
-            "heat_change": 3000
-          },
-          {
-            "title": "解春衫",
-            "book_id": 2065888,
-            "heat_change": 3000
-          },
-          {
-            "title": "凤池生春",
-            "book_id": 1830569,
-            "heat_change": 2000
-          }
-        ],
-        "summary": "「宫闱宅斗」新上榜 《替嫁高门后，贤德夫人捅破天》；《拒做通房后，高冷世子他疯魔了》 掉出榜单；《第一凤女》上升1位领涨；《随母改嫁旺新家，重生嫡女嘎嘎乱杀》下滑1位；《被逼自刎，嫡女重生撕婚书覆皇朝》热度+3000。",
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「宫闱宅斗」榜单结构稳定，无明显变动。",
         "ai_source": "rule"
       },
       "books": [
@@ -672,7 +633,7 @@
           "latest_chapter": " 第822章  终章",
           "updated_at": "2026-09-22 18:39:45",
           "rank_change": 0,
-          "heat_change": 3000,
+          "heat_change": 0,
           "is_new": false,
           "boards_count": 4,
           "stale_update": true,
@@ -701,7 +662,7 @@
           "latest_chapter": " 第762章  夫因妻显",
           "updated_at": "2026-08-19 08:02:20",
           "rank_change": 0,
-          "heat_change": 3000,
+          "heat_change": 0,
           "is_new": false,
           "boards_count": 4,
           "stale_update": true,
@@ -730,7 +691,7 @@
           "latest_chapter": " 第1152章  ·终章",
           "updated_at": "2025-11-07 14:23:17",
           "rank_change": 0,
-          "heat_change": 2000,
+          "heat_change": 0,
           "is_new": false,
           "boards_count": 3,
           "stale_update": true,
@@ -759,7 +720,7 @@
           "latest_chapter": " 第485章  君王非我平生志---东里长安篇（6）",
           "updated_at": "2026-10-07 12:47:06",
           "rank_change": 0,
-          "heat_change": -1000,
+          "heat_change": 0,
           "is_new": false,
           "boards_count": 2,
           "stale_update": true,
@@ -787,8 +748,8 @@
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/801/2400937_360x480.jpg?time=1753811344",
           "latest_chapter": " 第493章  番外：是一见倾心，也是非你不可的坚定",
           "updated_at": "2026-02-08 23:58:06",
-          "rank_change": -1,
-          "heat_change": 1000,
+          "rank_change": 0,
+          "heat_change": 0,
           "is_new": false,
           "boards_count": 2,
           "stale_update": true,
@@ -816,8 +777,8 @@
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/504/1510567_360x480.jpg?time=1728714692",
           "latest_chapter": " 第1130章  番外：如果有来生（全书完）",
           "updated_at": "2025-08-31 14:41:10",
-          "rank_change": 1,
-          "heat_change": 2000,
+          "rank_change": 0,
+          "heat_change": 0,
           "is_new": false,
           "boards_count": 2,
           "stale_update": true,
@@ -847,7 +808,7 @@
           "updated_at": "2026-11-28 06:52:03",
           "rank_change": 0,
           "heat_change": 0,
-          "is_new": true,
+          "is_new": false,
           "boards_count": 1,
           "stale_update": true,
           "category": "宫闱宅斗"
@@ -861,62 +822,13 @@
       "total_heat": 797000,
       "trend": {
         "new_count": 0,
-        "dropped_count": 2,
+        "dropped_count": 0,
         "new_books": [],
-        "dropped_books": [
-          {
-            "title": "深情失控，他服软低哄别离婚",
-            "book_id": 2016334,
-            "intro": "结婚三年，许言做最多的事情，就是帮周京延处理他的风流后事。\n直到又一次帮他处理完绯闻，直到听见他和外人一起嘲笑他们的婚姻。\n许言不想坚持了。\n拟好离婚协议递过去，周京延却凉薄地说：“许言，周家只有丧偶"
-          },
-          {
-            "title": "他的瘾",
-            "book_id": 1814440,
-            "intro": "【美强惨.腹黑偏执私生子x富家乖乖女】\n直到未婚夫梁牧之在订婚当天同人私奔，被抛下的许栀才幡然醒悟，真心未必能换得真心。\n她看向那个一直默默在她身后的男人。\n梁锦墨觉得自己已经习惯了黑暗，但许栀给了他"
-          }
-        ],
-        "top_risers": [
-          {
-            "title": "分手六年，贺律师又沦陷了",
-            "book_id": 2094083,
-            "rank_change": 7
-          },
-          {
-            "title": "去父留子后才知，前夫爱的人竟是我",
-            "book_id": 1979346,
-            "rank_change": 1
-          }
-        ],
-        "top_fallers": [
-          {
-            "title": "大佬归来，假千金她不装了",
-            "book_id": 1699328,
-            "rank_change": -3
-          },
-          {
-            "title": "形婚两年不同房，改嫁大佬被宠坏",
-            "book_id": 11539740,
-            "rank_change": -1
-          }
-        ],
-        "heat_leaders": [
-          {
-            "title": "分手六年，贺律师又沦陷了",
-            "book_id": 2094083,
-            "heat_change": 18000
-          },
-          {
-            "title": "大佬归来，假千金她不装了",
-            "book_id": 1699328,
-            "heat_change": -9000
-          },
-          {
-            "title": "第五年重逢，驰先生再度失控",
-            "book_id": 2072940,
-            "heat_change": -7000
-          }
-        ],
-        "summary": "「总裁豪门」《深情失控，他服软低哄别离婚》、《他的瘾》 掉出榜单；《分手六年，贺律师又沦陷了》上升7位领涨；《大佬归来，假千金她不装了》下滑3位；《分手六年，贺律师又沦陷了》热度+18000。",
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「总裁豪门」榜单结构稳定，无明显变动。",
         "ai_source": "rule"
       },
       "books": [
@@ -943,7 +855,7 @@
           "latest_chapter": " 第418章  大结局",
           "updated_at": "2026-06-12 06:02:04",
           "rank_change": 0,
-          "heat_change": -7000,
+          "heat_change": 0,
           "is_new": false,
           "boards_count": 4,
           "stale_update": true,
@@ -972,7 +884,7 @@
           "latest_chapter": " 第3020章  我都能给你",
           "updated_at": "2026-02-13 22:05:28",
           "rank_change": 0,
-          "heat_change": 4000,
+          "heat_change": 0,
           "is_new": false,
           "boards_count": 2,
           "stale_update": true,
@@ -1001,7 +913,7 @@
           "latest_chapter": " 第633章  全剧终✿ヽ(°▽°)ノ✿",
           "updated_at": "2026-03-05 07:01:09",
           "rank_change": 0,
-          "heat_change": 1000,
+          "heat_change": 0,
           "is_new": false,
           "boards_count": 2,
           "stale_update": true,
@@ -1029,8 +941,8 @@
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/753/2258211_360x480.jpg?time=1744859363",
           "latest_chapter": " 第898章  番外:奔向各自的幸福",
           "updated_at": "2026-12-07 13:31:08",
-          "rank_change": 1,
-          "heat_change": -1000,
+          "rank_change": 0,
+          "heat_change": 0,
           "is_new": false,
           "boards_count": 2,
           "stale_update": true,
@@ -1058,8 +970,8 @@
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/925/2772564_360x480.jpg?time=1764931857",
           "latest_chapter": " 第544章  各有幸福的归宿（大结局）",
           "updated_at": "2026-12-11 06:17:31",
-          "rank_change": 7,
-          "heat_change": 18000,
+          "rank_change": 0,
+          "heat_change": 0,
           "is_new": false,
           "boards_count": 2,
           "stale_update": true,
@@ -1087,8 +999,8 @@
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3847/11539740_360x480.jpg?time=1792518363",
           "latest_chapter": " 第474章  十分感谢",
           "updated_at": "2026-11-05 00:02:08",
-          "rank_change": -1,
-          "heat_change": -6000,
+          "rank_change": 0,
+          "heat_change": 0,
           "is_new": false,
           "boards_count": 2,
           "stale_update": true,
@@ -1116,8 +1028,8 @@
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/410/1229482_360x480.jpg?time=1683772413",
           "latest_chapter": " 第1284章  番外：大婚（完）",
           "updated_at": "2025-02-07 02:05:33",
-          "rank_change": -3,
-          "heat_change": -9000,
+          "rank_change": 0,
+          "heat_change": 0,
           "is_new": false,
           "boards_count": 3,
           "stale_update": true,
@@ -1137,14 +1049,8 @@
         "dropped_books": [],
         "top_risers": [],
         "top_fallers": [],
-        "heat_leaders": [
-          {
-            "title": "飒美小神医虐渣忙，随军误撩首长被疯宠",
-            "book_id": 2086561,
-            "heat_change": 6000
-          }
-        ],
-        "summary": "「年代重生」《飒美小神医虐渣忙，随军误撩首长被疯宠》热度+6000。",
+        "heat_leaders": [],
+        "summary": "「年代重生」榜单结构稳定，无明显变动。",
         "ai_source": "rule"
       },
       "books": [
@@ -1171,7 +1077,7 @@
           "latest_chapter": " 第815章  岁岁安康，年年圆满。",
           "updated_at": "2026-12-19 06:18:31",
           "rank_change": 0,
-          "heat_change": 6000,
+          "heat_change": 0,
           "is_new": false,
           "boards_count": 3,
           "stale_update": true,
@@ -1214,19 +1120,14 @@
       "count": 2,
       "total_heat": 126000,
       "trend": {
-        "new_count": 1,
+        "new_count": 0,
         "dropped_count": 0,
-        "new_books": [
-          {
-            "title": "大景巡夜人",
-            "book_id": 1669963
-          }
-        ],
+        "new_books": [],
         "dropped_books": [],
         "top_risers": [],
         "top_fallers": [],
         "heat_leaders": [],
-        "summary": "「古代情缘」新上榜 《大景巡夜人》。",
+        "summary": "「古代情缘」榜单结构稳定，无明显变动。",
         "ai_source": "rule"
       },
       "books": [
@@ -1254,7 +1155,7 @@
           "updated_at": "2024-08-10 07:54:10",
           "rank_change": 0,
           "heat_change": 0,
-          "is_new": true,
+          "is_new": false,
           "boards_count": 1,
           "stale_update": true,
           "category": "古代情缘"
@@ -1301,21 +1202,9 @@
         "new_books": [],
         "dropped_books": [],
         "top_risers": [],
-        "top_fallers": [
-          {
-            "title": "第一瞳术师",
-            "book_id": 215243,
-            "rank_change": -1
-          }
-        ],
-        "heat_leaders": [
-          {
-            "title": "第一瞳术师",
-            "book_id": 215243,
-            "heat_change": -8000
-          }
-        ],
-        "summary": "「玄幻仙侠」《第一瞳术师》下滑1位；《第一瞳术师》热度-8000。",
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「玄幻仙侠」榜单结构稳定，无明显变动。",
         "ai_source": "rule"
       },
       "books": [
@@ -1341,8 +1230,8 @@
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/73/216077_360x480.jpg?time=1638352861",
           "latest_chapter": " 第1903章  婚后番外（下）",
           "updated_at": "2025-11-11 17:12:29",
-          "rank_change": -1,
-          "heat_change": -8000,
+          "rank_change": 0,
+          "heat_change": 0,
           "is_new": false,
           "boards_count": 3,
           "stale_update": true,
@@ -1356,19 +1245,14 @@
       "count": 1,
       "total_heat": 62000,
       "trend": {
-        "new_count": 1,
+        "new_count": 0,
         "dropped_count": 0,
-        "new_books": [
-          {
-            "title": "阴当",
-            "book_id": 1979356
-          }
-        ],
+        "new_books": [],
         "dropped_books": [],
         "top_risers": [],
         "top_fallers": [],
         "heat_leaders": [],
-        "summary": "「都市奇幻」新上榜 《阴当》。",
+        "summary": "「都市奇幻」榜单结构稳定，无明显变动。",
         "ai_source": "rule"
       },
       "books": [
@@ -1396,7 +1280,7 @@
           "updated_at": "2026-07-19 00:07:14",
           "rank_change": 0,
           "heat_change": 0,
-          "is_new": true,
+          "is_new": false,
           "boards_count": 1,
           "stale_update": true,
           "category": "都市奇幻"
@@ -1406,8 +1290,8 @@
   ],
   "stats": {
     "total_books": 20,
-    "new_count": 3,
-    "dropped_count": 3,
+    "new_count": 0,
+    "dropped_count": 0,
     "avg_heat": 108800,
     "total_heat": 2176000,
     "first_day": false

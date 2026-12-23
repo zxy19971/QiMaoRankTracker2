@@ -8,7 +8,7 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "category": {
     "name": "年代重生",
     "major": "现代言情",
@@ -21,14 +21,8 @@
       "dropped_books": [],
       "top_risers": [],
       "top_fallers": [],
-      "heat_leaders": [
-        {
-          "title": "飒美小神医虐渣忙，随军误撩首长被疯宠",
-          "book_id": 2086561,
-          "heat_change": 6000
-        }
-      ],
-      "summary": "「年代重生」《飒美小神医虐渣忙，随军误撩首长被疯宠》热度+6000。",
+      "heat_leaders": [],
+      "summary": "「年代重生」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
@@ -55,7 +49,7 @@
         "latest_chapter": " 第815章  岁岁安康，年年圆满。",
         "updated_at": "2026-12-19 06:18:31",
         "rank_change": 0,
-        "heat_change": 6000,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 3,
         "stale_update": true,

@@ -8,38 +8,21 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "category": {
     "name": "东方玄幻",
     "major": "玄幻奇幻",
     "count": 2,
     "total_heat": 77000,
     "trend": {
-      "new_count": 1,
+      "new_count": 0,
       "dropped_count": 0,
-      "new_books": [
-        {
-          "title": "妻为夫纲三百条？真当本圣子舔狗呀！",
-          "book_id": 13455348
-        }
-      ],
+      "new_books": [],
       "dropped_books": [],
       "top_risers": [],
-      "top_fallers": [
-        {
-          "title": "纯阳剑仙：我的老婆是女帝",
-          "book_id": 13560672,
-          "rank_change": -1
-        }
-      ],
-      "heat_leaders": [
-        {
-          "title": "纯阳剑仙：我的老婆是女帝",
-          "book_id": 13560672,
-          "heat_change": 5000
-        }
-      ],
-      "summary": "「东方玄幻」新上榜 《妻为夫纲三百条？真当本圣子舔狗呀！》；《纯阳剑仙：我的老婆是女帝》下滑1位；《纯阳剑仙：我的老婆是女帝》热度+5000。",
+      "top_fallers": [],
+      "heat_leaders": [],
+      "summary": "「东方玄幻」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
@@ -56,17 +39,17 @@
         "minor_id": 37,
         "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "33.37万字",
-        "word_count": 333700,
+        "word_count_text": "33.73万字",
+        "word_count": 337300,
         "heat": 54000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "在一个月黑风高的夜晚，两名身中剧毒的绝色女帝先后钻进林烬屋子，让林烬帮她们解毒。\n林烬费尽全身精力帮她们解毒之后，她们竟都让林烬帮忙镇压对方。\n林烬很懵逼，有没有搞错？我废柴一个，哪能镇压你们这两个威震万界的绝世大佬啊？\n两名女帝各自赐予林烬惊天动地的大帝传承，让林烬迅速修炼变强。\n多年后，林烬终于修到至强，脚踏乾坤，登临万界之巅。\n两名女帝再次要求，让林烬帮忙镇压对方。\n林烬冷笑，反手就将两名女帝霸道地拥入怀中。\n帮你们镇压对方？开玩笑呢！\n俗话说，家和才能万事兴，我连诸天万界都能执掌，还掌握不了你们？\n来来来，都乖乖给为夫生孩子，生他个十个八个的，都给为夫好好相处！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4521/13560672_360x480.jpg?time=1790210139",
-        "latest_chapter": " 第158章  玄元丹尊",
-        "updated_at": "2026-12-22 00:07:05",
-        "rank_change": -1,
-        "heat_change": 5000,
+        "latest_chapter": " 第160章  又和老对手碰面了！",
+        "updated_at": "2026-12-23 00:13:03",
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
@@ -85,18 +68,18 @@
         "minor_id": 37,
         "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "41.19万字",
-        "word_count": 411900,
+        "word_count_text": "41.84万字",
+        "word_count": 418400,
         "heat": 23000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "【美人们好香】+【猛猛重振夫威】+【我的圣体真无敌】\n陆尘魂穿玄天宗圣子，迎娶宗门第一美人儿！\n他本以为是天胡开局，岂料大婚之夜却被妻子楚灵汐拒绝亲热？\n还要约法三百条，以控夫纲！\n陆尘这才知道，楚灵汐心里一直住着她的白月光大师兄，欲为他守身如玉！\n面对如此T0小仙女，陆尘直接不干了!\n“退聘礼！”\n“不退！”\n陆尘一巴掌扇过去！\n“好家伙，真当本圣子是舔狗呀？既然你不退聘，那就以身相偿吧......”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4486/13455348_360x480.jpg?time=1793890842",
-        "latest_chapter": " 第185章  一抓一脚，辣手摧花！（三更）",
-        "updated_at": "2026-12-22 00:16:05",
+        "latest_chapter": " 第188章  小丑，竟是我自己？（三更）",
+        "updated_at": "2026-12-22 18:48:03",
         "rank_change": 0,
         "heat_change": 0,
-        "is_new": true,
+        "is_new": false,
         "boards_count": 1,
         "stale_update": false,
         "category": "东方玄幻"

@@ -8,7 +8,7 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "category": {
     "name": "虚拟网游",
     "major": "游戏",
@@ -19,22 +19,10 @@
       "dropped_count": 0,
       "new_books": [],
       "dropped_books": [],
-      "top_risers": [
-        {
-          "title": "游戏入侵，从冒充原住民开始",
-          "book_id": 13735158,
-          "rank_change": 4
-        }
-      ],
+      "top_risers": [],
       "top_fallers": [],
-      "heat_leaders": [
-        {
-          "title": "游戏入侵，从冒充原住民开始",
-          "book_id": 13735158,
-          "heat_change": 15000
-        }
-      ],
-      "summary": "「虚拟网游」《游戏入侵，从冒充原住民开始》上升4位领涨；《游戏入侵，从冒充原住民开始》热度+15000。",
+      "heat_leaders": [],
+      "summary": "「虚拟网游」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
@@ -51,17 +39,17 @@
         "minor_id": 232,
         "minor_url": "https://www.qimao.com/shuku/a-75-232-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "43.63万字",
-        "word_count": 436300,
+        "word_count_text": "44.24万字",
+        "word_count": 442400,
         "heat": 42000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "游戏入侵，所有人都被以玩家身份，传送到另一个世界。\n赵尘除外！\n他既是玩家，也是原住民。\n穿越而来，他成为赵家村的一名民兵。\n玩家的专属属性面板，他有。\n原住民独有的学习能力，他也有！\n他还能给其他玩家发布任务。\n在其他玩家还在温饱线上挣扎的时候，他已经领悟了武学。\n赵尘从一名民兵开始成长，既是一方霸主，也是一名巅峰玩家！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4579/13735158_360x480.jpg?time=1797499292",
-        "latest_chapter": " 第214章  可以帮",
-        "updated_at": "2026-12-21 19:21:04",
-        "rank_change": 4,
-        "heat_change": 15000,
+        "latest_chapter": " 第217章  大受欢迎",
+        "updated_at": "2026-12-22 22:19:02",
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,
