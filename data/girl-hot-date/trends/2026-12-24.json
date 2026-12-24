@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-24",
+  "board": "girl-hot-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 1,
+    "dropped_count": 1,
+    "avg_heat": 365350,
+    "total_heat": 7307000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "总裁豪门",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "唯她是图",
+            "book_id": 12860100,
+            "intro": "原书名《暗恋姜医生的第十年，她离婚了》\n【女非男c，前夫追妻火葬场+男主暗恋又争又抢】\n姜知一直觉得，和季予彻的这段婚姻，开始得有多热烈真挚，结束得就有多惨烈可笑。\n而过程，便如钝刀割肉。\n从抽皮剥骨"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "离婚后她惊艳了世界",
+            "book_id": 222767,
+            "rank_change": 1
+          },
+          {
+            "title": "离婚夜，被顶级大佬困在臂弯里越界",
+            "book_id": 11891991,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "第五年重逢，驰先生再度失控",
+            "book_id": 2072940,
+            "rank_change": -1
+          },
+          {
+            "title": "霍二爷，新婚请克制！",
+            "book_id": 10373634,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "封总，太太想跟你离婚很久了",
+            "book_id": 1879266,
+            "heat_change": -15000
+          },
+          {
+            "title": "离婚夜，被顶级大佬困在臂弯里越界",
+            "book_id": 11891991,
+            "heat_change": 13000
+          },
+          {
+            "title": "第五年重逢，驰先生再度失控",
+            "book_id": 2072940,
+            "heat_change": -12000
+          }
+        ],
+        "summary": "「总裁豪门」《唯她是图》 掉出榜单；《离婚后她惊艳了世界》上升1位领涨；《第五年重逢，驰先生再度失控》下滑1位；《封总，太太想跟你离婚很久了》热度-15000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "宫闱宅斗",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "解春衫",
+            "book_id": 2065888,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "抢我婚约嫁太子？我携孕肚嫁皇帝",
+            "book_id": 2048050,
+            "rank_change": -3
+          },
+          {
+            "title": "皇叔借点功德，王妃把符画猛了",
+            "book_id": 1803283,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "皇叔借点功德，王妃把符画猛了",
+            "book_id": 1803283,
+            "heat_change": -24000
+          },
+          {
+            "title": "抢我婚约嫁太子？我携孕肚嫁皇帝",
+            "book_id": 2048050,
+            "heat_change": -12000
+          },
+          {
+            "title": "被逼自刎，嫡女重生撕婚书覆皇朝",
+            "book_id": 2074363,
+            "heat_change": -4000
+          }
+        ],
+        "summary": "「宫闱宅斗」《解春衫》上升1位领涨；《抢我婚约嫁太子？我携孕肚嫁皇帝》下滑3位；《皇叔借点功德，王妃把符画猛了》热度-24000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "年代重生",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "飒美小神医虐渣忙，随军误撩首长被疯宠",
+            "book_id": 2086561
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "八零媳妇太勾人，裴教授每天都在破防",
+            "book_id": 13716891,
+            "rank_change": 4
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "错嫁随军：新婚夜冷面军少沦陷了",
+            "book_id": 12792057,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "八零媳妇太勾人，裴教授每天都在破防",
+            "book_id": 13716891,
+            "heat_change": 57000
+          },
+          {
+            "title": "错嫁随军：新婚夜冷面军少沦陷了",
+            "book_id": 12792057,
+            "heat_change": -17000
+          }
+        ],
+        "summary": "「年代重生」新上榜 《飒美小神医虐渣忙，随军误撩首长被疯宠》；《八零媳妇太勾人，裴教授每天都在破防》上升4位领涨；《错嫁随军：新婚夜冷面军少沦陷了》下滑2位；《八零媳妇太勾人，裴教授每天都在破防》热度+57000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古代情缘",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "嫡姐惨死？她抬棺杀疯京城！",
+            "book_id": 13021647,
+            "heat_change": -4000
+          }
+        ],
+        "summary": "「古代情缘」《嫡姐惨死？她抬棺杀疯京城！》热度-4000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "权谋天下",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "长庚引",
+            "book_id": 12090615,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "长庚引",
+            "book_id": 12090615,
+            "heat_change": 11000
+          }
+        ],
+        "summary": "「权谋天下」《长庚引》上升2位领涨；《长庚引》热度+11000。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

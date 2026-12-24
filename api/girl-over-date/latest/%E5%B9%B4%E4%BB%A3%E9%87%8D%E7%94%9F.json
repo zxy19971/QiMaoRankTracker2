@@ -8,26 +8,54 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "category": {
     "name": "年代重生",
     "major": "现代言情",
-    "count": 2,
-    "total_heat": 224000,
+    "count": 3,
+    "total_heat": 288000,
     "trend": {
-      "new_count": 0,
+      "new_count": 1,
       "dropped_count": 0,
-      "new_books": [],
+      "new_books": [
+        {
+          "title": "七零美人空间在手，首长老公宠妻无度",
+          "book_id": 12127308
+        }
+      ],
       "dropped_books": [],
-      "top_risers": [],
-      "top_fallers": [],
-      "heat_leaders": [],
-      "summary": "「年代重生」榜单结构稳定，无明显变动。",
+      "top_risers": [
+        {
+          "title": "飒美小神医虐渣忙，随军误撩首长被疯宠",
+          "book_id": 2086561,
+          "rank_change": 1
+        }
+      ],
+      "top_fallers": [
+        {
+          "title": "小娇媳要随军，禁欲指挥官心慌慌",
+          "book_id": 1952077,
+          "rank_change": -1
+        }
+      ],
+      "heat_leaders": [
+        {
+          "title": "飒美小神医虐渣忙，随军误撩首长被疯宠",
+          "book_id": 2086561,
+          "heat_change": 4000
+        },
+        {
+          "title": "小娇媳要随军，禁欲指挥官心慌慌",
+          "book_id": 1952077,
+          "heat_change": -2000
+        }
+      ],
+      "summary": "「年代重生」新上榜 《七零美人空间在手，首长老公宠妻无度》；《飒美小神医虐渣忙，随军误撩首长被疯宠》上升1位领涨；《小娇媳要随军，禁欲指挥官心慌慌》下滑1位；《飒美小神医虐渣忙，随军误撩首长被疯宠》热度+4000。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 5,
+        "rank": 4,
         "title": "飒美小神医虐渣忙，随军误撩首长被疯宠",
         "book_id": 2086561,
         "url": "https://www.qimao.com/shuku/2086561/",
@@ -41,22 +69,22 @@
         "status": "已完结",
         "word_count_text": "177.5万字",
         "word_count": 1775000,
-        "heat": 147000,
+        "heat": 151000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "【痞帅忠犬团长×飒美霸道医生】【双强CP+智商在线+悬疑+爽文】\n宋凝车祸穿越七零，开局就是地狱难度：被逼婚，遭拐卖、遇劫匪、还要跟一个痞帅的扫黑队长顾铮联手杀敌！\n她本以为只是意外，谁知再次相见，他是铁血团长，她是随军医生，他看她的眼神，比子弹还烫。\n所有人都以为她是个不幸被拐的弱女子。\n只有顾铮知道，这女人有多野：\n斗白莲，虐渣亲，抓敌特，搞事业，一路混得风生水起。\n顾铮对女人向来冷脸，唯独对她却“病”了：\n眼睛长在她身上，心悬在她身上。\n可她，却是战友没过门的未婚妻。\n终于有一天，他把人圈进怀里，咬牙切齿：“既然没过门，那就别过了！”\n然而，宋凝心中藏着一个惊天秘密：\n她不仅是为了在这个年代活得精彩，更是为了阻止一场五十年后仍未破获的悬案。\n既然她来了，既然案发前夜就在眼前……\n这一次，她要亲手把凶手，送进地狱！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/914/2741722_360x480.jpg?time=1766338615",
         "latest_chapter": " 第815章  岁岁安康，年年圆满。",
         "updated_at": "2026-12-19 06:18:31",
-        "rank_change": 0,
-        "heat_change": 0,
+        "rank_change": 1,
+        "heat_change": 4000,
         "is_new": false,
-        "boards_count": 3,
+        "boards_count": 4,
         "stale_update": true,
         "category": "年代重生"
       },
       {
-        "rank": 14,
+        "rank": 15,
         "title": "小娇媳要随军，禁欲指挥官心慌慌",
         "book_id": 1952077,
         "url": "https://www.qimao.com/shuku/1952077/",
@@ -70,17 +98,46 @@
         "status": "已完结",
         "word_count_text": "125.02万字",
         "word_count": 1250200,
-        "heat": 77000,
-        "platform_trend": "rise",
+        "heat": 75000,
+        "platform_trend": "drop",
         "badge": "",
         "intro": "许长夏第一次见江耀时，厅堂之上，小姑娘肤白如雪，一双含烟带雾的动人杏眸能勾魂，江家一大家子看着她直抽凉气。\n唯独男人一身笔挺军装，浑身肃气，盯着她的眼神平淡冷漠毫无波澜。\n上一辈的救命之恩无以为报，江耀即将远赴战场生死未卜，双方长辈催促两人尽快订婚领证，许长夏含羞带怯点头应下。\n第二次见面，在订婚夜，许长夏在灯下等了江耀许久，他没进房。\n收拾好了睡下，困意刚来，男人却携着门外的凉风躺在了她身旁：“你和江池怎么回事？”\n江耀自以为根正苗红正人君子，却阴差阳错抢了自己的未来弟媳，为了她的一句请求，还是让她随军跟自己上了小岛军属院。\n每每回来，闻着屋里的烟火气，看着里头穿着单薄衣衫的窈窕身影，江耀的眼底渐渐起了占有之意。\n他要将她占为己有，让她彻彻底底成为自己的妻！\n许长夏心中有一个秘密：她重生了，几个月后江耀就会战死，她一定要在那之前救他于水火。",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/663/1987062_360x480.jpg?time=1766391721",
         "latest_chapter": " 第540章  大结局",
         "updated_at": "2026-01-30 22:39:12",
-        "rank_change": 0,
-        "heat_change": 0,
+        "rank_change": -1,
+        "heat_change": -2000,
         "is_new": false,
         "boards_count": 2,
+        "stale_update": true,
+        "category": "年代重生"
+      },
+      {
+        "rank": 18,
+        "title": "七零美人空间在手，首长老公宠妻无度",
+        "book_id": 12127308,
+        "url": "https://www.qimao.com/shuku/12127308/",
+        "author": "一颗花花",
+        "author_url": "https://www.qimao.com/zuozhe/%E4%B8%80%E9%A2%97%E8%8A%B1%E8%8A%B1_14/",
+        "major": "现代言情",
+        "minor": "年代重生",
+        "major_id": 1,
+        "minor_id": 278,
+        "minor_url": "https://www.qimao.com/shuku/a-1-278-a-a-a-a-click-1/",
+        "status": "已完结",
+        "word_count_text": "90.98万字",
+        "word_count": 909800,
+        "heat": 62000,
+        "platform_trend": "rise",
+        "badge": "",
+        "intro": "苏满重生了，回到被姑妈逼喝堕胎药的那一天。\n上一世，她被姑父姑妈骗光彩礼、贱卖傻子、流产毁容，最后惨死荒山。而她的堂妹杨希希，却拿着她留下的信物，顶替她嫁给了军区首长盛骁，风光了一辈子。\n重来一次，苏满不装了。\n她骗走姑妈一百块手术费，从傻子手里诈来八百彩礼，一包安眠药放倒全家，连夜跑路，直奔军区大院。\n“首长，你未婚妻是假的，我才是你要负责的那个。”\n玉佩为证，清白可查。\n冒牌货慌了，亲戚疯了，仇人急了。而苏满不慌不忙，该打脸打脸，该撩汉撩汉。\n盛骁起初冷淡：“我对你只有责任。”\n后来——\n“老婆，饭好了，孩子我哄，你歇着。”\n看七零美人如何把地狱开局，玩成王炸结局！",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4043/12127308_360x480.jpg?time=1791541391",
+        "latest_chapter": " 第447章  大结局",
+        "updated_at": "2026-12-17 23:06:06",
+        "rank_change": 0,
+        "heat_change": 0,
+        "is_new": true,
+        "boards_count": 1,
         "stale_update": true,
         "category": "年代重生"
       }

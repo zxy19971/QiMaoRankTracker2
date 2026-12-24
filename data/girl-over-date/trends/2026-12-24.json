@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-24",
+  "board": "girl-over-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 1,
+    "dropped_count": 1,
+    "avg_heat": 108000,
+    "total_heat": 2160000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "宫闱宅斗",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "替嫁高门后，贤德夫人捅破天",
+            "book_id": 12321330,
+            "rank_change": 3
+          },
+          {
+            "title": "第一凤女",
+            "book_id": 1803136,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "替嫁高门后，贤德夫人捅破天",
+            "book_id": 12321330,
+            "heat_change": 6000
+          },
+          {
+            "title": "被逼自刎，嫡女重生撕婚书覆皇朝",
+            "book_id": 2074363,
+            "heat_change": -4000
+          },
+          {
+            "title": "凤池生春",
+            "book_id": 1830569,
+            "heat_change": -3000
+          }
+        ],
+        "summary": "「宫闱宅斗」《替嫁高门后，贤德夫人捅破天》上升3位领涨；《替嫁高门后，贤德夫人捅破天》热度+6000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "总裁豪门",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "分手六年，贺律师又沦陷了",
+            "book_id": 2094083,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "六年后，我携四个幼崽炸翻前夫家",
+            "book_id": 1658048,
+            "rank_change": -1
+          },
+          {
+            "title": "大佬归来，假千金她不装了",
+            "book_id": 1699328,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "第五年重逢，驰先生再度失控",
+            "book_id": 2072940,
+            "heat_change": -12000
+          },
+          {
+            "title": "分手六年，贺律师又沦陷了",
+            "book_id": 2094083,
+            "heat_change": 8000
+          },
+          {
+            "title": "形婚两年不同房，改嫁大佬被宠坏",
+            "book_id": 11539740,
+            "heat_change": -4000
+          }
+        ],
+        "summary": "「总裁豪门」《分手六年，贺律师又沦陷了》上升1位领涨；《六年后，我携四个幼崽炸翻前夫家》下滑1位；《第五年重逢，驰先生再度失控》热度-12000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "年代重生",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "七零美人空间在手，首长老公宠妻无度",
+            "book_id": 12127308
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "飒美小神医虐渣忙，随军误撩首长被疯宠",
+            "book_id": 2086561,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "小娇媳要随军，禁欲指挥官心慌慌",
+            "book_id": 1952077,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "飒美小神医虐渣忙，随军误撩首长被疯宠",
+            "book_id": 2086561,
+            "heat_change": 4000
+          },
+          {
+            "title": "小娇媳要随军，禁欲指挥官心慌慌",
+            "book_id": 1952077,
+            "heat_change": -2000
+          }
+        ],
+        "summary": "「年代重生」新上榜 《七零美人空间在手，首长老公宠妻无度》；《飒美小神医虐渣忙，随军误撩首长被疯宠》上升1位领涨；《小娇媳要随军，禁欲指挥官心慌慌》下滑1位；《飒美小神医虐渣忙，随军误撩首长被疯宠》热度+4000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "玄幻仙侠",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "第一瞳术师",
+            "book_id": 215243,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "第一瞳术师",
+            "book_id": 215243,
+            "heat_change": -2000
+          }
+        ],
+        "summary": "「玄幻仙侠」《第一瞳术师》下滑1位；《第一瞳术师》热度-2000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市奇幻",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "阴当",
+            "book_id": 1979356,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "阴当",
+            "book_id": 1979356,
+            "heat_change": -1000
+          }
+        ],
+        "summary": "「都市奇幻」《阴当》下滑1位；《阴当》热度-1000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古代情缘",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "大景巡夜人",
+            "book_id": 1669963,
+            "intro": "【《奔跑吧》推荐，范丞丞在追的东方奇幻佳作。】\n大景漆色的黑夜中，\n除了才子佳人的旖旎浪漫，\n还有掩藏在冰凉夜色中的诡谲呢喃。\n阴尸配婚，狐女哭坟，白衣借命，赊刀人重新走在街头。\n漫漫长夜，人鬼同途。"
+          }
+        ],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "世子先别死，夫人有喜了",
+            "book_id": 1830570,
+            "heat_change": -2000
+          }
+        ],
+        "summary": "「古代情缘」《大景巡夜人》 掉出榜单；《世子先别死，夫人有喜了》热度-2000。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

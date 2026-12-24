@@ -8,7 +8,7 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "category": {
     "name": "都市奇幻",
     "major": "现代言情",
@@ -19,15 +19,21 @@
       "dropped_count": 0,
       "new_books": [],
       "dropped_books": [],
-      "top_risers": [],
+      "top_risers": [
+        {
+          "title": "蛇君缠枕",
+          "book_id": 14258730,
+          "rank_change": 2
+        }
+      ],
       "top_fallers": [],
       "heat_leaders": [],
-      "summary": "「都市奇幻」榜单结构稳定，无明显变动。",
+      "summary": "「都市奇幻」《蛇君缠枕》上升2位领涨。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 20,
+        "rank": 18,
         "title": "蛇君缠枕",
         "book_id": 14258730,
         "url": "https://www.qimao.com/shuku/14258730/",
@@ -39,16 +45,16 @@
         "minor_id": 279,
         "minor_url": "https://www.qimao.com/shuku/a-1-279-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "22.89万字",
-        "word_count": 228900,
+        "word_count_text": "23.5万字",
+        "word_count": 235000,
         "heat": 2,
         "platform_trend": "rise",
         "badge": "",
         "intro": "【腹黑蛇君×现代神明女主】【宿敌变夫妻】\n每个雨夜，我都会梦见一条青蛇缠在我身上，蛇尾轻抚我的小腹，柔声央求我疼疼他。\n我生于湘西，是族中唯一携着前世记忆的圣女。\n游走世间两百世，因长了一张格外美艳的容颜，在人间欠下了不少桃花债。\n为了还那些世家豪门公子的供奉债，我只能留下一面铜镜，许他们一个诺言。\n岂料我惹下太多桃花债，送出去的铜镜数不胜数。\n沾染太多因果，以至催生大劫。\n为了保命，我只能乖乖将世家豪门珍藏的铜镜逐一收回。\n我在地府当官的亲姥姥更是自作主张给我配了阴婚。\n婚配的对象，竟是峒南第一世家家主顾寒聿，真实身份更是地位极高的天界老祖一道分身。\n可大婚当日，清风霁月的老祖掀开我盖头那一瞬，我却猛地发现——\n老祖的俊俏面容俨然和三百年前我那斗死斗活的蛇君前夫一个模子刻出来的！\n好在这辈子的前夫体虚眼瞎，柔弱不可自理，且记忆全失。\n看在前夫那张脸长得还不错的份上，我勾着死对头前夫做尽荒唐之事。\n日日陪他上演浴室蒙眼诱惑。\n可每每夜深人静，我却又总能隐约察觉到有条蛇尾在温柔抚摸我的小腹。\n有道极尽温情的声音在耳边滚烫响起：“睡了我的人，勾了我的魂，还想跑？色胆包天！”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4753/14258730_360x480.jpg?time=1794905882",
-        "latest_chapter": " 第71章  鬼新娘，红婚煞",
-        "updated_at": "2026-12-23 08:29:03",
-        "rank_change": 0,
+        "latest_chapter": " 第73章  祖上，你又骗她！",
+        "updated_at": "2026-12-24 08:02:19",
+        "rank_change": 2,
         "heat_change": 0,
         "is_new": false,
         "boards_count": 1,

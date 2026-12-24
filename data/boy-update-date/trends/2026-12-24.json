@@ -1,0 +1,240 @@
+{
+  "date": "2026-12-24",
+  "board": "boy-update-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 1,
+    "dropped_count": 1,
+    "avg_heat": 1,
+    "total_heat": 22,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "东方玄幻",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "开局自曝系统，父皇举国助我娶妻",
+            "book_id": 9836358
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "开局自曝系统，家族助我娶妻成仙！",
+            "book_id": 12138936,
+            "intro": "姜无痕穿越成为帝族姜家的帝子，开局却面对破鞋白月光退婚？\n“我接受你的礼物，不代表我喜欢你！”\n面对逆天言论，他选择重拳出击！\n怒斩狗男女，并反手迎娶了她评分96的36D庶女堂姐！\n自此，姜无痕开启了"
+          }
+        ],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "吞天神体",
+            "book_id": 1880008,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "吞噬九重天",
+            "book_id": 1655967,
+            "heat_change": -2
+          },
+          {
+            "title": "吞天神体",
+            "book_id": 1880008,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「东方玄幻」新上榜 《开局自曝系统，父皇举国助我娶妻》；《开局自曝系统，家族助我娶妻成仙！》 掉出榜单；《吞天神体》下滑1位；《吞噬九重天》热度-2。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "幻想修真",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "众仙俯首",
+            "book_id": 1971590,
+            "rank_change": 2
+          },
+          {
+            "title": "修仙从神秘小鼎开始",
+            "book_id": 1800823,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "乾坤造化诀",
+            "book_id": 12897039,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "众仙俯首",
+            "book_id": 1971590,
+            "heat_change": 2
+          },
+          {
+            "title": "修仙从神秘小鼎开始",
+            "book_id": 1800823,
+            "heat_change": 1
+          },
+          {
+            "title": "乾坤造化诀",
+            "book_id": 12897039,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「幻想修真」《众仙俯首》上升2位领涨；《乾坤造化诀》下滑1位；《众仙俯首》热度+2。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "架空历史",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "北地枭雄",
+            "book_id": 14057178,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "太监凶猛",
+            "book_id": 11674809,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "太监凶猛",
+            "book_id": 11674809,
+            "heat_change": -3
+          },
+          {
+            "title": "北地枭雄",
+            "book_id": 14057178,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「架空历史」《北地枭雄》上升2位领涨；《太监凶猛》下滑1位；《太监凶猛》热度-3。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高手",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「都市高手」榜单结构稳定，无明显变动。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "商战职场",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "野性攀登",
+            "book_id": 13408218,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "野性攀登",
+            "book_id": 13408218,
+            "heat_change": 2
+          }
+        ],
+        "summary": "「商战职场」《野性攀登》下滑2位；《野性攀登》热度+2。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高武",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "高武严父，永远比儿子高五个境界",
+            "book_id": 12565608,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "高武严父，永远比儿子高五个境界",
+            "book_id": 12565608,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「都市高武」《高武严父，永远比儿子高五个境界》上升1位领涨；《高武严父，永远比儿子高五个境界》热度-1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "奇门秘术",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "天黑请点灯",
+            "book_id": 1982358,
+            "heat_change": -4
+          }
+        ],
+        "summary": "「奇门秘术」《天黑请点灯》热度-4。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "恐怖灵异",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「恐怖灵异」榜单结构稳定，无明显变动。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

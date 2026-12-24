@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "categories": [
     {
       "name": "都市高武",
@@ -57,9 +57,9 @@
       "url": "api/categories/latest/%E8%99%9A%E6%8B%9F%E7%BD%91%E6%B8%B8.json"
     },
     {
-      "name": "穿越历史",
-      "major": "历史",
-      "url": "api/categories/latest/%E7%A9%BF%E8%B6%8A%E5%8E%86%E5%8F%B2.json"
+      "name": "异世大陆",
+      "major": "玄幻奇幻",
+      "url": "api/categories/latest/%E5%BC%82%E4%B8%96%E5%A4%A7%E9%99%86.json"
     },
     {
       "name": "衍生同人",
@@ -77,14 +77,14 @@
       "url": "api/categories/latest/%E6%9C%AB%E4%B8%96%E5%8D%B1%E6%9C%BA.json"
     },
     {
+      "name": "穿越历史",
+      "major": "历史",
+      "url": "api/categories/latest/%E7%A9%BF%E8%B6%8A%E5%8E%86%E5%8F%B2.json"
+    },
+    {
       "name": "热血校园",
       "major": "都市",
       "url": "api/categories/latest/%E7%83%AD%E8%A1%80%E6%A0%A1%E5%9B%AD.json"
-    },
-    {
-      "name": "异世大陆",
-      "major": "玄幻奇幻",
-      "url": "api/categories/latest/%E5%BC%82%E4%B8%96%E5%A4%A7%E9%99%86.json"
     },
     {
       "name": "恐怖灵异",
@@ -147,19 +147,14 @@
       "url": "api/categories/latest/%E5%A8%B1%E4%B9%90%E6%98%8E%E6%98%9F.json"
     },
     {
-      "name": "现实生活",
-      "major": "现代言情",
-      "url": "api/categories/latest/%E7%8E%B0%E5%AE%9E%E7%94%9F%E6%B4%BB.json"
-    },
-    {
       "name": "古代悬疑",
       "major": "古代言情",
       "url": "api/categories/latest/%E5%8F%A4%E4%BB%A3%E6%82%AC%E7%96%91.json"
     },
     {
-      "name": "青春校园",
+      "name": "现实生活",
       "major": "现代言情",
-      "url": "api/categories/latest/%E9%9D%92%E6%98%A5%E6%A0%A1%E5%9B%AD.json"
+      "url": "api/categories/latest/%E7%8E%B0%E5%AE%9E%E7%94%9F%E6%B4%BB.json"
     },
     {
       "name": "现代悬疑",

@@ -8,12 +8,12 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "category": {
     "name": "都市高手",
     "major": "都市",
     "count": 1,
-    "total_heat": 166000,
+    "total_heat": 173000,
     "trend": {
       "new_count": 0,
       "dropped_count": 0,
@@ -21,8 +21,14 @@
       "dropped_books": [],
       "top_risers": [],
       "top_fallers": [],
-      "heat_leaders": [],
-      "summary": "「都市高手」榜单结构稳定，无明显变动。",
+      "heat_leaders": [
+        {
+          "title": "妙手大仙医",
+          "book_id": 1724453,
+          "heat_change": 7000
+        }
+      ],
+      "summary": "「都市高手」《妙手大仙医》热度+7000。",
       "ai_source": "rule"
     },
     "books": [
@@ -41,7 +47,7 @@
         "status": "已完结",
         "word_count_text": "521.59万字",
         "word_count": 5215900,
-        "heat": 166000,
+        "heat": 173000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "陈万里获得仙人传承，一朝觉醒，便如龙飞九天。\n一手握惊世医术，活死人肉白骨，达官显贵尽低头！一手持杀人利剑，斩破虚空，举世强者亦折服！\n从此红颜相伴，兄弟相随，纵情都市……",
@@ -49,7 +55,7 @@
         "latest_chapter": " 第2121章  同归天地，仙途重开！",
         "updated_at": "2026-12-07 01:57:16",
         "rank_change": 0,
-        "heat_change": 0,
+        "heat_change": 7000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": true,
