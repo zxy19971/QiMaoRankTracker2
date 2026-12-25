@@ -8,12 +8,12 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "category": {
     "name": "虚拟网游",
     "major": "游戏",
     "count": 1,
-    "total_heat": 34000,
+    "total_heat": 33000,
     "trend": {
       "new_count": 0,
       "dropped_count": 0,
@@ -24,22 +24,22 @@
         {
           "title": "游戏入侵，从冒充原住民开始",
           "book_id": 13735158,
-          "rank_change": -1
+          "rank_change": -2
         }
       ],
       "heat_leaders": [
         {
           "title": "游戏入侵，从冒充原住民开始",
           "book_id": 13735158,
-          "heat_change": -8000
+          "heat_change": -1000
         }
       ],
-      "summary": "「虚拟网游」《游戏入侵，从冒充原住民开始》下滑1位；《游戏入侵，从冒充原住民开始》热度-8000。",
+      "summary": "「虚拟网游」《游戏入侵，从冒充原住民开始》下滑2位；《游戏入侵，从冒充原住民开始》热度-1000。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 8,
+        "rank": 10,
         "title": "游戏入侵，从冒充原住民开始",
         "book_id": 13735158,
         "url": "https://www.qimao.com/shuku/13735158/",
@@ -51,19 +51,19 @@
         "minor_id": 232,
         "minor_url": "https://www.qimao.com/shuku/a-75-232-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "44.86万字",
-        "word_count": 448600,
-        "heat": 34000,
+        "word_count_text": "45.48万字",
+        "word_count": 454800,
+        "heat": 33000,
         "platform_trend": "drop",
         "badge": "",
         "intro": "游戏入侵，所有人都被以玩家身份，传送到另一个世界。\n赵尘除外！\n他既是玩家，也是原住民。\n穿越而来，他成为赵家村的一名民兵。\n玩家的专属属性面板，他有。\n原住民独有的学习能力，他也有！\n他还能给其他玩家发布任务。\n在其他玩家还在温饱线上挣扎的时候，他已经领悟了武学。\n赵尘从一名民兵开始成长，既是一方霸主，也是一名巅峰玩家！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4579/13735158_360x480.jpg?time=1797499292",
-        "latest_chapter": " 第220章  小路上山",
-        "updated_at": "2026-12-23 19:17:03",
-        "rank_change": -1,
-        "heat_change": -8000,
+        "latest_chapter": " 第223章  全部带走",
+        "updated_at": "2026-12-24 20:44:03",
+        "rank_change": -2,
+        "heat_change": -1000,
         "is_new": false,
-        "boards_count": 1,
+        "boards_count": 2,
         "stale_update": false,
         "category": "虚拟网游"
       }

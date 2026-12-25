@@ -1,0 +1,285 @@
+{
+  "date": "2026-12-25",
+  "board": "boy-update-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 1,
+    "dropped_count": 1,
+    "avg_heat": 1,
+    "total_heat": 31,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "东方玄幻",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "开局自曝系统，家族助我娶妻成仙！",
+            "book_id": 12138936
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "开局自曝系统，父皇举国助我娶妻",
+            "book_id": 9836358,
+            "intro": "开局自曝万嗣呈祥，娶妻生子都会得到奖励！\n于是，皇帝老爹为赵辰安疯狂赐婚！\n“来人，传旨！”\n“将稷下学宫的轮回圣女，赐婚十六皇子！”\n“什么，他们不愿意？”\n“哼，朕今晚便去稷下学宫堵门，为了儿媳妇"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "有帝族背景还开挂，我无敌了！",
+            "book_id": 1924831,
+            "rank_change": 1
+          },
+          {
+            "title": "吞噬九重天",
+            "book_id": 1655967,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "九脉被夺，我以魔种证无敌！",
+            "book_id": 9571465,
+            "rank_change": -3
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "九脉被夺，我以魔种证无敌！",
+            "book_id": 9571465,
+            "heat_change": 3
+          },
+          {
+            "title": "有帝族背景还开挂，我无敌了！",
+            "book_id": 1924831,
+            "heat_change": 1
+          },
+          {
+            "title": "吞天神体",
+            "book_id": 1880008,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「东方玄幻」新上榜 《开局自曝系统，家族助我娶妻成仙！》；《开局自曝系统，父皇举国助我娶妻》 掉出榜单；《有帝族背景还开挂，我无敌了！》上升1位领涨；《九脉被夺，我以魔种证无敌！》下滑3位；《九脉被夺，我以魔种证无敌！》热度+3。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "幻想修真",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "乾坤造化诀",
+            "book_id": 12897039,
+            "rank_change": 4
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "众仙俯首",
+            "book_id": 1971590,
+            "rank_change": -3
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "乾坤造化诀",
+            "book_id": 12897039,
+            "heat_change": 3
+          },
+          {
+            "title": "修仙从神秘小鼎开始",
+            "book_id": 1800823,
+            "heat_change": -1
+          },
+          {
+            "title": "众仙俯首",
+            "book_id": 1971590,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「幻想修真」《乾坤造化诀》上升4位领涨；《众仙俯首》下滑3位；《乾坤造化诀》热度+3。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "架空历史",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "开局发配边疆，我杀敌爆经验，君临天下",
+            "book_id": 13719996,
+            "rank_change": 2
+          },
+          {
+            "title": "北地枭雄",
+            "book_id": 14057178,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "开局发配边疆，我杀敌爆经验，君临天下",
+            "book_id": 13719996,
+            "heat_change": 2
+          },
+          {
+            "title": "太监凶猛",
+            "book_id": 11674809,
+            "heat_change": -1
+          },
+          {
+            "title": "北地枭雄",
+            "book_id": 14057178,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「架空历史」《开局发配边疆，我杀敌爆经验，君临天下》上升2位领涨；《开局发配边疆，我杀敌爆经验，君临天下》热度+2。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高手",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "美女总裁，请上车",
+            "book_id": 2091347,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "美女总裁，请上车",
+            "book_id": 2091347,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「都市高手」《美女总裁，请上车》上升1位领涨；《美女总裁，请上车》热度+1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高武",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "高武严父，永远比儿子高五个境界",
+            "book_id": 12565608,
+            "rank_change": -5
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "高武严父，永远比儿子高五个境界",
+            "book_id": 12565608,
+            "heat_change": 4
+          }
+        ],
+        "summary": "「都市高武」《高武严父，永远比儿子高五个境界》下滑5位；《高武严父，永远比儿子高五个境界》热度+4。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "商战职场",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "野性攀登",
+            "book_id": 13408218,
+            "rank_change": -3
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "野性攀登",
+            "book_id": 13408218,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「商战职场」《野性攀登》下滑3位；《野性攀登》热度+1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "奇门秘术",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "天黑请点灯",
+            "book_id": 1982358,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "天黑请点灯",
+            "book_id": 1982358,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「奇门秘术」《天黑请点灯》上升1位领涨；《天黑请点灯》热度+1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "恐怖灵异",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "恐怖复苏：离婚后，我不替她挡灾了",
+            "book_id": 12418653,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "恐怖复苏：离婚后，我不替她挡灾了",
+            "book_id": 12418653,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「恐怖灵异」《恐怖复苏：离婚后，我不替她挡灾了》下滑1位；《恐怖复苏：离婚后，我不替她挡灾了》热度+1。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

@@ -8,43 +8,37 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "category": {
     "name": "都市高武",
     "major": "都市",
     "count": 3,
-    "total_heat": 380000,
+    "total_heat": 385000,
     "trend": {
       "new_count": 0,
       "dropped_count": 0,
       "new_books": [],
       "dropped_books": [],
-      "top_risers": [
-        {
-          "title": "离婚后，总裁姐姐非要嫁给我",
-          "book_id": 14316009,
-          "rank_change": 1
-        }
-      ],
+      "top_risers": [],
       "top_fallers": [],
       "heat_leaders": [
         {
           "title": "我医武双绝，体内有尊神农鼎",
           "book_id": 13674141,
-          "heat_change": 8000
-        },
-        {
-          "title": "离婚后，总裁姐姐非要嫁给我",
-          "book_id": 14316009,
-          "heat_change": 8000
+          "heat_change": 9000
         },
         {
           "title": "诡异降临：离婚后无我镇命，她全家慌了",
           "book_id": 13734438,
-          "heat_change": 1000
+          "heat_change": -6000
+        },
+        {
+          "title": "离婚后，总裁姐姐非要嫁给我",
+          "book_id": 14316009,
+          "heat_change": 2000
         }
       ],
-      "summary": "「都市高武」《离婚后，总裁姐姐非要嫁给我》上升1位领涨；《我医武双绝，体内有尊神农鼎》热度+8000。",
+      "summary": "「都市高武」《我医武双绝，体内有尊神农鼎》热度+9000。",
       "ai_source": "rule"
     },
     "books": [
@@ -61,17 +55,17 @@
         "minor_id": 219,
         "minor_url": "https://www.qimao.com/shuku/a-203-219-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "38.96万字",
-        "word_count": 389600,
-        "heat": 204000,
-        "platform_trend": "rise",
+        "word_count_text": "39.37万字",
+        "word_count": 393700,
+        "heat": 198000,
+        "platform_trend": "drop",
         "badge": "蝉联榜首",
         "intro": "林轩受父亲之命，剥离自身地魂封于婚书内，为妻子秦若雪镇命三年。\n最终却被秦若雪嫌弃是个傻子，选择烧毁婚书，与他离婚，打算另寻新欢。\n婚书焚，地魂归，神智现。\n林轩走得干脆，没有一丝留恋。\n就在当晚，秦若雪在去找新欢的电梯上遭遇诡异袭击，秦家上下才知晓她离婚之事，举家惶恐！\n同时，林轩推开镇阴司尘封三年的大门，瞬间引得诸方势力震动！\n自那日开始。\n华国各地怪事频发，废弃多年的旧小学里夜里为何有唱戏声，偏远村落又为何全村人一夜之间消失无踪，翻涌江面下那双灯笼大小的眼睛又是何物之眸？\n顶流女星邀他同床驱邪，高岭之花女总裁甘愿侍奉左右，百年女鬼为仆，千年狐妖为婢。\n而林轩行事只遵循一个法则。\n镇压天下阴邪，司掌人间正义！\n在此途中，他也一点点揭开诡异降临人间的秘辛，母亲的真实身份，最终窥得镇阴司隐藏最深的秘密！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4579/13734438_360x480.jpg?time=1792047717",
-        "latest_chapter": " 第185章  新线索，灵特科求助",
-        "updated_at": "2026-12-23 23:57:05",
+        "latest_chapter": " 第187章  寻到妖物老巢",
+        "updated_at": "2026-12-24 22:27:04",
         "rank_change": 0,
-        "heat_change": 1000,
+        "heat_change": -6000,
         "is_new": false,
         "boards_count": 3,
         "stale_update": false,
@@ -90,17 +84,17 @@
         "minor_id": 219,
         "minor_url": "https://www.qimao.com/shuku/a-203-219-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "32.23万字",
-        "word_count": 322300,
-        "heat": 106000,
+        "word_count_text": "32.64万字",
+        "word_count": 326400,
+        "heat": 115000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "半月前，我是修罗杀神，令暗黑界闻风丧胆。\n半月后，我医武双绝，体内封印上古神农鼎，本想低调做个业务员，却引无数女神竞折腰。\n神农鼎出，万毒化引，生死人肉白骨，古医世家跪地称祖。\n神农鼎落，杀气吞天，碾碎万千强者，古武宗门俯首称臣。\n直到神农鼎第九层解封，我才发现，鼎中封印的不止是神药……",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4559/13674141_360x480.jpg?time=1791784506",
-        "latest_chapter": " 第154章  强武宗威胁？灭了便是！",
-        "updated_at": "2026-12-23 09:05:03",
+        "latest_chapter": " 第156章  调戏美女古武宗师？霸王硬上弓？",
+        "updated_at": "2026-12-24 09:16:03",
         "rank_change": 0,
-        "heat_change": 8000,
+        "heat_change": 9000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
@@ -119,17 +113,17 @@
         "minor_id": 219,
         "minor_url": "https://www.qimao.com/shuku/a-203-219-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "18.9万字",
-        "word_count": 189000,
-        "heat": 70000,
+        "word_count_text": "19.52万字",
+        "word_count": 195200,
+        "heat": 72000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "软弱被人欺，贫穷抬不起头，自从那晚跟美女总裁一夜风情之后，让他踏上了人生巅峰，黑道大佬，世家豪门皆被他踩在脚下，高冷总裁，豪门千金接踵而来，只为目睹这位傲世强者的霸气风姿！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4773/14316009_360x480.jpg?time=1795436740",
-        "latest_chapter": " 第67章  你不配",
-        "updated_at": "2026-12-24 00:02:23",
-        "rank_change": 1,
-        "heat_change": 8000,
+        "latest_chapter": " 第69章  院长的神助攻",
+        "updated_at": "2026-12-25 01:01:03",
+        "rank_change": 0,
+        "heat_change": 2000,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,

@@ -8,7 +8,7 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "types": [
     {
       "name": "全部",
@@ -39,12 +39,12 @@
       "url": "api/boy-new-date/latest/%E4%B9%A1%E6%9D%91%E7%94%9F%E6%B4%BB.json"
     },
     {
-      "name": "虚拟网游",
-      "url": "api/boy-new-date/latest/%E8%99%9A%E6%8B%9F%E7%BD%91%E6%B8%B8.json"
-    },
-    {
       "name": "异世大陆",
       "url": "api/boy-new-date/latest/%E5%BC%82%E4%B8%96%E5%A4%A7%E9%99%86.json"
+    },
+    {
+      "name": "虚拟网游",
+      "url": "api/boy-new-date/latest/%E8%99%9A%E6%8B%9F%E7%BD%91%E6%B8%B8.json"
     },
     {
       "name": "都市高手",

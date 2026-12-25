@@ -8,61 +8,54 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-09-12",
+  "date": "2026-12-25",
   "category": {
     "name": "青春校园",
     "major": "现代言情",
     "count": 1,
-    "total_heat": 24000,
+    "total_heat": 30000,
     "trend": {
-      "new_count": 0,
+      "new_count": 1,
       "dropped_count": 0,
-      "new_books": [],
+      "new_books": [
+        {
+          "title": "再哄一下就答应你",
+          "book_id": 13673397
+        }
+      ],
       "dropped_books": [],
       "top_risers": [],
-      "top_fallers": [
-        {
-          "title": "年上野",
-          "book_id": 10314366,
-          "rank_change": -2
-        }
-      ],
-      "heat_leaders": [
-        {
-          "title": "年上野",
-          "book_id": 10314366,
-          "heat_change": -4000
-        }
-      ],
-      "summary": "**题材趋势**：校园题材向“高年龄差”与“上位者低头”的强设定靠拢，弱化了纯爱氛围，强化了博弈感与禁忌感。\n**读者偏好**：读者偏好带有“绿茶/娇媚”人设的女主与“禁欲/严苛”背景的男主，追求强烈的身份地位反差带来的情感冲击。\n**变动解读**：本期榜单表现平稳但热度小幅回落，说明该赛道在缺乏新书供给的情况下，受众注意力容易被其他题材分流。\n**值得关注**：网恋掉马、上位者低头等标签是提升转化的关键，建议后续创作加强人物关系的复杂度和张力铺陈。",
-      "ai_source": "ai"
+      "top_fallers": [],
+      "heat_leaders": [],
+      "summary": "「青春校园」新上榜 《再哄一下就答应你》。",
+      "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 18,
-        "title": "年上野",
-        "book_id": 10314366,
-        "url": "https://www.qimao.com/shuku/10314366/",
-        "author": "墨圭琰",
-        "author_url": "https://www.qimao.com/zuozhe/%E5%A2%A8%E5%9C%AD%E7%90%B0_14/",
+        "rank": 15,
+        "title": "再哄一下就答应你",
+        "book_id": 13673397,
+        "url": "https://www.qimao.com/shuku/13673397/",
+        "author": "凝枝雨",
+        "author_url": "https://www.qimao.com/zuozhe/%E5%87%9D%E6%9E%9D%E9%9B%A8_14/",
         "major": "现代言情",
         "minor": "青春校园",
         "major_id": 1,
         "minor_id": 275,
         "minor_url": "https://www.qimao.com/shuku/a-1-275-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "41.16万字",
-        "word_count": 411600,
-        "heat": 24000,
-        "platform_trend": "drop",
-        "badge": "",
-        "intro": "【年龄差12岁+双洁+上位者低头+网恋掉马】\n【娇媚自私真绿茶VS禁欲凉薄假正经】\n姜未晞醉酒，爬上准表姐夫季东勋的床。\n那个北国行政院最年轻的参长，刻板严肃，端方持重。\n季东勋毫不留情将她扔下床，冷声喊她滚，当众斥责，让她无地自容。\n姜未晞为钱做网上陪聊，挑中大鱼，对方出手大方，花钱包她网恋。\n男人要求越来越过分。\n姜未晞咬牙出卖自己，一口一个老公喊的甜腻。\n网恋即将奔现。\n当躲在暗处看到那张熟悉的冷漠脸时，她吓得落荒而逃。\n隔着屏幕一口一个宝贝的男人，现实中却对她不假辞色，厌恶至极。\n姜未晞不敢继续招惹他，单方面切断联系。\n被网恋对象断崖式分手，一向冷静自持的季参长崩溃，险些发疯。\n后来，被识破身份的姜未晞瑟瑟发抖，没等到他的怒火，只等到他炽热的吻。",
-        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3439/10314366_360x480.jpg?time=1779711314",
-        "latest_chapter": " 第191章  她要报复他！",
-        "updated_at": "2026-09-11 16:46:03",
-        "rank_change": -2,
-        "heat_change": -4000,
-        "is_new": false,
+        "word_count_text": "33.29万字",
+        "word_count": 332900,
+        "heat": 30000,
+        "platform_trend": "rise",
+        "badge": "飙升42名",
+        "intro": "【清冷毒舌继承人x温吞清醒小财迷】\n苏棠苦苦追了校草秦砚瑾三年，终于等到了他的回眸。\n他朝她勾了勾手指，语气施舍：“可以跟你试一试，但不能太黏我。”\n苏棠乖乖点头。\n在他自己都意识到时，他已渐渐习惯了她的存在并对她上瘾，甚至开始纠结婚礼该选海边还是城堡。\n恋爱满一年的那个冬天，秦砚瑾买了钻戒准备给她惊喜。\n大雪纷飞间，他却看见他哥将她裹进毛呢大衣里。\n苏棠抽走他哥手里那张三个亿的支票，笑得灿然：“我跟秦砚瑾今天分手，任务完成。”\n高傲如秦砚瑾，第一次失控，双眼疯灼炙红。\n后来，有人看见秦砚瑾将一叠资产公证塞到她的手里。\n失控地将她桎梏在墙角：“再跟我试试好不好？”\n苏棠躲开他的炽热：“不好，你太黏人。”",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4558/13673397_360x480.jpg?time=1792713588",
+        "latest_chapter": " 第150章  那…我晚上戴给你看",
+        "updated_at": "2026-12-24 09:23:02",
+        "rank_change": 0,
+        "heat_change": 0,
+        "is_new": true,
         "boards_count": 1,
         "stale_update": false,
         "category": "青春校园"
