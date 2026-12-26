@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-26",
+  "board": "boy-over-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 1,
+    "dropped_count": 1,
+    "avg_heat": 133400,
+    "total_heat": 2668000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "东方玄幻",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "混元书",
+            "book_id": 2066841
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "吞天圣帝",
+            "book_id": 208594,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "葬天神帝",
+            "book_id": 213697,
+            "heat_change": -4000
+          },
+          {
+            "title": "吞天圣帝",
+            "book_id": 208594,
+            "heat_change": 3000
+          },
+          {
+            "title": "极道剑尊",
+            "book_id": 219040,
+            "heat_change": 2000
+          }
+        ],
+        "summary": "「东方玄幻」新上榜 《混元书》；《吞天圣帝》上升1位领涨；《葬天神帝》热度-4000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "架空历史",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "帝国皇太子，老子不干了！",
+            "book_id": 1801623,
+            "rank_change": -4
+          },
+          {
+            "title": "打到北极圈了，你让我继承皇位？",
+            "book_id": 1864493,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "帝国皇太子，老子不干了！",
+            "book_id": 1801623,
+            "heat_change": -10000
+          },
+          {
+            "title": "无敌六皇子",
+            "book_id": 1747899,
+            "heat_change": -2000
+          },
+          {
+            "title": "逍遥四公子",
+            "book_id": 1809361,
+            "heat_change": -1000
+          }
+        ],
+        "summary": "「架空历史」《帝国皇太子，老子不干了！》下滑4位；《帝国皇太子，老子不干了！》热度-10000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "幻想修真",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "师叔，你的法宝太不正经了",
+            "book_id": 1867139,
+            "heat_change": -3000
+          }
+        ],
+        "summary": "「幻想修真」《师叔，你的法宝太不正经了》热度-3000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "商战职场",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "男人野性",
+            "book_id": 2023697,
+            "heat_change": -4000
+          }
+        ],
+        "summary": "「商战职场」《男人野性》热度-4000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高手",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "妙手大仙医",
+            "book_id": 1724453,
+            "heat_change": -9000
+          }
+        ],
+        "summary": "「都市高手」《妙手大仙医》热度-9000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高武",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "我在都市修了个野仙",
+            "book_id": 2078908,
+            "intro": "（新书：都市纯阳野仙，欢迎小伙伴们的支持）林子东遭女友背叛，侥幸得到修仙传承，他幻想中的修仙是小说中那般神挡杀神佛挡杀佛，逍遥世间，怎么到了自己这里全是美人关？"
+          }
+        ],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「都市高武」《我在都市修了个野仙》 掉出榜单。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "穿越历史",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「穿越历史」榜单结构稳定，无明显变动。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "奇门秘术",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "民间诡闻实录",
+            "book_id": 197091,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "民间诡闻实录",
+            "book_id": 197091,
+            "heat_change": 2000
+          }
+        ],
+        "summary": "「奇门秘术」《民间诡闻实录》上升1位领涨；《民间诡闻实录》热度+2000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "末世危机",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "全球灾变之末日游戏",
+            "book_id": 219542,
+            "heat_change": -2000
+          }
+        ],
+        "summary": "「末世危机」《全球灾变之末日游戏》热度-2000。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

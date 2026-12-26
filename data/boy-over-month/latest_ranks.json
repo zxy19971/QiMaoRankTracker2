@@ -8,8 +8,8 @@
     "period": "month",
     "period_name": "月榜"
   },
-  "date": "2026-12-25",
-  "prev_date": "2026-12-24",
+  "date": "2026-12-26",
+  "prev_date": "2026-12-25",
   "books": [
     {
       "rank": 1,
@@ -564,49 +564,54 @@
     },
     {
       "rank": 20,
-      "title": "警报！龙国出现SSS级修仙者！",
-      "book_id": 1812053,
-      "url": "https://www.qimao.com/shuku/1812053/",
-      "author": "紫枫",
-      "author_url": "https://www.qimao.com/zuozhe/%E7%B4%AB%E6%9E%AB_14/",
-      "major": "都市",
-      "minor": "都市高武",
-      "major_id": 203,
-      "minor_id": 219,
-      "minor_url": "https://www.qimao.com/shuku/a-203-219-a-a-a-a-click-1/",
-      "status": "已完结",
-      "word_count_text": "503.43万字",
-      "word_count": 5034300,
-      "heat": 1875000,
+      "title": "混元书",
+      "book_id": 2066841,
+      "url": "https://www.qimao.com/shuku/2066841/",
+      "author": "枫如江画",
+      "author_url": "https://www.qimao.com/zuozhe/%E6%9E%AB%E5%A6%82%E6%B1%9F%E7%94%BB_14/",
+      "major": "玄幻奇幻",
+      "minor": "东方玄幻",
+      "major_id": 202,
+      "minor_id": 37,
+      "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
+      "status": "连载中",
+      "word_count_text": "290.71万字",
+      "word_count": 2907100,
+      "heat": 1967000,
       "platform_trend": "drop",
-      "badge": "",
-      "intro": "原名《狂仙出狱》\n三年前，陈凡为了保护妹妹不得已出手伤人，锒铛入狱，却因祸得福拜仙道至尊为师，从此命运的齿轮开始转动……\n三年后，他是SSS级监狱人人敬畏的少尊！看着受尽欺凌的妹妹，命悬一线的养父，身处险境的未婚妻，陈凡誓要以八尺之躯，为他们撑起一片天！",
-      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/522/1565527_360x480.jpg?time=1747072818",
-      "latest_chapter": " 第2448章  终战:时空圆满",
-      "updated_at": "2026-10-01 00:02:31",
+      "badge": "最新上榜",
+      "intro": "书中自有颜如玉，书中更有造化缘！一代剑帝陈八荒，被三大女帝设计打入下界，成青城第一废婿，却偶得混元天书，从此一路反杀，打回九天神界！毒妇老婆谋害亲夫，婚内不同房？他反手吸她修为，一雪前仇！美女追杀者想置他于死地？他夺其圣品剑体，让其臣服！美艳女宗主，欲吸他纯阳之气？他怒炼造化之气一飞冲天！\n混元书，一书十图，一图一神通，得十大神通，他成混元第一神！手刃三大女帝，杀穿诸天万界！这就是我陈八荒，惹我？百倍奉还！",
+      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/884/2650756_360x480.jpg?time=1759117553",
+      "latest_chapter": " 第1415章  因果册，混元书！",
+      "updated_at": "2026-12-26 08:12:20",
       "rank_change": 0,
       "heat_change": 0,
-      "is_new": false,
-      "boards_count": 1,
-      "stale_update": true,
-      "category": "都市高武"
+      "is_new": true,
+      "boards_count": 2,
+      "stale_update": false,
+      "category": "东方玄幻"
     }
   ],
   "categories": [
     {
       "name": "东方玄幻",
       "major": "玄幻奇幻",
-      "count": 7,
-      "total_heat": 34326000,
+      "count": 8,
+      "total_heat": 36293000,
       "trend": {
-        "new_count": 0,
+        "new_count": 1,
         "dropped_count": 0,
-        "new_books": [],
+        "new_books": [
+          {
+            "title": "混元书",
+            "book_id": 2066841
+          }
+        ],
         "dropped_books": [],
         "top_risers": [],
         "top_fallers": [],
         "heat_leaders": [],
-        "summary": "「东方玄幻」榜单结构稳定，无明显变动。",
+        "summary": "「东方玄幻」新上榜 《混元书》。",
         "ai_source": "rule"
       },
       "books": [
@@ -812,6 +817,35 @@
           "boards_count": 2,
           "stale_update": true,
           "category": "东方玄幻"
+        },
+        {
+          "rank": 20,
+          "title": "混元书",
+          "book_id": 2066841,
+          "url": "https://www.qimao.com/shuku/2066841/",
+          "author": "枫如江画",
+          "author_url": "https://www.qimao.com/zuozhe/%E6%9E%AB%E5%A6%82%E6%B1%9F%E7%94%BB_14/",
+          "major": "玄幻奇幻",
+          "minor": "东方玄幻",
+          "major_id": 202,
+          "minor_id": 37,
+          "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
+          "status": "连载中",
+          "word_count_text": "290.71万字",
+          "word_count": 2907100,
+          "heat": 1967000,
+          "platform_trend": "drop",
+          "badge": "最新上榜",
+          "intro": "书中自有颜如玉，书中更有造化缘！一代剑帝陈八荒，被三大女帝设计打入下界，成青城第一废婿，却偶得混元天书，从此一路反杀，打回九天神界！毒妇老婆谋害亲夫，婚内不同房？他反手吸她修为，一雪前仇！美女追杀者想置他于死地？他夺其圣品剑体，让其臣服！美艳女宗主，欲吸他纯阳之气？他怒炼造化之气一飞冲天！\n混元书，一书十图，一图一神通，得十大神通，他成混元第一神！手刃三大女帝，杀穿诸天万界！这就是我陈八荒，惹我？百倍奉还！",
+          "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/884/2650756_360x480.jpg?time=1759117553",
+          "latest_chapter": " 第1415章  因果册，混元书！",
+          "updated_at": "2026-12-26 08:12:20",
+          "rank_change": 0,
+          "heat_change": 0,
+          "is_new": true,
+          "boards_count": 2,
+          "stale_update": false,
+          "category": "东方玄幻"
         }
       ]
     },
@@ -951,112 +985,6 @@
       ]
     },
     {
-      "name": "都市高武",
-      "major": "都市",
-      "count": 3,
-      "total_heat": 7811000,
-      "trend": {
-        "new_count": 0,
-        "dropped_count": 0,
-        "new_books": [],
-        "dropped_books": [],
-        "top_risers": [],
-        "top_fallers": [],
-        "heat_leaders": [],
-        "summary": "「都市高武」榜单结构稳定，无明显变动。",
-        "ai_source": "rule"
-      },
-      "books": [
-        {
-          "rank": 9,
-          "title": "小司机的美女总裁老婆",
-          "book_id": 2052700,
-          "url": "https://www.qimao.com/shuku/2052700/",
-          "author": "最爱老板娘",
-          "author_url": "https://www.qimao.com/zuozhe/%E6%9C%80%E7%88%B1%E8%80%81%E6%9D%BF%E5%A8%98_14/",
-          "major": "都市",
-          "minor": "都市高武",
-          "major_id": 203,
-          "minor_id": 219,
-          "minor_url": "https://www.qimao.com/shuku/a-203-219-a-a-a-a-click-1/",
-          "status": "已完结",
-          "word_count_text": "201.22万字",
-          "word_count": 2012200,
-          "heat": 3723000,
-          "platform_trend": "drop",
-          "badge": "",
-          "intro": "月薪六千的专属小司机张成做梦都没想到，老板死后，26岁的绝色老板娘就带着百亿财富嫁给了他……\n————————————————————\n新书《鉴宝：我能从文物中提取技能》，已经在七猫上传。",
-          "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/860/2577837_360x480.jpg?time=1756131016",
-          "latest_chapter": " 第962章  混成圣宫，仙福永享（大结局）",
-          "updated_at": "2026-04-02 18:35:10",
-          "rank_change": 0,
-          "heat_change": 0,
-          "is_new": false,
-          "boards_count": 2,
-          "stale_update": true,
-          "category": "都市高武"
-        },
-        {
-          "rank": 16,
-          "title": "镇天神医",
-          "book_id": 1675640,
-          "url": "https://www.qimao.com/shuku/1675640/",
-          "author": "五杯咖啡",
-          "author_url": "https://www.qimao.com/zuozhe/%E4%BA%94%E6%9D%AF%E5%92%96%E5%95%A1_14/",
-          "major": "都市",
-          "minor": "都市高武",
-          "major_id": 203,
-          "minor_id": 219,
-          "minor_url": "https://www.qimao.com/shuku/a-203-219-a-a-a-a-click-1/",
-          "status": "已完结",
-          "word_count_text": "543.03万字",
-          "word_count": 5430300,
-          "heat": 2213000,
-          "platform_trend": "drop",
-          "badge": "",
-          "intro": "《镇天神医》短剧已上线！够燃，够爽，够嗨皮！\n三年前，萧逸因嗜杀成性，被师父禁足不周山；\n三年后，他携九封婚书下山，寻神秘身世，找十大神器，醒掌天下权，醉卧美人膝！\n他，修仙强者，任你武力多强，都一剑可杀！\n他，医术逆天，阎王让你三更死，他能留你到五更！",
-          "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/173/517384_360x480.jpg?time=1701050600",
-          "latest_chapter": " 第2590章  圆满。",
-          "updated_at": "2025-12-15 11:18:20",
-          "rank_change": 0,
-          "heat_change": 0,
-          "is_new": false,
-          "boards_count": 1,
-          "stale_update": true,
-          "category": "都市高武"
-        },
-        {
-          "rank": 20,
-          "title": "警报！龙国出现SSS级修仙者！",
-          "book_id": 1812053,
-          "url": "https://www.qimao.com/shuku/1812053/",
-          "author": "紫枫",
-          "author_url": "https://www.qimao.com/zuozhe/%E7%B4%AB%E6%9E%AB_14/",
-          "major": "都市",
-          "minor": "都市高武",
-          "major_id": 203,
-          "minor_id": 219,
-          "minor_url": "https://www.qimao.com/shuku/a-203-219-a-a-a-a-click-1/",
-          "status": "已完结",
-          "word_count_text": "503.43万字",
-          "word_count": 5034300,
-          "heat": 1875000,
-          "platform_trend": "drop",
-          "badge": "",
-          "intro": "原名《狂仙出狱》\n三年前，陈凡为了保护妹妹不得已出手伤人，锒铛入狱，却因祸得福拜仙道至尊为师，从此命运的齿轮开始转动……\n三年后，他是SSS级监狱人人敬畏的少尊！看着受尽欺凌的妹妹，命悬一线的养父，身处险境的未婚妻，陈凡誓要以八尺之躯，为他们撑起一片天！",
-          "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/522/1565527_360x480.jpg?time=1747072818",
-          "latest_chapter": " 第2448章  终战:时空圆满",
-          "updated_at": "2026-10-01 00:02:31",
-          "rank_change": 0,
-          "heat_change": 0,
-          "is_new": false,
-          "boards_count": 1,
-          "stale_update": true,
-          "category": "都市高武"
-        }
-      ]
-    },
-    {
       "name": "都市高手",
       "major": "都市",
       "count": 2,
@@ -1130,6 +1058,89 @@
           "boards_count": 1,
           "stale_update": true,
           "category": "都市高手"
+        }
+      ]
+    },
+    {
+      "name": "都市高武",
+      "major": "都市",
+      "count": 2,
+      "total_heat": 5936000,
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "警报！龙国出现SSS级修仙者！",
+            "book_id": 1812053,
+            "intro": "原名《狂仙出狱》\n三年前，陈凡为了保护妹妹不得已出手伤人，锒铛入狱，却因祸得福拜仙道至尊为师，从此命运的齿轮开始转动……\n三年后，他是SSS级监狱人人敬畏的少尊！看着受尽欺凌的妹妹，命悬一线的养父，身"
+          }
+        ],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「都市高武」《警报！龙国出现SSS级修仙者！》 掉出榜单。",
+        "ai_source": "rule"
+      },
+      "books": [
+        {
+          "rank": 9,
+          "title": "小司机的美女总裁老婆",
+          "book_id": 2052700,
+          "url": "https://www.qimao.com/shuku/2052700/",
+          "author": "最爱老板娘",
+          "author_url": "https://www.qimao.com/zuozhe/%E6%9C%80%E7%88%B1%E8%80%81%E6%9D%BF%E5%A8%98_14/",
+          "major": "都市",
+          "minor": "都市高武",
+          "major_id": 203,
+          "minor_id": 219,
+          "minor_url": "https://www.qimao.com/shuku/a-203-219-a-a-a-a-click-1/",
+          "status": "已完结",
+          "word_count_text": "201.22万字",
+          "word_count": 2012200,
+          "heat": 3723000,
+          "platform_trend": "drop",
+          "badge": "",
+          "intro": "月薪六千的专属小司机张成做梦都没想到，老板死后，26岁的绝色老板娘就带着百亿财富嫁给了他……\n————————————————————\n新书《鉴宝：我能从文物中提取技能》，已经在七猫上传。",
+          "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/860/2577837_360x480.jpg?time=1756131016",
+          "latest_chapter": " 第962章  混成圣宫，仙福永享（大结局）",
+          "updated_at": "2026-04-02 18:35:10",
+          "rank_change": 0,
+          "heat_change": 0,
+          "is_new": false,
+          "boards_count": 2,
+          "stale_update": true,
+          "category": "都市高武"
+        },
+        {
+          "rank": 16,
+          "title": "镇天神医",
+          "book_id": 1675640,
+          "url": "https://www.qimao.com/shuku/1675640/",
+          "author": "五杯咖啡",
+          "author_url": "https://www.qimao.com/zuozhe/%E4%BA%94%E6%9D%AF%E5%92%96%E5%95%A1_14/",
+          "major": "都市",
+          "minor": "都市高武",
+          "major_id": 203,
+          "minor_id": 219,
+          "minor_url": "https://www.qimao.com/shuku/a-203-219-a-a-a-a-click-1/",
+          "status": "已完结",
+          "word_count_text": "543.03万字",
+          "word_count": 5430300,
+          "heat": 2213000,
+          "platform_trend": "drop",
+          "badge": "",
+          "intro": "《镇天神医》短剧已上线！够燃，够爽，够嗨皮！\n三年前，萧逸因嗜杀成性，被师父禁足不周山；\n三年后，他携九封婚书下山，寻神秘身世，找十大神器，醒掌天下权，醉卧美人膝！\n他，修仙强者，任你武力多强，都一剑可杀！\n他，医术逆天，阎王让你三更死，他能留你到五更！",
+          "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/173/517384_360x480.jpg?time=1701050600",
+          "latest_chapter": " 第2590章  圆满。",
+          "updated_at": "2025-12-15 11:18:20",
+          "rank_change": 0,
+          "heat_change": 0,
+          "is_new": false,
+          "boards_count": 1,
+          "stale_update": true,
+          "category": "都市高武"
         }
       ]
     },
@@ -1328,20 +1339,24 @@
   ],
   "stats": {
     "total_books": 20,
-    "new_count": 0,
-    "dropped_count": 0,
-    "avg_heat": 4279950,
-    "total_heat": 85599000,
+    "new_count": 1,
+    "dropped_count": 1,
+    "avg_heat": 4284550,
+    "total_heat": 85691000,
     "first_day": false
   },
   "keywords": [
     {
       "word": "东方玄幻",
-      "count": 7
+      "count": 8
     },
     {
       "word": "玄幻",
-      "count": 7
+      "count": 8
+    },
+    {
+      "word": "万界",
+      "count": 5
     },
     {
       "word": "历史",
@@ -1352,10 +1367,6 @@
       "count": 5
     },
     {
-      "word": "万界",
-      "count": 4
-    },
-    {
       "word": "无敌",
       "count": 4
     },
@@ -1364,7 +1375,7 @@
       "count": 3
     },
     {
-      "word": "都市高武",
+      "word": "诸天",
       "count": 3
     },
     {
@@ -1372,7 +1383,7 @@
       "count": 2
     },
     {
-      "word": "诸天",
+      "word": "都市高武",
       "count": 2
     },
     {

@@ -8,49 +8,44 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "category": {
     "name": "幻想修真",
     "major": "武侠仙侠",
-    "count": 3,
-    "total_heat": 90000,
+    "count": 2,
+    "total_heat": 66000,
     "trend": {
       "new_count": 0,
-      "dropped_count": 0,
+      "dropped_count": 1,
       "new_books": [],
-      "dropped_books": [],
-      "top_risers": [
-        {
-          "title": "凡人：让你看守废书楼，你却偷偷成仙了",
-          "book_id": 13437552,
-          "rank_change": 1
-        }
-      ],
-      "top_fallers": [
-        {
-          "title": "废丹房老头，被仙子逼婚了",
-          "book_id": 13608798,
-          "rank_change": -1
-        },
+      "dropped_books": [
         {
           "title": "凡人修仙：我画的宝物都能成真",
           "book_id": 13604631,
-          "rank_change": -1
+          "intro": "被病魔折磨了二十多年的李流尘最大的愿望只有两个，健康和长生。\n于是他带着一支捡来的神笔，穿越了。\n好消息是这里有仙人，有长生，有让他好奇的光怪陆离。坏消息是他乃是亿万中无一的空灵根，纯纯废物，天弃之人"
+        }
+      ],
+      "top_risers": [],
+      "top_fallers": [
+        {
+          "title": "凡人：让你看守废书楼，你却偷偷成仙了",
+          "book_id": 13437552,
+          "rank_change": -3
         }
       ],
       "heat_leaders": [
         {
           "title": "凡人：让你看守废书楼，你却偷偷成仙了",
           "book_id": 13437552,
-          "heat_change": 1000
+          "heat_change": -4000
         },
         {
-          "title": "凡人修仙：我画的宝物都能成真",
-          "book_id": 13604631,
-          "heat_change": -1000
+          "title": "废丹房老头，被仙子逼婚了",
+          "book_id": 13608798,
+          "heat_change": -2000
         }
       ],
-      "summary": "「幻想修真」《凡人：让你看守废书楼，你却偷偷成仙了》上升1位领涨；《废丹房老头，被仙子逼婚了》下滑1位；《凡人：让你看守废书楼，你却偷偷成仙了》热度+1000。",
+      "summary": "「幻想修真」《凡人修仙：我画的宝物都能成真》 掉出榜单；《凡人：让你看守废书楼，你却偷偷成仙了》下滑3位；《凡人：让你看守废书楼，你却偷偷成仙了》热度-4000。",
       "ai_source": "rule"
     },
     "books": [
@@ -67,24 +62,24 @@
         "minor_id": 225,
         "minor_url": "https://www.qimao.com/shuku/a-205-225-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "48.94万字",
-        "word_count": 489400,
-        "heat": 38000,
+        "word_count_text": "50.03万字",
+        "word_count": 500300,
+        "heat": 36000,
         "platform_trend": "drop",
         "badge": "",
         "intro": "【凡人流】　【传统玄幻】　【多女主】　【扮猪吃虎】【杀伐果断】\n玄天宗废丹峰杂役李凡，身怀废品五灵根，年入古稀行将就木之时，竟被宗门仙子沈婉凝逼婚！\n可成婚当晚，便被仙子做了炉鼎，濒死之时，竟唤醒了造化仙鼎。\n造化仙鼎可变废为宝！\n废丹顷刻便极品灵丹！\n不仅如此，兵器，符箓，甚至功法，都可晋升！\n而且，只要和女修结缘，造化仙鼎可晋升的品阶便越高，功能越多！\n只要结缘，就变强！\n自此，李凡于微末崛起，踏上长生路，奇遇不断。\n李凡：这仙好啊，这仙，得修！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4537/13608798_360x480.jpg?time=1791364816",
-        "latest_chapter": " 第193章  陈莫降临，李凡接斗丹！",
-        "updated_at": "2026-12-25 01:36:05",
-        "rank_change": -1,
-        "heat_change": 0,
+        "latest_chapter": " 第197章  结婴！结婴！结婴！",
+        "updated_at": "2026-12-26 02:22:03",
+        "rank_change": 0,
+        "heat_change": -2000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
         "category": "幻想修真"
       },
       {
-        "rank": 9,
+        "rank": 12,
         "title": "凡人：让你看守废书楼，你却偷偷成仙了",
         "book_id": 13437552,
         "url": "https://www.qimao.com/shuku/13437552/",
@@ -96,48 +91,19 @@
         "minor_id": 225,
         "minor_url": "https://www.qimao.com/shuku/a-205-225-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "35.94万字",
-        "word_count": 359400,
-        "heat": 34000,
-        "platform_trend": "rise",
+        "word_count_text": "36.35万字",
+        "word_count": 363500,
+        "heat": 30000,
+        "platform_trend": "drop",
         "badge": "",
         "intro": "林砚本是云天宗的杂役弟子， 却因外门长老篡改他晋升外门弟子的名额意外获得一支破旧粗笔，自此以后，一位融合百家所长的妖孽天才就此诞生。\n\n　　丹道学识繁杂？\n\n　　我林砚有一笔可将单方药理烂熟于心！\n\n　　阵法玄妙无比？\n\n　　我林砚有一笔可令万千阵法化繁为简！\n\n　　修炼功法深奥难懂？\n\n　　我林砚有一笔可使无上道法瞬间领悟！\n\n　　……\n\n　　若干年后！\n\n　　林砚持一笔指点众生，最后在苍穹之上写下一行字：万古长夜，唯有大道永恒！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4480/13437552_360x480.jpg?time=1791804637",
-        "latest_chapter": " 第172章  与白祖的交易",
-        "updated_at": "2026-12-25 01:48:04",
-        "rank_change": 1,
-        "heat_change": 1000,
+        "latest_chapter": " 第174章  黑色灵蛋",
+        "updated_at": "2026-12-26 00:07:05",
+        "rank_change": -3,
+        "heat_change": -4000,
         "is_new": false,
         "boards_count": 2,
-        "stale_update": false,
-        "category": "幻想修真"
-      },
-      {
-        "rank": 20,
-        "title": "凡人修仙：我画的宝物都能成真",
-        "book_id": 13604631,
-        "url": "https://www.qimao.com/shuku/13604631/",
-        "author": "李别浪",
-        "author_url": "https://www.qimao.com/zuozhe/%E6%9D%8E%E5%88%AB%E6%B5%AA_14/",
-        "major": "武侠仙侠",
-        "minor": "幻想修真",
-        "major_id": 205,
-        "minor_id": 225,
-        "minor_url": "https://www.qimao.com/shuku/a-205-225-a-a-a-a-click-1/",
-        "status": "连载中",
-        "word_count_text": "36.14万字",
-        "word_count": 361400,
-        "heat": 18000,
-        "platform_trend": "drop",
-        "badge": "",
-        "intro": "被病魔折磨了二十多年的李流尘最大的愿望只有两个，健康和长生。\n于是他带着一支捡来的神笔，穿越了。\n好消息是这里有仙人，有长生，有让他好奇的光怪陆离。坏消息是他乃是亿万中无一的空灵根，纯纯废物，天弃之人。\n正当他以为此生要碌碌无为蹉跎一世的时候，他发现他的笔画出来的任何东西都会成真！\n资质不行，资源来堆！\n灵石不够就画极品的！\n修炼丹药画九纹顶尖的！\n法宝神兵你有的，我看一眼我也有。\n顶级的修炼功法？你告诉我叫什么名字，我画本书把名字写上，功法这不就来了？\n修真界无数修炼天才哭着回家，爹，你不是说我的帝兵是天下唯一吗？\n外面有个叫李流尘的在搞批发！",
-        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4535/13604631_360x480.jpg?time=1790646921",
-        "latest_chapter": " 第168章  无赖徐三",
-        "updated_at": "2026-12-24 14:48:03",
-        "rank_change": -1,
-        "heat_change": -1000,
-        "is_new": false,
-        "boards_count": 1,
         "stale_update": false,
         "category": "幻想修真"
       }

@@ -8,38 +8,43 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "category": {
     "name": "东方玄幻",
     "major": "玄幻奇幻",
-    "count": 2,
-    "total_heat": 74000,
+    "count": 3,
+    "total_heat": 92000,
     "trend": {
-      "new_count": 0,
+      "new_count": 1,
       "dropped_count": 0,
-      "new_books": [],
+      "new_books": [
+        {
+          "title": "阴阳鼎：从禁地杂役到人间武神",
+          "book_id": 14276694
+        }
+      ],
       "dropped_books": [],
-      "top_risers": [
+      "top_risers": [],
+      "top_fallers": [
         {
           "title": "妻为夫纲三百条？真当本圣子舔狗呀！",
           "book_id": 13455348,
-          "rank_change": 3
-        },
-        {
-          "title": "纯阳剑仙：我的老婆是女帝",
-          "book_id": 13560672,
-          "rank_change": 1
+          "rank_change": -4
         }
       ],
-      "top_fallers": [],
       "heat_leaders": [
         {
           "title": "妻为夫纲三百条？真当本圣子舔狗呀！",
           "book_id": 13455348,
-          "heat_change": 1000
+          "heat_change": -4000
+        },
+        {
+          "title": "纯阳剑仙：我的老婆是女帝",
+          "book_id": 13560672,
+          "heat_change": 3000
         }
       ],
-      "summary": "「东方玄幻」《妻为夫纲三百条？真当本圣子舔狗呀！》上升3位领涨；《妻为夫纲三百条？真当本圣子舔狗呀！》热度+1000。",
+      "summary": "「东方玄幻」新上榜 《阴阳鼎：从禁地杂役到人间武神》；《妻为夫纲三百条？真当本圣子舔狗呀！》下滑4位；《妻为夫纲三百条？真当本圣子舔狗呀！》热度-4000。",
       "ai_source": "rule"
     },
     "books": [
@@ -56,24 +61,24 @@
         "minor_id": 37,
         "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "34.5万字",
-        "word_count": 345000,
-        "heat": 49000,
-        "platform_trend": "drop",
+        "word_count_text": "34.9万字",
+        "word_count": 349000,
+        "heat": 52000,
+        "platform_trend": "rise",
         "badge": "",
         "intro": "在一个月黑风高的夜晚，两名身中剧毒的绝色女帝先后钻进林烬屋子，让林烬帮她们解毒。\n林烬费尽全身精力帮她们解毒之后，她们竟都让林烬帮忙镇压对方。\n林烬很懵逼，有没有搞错？我废柴一个，哪能镇压你们这两个威震万界的绝世大佬啊？\n两名女帝各自赐予林烬惊天动地的大帝传承，让林烬迅速修炼变强。\n多年后，林烬终于修到至强，脚踏乾坤，登临万界之巅。\n两名女帝再次要求，让林烬帮忙镇压对方。\n林烬冷笑，反手就将两名女帝霸道地拥入怀中。\n帮你们镇压对方？开玩笑呢！\n俗话说，家和才能万事兴，我连诸天万界都能执掌，还掌握不了你们？\n来来来，都乖乖给为夫生孩子，生他个十个八个的，都给为夫好好相处！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4521/13560672_360x480.jpg?time=1790210139",
-        "latest_chapter": " 第164章  霸道强势！",
-        "updated_at": "2026-12-25 01:50:03",
-        "rank_change": 1,
-        "heat_change": 0,
+        "latest_chapter": " 第166章  传承考验，大量的收获！",
+        "updated_at": "2026-12-26 01:30:04",
+        "rank_change": 0,
+        "heat_change": 3000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
         "category": "东方玄幻"
       },
       {
-        "rank": 12,
+        "rank": 16,
         "title": "妻为夫纲三百条？真当本圣子舔狗呀！",
         "book_id": 13455348,
         "url": "https://www.qimao.com/shuku/13455348/",
@@ -85,18 +90,47 @@
         "minor_id": 37,
         "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "43.1万字",
-        "word_count": 431000,
-        "heat": 25000,
-        "platform_trend": "rise",
+        "word_count_text": "43.94万字",
+        "word_count": 439400,
+        "heat": 21000,
+        "platform_trend": "drop",
         "badge": "",
         "intro": "【美人们好香】+【猛猛重振夫威】+【我的圣体真无敌】\n陆尘魂穿玄天宗圣子，迎娶宗门第一美人儿！\n他本以为是天胡开局，岂料大婚之夜却被妻子楚灵汐拒绝亲热？\n还要约法三百条，以控夫纲！\n陆尘这才知道，楚灵汐心里一直住着她的白月光大师兄，欲为他守身如玉！\n面对如此T0小仙女，陆尘直接不干了!\n“退聘礼！”\n“不退！”\n陆尘一巴掌扇过去！\n“好家伙，真当本圣子是舔狗呀？既然你不退聘，那就以身相偿吧......”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4486/13455348_360x480.jpg?time=1793890842",
-        "latest_chapter": " 第194章  强行拉郎配？（三更）",
-        "updated_at": "2026-12-24 21:46:03",
-        "rank_change": 3,
-        "heat_change": 1000,
+        "latest_chapter": " 第198章  四方雷动，若雪的渴望！（一更）",
+        "updated_at": "2026-12-26 08:02:10",
+        "rank_change": -4,
+        "heat_change": -4000,
         "is_new": false,
+        "boards_count": 1,
+        "stale_update": false,
+        "category": "东方玄幻"
+      },
+      {
+        "rank": 18,
+        "title": "阴阳鼎：从禁地杂役到人间武神",
+        "book_id": 14276694,
+        "url": "https://www.qimao.com/shuku/14276694/",
+        "author": "梦醒泪殇",
+        "author_url": "https://www.qimao.com/zuozhe/%E6%A2%A6%E9%86%92%E6%B3%AA%E6%AE%87_14/",
+        "major": "玄幻奇幻",
+        "minor": "东方玄幻",
+        "major_id": 202,
+        "minor_id": 37,
+        "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
+        "status": "连载中",
+        "word_count_text": "16.26万字",
+        "word_count": 162600,
+        "heat": 19000,
+        "platform_trend": "rise",
+        "badge": "",
+        "intro": "身为圣宗杂役和魔教卧底的萧凡，一直活得卑微，没想到被圣主夫人霸王硬上弓后，竟意外激活了阴阳混沌鼎。\n此鼎可吞噬万物，强化一切，但需要海量灵石。\n面对外冷内热的圣主夫人，妖娆妩媚的离火脉主，圣洁无瑕的圣女，邪魅冷艳的魔女……他凭着过人的手段与智谋，左右逢源，谋求好处。\n从最底层的杂役开始，一路崛起，坐拥群芳，一步一步将整个世界都踩在脚下！",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4759/14276694_360x480.jpg?time=1796961250",
+        "latest_chapter": " 第77章  欲擒故纵？",
+        "updated_at": "2026-12-26 08:02:05",
+        "rank_change": 0,
+        "heat_change": 0,
+        "is_new": true,
         "boards_count": 1,
         "stale_update": false,
         "category": "东方玄幻"

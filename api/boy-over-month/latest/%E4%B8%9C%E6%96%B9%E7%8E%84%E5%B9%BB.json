@@ -8,21 +8,26 @@
     "period": "month",
     "period_name": "月榜"
   },
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "category": {
     "name": "东方玄幻",
     "major": "玄幻奇幻",
-    "count": 7,
-    "total_heat": 34326000,
+    "count": 8,
+    "total_heat": 36293000,
     "trend": {
-      "new_count": 0,
+      "new_count": 1,
       "dropped_count": 0,
-      "new_books": [],
+      "new_books": [
+        {
+          "title": "混元书",
+          "book_id": 2066841
+        }
+      ],
       "dropped_books": [],
       "top_risers": [],
       "top_fallers": [],
       "heat_leaders": [],
-      "summary": "「东方玄幻」榜单结构稳定，无明显变动。",
+      "summary": "「东方玄幻」新上榜 《混元书》。",
       "ai_source": "rule"
     },
     "books": [
@@ -227,6 +232,35 @@
         "is_new": false,
         "boards_count": 2,
         "stale_update": true,
+        "category": "东方玄幻"
+      },
+      {
+        "rank": 20,
+        "title": "混元书",
+        "book_id": 2066841,
+        "url": "https://www.qimao.com/shuku/2066841/",
+        "author": "枫如江画",
+        "author_url": "https://www.qimao.com/zuozhe/%E6%9E%AB%E5%A6%82%E6%B1%9F%E7%94%BB_14/",
+        "major": "玄幻奇幻",
+        "minor": "东方玄幻",
+        "major_id": 202,
+        "minor_id": 37,
+        "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
+        "status": "连载中",
+        "word_count_text": "290.71万字",
+        "word_count": 2907100,
+        "heat": 1967000,
+        "platform_trend": "drop",
+        "badge": "最新上榜",
+        "intro": "书中自有颜如玉，书中更有造化缘！一代剑帝陈八荒，被三大女帝设计打入下界，成青城第一废婿，却偶得混元天书，从此一路反杀，打回九天神界！毒妇老婆谋害亲夫，婚内不同房？他反手吸她修为，一雪前仇！美女追杀者想置他于死地？他夺其圣品剑体，让其臣服！美艳女宗主，欲吸他纯阳之气？他怒炼造化之气一飞冲天！\n混元书，一书十图，一图一神通，得十大神通，他成混元第一神！手刃三大女帝，杀穿诸天万界！这就是我陈八荒，惹我？百倍奉还！",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/884/2650756_360x480.jpg?time=1759117553",
+        "latest_chapter": " 第1415章  因果册，混元书！",
+        "updated_at": "2026-12-26 08:12:20",
+        "rank_change": 0,
+        "heat_change": 0,
+        "is_new": true,
+        "boards_count": 2,
+        "stale_update": false,
         "category": "东方玄幻"
       }
     ]

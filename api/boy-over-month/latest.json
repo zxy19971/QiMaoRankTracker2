@@ -8,7 +8,7 @@
     "period": "month",
     "period_name": "月榜"
   },
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "types": [
     {
       "name": "全部",
@@ -23,12 +23,12 @@
       "url": "api/boy-over-month/latest/%E6%9E%B6%E7%A9%BA%E5%8E%86%E5%8F%B2.json"
     },
     {
-      "name": "都市高武",
-      "url": "api/boy-over-month/latest/%E9%83%BD%E5%B8%82%E9%AB%98%E6%AD%A6.json"
-    },
-    {
       "name": "都市高手",
       "url": "api/boy-over-month/latest/%E9%83%BD%E5%B8%82%E9%AB%98%E6%89%8B.json"
+    },
+    {
+      "name": "都市高武",
+      "url": "api/boy-over-month/latest/%E9%83%BD%E5%B8%82%E9%AB%98%E6%AD%A6.json"
     },
     {
       "name": "幻想修真",

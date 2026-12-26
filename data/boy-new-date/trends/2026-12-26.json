@@ -1,0 +1,288 @@
+{
+  "date": "2026-12-26",
+  "board": "boy-new-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 2,
+    "dropped_count": 2,
+    "avg_heat": 50350,
+    "total_heat": 1007000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "架空历史",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "让你替少爷出征，你咋君临天下了",
+            "book_id": 14139102
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "边关第一杀神",
+            "book_id": 13428687,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "开局发配边疆，我杀敌爆经验，君临天下",
+            "book_id": 13719996,
+            "rank_change": -1
+          },
+          {
+            "title": "边关暴雪，绝美青梅求拯救",
+            "book_id": 14095146,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "边关暴雪，绝美青梅求拯救",
+            "book_id": 14095146,
+            "heat_change": -2000
+          },
+          {
+            "title": "边军悍卒，只杀不渡！",
+            "book_id": 13767711,
+            "heat_change": -1000
+          },
+          {
+            "title": "开局发配边疆，我杀敌爆经验，君临天下",
+            "book_id": 13719996,
+            "heat_change": -1000
+          }
+        ],
+        "summary": "「架空历史」新上榜 《让你替少爷出征，你咋君临天下了》；《边关第一杀神》上升1位领涨；《开局发配边疆，我杀敌爆经验，君临天下》下滑1位；《边关暴雪，绝美青梅求拯救》热度-2000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市生活",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "穿书反派，病娇女主倒贴我！",
+            "book_id": 14015511,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "重生七三：断亲赶山，一枪轰出粮肉满仓",
+            "book_id": 13863054,
+            "rank_change": -2
+          },
+          {
+            "title": "南下往事：江湖风云二十年",
+            "book_id": 13767120,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "穿书反派，病娇女主倒贴我！",
+            "book_id": 14015511,
+            "heat_change": 4000
+          },
+          {
+            "title": "高高在上不给碰，我换亲你哭什么",
+            "book_id": 13938639,
+            "heat_change": 1000
+          },
+          {
+            "title": "重生七三：断亲赶山，一枪轰出粮肉满仓",
+            "book_id": 13863054,
+            "heat_change": -1000
+          }
+        ],
+        "summary": "「都市生活」《穿书反派，病娇女主倒贴我！》上升2位领涨；《重生七三：断亲赶山，一枪轰出粮肉满仓》下滑2位；《穿书反派，病娇女主倒贴我！》热度+4000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高武",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "我医武双绝，体内有尊神农鼎",
+            "book_id": 13674141,
+            "heat_change": 14000
+          },
+          {
+            "title": "诡异降临：离婚后无我镇命，她全家慌了",
+            "book_id": 13734438,
+            "heat_change": 7000
+          },
+          {
+            "title": "离婚后，总裁姐姐非要嫁给我",
+            "book_id": 14316009,
+            "heat_change": 1000
+          }
+        ],
+        "summary": "「都市高武」《我医武双绝，体内有尊神农鼎》热度+14000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "东方玄幻",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "阴阳鼎：从禁地杂役到人间武神",
+            "book_id": 14276694
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "妻为夫纲三百条？真当本圣子舔狗呀！",
+            "book_id": 13455348,
+            "rank_change": -4
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "妻为夫纲三百条？真当本圣子舔狗呀！",
+            "book_id": 13455348,
+            "heat_change": -4000
+          },
+          {
+            "title": "纯阳剑仙：我的老婆是女帝",
+            "book_id": 13560672,
+            "heat_change": 3000
+          }
+        ],
+        "summary": "「东方玄幻」新上榜 《阴阳鼎：从禁地杂役到人间武神》；《妻为夫纲三百条？真当本圣子舔狗呀！》下滑4位；《妻为夫纲三百条？真当本圣子舔狗呀！》热度-4000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "幻想修真",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "凡人修仙：我画的宝物都能成真",
+            "book_id": 13604631,
+            "intro": "被病魔折磨了二十多年的李流尘最大的愿望只有两个，健康和长生。\n于是他带着一支捡来的神笔，穿越了。\n好消息是这里有仙人，有长生，有让他好奇的光怪陆离。坏消息是他乃是亿万中无一的空灵根，纯纯废物，天弃之人"
+          }
+        ],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "凡人：让你看守废书楼，你却偷偷成仙了",
+            "book_id": 13437552,
+            "rank_change": -3
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "凡人：让你看守废书楼，你却偷偷成仙了",
+            "book_id": 13437552,
+            "heat_change": -4000
+          },
+          {
+            "title": "废丹房老头，被仙子逼婚了",
+            "book_id": 13608798,
+            "heat_change": -2000
+          }
+        ],
+        "summary": "「幻想修真」《凡人修仙：我画的宝物都能成真》 掉出榜单；《凡人：让你看守废书楼，你却偷偷成仙了》下滑3位；《凡人：让你看守废书楼，你却偷偷成仙了》热度-4000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "异世大陆",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "人在边荒，永远比高冷女帝高六个境界",
+            "book_id": 14133603,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "人在边荒，永远比高冷女帝高六个境界",
+            "book_id": 14133603,
+            "heat_change": 3000
+          }
+        ],
+        "summary": "「异世大陆」《人在边荒，永远比高冷女帝高六个境界》上升1位领涨；《人在边荒，永远比高冷女帝高六个境界》热度+3000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "乡村生活",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "重生70：断亲入赘，三枪轰出万元户",
+            "book_id": 13780857,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "重生70：断亲入赘，三枪轰出万元户",
+            "book_id": 13780857,
+            "heat_change": -7000
+          }
+        ],
+        "summary": "「乡村生活」《重生70：断亲入赘，三枪轰出万元户》下滑1位；《重生70：断亲入赘，三枪轰出万元户》热度-7000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "虚拟网游",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "游戏入侵，从冒充原住民开始",
+            "book_id": 13735158,
+            "heat_change": -1000
+          }
+        ],
+        "summary": "「虚拟网游」《游戏入侵，从冒充原住民开始》热度-1000。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

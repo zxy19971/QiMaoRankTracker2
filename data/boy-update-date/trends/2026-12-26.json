@@ -1,0 +1,271 @@
+{
+  "date": "2026-12-26",
+  "board": "boy-update-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 0,
+    "dropped_count": 0,
+    "avg_heat": 0,
+    "total_heat": 18,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "东方玄幻",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "鸿蒙霸体诀",
+            "book_id": 1655407,
+            "rank_change": 3
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "开局自曝系统，家族助我娶妻成仙！",
+            "book_id": 12138936,
+            "rank_change": -2
+          },
+          {
+            "title": "吞天神体",
+            "book_id": 1880008,
+            "rank_change": -1
+          },
+          {
+            "title": "九脉被夺，我以魔种证无敌！",
+            "book_id": 9571465,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "鸿蒙霸体诀",
+            "book_id": 1655407,
+            "heat_change": 3
+          },
+          {
+            "title": "开局自曝系统，家族助我娶妻成仙！",
+            "book_id": 12138936,
+            "heat_change": -3
+          },
+          {
+            "title": "九脉被夺，我以魔种证无敌！",
+            "book_id": 9571465,
+            "heat_change": -2
+          }
+        ],
+        "summary": "「东方玄幻」《鸿蒙霸体诀》上升3位领涨；《开局自曝系统，家族助我娶妻成仙！》下滑2位；《鸿蒙霸体诀》热度+3。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "幻想修真",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "修仙从神秘小鼎开始",
+            "book_id": 1800823,
+            "rank_change": 2
+          },
+          {
+            "title": "众仙俯首",
+            "book_id": 1971590,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "乾坤造化诀",
+            "book_id": 12897039,
+            "heat_change": -4
+          },
+          {
+            "title": "修仙从神秘小鼎开始",
+            "book_id": 1800823,
+            "heat_change": 2
+          },
+          {
+            "title": "众仙俯首",
+            "book_id": 1971590,
+            "heat_change": -2
+          }
+        ],
+        "summary": "「幻想修真」《修仙从神秘小鼎开始》上升2位领涨；《乾坤造化诀》热度-4。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "架空历史",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "开局发配边疆，我杀敌爆经验，君临天下",
+            "book_id": 13719996,
+            "rank_change": 1
+          },
+          {
+            "title": "北地枭雄",
+            "book_id": 14057178,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "让你当个纨绔，你咋毒谋天下",
+            "book_id": 13400022,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "让你当个纨绔，你咋毒谋天下",
+            "book_id": 13400022,
+            "heat_change": 1
+          },
+          {
+            "title": "开局发配边疆，我杀敌爆经验，君临天下",
+            "book_id": 13719996,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「架空历史」《开局发配边疆，我杀敌爆经验，君临天下》上升1位领涨；《让你当个纨绔，你咋毒谋天下》下滑1位；《让你当个纨绔，你咋毒谋天下》热度+1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高手",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "美女总裁，请上车",
+            "book_id": 2091347,
+            "rank_change": -2
+          },
+          {
+            "title": "SSSSSSSSSSSSS级镇狱狂龙",
+            "book_id": 2038385,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "SSSSSSSSSSSSS级镇狱狂龙",
+            "book_id": 2038385,
+            "heat_change": 1
+          },
+          {
+            "title": "美女总裁，请上车",
+            "book_id": 2091347,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「都市高手」《美女总裁，请上车》下滑2位；《SSSSSSSSSSSSS级镇狱狂龙》热度+1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "商战职场",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "野性攀登",
+            "book_id": 13408218,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "野性攀登",
+            "book_id": 13408218,
+            "heat_change": -2
+          }
+        ],
+        "summary": "「商战职场」《野性攀登》上升1位领涨；《野性攀登》热度-2。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "奇门秘术",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "天黑请点灯",
+            "book_id": 1982358,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [],
+        "summary": "「奇门秘术」《天黑请点灯》下滑1位。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "恐怖灵异",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "恐怖复苏：离婚后，我不替她挡灾了",
+            "book_id": 12418653,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「恐怖灵异」《恐怖复苏：离婚后，我不替她挡灾了》热度-1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高武",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "高武严父，永远比儿子高五个境界",
+            "book_id": 12565608,
+            "heat_change": -5
+          }
+        ],
+        "summary": "「都市高武」《高武严父，永远比儿子高五个境界》热度-5。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

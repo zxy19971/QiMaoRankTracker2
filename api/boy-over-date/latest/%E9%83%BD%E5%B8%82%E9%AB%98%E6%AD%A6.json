@@ -8,32 +8,27 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "category": {
     "name": "都市高武",
     "major": "都市",
-    "count": 2,
-    "total_heat": 134000,
+    "count": 1,
+    "total_heat": 80000,
     "trend": {
       "new_count": 0,
-      "dropped_count": 0,
+      "dropped_count": 1,
       "new_books": [],
-      "dropped_books": [],
-      "top_risers": [],
-      "top_fallers": [],
-      "heat_leaders": [
-        {
-          "title": "小司机的美女总裁老婆",
-          "book_id": 2052700,
-          "heat_change": 2000
-        },
+      "dropped_books": [
         {
           "title": "我在都市修了个野仙",
           "book_id": 2078908,
-          "heat_change": -1000
+          "intro": "（新书：都市纯阳野仙，欢迎小伙伴们的支持）林子东遭女友背叛，侥幸得到修仙传承，他幻想中的修仙是小说中那般神挡杀神佛挡杀佛，逍遥世间，怎么到了自己这里全是美人关？"
         }
       ],
-      "summary": "「都市高武」《小司机的美女总裁老婆》热度+2000。",
+      "top_risers": [],
+      "top_fallers": [],
+      "heat_leaders": [],
+      "summary": "「都市高武」《我在都市修了个野仙》 掉出榜单。",
       "ai_source": "rule"
     },
     "books": [
@@ -60,38 +55,9 @@
         "latest_chapter": " 第962章  混成圣宫，仙福永享（大结局）",
         "updated_at": "2026-04-02 18:35:10",
         "rank_change": 0,
-        "heat_change": 2000,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
-        "stale_update": true,
-        "category": "都市高武"
-      },
-      {
-        "rank": 19,
-        "title": "我在都市修了个野仙",
-        "book_id": 2078908,
-        "url": "https://www.qimao.com/shuku/2078908/",
-        "author": "大温柔",
-        "author_url": "https://www.qimao.com/zuozhe/%E5%A4%A7%E6%B8%A9%E6%9F%94_14/",
-        "major": "都市",
-        "minor": "都市高武",
-        "major_id": 203,
-        "minor_id": 219,
-        "minor_url": "https://www.qimao.com/shuku/a-203-219-a-a-a-a-click-1/",
-        "status": "已完结",
-        "word_count_text": "309.56万字",
-        "word_count": 3095600,
-        "heat": 54000,
-        "platform_trend": "drop",
-        "badge": "",
-        "intro": "（新书：都市纯阳野仙，欢迎小伙伴们的支持）林子东遭女友背叛，侥幸得到修仙传承，他幻想中的修仙是小说中那般神挡杀神佛挡杀佛，逍遥世间，怎么到了自己这里全是美人关？",
-        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/907/2718192_360x480.jpg?time=1770139124",
-        "latest_chapter": " 第1491章  大婚（大结局）",
-        "updated_at": "2026-11-30 06:12:12",
-        "rank_change": 0,
-        "heat_change": -1000,
-        "is_new": false,
-        "boards_count": 1,
         "stale_update": true,
         "category": "都市高武"
       }

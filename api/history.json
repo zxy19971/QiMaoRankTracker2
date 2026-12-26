@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:10:48",
+  "generated_at": "2026-12-26T09:00:53",
   "days_retained": 90,
   "books": {
     "195958": {
@@ -7,24 +7,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/68/203050_360x480.jpg?time=1607394498",
       "author": "狐颜乱语",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-collect-date",
-          "r": 1,
-          "h": 0
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-date",
-          "r": 1,
-          "h": 1290000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-month",
-          "r": 1,
-          "h": 42544000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-collect-date",
@@ -1614,6 +1596,24 @@
           "b": "boy-hot-month",
           "r": 1,
           "h": 34505000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-collect-date",
+          "r": 1,
+          "h": 0
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-date",
+          "r": 1,
+          "h": 1154000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-month",
+          "r": 1,
+          "h": 34505000
         }
       ]
     },
@@ -1622,18 +1622,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/520/1558519_360x480.jpg?time=1719540912",
       "author": "修果",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-date",
-          "r": 2,
-          "h": 662000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-month",
-          "r": 2,
-          "h": 25531000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-hot-date",
@@ -3397,6 +3385,30 @@
           "b": "boy-over-month",
           "r": 1,
           "h": 13462000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-date",
+          "r": 4,
+          "h": 430000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-month",
+          "r": 4,
+          "h": 13462000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-date",
+          "r": 1,
+          "h": 430000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-month",
+          "r": 1,
+          "h": 13462000
         }
       ]
     },
@@ -3405,18 +3417,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/544/1631939_360x480.jpg?time=1747031009",
       "author": "红透半边天",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-date",
-          "r": 3,
-          "h": 646000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-month",
-          "r": 3,
-          "h": 22646000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-hot-date",
@@ -4478,6 +4478,18 @@
           "b": "boy-hot-month",
           "r": 2,
           "h": 20109000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-date",
+          "r": 2,
+          "h": 528000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-month",
+          "r": 2,
+          "h": 20109000
         }
       ]
     },
@@ -4486,24 +4498,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/625/1872928_360x480.jpg?time=1774947942",
       "author": "化十",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-date",
-          "r": 6,
-          "h": 408000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-month",
-          "r": 4,
-          "h": 16576000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-update-date",
-          "r": 7,
-          "h": 0
-        },
         {
           "d": "2026-09-27",
           "b": "boy-hot-date",
@@ -6099,6 +6093,24 @@
           "b": "boy-update-date",
           "r": 7,
           "h": 0
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-date",
+          "r": 7,
+          "h": 287000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-month",
+          "r": 8,
+          "h": 9784000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-update-date",
+          "r": 8,
+          "h": 1
         }
       ]
     },
@@ -6107,24 +6119,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/91/270336_1659697789_360x480.jpg",
       "author": "鱼初见",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-date",
-          "r": 4,
-          "h": 500000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-month",
-          "r": 5,
-          "h": 16265000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-update-date",
-          "r": 2,
-          "h": 0
-        },
         {
           "d": "2026-09-27",
           "b": "boy-hot-date",
@@ -7720,6 +7714,24 @@
           "b": "boy-update-date",
           "r": 14,
           "h": 0
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-date",
+          "r": 3,
+          "h": 522000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-month",
+          "r": 3,
+          "h": 14950000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-update-date",
+          "r": 11,
+          "h": 3
         }
       ]
     },
@@ -7728,30 +7740,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/479/1434782_360x480.jpg?time=1734080492",
       "author": "浮生一诺",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-collect-date",
-          "r": 18,
-          "h": 0
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-date",
-          "r": 5,
-          "h": 412000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-month",
-          "r": 6,
-          "h": 15505000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-update-date",
-          "r": 13,
-          "h": 0
-        },
         {
           "d": "2026-09-27",
           "b": "boy-collect-date",
@@ -9461,6 +9449,24 @@
           "b": "boy-hot-month",
           "r": 9,
           "h": 9274000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-collect-date",
+          "r": 18,
+          "h": 0
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-date",
+          "r": 13,
+          "h": 246000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-month",
+          "r": 9,
+          "h": 9274000
         }
       ]
     },
@@ -9469,30 +9475,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/74/219850_360x480.jpg?time=1638350404",
       "author": "化十",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-date",
-          "r": 8,
-          "h": 359000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-month",
-          "r": 8,
-          "h": 13623000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-over-date",
-          "r": 1,
-          "h": 359000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-over-month",
-          "r": 1,
-          "h": 13623000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-hot-date",
@@ -11616,6 +11598,30 @@
           "b": "boy-over-month",
           "r": 2,
           "h": 8564000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-date",
+          "r": 18,
+          "h": 218000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-month",
+          "r": 11,
+          "h": 8564000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-date",
+          "r": 4,
+          "h": 218000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-month",
+          "r": 2,
+          "h": 8564000
         }
       ]
     },
@@ -11624,18 +11630,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/756/2266924_360x480.jpg?time=1756372892",
       "author": "江湖如梦",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-date",
-          "r": 7,
-          "h": 405000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-month",
-          "r": 7,
-          "h": 13840000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-hot-date",
@@ -12021,18 +12015,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/773/2318640_360x480.jpg?time=1751479525",
       "author": "青岳",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-date",
-          "r": 11,
-          "h": 307000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-month",
-          "r": 9,
-          "h": 12665000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-hot-date",
@@ -12926,6 +12908,12 @@
           "b": "boy-hot-month",
           "r": 18,
           "h": 6421000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-month",
+          "r": 18,
+          "h": 6421000
         }
       ]
     },
@@ -12934,18 +12922,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/821/2462694_360x480.jpg?time=1755851848",
       "author": "推窗望岳",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-date",
-          "r": 9,
-          "h": 342000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-month",
-          "r": 10,
-          "h": 11939000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-hot-date",
@@ -14007,6 +13983,18 @@
           "b": "boy-hot-month",
           "r": 5,
           "h": 11022000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-date",
+          "r": 6,
+          "h": 335000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-month",
+          "r": 5,
+          "h": 11022000
         }
       ]
     },
@@ -14015,12 +14003,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3433/10297272_360x480.jpg?time=1774892715",
       "author": "张正经",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-month",
-          "r": 12,
-          "h": 9125000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-hot-month",
@@ -14058,18 +14040,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4156/12465015_360x480.jpg?time=1794881211",
       "author": "一嘟噜葡萄",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-date",
-          "r": 10,
-          "h": 319000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-month",
-          "r": 15,
-          "h": 8579000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-hot-date",
@@ -15131,6 +15101,18 @@
           "b": "boy-hot-month",
           "r": 7,
           "h": 10231000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-date",
+          "r": 10,
+          "h": 249000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-month",
+          "r": 7,
+          "h": 10231000
         }
       ]
     },
@@ -15139,18 +15121,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/895/2684970_360x480.jpg?time=1778644008",
       "author": "醉不致死",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-date",
-          "r": 12,
-          "h": 298000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-month",
-          "r": 13,
-          "h": 8932000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-hot-date",
@@ -16212,6 +16182,18 @@
           "b": "boy-hot-month",
           "r": 10,
           "h": 8569000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-date",
+          "r": 11,
+          "h": 249000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-month",
+          "r": 10,
+          "h": 8569000
         }
       ]
     },
@@ -16220,24 +16202,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/421/1260130_360x480.jpg?time=1685672538",
       "author": "我是愤怒",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-collect-date",
-          "r": 19,
-          "h": 0
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-date",
-          "r": 14,
-          "h": 267000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-month",
-          "r": 11,
-          "h": 9542000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-collect-date",
@@ -17827,6 +17791,24 @@
           "b": "boy-hot-month",
           "r": 15,
           "h": 7552000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-collect-date",
+          "r": 19,
+          "h": 0
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-date",
+          "r": 19,
+          "h": 208000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-month",
+          "r": 15,
+          "h": 7552000
         }
       ]
     },
@@ -17835,18 +17817,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/69/205225_360x480.jpg?time=1638355115",
       "author": "西装暴徒",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-date",
-          "r": 13,
-          "h": 272000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-month",
-          "r": 14,
-          "h": 8596000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-hot-date",
@@ -18713,12 +18683,6 @@
       "author": "大温柔",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "boy-hot-month",
-          "r": 20,
-          "h": 7246000
-        },
-        {
           "d": "2026-09-27",
           "b": "boy-hot-month",
           "r": 20,
@@ -19115,18 +19079,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/628/1882015_360x480.jpg?time=1734693389",
       "author": "木有金箍",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-date",
-          "r": 15,
-          "h": 259000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-month",
-          "r": 16,
-          "h": 8290000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-hot-date",
@@ -20188,6 +20140,18 @@
           "b": "boy-hot-month",
           "r": 12,
           "h": 7871000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-date",
+          "r": 15,
+          "h": 237000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-month",
+          "r": 12,
+          "h": 7871000
         }
       ]
     },
@@ -20196,24 +20160,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/91/272776_360x480.jpg?time=1689643974",
       "author": "屠刀成佛",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-date",
-          "r": 16,
-          "h": 246000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-month",
-          "r": 18,
-          "h": 7991000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-update-date",
-          "r": 1,
-          "h": 0
-        },
         {
           "d": "2026-09-27",
           "b": "boy-hot-date",
@@ -21797,6 +21743,24 @@
           "b": "boy-update-date",
           "r": 10,
           "h": 1
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-date",
+          "r": 12,
+          "h": 249000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-month",
+          "r": 14,
+          "h": 7591000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-update-date",
+          "r": 10,
+          "h": 0
         }
       ]
     },
@@ -21805,18 +21769,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/483/1446010_360x480.jpg?time=1720575032",
       "author": "惊蛰落月",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-date",
-          "r": 17,
-          "h": 244000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-month",
-          "r": 17,
-          "h": 8246000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-hot-date",
@@ -22698,6 +22650,12 @@
           "b": "boy-hot-month",
           "r": 19,
           "h": 6139000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-month",
+          "r": 19,
+          "h": 6139000
         }
       ]
     },
@@ -23317,6 +23275,18 @@
           "b": "boy-over-month",
           "r": 5,
           "h": 5276000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-date",
+          "r": 6,
+          "h": 163000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-month",
+          "r": 5,
+          "h": 5276000
         }
       ]
     },
@@ -23325,24 +23295,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4060/12179937_360x480.jpg?time=1779853760",
       "author": "因果逆转",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-date",
-          "r": 18,
-          "h": 237000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-month",
-          "r": 19,
-          "h": 7616000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-update-date",
-          "r": 11,
-          "h": 4
-        },
         {
           "d": "2026-09-27",
           "b": "boy-hot-date",
@@ -24261,6 +24213,12 @@
           "b": "boy-hot-date",
           "r": 18,
           "h": 212000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-date",
+          "r": 17,
+          "h": 224000
         }
       ]
     },
@@ -24754,6 +24712,24 @@
           "b": "boy-update-date",
           "r": 13,
           "h": 5
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-date",
+          "r": 16,
+          "h": 226000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-month",
+          "r": 16,
+          "h": 6574000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-update-date",
+          "r": 13,
+          "h": 0
         }
       ]
     },
@@ -25019,6 +24995,12 @@
           "b": "boy-over-month",
           "r": 19,
           "h": 2000000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-month",
+          "r": 19,
+          "h": 2000000
         }
       ]
     },
@@ -25027,18 +25009,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4216/12647139_360x480.jpg?time=1786559398",
       "author": "骑着蜗牛追奔驰",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-new-date",
-          "r": 1,
-          "h": 162000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-new-month",
-          "r": 4,
-          "h": 1700000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-new-date",
@@ -26004,6 +25974,18 @@
           "b": "boy-hot-month",
           "r": 6,
           "h": 10861000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-date",
+          "r": 9,
+          "h": 275000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-month",
+          "r": 6,
+          "h": 10861000
         }
       ]
     },
@@ -26012,18 +25994,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4086/12257385_360x480.jpg?time=1790582193",
       "author": "咸鱼老白",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-new-date",
-          "r": 4,
-          "h": 78000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-new-month",
-          "r": 1,
-          "h": 2990000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-new-date",
@@ -26091,18 +26061,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3334/9999144_360x480.jpg?time=1779872277",
       "author": "我在丛中笑",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-new-date",
-          "r": 6,
-          "h": 50000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-new-month",
-          "r": 3,
-          "h": 2339000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-new-date",
@@ -26256,12 +26214,6 @@
       "author": "南风拂玉竹",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "boy-new-month",
-          "r": 6,
-          "h": 814000
-        },
-        {
           "d": "2026-09-27",
           "b": "boy-new-month",
           "r": 6,
@@ -26298,18 +26250,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3945/11834034_360x480.jpg?time=1781155827",
       "author": "月出长安",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-new-date",
-          "r": 2,
-          "h": 103000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-new-month",
-          "r": 2,
-          "h": 2773000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-new-date",
@@ -26515,18 +26455,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/860/2577837_360x480.jpg?time=1756131016",
       "author": "最爱老板娘",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-over-date",
-          "r": 5,
-          "h": 141000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-over-month",
-          "r": 2,
-          "h": 6108000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-over-date",
@@ -27588,6 +27516,18 @@
           "b": "boy-over-month",
           "r": 9,
           "h": 3723000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-date",
+          "r": 10,
+          "h": 80000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-month",
+          "r": 9,
+          "h": 3723000
         }
       ]
     },
@@ -27596,18 +27536,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/72/213313_360x480.jpg?time=1638353317",
       "author": "吴大胆",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-over-date",
-          "r": 11,
-          "h": 82000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-over-month",
-          "r": 4,
-          "h": 4517000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-over-date",
@@ -28359,18 +28287,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/173/517384_360x480.jpg?time=1701050600",
       "author": "五杯咖啡",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-over-date",
-          "r": 6,
-          "h": 123000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-over-month",
-          "r": 6,
-          "h": 4087000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-over-date",
@@ -29360,6 +29276,12 @@
           "b": "boy-over-month",
           "r": 16,
           "h": 2213000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-month",
+          "r": 16,
+          "h": 2213000
         }
       ]
     },
@@ -29368,18 +29290,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/596/1786901_360x480.jpg?time=1741945783",
       "author": "橡皮泥",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-over-date",
-          "r": 4,
-          "h": 147000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-over-month",
-          "r": 5,
-          "h": 4392000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-over-date",
@@ -30441,6 +30351,18 @@
           "b": "boy-over-month",
           "r": 12,
           "h": 2738000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-date",
+          "r": 18,
+          "h": 57000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-month",
+          "r": 12,
+          "h": 2738000
         }
       ]
     },
@@ -30449,24 +30371,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/463/1386980_360x480.jpg?time=1697014079",
       "author": "梁山老鬼",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-collect-date",
-          "r": 7,
-          "h": 0
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-over-date",
-          "r": 8,
-          "h": 102000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-over-month",
-          "r": 7,
-          "h": 3772000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-collect-date",
@@ -32056,6 +31960,24 @@
           "b": "boy-over-month",
           "r": 13,
           "h": 2709000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-collect-date",
+          "r": 7,
+          "h": 0
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-date",
+          "r": 14,
+          "h": 70000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-month",
+          "r": 13,
+          "h": 2709000
         }
       ]
     },
@@ -32064,24 +31986,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/71/210523_360x480.jpg?time=1638353914",
       "author": "佛系和尚",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-collect-date",
-          "r": 6,
-          "h": 0
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-over-date",
-          "r": 15,
-          "h": 73000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-over-month",
-          "r": 8,
-          "h": 3530000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-collect-date",
@@ -33101,6 +33005,12 @@
           "b": "boy-collect-date",
           "r": 6,
           "h": 0
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-collect-date",
+          "r": 6,
+          "h": 0
         }
       ]
     },
@@ -33109,18 +33019,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/584/1750976_360x480.jpg?time=1724384957",
       "author": "宁峥",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-over-date",
-          "r": 13,
-          "h": 75000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-over-month",
-          "r": 10,
-          "h": 3038000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-over-date",
@@ -33603,12 +33501,6 @@
       "author": "笑红尘",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "boy-over-month",
-          "r": 11,
-          "h": 2914000
-        },
-        {
           "d": "2026-09-27",
           "b": "boy-over-month",
           "r": 11,
@@ -33645,18 +33537,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/472/1413115_360x480.jpg?time=1724380359",
       "author": "痞子老妖",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-over-date",
-          "r": 12,
-          "h": 78000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-over-month",
-          "r": 13,
-          "h": 2789000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-over-date",
@@ -34355,18 +34235,6 @@
       "author": "鱼生",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "boy-over-date",
-          "r": 17,
-          "h": 71000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-over-month",
-          "r": 12,
-          "h": 2843000
-        },
-        {
           "d": "2026-09-27",
           "b": "boy-over-date",
           "r": 12,
@@ -34763,24 +34631,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/69/204271_360x480.jpg?time=1638355449",
       "author": "罗樵森",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-collect-date",
-          "r": 2,
-          "h": 0
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-over-date",
-          "r": 16,
-          "h": 72000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-over-month",
-          "r": 16,
-          "h": 2605000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-collect-date",
@@ -36370,6 +36220,24 @@
           "b": "boy-over-month",
           "r": 18,
           "h": 2017000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-collect-date",
+          "r": 2,
+          "h": 0
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-date",
+          "r": 17,
+          "h": 59000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-month",
+          "r": 18,
+          "h": 2017000
         }
       ]
     },
@@ -36378,12 +36246,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/565/1694697_360x480.jpg?time=1720776044",
       "author": "夜泊秦淮",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-over-month",
-          "r": 14,
-          "h": 2686000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-over-month",
@@ -36421,24 +36283,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/77/230791_360x480.jpg?time=1638497797",
       "author": "我爱吃猫片",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-collect-date",
-          "r": 16,
-          "h": 0
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-over-date",
-          "r": 18,
-          "h": 70000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-over-month",
-          "r": 18,
-          "h": 2420000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-collect-date",
@@ -38016,6 +37860,24 @@
           "b": "boy-over-month",
           "r": 17,
           "h": 2208000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-collect-date",
+          "r": 15,
+          "h": 0
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-date",
+          "r": 20,
+          "h": 52000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-month",
+          "r": 17,
+          "h": 2208000
         }
       ]
     },
@@ -38073,12 +37935,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/68/201376_360x480.jpg?time=1602468941",
       "author": "佛系和尚",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-collect-date",
-          "r": 3,
-          "h": 0
-        },
         {
           "d": "2026-09-27",
           "b": "boy-collect-date",
@@ -38606,6 +38462,12 @@
           "b": "boy-collect-date",
           "r": 3,
           "h": 0
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-collect-date",
+          "r": 3,
+          "h": 0
         }
       ]
     },
@@ -38614,12 +38476,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/73/216931_360x480.jpg?time=1742968055",
       "author": "张龙虎",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-collect-date",
-          "r": 4,
-          "h": 0
-        },
         {
           "d": "2026-09-27",
           "b": "boy-collect-date",
@@ -39153,6 +39009,12 @@
           "b": "boy-collect-date",
           "r": 4,
           "h": 0
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-collect-date",
+          "r": 4,
+          "h": 0
         }
       ]
     },
@@ -39161,12 +39023,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/67/200220_360x480.jpg?time=1638409404",
       "author": "师小生",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-collect-date",
-          "r": 5,
-          "h": 0
-        },
         {
           "d": "2026-09-27",
           "b": "boy-collect-date",
@@ -39694,6 +39550,12 @@
           "b": "boy-collect-date",
           "r": 5,
           "h": 0
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-collect-date",
+          "r": 5,
+          "h": 0
         }
       ]
     },
@@ -39702,12 +39564,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/72/214936_360x480.jpg?time=1742968038",
       "author": "北川",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-collect-date",
-          "r": 8,
-          "h": 0
-        },
         {
           "d": "2026-09-27",
           "b": "boy-collect-date",
@@ -40277,6 +40133,12 @@
           "b": "boy-collect-date",
           "r": 8,
           "h": 0
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-collect-date",
+          "r": 8,
+          "h": 0
         }
       ]
     },
@@ -40285,12 +40147,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/67/200305_360x480.jpg?time=1638408457",
       "author": "淮阴小侯",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-collect-date",
-          "r": 9,
-          "h": 0
-        },
         {
           "d": "2026-09-27",
           "b": "boy-collect-date",
@@ -40815,6 +40671,12 @@
         },
         {
           "d": "2026-12-25",
+          "b": "boy-collect-date",
+          "r": 9,
+          "h": 0
+        },
+        {
+          "d": "2026-12-26",
           "b": "boy-collect-date",
           "r": 9,
           "h": 0
@@ -40827,12 +40689,6 @@
       "author": "必焱",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "boy-collect-date",
-          "r": 10,
-          "h": 0
-        },
-        {
           "d": "2026-09-27",
           "b": "boy-collect-date",
           "r": 10,
@@ -41356,6 +41212,12 @@
         },
         {
           "d": "2026-12-25",
+          "b": "boy-collect-date",
+          "r": 10,
+          "h": 0
+        },
+        {
+          "d": "2026-12-26",
           "b": "boy-collect-date",
           "r": 10,
           "h": 0
@@ -41368,12 +41230,6 @@
       "author": "我吃面包",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "boy-collect-date",
-          "r": 11,
-          "h": 0
-        },
-        {
           "d": "2026-09-27",
           "b": "boy-collect-date",
           "r": 11,
@@ -41897,6 +41753,12 @@
         },
         {
           "d": "2026-12-25",
+          "b": "boy-collect-date",
+          "r": 11,
+          "h": 0
+        },
+        {
+          "d": "2026-12-26",
           "b": "boy-collect-date",
           "r": 11,
           "h": 0
@@ -41909,12 +41771,6 @@
       "author": "黑白仙鹤",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "boy-collect-date",
-          "r": 12,
-          "h": 0
-        },
-        {
           "d": "2026-09-27",
           "b": "boy-collect-date",
           "r": 12,
@@ -42438,6 +42294,12 @@
         },
         {
           "d": "2026-12-25",
+          "b": "boy-collect-date",
+          "r": 12,
+          "h": 0
+        },
+        {
+          "d": "2026-12-26",
           "b": "boy-collect-date",
           "r": 12,
           "h": 0
@@ -42450,12 +42312,6 @@
       "author": "存叶",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "boy-collect-date",
-          "r": 13,
-          "h": 0
-        },
-        {
           "d": "2026-09-27",
           "b": "boy-collect-date",
           "r": 13,
@@ -42979,6 +42835,12 @@
         },
         {
           "d": "2026-12-25",
+          "b": "boy-collect-date",
+          "r": 13,
+          "h": 0
+        },
+        {
+          "d": "2026-12-26",
           "b": "boy-collect-date",
           "r": 13,
           "h": 0
@@ -42991,12 +42853,6 @@
       "author": "小骨",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "boy-collect-date",
-          "r": 14,
-          "h": 0
-        },
-        {
           "d": "2026-09-27",
           "b": "boy-collect-date",
           "r": 14,
@@ -43520,6 +43376,12 @@
         },
         {
           "d": "2026-12-25",
+          "b": "boy-collect-date",
+          "r": 14,
+          "h": 0
+        },
+        {
+          "d": "2026-12-26",
           "b": "boy-collect-date",
           "r": 14,
           "h": 0
@@ -43532,12 +43394,6 @@
       "author": "葡萄",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "boy-collect-date",
-          "r": 15,
-          "h": 0
-        },
-        {
           "d": "2026-09-27",
           "b": "boy-collect-date",
           "r": 15,
@@ -44061,6 +43917,12 @@
         },
         {
           "d": "2026-12-25",
+          "b": "boy-collect-date",
+          "r": 16,
+          "h": 0
+        },
+        {
+          "d": "2026-12-26",
           "b": "boy-collect-date",
           "r": 16,
           "h": 0
@@ -44073,12 +43935,6 @@
       "author": "九把火",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "boy-collect-date",
-          "r": 17,
-          "h": 0
-        },
-        {
           "d": "2026-09-27",
           "b": "boy-collect-date",
           "r": 17,
@@ -44602,6 +44458,12 @@
         },
         {
           "d": "2026-12-25",
+          "b": "boy-collect-date",
+          "r": 17,
+          "h": 0
+        },
+        {
+          "d": "2026-12-26",
           "b": "boy-collect-date",
           "r": 17,
           "h": 0
@@ -44614,12 +44476,6 @@
       "author": "小晨",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "boy-collect-date",
-          "r": 20,
-          "h": 0
-        },
-        {
           "d": "2026-09-27",
           "b": "boy-collect-date",
           "r": 20,
@@ -45146,6 +45002,12 @@
           "b": "boy-collect-date",
           "r": 20,
           "h": 0
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-collect-date",
+          "r": 20,
+          "h": 0
         }
       ]
     },
@@ -45154,12 +45016,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3966/11895729_360x480.jpg?time=1777558080",
       "author": "云飞乱",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-update-date",
-          "r": 5,
-          "h": 0
-        },
         {
           "d": "2026-09-27",
           "b": "boy-update-date",
@@ -46564,6 +46420,30 @@
           "b": "boy-over-month",
           "r": 3,
           "h": 7704000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-date",
+          "r": 14,
+          "h": 239000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-month",
+          "r": 13,
+          "h": 7704000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-date",
+          "r": 3,
+          "h": 239000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-month",
+          "r": 3,
+          "h": 7704000
         }
       ]
     },
@@ -46572,12 +46452,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3853/11556534_360x480.jpg?time=1783684018",
       "author": "茶巨",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-hot-date",
-          "r": 19,
-          "h": 214000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-hot-date",
@@ -46979,6 +46853,18 @@
           "b": "boy-over-month",
           "r": 8,
           "h": 4227000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-date",
+          "r": 13,
+          "h": 73000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-month",
+          "r": 8,
+          "h": 4227000
         }
       ]
     },
@@ -46987,12 +46873,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4071/12212670_360x480.jpg?time=1784795221",
       "author": "西山落尘",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-update-date",
-          "r": 3,
-          "h": 0
-        },
         {
           "d": "2026-09-27",
           "b": "boy-hot-date",
@@ -47755,6 +47635,12 @@
           "b": "boy-update-date",
           "r": 18,
           "h": 3
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-update-date",
+          "r": 17,
+          "h": 1
         }
       ]
     },
@@ -47763,12 +47649,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/654/1960135_360x480.jpg?time=1742464871",
       "author": "不太勇敢",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-update-date",
-          "r": 4,
-          "h": 0
-        },
         {
           "d": "2026-09-27",
           "b": "boy-update-date",
@@ -48302,6 +48182,12 @@
           "b": "boy-update-date",
           "r": 2,
           "h": 1
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-update-date",
+          "r": 2,
+          "h": 0
         }
       ]
     },
@@ -48310,12 +48196,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/755/2264332_360x480.jpg?time=1753271336",
       "author": "罗樵森",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-update-date",
-          "r": 10,
-          "h": 0
-        },
         {
           "d": "2026-09-27",
           "b": "boy-update-date",
@@ -48849,6 +48729,12 @@
           "b": "boy-update-date",
           "r": 11,
           "h": 1
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-update-date",
+          "r": 12,
+          "h": 1
         }
       ]
     },
@@ -48958,6 +48844,12 @@
           "b": "boy-update-date",
           "r": 6,
           "h": 0
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-update-date",
+          "r": 4,
+          "h": 2
         }
       ]
     },
@@ -48966,12 +48858,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4124/12371697_360x480.jpg?time=1781074679",
       "author": "杏雨书风",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-update-date",
-          "r": 12,
-          "h": 0
-        },
         {
           "d": "2026-09-27",
           "b": "boy-update-date",
@@ -49021,18 +48907,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/464/1391957_360x480.jpg?time=1734693379",
       "author": "一丝凉意",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-over-date",
-          "r": 2,
-          "h": 172000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-over-month",
-          "r": 15,
-          "h": 2686000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-over-date",
@@ -50094,6 +49968,18 @@
           "b": "boy-over-month",
           "r": 10,
           "h": 3330000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-date",
+          "r": 11,
+          "h": 73000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-month",
+          "r": 10,
+          "h": 3330000
         }
       ]
     },
@@ -50205,18 +50091,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/625/1873260_360x480.jpg?time=1733737290",
       "author": "云中觅",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-date",
-          "r": 1,
-          "h": 1610000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-month",
-          "r": 1,
-          "h": 76150000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-hot-date",
@@ -50930,6 +50804,18 @@
           "b": "girl-hot-month",
           "r": 1,
           "h": 48597000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-date",
+          "r": 1,
+          "h": 1764000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-month",
+          "r": 1,
+          "h": 48597000
         }
       ]
     },
@@ -50938,30 +50824,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/512/1534117_360x480.jpg?time=1778636506",
       "author": "安卿心",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-collect-date",
-          "r": 17,
-          "h": 0
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-date",
-          "r": 2,
-          "h": 795000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-month",
-          "r": 2,
-          "h": 28758000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-update-date",
-          "r": 4,
-          "h": 0
-        },
         {
           "d": "2026-09-27",
           "b": "girl-collect-date",
@@ -53067,6 +52929,30 @@
           "b": "girl-update-date",
           "r": 14,
           "h": 0
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-collect-date",
+          "r": 17,
+          "h": 0
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-date",
+          "r": 3,
+          "h": 640000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-month",
+          "r": 3,
+          "h": 19228000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-update-date",
+          "r": 14,
+          "h": 0
         }
       ]
     },
@@ -53075,30 +52961,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/82/245473_1648091517_360x480.jpg",
       "author": "明婳",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-collect-date",
-          "r": 4,
-          "h": 0
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-date",
-          "r": 3,
-          "h": 721000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-month",
-          "r": 3,
-          "h": 26231000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-update-date",
-          "r": 5,
-          "h": 2
-        },
         {
           "d": "2026-09-27",
           "b": "girl-collect-date",
@@ -55138,6 +55000,30 @@
           "b": "girl-update-date",
           "r": 5,
           "h": 0
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-collect-date",
+          "r": 4,
+          "h": 0
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-date",
+          "r": 2,
+          "h": 652000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-month",
+          "r": 2,
+          "h": 20372000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-update-date",
+          "r": 4,
+          "h": 1
         }
       ]
     },
@@ -55146,18 +55032,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/914/2740964_360x480.jpg?time=1761528709",
       "author": "琼玉",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-date",
-          "r": 4,
-          "h": 626000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-month",
-          "r": 4,
-          "h": 24038000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-hot-date",
@@ -56411,6 +56285,18 @@
           "b": "girl-hot-month",
           "r": 4,
           "h": 14598000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-date",
+          "r": 7,
+          "h": 341000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-month",
+          "r": 4,
+          "h": 14598000
         }
       ]
     },
@@ -56419,30 +56305,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/893/2676796_360x480.jpg?time=1760969446",
       "author": "锦锦不是妖",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-date",
-          "r": 9,
-          "h": 404000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-month",
-          "r": 5,
-          "h": 20911000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-over-date",
-          "r": 3,
-          "h": 404000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-over-month",
-          "r": 1,
-          "h": 20911000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-hot-date",
@@ -58563,6 +58425,30 @@
         },
         {
           "d": "2026-12-25",
+          "b": "girl-over-month",
+          "r": 3,
+          "h": 9094000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-date",
+          "r": 15,
+          "h": 224000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-month",
+          "r": 10,
+          "h": 9094000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-over-date",
+          "r": 2,
+          "h": 224000
+        },
+        {
+          "d": "2026-12-26",
           "b": "girl-over-month",
           "r": 3,
           "h": 9094000
@@ -58574,24 +58460,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/440/1319050_360x480.jpg?time=1706144634",
       "author": "白生米",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-date",
-          "r": 7,
-          "h": 415000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-month",
-          "r": 6,
-          "h": 14568000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-update-date",
-          "r": 6,
-          "h": 4
-        },
         {
           "d": "2026-09-27",
           "b": "girl-hot-date",
@@ -59809,6 +59677,18 @@
           "b": "girl-hot-month",
           "r": 7,
           "h": 10808000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-date",
+          "r": 6,
+          "h": 344000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-month",
+          "r": 7,
+          "h": 10808000
         }
       ]
     },
@@ -59817,18 +59697,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3302/9903723_360x480.jpg?time=1769476836",
       "author": "吟雾",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-date",
-          "r": 6,
-          "h": 438000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-month",
-          "r": 7,
-          "h": 14122000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-hot-date",
@@ -60796,18 +60664,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/856/2566014_360x480.jpg?time=1756189899",
       "author": "缓缓归",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-date",
-          "r": 12,
-          "h": 327000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-month",
-          "r": 8,
-          "h": 13050000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-hot-date",
@@ -61869,6 +61725,18 @@
           "b": "girl-hot-month",
           "r": 13,
           "h": 7284000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-date",
+          "r": 10,
+          "h": 276000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-month",
+          "r": 13,
+          "h": 7284000
         }
       ]
     },
@@ -61877,30 +61745,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/542/1624570_360x480.jpg?time=1717343578",
       "author": "秦安安",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-date",
-          "r": 8,
-          "h": 411000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-month",
-          "r": 9,
-          "h": 11733000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-over-date",
-          "r": 2,
-          "h": 411000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-over-month",
-          "r": 2,
-          "h": 11733000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-hot-date",
@@ -63976,6 +63820,24 @@
           "b": "girl-over-month",
           "r": 2,
           "h": 9143000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-month",
+          "r": 9,
+          "h": 9143000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-over-date",
+          "r": 6,
+          "h": 132000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-over-month",
+          "r": 2,
+          "h": 9143000
         }
       ]
     },
@@ -63984,30 +63846,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/888/2661763_360x480.jpg?time=1767668788",
       "author": "严以妃",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-date",
-          "r": 16,
-          "h": 277000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-month",
-          "r": 11,
-          "h": 11266000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-over-date",
-          "r": 4,
-          "h": 277000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-over-month",
-          "r": 3,
-          "h": 11266000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-hot-date",
@@ -65327,6 +65165,18 @@
           "b": "girl-over-month",
           "r": 16,
           "h": 2849000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-over-date",
+          "r": 20,
+          "h": 60000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-over-month",
+          "r": 16,
+          "h": 2849000
         }
       ]
     },
@@ -65335,12 +65185,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3176/9527521_360x480.jpg?time=1770861857",
       "author": "一世从欢",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-month",
-          "r": 10,
-          "h": 11516000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-hot-month",
@@ -65360,30 +65204,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/801/2400937_360x480.jpg?time=1753811344",
       "author": "三十嘉",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-date",
-          "r": 19,
-          "h": 216000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-month",
-          "r": 14,
-          "h": 10015000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-over-date",
-          "r": 6,
-          "h": 216000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-over-month",
-          "r": 5,
-          "h": 10015000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-hot-date",
@@ -66703,6 +66523,18 @@
           "b": "girl-over-month",
           "r": 12,
           "h": 3433000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-over-date",
+          "r": 11,
+          "h": 86000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-over-month",
+          "r": 12,
+          "h": 3433000
         }
       ]
     },
@@ -66711,24 +66543,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/545/1634043_360x480.jpg?time=1758178885",
       "author": "蓝九九",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-date",
-          "r": 11,
-          "h": 327000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-month",
-          "r": 13,
-          "h": 10520000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-update-date",
-          "r": 8,
-          "h": 0
-        },
         {
           "d": "2026-09-27",
           "b": "girl-hot-date",
@@ -68270,6 +68084,24 @@
           "b": "girl-update-date",
           "r": 2,
           "h": 0
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-date",
+          "r": 12,
+          "h": 237000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-month",
+          "r": 12,
+          "h": 8162000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-update-date",
+          "r": 2,
+          "h": 0
         }
       ]
     },
@@ -68278,24 +68110,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3458/10373634_360x480.jpg?time=1778484086",
       "author": "墨墨卿卿",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-date",
-          "r": 14,
-          "h": 286000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-month",
-          "r": 16,
-          "h": 9339000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-update-date",
-          "r": 17,
-          "h": 1
-        },
         {
           "d": "2026-09-27",
           "b": "girl-hot-date",
@@ -69873,6 +69687,24 @@
           "b": "girl-update-date",
           "r": 7,
           "h": 0
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-date",
+          "r": 17,
+          "h": 191000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-month",
+          "r": 15,
+          "h": 6506000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-update-date",
+          "r": 8,
+          "h": 1
         }
       ]
     },
@@ -69881,30 +69713,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/888/2661154_360x480.jpg?time=1761644493",
       "author": "随山月",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-date",
-          "r": 17,
-          "h": 272000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-month",
-          "r": 15,
-          "h": 9871000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-over-date",
-          "r": 5,
-          "h": 272000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-over-month",
-          "r": 6,
-          "h": 9871000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-hot-date",
@@ -71992,6 +71800,30 @@
           "b": "girl-over-month",
           "r": 5,
           "h": 5393000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-date",
+          "r": 20,
+          "h": 157000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-month",
+          "r": 18,
+          "h": 5393000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-over-date",
+          "r": 4,
+          "h": 157000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-over-month",
+          "r": 5,
+          "h": 5393000
         }
       ]
     },
@@ -72001,36 +71833,6 @@
       "author": "柠檬小丸子",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "girl-hot-date",
-          "r": 5,
-          "h": 464000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-month",
-          "r": 12,
-          "h": 10667000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-over-date",
-          "r": 1,
-          "h": 464000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-over-month",
-          "r": 4,
-          "h": 10667000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-update-date",
-          "r": 13,
-          "h": 1
-        },
-        {
           "d": "2026-09-27",
           "b": "girl-hot-date",
           "r": 6,
@@ -74150,6 +73952,30 @@
         },
         {
           "d": "2026-12-25",
+          "b": "girl-over-month",
+          "r": 1,
+          "h": 9821000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-date",
+          "r": 11,
+          "h": 273000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-month",
+          "r": 8,
+          "h": 9821000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-over-date",
+          "r": 1,
+          "h": 273000
+        },
+        {
+          "d": "2026-12-26",
           "b": "girl-over-month",
           "r": 1,
           "h": 9821000
@@ -74832,6 +74658,18 @@
           "b": "girl-over-month",
           "r": 9,
           "h": 4378000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-over-date",
+          "r": 16,
+          "h": 73000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-over-month",
+          "r": 9,
+          "h": 4378000
         }
       ]
     },
@@ -74840,12 +74678,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3888/11663199_360x480.jpg?time=1778126471",
       "author": "秋仪",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-date",
-          "r": 10,
-          "h": 381000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-hot-date",
@@ -75256,18 +75088,6 @@
       "author": "玖笑1",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "girl-hot-month",
-          "r": 17,
-          "h": 7764000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-update-date",
-          "r": 15,
-          "h": 1
-        },
-        {
           "d": "2026-09-27",
           "b": "girl-hot-month",
           "r": 17,
@@ -75310,30 +75130,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/410/1229482_360x480.jpg?time=1683772413",
       "author": "骑着猫的小鱼干",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-collect-date",
-          "r": 16,
-          "h": 0
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-month",
-          "r": 20,
-          "h": 7438000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-over-date",
-          "r": 12,
-          "h": 114000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-over-month",
-          "r": 8,
-          "h": 7438000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-collect-date",
@@ -76953,6 +76749,24 @@
           "b": "girl-over-month",
           "r": 15,
           "h": 2871000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-collect-date",
+          "r": 16,
+          "h": 0
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-over-date",
+          "r": 17,
+          "h": 73000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-over-month",
+          "r": 15,
+          "h": 2871000
         }
       ]
     },
@@ -76961,12 +76775,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4089/12264417_360x480.jpg?time=1782701378",
       "author": "如鱼",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-update-date",
-          "r": 1,
-          "h": 0
-        },
         {
           "d": "2026-09-27",
           "b": "girl-update-date",
@@ -78064,6 +77872,18 @@
           "b": "girl-update-date",
           "r": 13,
           "h": 1
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-month",
+          "r": 16,
+          "h": 5726000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-update-date",
+          "r": 5,
+          "h": 8
         }
       ]
     },
@@ -78072,12 +77892,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3833/11498553_360x480.jpg?time=1781168473",
       "author": "我是宝宝",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-date",
-          "r": 18,
-          "h": 252000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-hot-date",
@@ -78354,6 +78168,12 @@
           "b": "girl-over-date",
           "r": 17,
           "h": 68000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-over-date",
+          "r": 18,
+          "h": 72000
         }
       ]
     },
@@ -78362,12 +78182,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4065/12193602_360x480.jpg?time=1788935232",
       "author": "安鲤",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-new-month",
-          "r": 2,
-          "h": 1404000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-new-month",
@@ -78405,12 +78219,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4096/12285861_360x480.jpg?time=1780476323",
       "author": "月影千帆",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-update-date",
-          "r": 12,
-          "h": 1
-        },
         {
           "d": "2026-09-27",
           "b": "girl-update-date",
@@ -78835,12 +78643,6 @@
       "author": "橘灯照岁",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "girl-new-month",
-          "r": 3,
-          "h": 909000
-        },
-        {
           "d": "2026-09-27",
           "b": "girl-new-month",
           "r": 3,
@@ -79050,6 +78852,12 @@
           "b": "girl-hot-date",
           "r": 5,
           "h": 354000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-date",
+          "r": 5,
+          "h": 355000
         }
       ]
     },
@@ -79107,12 +78915,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4045/12134931_360x480.jpg?time=1780556689",
       "author": "团子大王",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-update-date",
-          "r": 10,
-          "h": 1
-        },
         {
           "d": "2026-09-27",
           "b": "girl-update-date",
@@ -79175,12 +78977,6 @@
       "author": "燃北",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "girl-new-month",
-          "r": 4,
-          "h": 671000
-        },
-        {
           "d": "2026-09-27",
           "b": "girl-new-month",
           "r": 4,
@@ -79199,24 +78995,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/73/216077_360x480.jpg?time=1638352861",
       "author": "喵喵大人",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-collect-date",
-          "r": 2,
-          "h": 0
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-over-date",
-          "r": 8,
-          "h": 164000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-over-month",
-          "r": 9,
-          "h": 7339000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-collect-date",
@@ -80824,6 +80602,24 @@
           "b": "girl-over-month",
           "r": 11,
           "h": 3662000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-collect-date",
+          "r": 2,
+          "h": 0
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-over-date",
+          "r": 10,
+          "h": 87000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-over-month",
+          "r": 11,
+          "h": 3662000
         }
       ]
     },
@@ -80832,24 +80628,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/772/2315755_360x480.jpg?time=1768286147",
       "author": "苏不迟",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-month",
-          "r": 19,
-          "h": 7558000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-over-date",
-          "r": 9,
-          "h": 152000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-over-month",
-          "r": 7,
-          "h": 7558000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-hot-month",
@@ -81947,6 +81725,18 @@
           "b": "girl-over-month",
           "r": 7,
           "h": 4702000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-over-date",
+          "r": 7,
+          "h": 113000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-over-month",
+          "r": 7,
+          "h": 4702000
         }
       ]
     },
@@ -81955,18 +81745,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/754/2260672_360x480.jpg?time=1745544770",
       "author": "白木木",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-over-date",
-          "r": 18,
-          "h": 84000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-over-month",
-          "r": 12,
-          "h": 5202000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-over-date",
@@ -82238,18 +82016,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/92/275615_1659923211_360x480.jpg",
       "author": "相思一顾",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-over-date",
-          "r": 7,
-          "h": 175000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-over-month",
-          "r": 10,
-          "h": 6170000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-over-date",
@@ -83509,6 +83275,18 @@
           "b": "girl-over-month",
           "r": 6,
           "h": 4859000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-over-date",
+          "r": 5,
+          "h": 151000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-over-month",
+          "r": 6,
+          "h": 4859000
         }
       ]
     },
@@ -83517,18 +83295,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/504/1510567_360x480.jpg?time=1728714692",
       "author": "十二妖",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-over-date",
-          "r": 14,
-          "h": 93000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-over-month",
-          "r": 11,
-          "h": 5723000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-over-date",
@@ -84590,6 +84356,18 @@
           "b": "girl-over-month",
           "r": 18,
           "h": 2521000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-over-date",
+          "r": 15,
+          "h": 74000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-over-month",
+          "r": 18,
+          "h": 2521000
         }
       ]
     },
@@ -84598,18 +84376,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/861/2580857_360x480.jpg?time=1779267111",
       "author": "街灯读我",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-over-date",
-          "r": 15,
-          "h": 86000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-over-month",
-          "r": 15,
-          "h": 4635000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-over-date",
@@ -85236,12 +85002,6 @@
       "author": "瑰夏",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "girl-over-month",
-          "r": 14,
-          "h": 4652000
-        },
-        {
           "d": "2026-09-27",
           "b": "girl-over-month",
           "r": 14,
@@ -85278,18 +85038,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/748/2242515_360x480.jpg?time=1778636494",
       "author": "北派无尽夏",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-over-date",
-          "r": 16,
-          "h": 86000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-over-month",
-          "r": 13,
-          "h": 4966000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-over-date",
@@ -85949,6 +85697,12 @@
           "b": "girl-over-date",
           "r": 19,
           "h": 64000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-over-date",
+          "r": 19,
+          "h": 63000
         }
       ]
     },
@@ -85957,12 +85711,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/550/1649331_360x480.jpg?time=1717642444",
       "author": "绘绘",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-over-month",
-          "r": 18,
-          "h": 3968000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-over-month",
@@ -86000,18 +85748,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3345/10034568_360x480.jpg?time=1776046465",
       "author": "再寻再寻",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-over-date",
-          "r": 11,
-          "h": 118000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-over-month",
-          "r": 17,
-          "h": 4311000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-over-date",
@@ -86950,12 +86686,6 @@
       "author": "三颗小石头",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "girl-over-month",
-          "r": 16,
-          "h": 4565000
-        },
-        {
           "d": "2026-09-27",
           "b": "girl-over-month",
           "r": 16,
@@ -87615,6 +87345,12 @@
           "b": "girl-over-month",
           "r": 20,
           "h": 2153000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-over-month",
+          "r": 20,
+          "h": 2153000
         }
       ]
     },
@@ -87623,12 +87359,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/675/2022677_360x480.jpg?time=1744704209",
       "author": "观云涧",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-over-month",
-          "r": 19,
-          "h": 3757000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-over-month",
@@ -87666,12 +87396,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/595/1784376_360x480.jpg?time=1726332415",
       "author": "福宝贝",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-over-month",
-          "r": 20,
-          "h": 3437000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-over-month",
@@ -88023,12 +87747,6 @@
       "author": "姑苏小七",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "girl-collect-date",
-          "r": 1,
-          "h": 0
-        },
-        {
           "d": "2026-09-27",
           "b": "girl-collect-date",
           "r": 1,
@@ -88552,6 +88270,12 @@
         },
         {
           "d": "2026-12-25",
+          "b": "girl-collect-date",
+          "r": 1,
+          "h": 0
+        },
+        {
+          "d": "2026-12-26",
           "b": "girl-collect-date",
           "r": 1,
           "h": 0
@@ -88564,12 +88288,6 @@
       "author": "白七诺",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "girl-collect-date",
-          "r": 3,
-          "h": 0
-        },
-        {
           "d": "2026-09-27",
           "b": "girl-collect-date",
           "r": 3,
@@ -89093,6 +88811,12 @@
         },
         {
           "d": "2026-12-25",
+          "b": "girl-collect-date",
+          "r": 3,
+          "h": 0
+        },
+        {
+          "d": "2026-12-26",
           "b": "girl-collect-date",
           "r": 3,
           "h": 0
@@ -89105,12 +88829,6 @@
       "author": "竹子不哭",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "girl-collect-date",
-          "r": 5,
-          "h": 0
-        },
-        {
           "d": "2026-09-27",
           "b": "girl-collect-date",
           "r": 5,
@@ -89634,6 +89352,12 @@
         },
         {
           "d": "2026-12-25",
+          "b": "girl-collect-date",
+          "r": 6,
+          "h": 0
+        },
+        {
+          "d": "2026-12-26",
           "b": "girl-collect-date",
           "r": 6,
           "h": 0
@@ -89646,12 +89370,6 @@
       "author": "浮生三千",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "girl-collect-date",
-          "r": 6,
-          "h": 0
-        },
-        {
           "d": "2026-09-27",
           "b": "girl-collect-date",
           "r": 6,
@@ -90175,6 +89893,12 @@
         },
         {
           "d": "2026-12-25",
+          "b": "girl-collect-date",
+          "r": 5,
+          "h": 0
+        },
+        {
+          "d": "2026-12-26",
           "b": "girl-collect-date",
           "r": 5,
           "h": 0
@@ -90187,12 +89911,6 @@
       "author": "白木木",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "girl-collect-date",
-          "r": 7,
-          "h": 0
-        },
-        {
           "d": "2026-09-27",
           "b": "girl-collect-date",
           "r": 7,
@@ -90716,6 +90434,12 @@
         },
         {
           "d": "2026-12-25",
+          "b": "girl-collect-date",
+          "r": 7,
+          "h": 0
+        },
+        {
+          "d": "2026-12-26",
           "b": "girl-collect-date",
           "r": 7,
           "h": 0
@@ -90728,12 +90452,6 @@
       "author": "恋简",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "girl-collect-date",
-          "r": 8,
-          "h": 0
-        },
-        {
           "d": "2026-09-27",
           "b": "girl-collect-date",
           "r": 8,
@@ -91257,6 +90975,12 @@
         },
         {
           "d": "2026-12-25",
+          "b": "girl-collect-date",
+          "r": 8,
+          "h": 0
+        },
+        {
+          "d": "2026-12-26",
           "b": "girl-collect-date",
           "r": 8,
           "h": 0
@@ -91269,12 +90993,6 @@
       "author": "垂耳兔",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "girl-collect-date",
-          "r": 9,
-          "h": 0
-        },
-        {
           "d": "2026-09-27",
           "b": "girl-collect-date",
           "r": 9,
@@ -91798,6 +91516,12 @@
         },
         {
           "d": "2026-12-25",
+          "b": "girl-collect-date",
+          "r": 9,
+          "h": 0
+        },
+        {
+          "d": "2026-12-26",
           "b": "girl-collect-date",
           "r": 9,
           "h": 0
@@ -91810,12 +91534,6 @@
       "author": "锦一",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "girl-collect-date",
-          "r": 10,
-          "h": 0
-        },
-        {
           "d": "2026-09-27",
           "b": "girl-collect-date",
           "r": 10,
@@ -92339,6 +92057,12 @@
         },
         {
           "d": "2026-12-25",
+          "b": "girl-collect-date",
+          "r": 10,
+          "h": 0
+        },
+        {
+          "d": "2026-12-26",
           "b": "girl-collect-date",
           "r": 10,
           "h": 0
@@ -92351,12 +92075,6 @@
       "author": "尘沐沐",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "girl-collect-date",
-          "r": 11,
-          "h": 0
-        },
-        {
           "d": "2026-09-27",
           "b": "girl-collect-date",
           "r": 11,
@@ -92880,6 +92598,12 @@
         },
         {
           "d": "2026-12-25",
+          "b": "girl-collect-date",
+          "r": 11,
+          "h": 0
+        },
+        {
+          "d": "2026-12-26",
           "b": "girl-collect-date",
           "r": 11,
           "h": 0
@@ -92892,12 +92616,6 @@
       "author": "一碧榶榶",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "girl-collect-date",
-          "r": 12,
-          "h": 0
-        },
-        {
           "d": "2026-09-27",
           "b": "girl-collect-date",
           "r": 12,
@@ -93421,6 +93139,12 @@
         },
         {
           "d": "2026-12-25",
+          "b": "girl-collect-date",
+          "r": 12,
+          "h": 0
+        },
+        {
+          "d": "2026-12-26",
           "b": "girl-collect-date",
           "r": 12,
           "h": 0
@@ -93433,12 +93157,6 @@
       "author": "奶油胖芙",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "girl-collect-date",
-          "r": 13,
-          "h": 0
-        },
-        {
           "d": "2026-09-27",
           "b": "girl-collect-date",
           "r": 13,
@@ -93962,6 +93680,12 @@
         },
         {
           "d": "2026-12-25",
+          "b": "girl-collect-date",
+          "r": 13,
+          "h": 0
+        },
+        {
+          "d": "2026-12-26",
           "b": "girl-collect-date",
           "r": 13,
           "h": 0
@@ -93974,12 +93698,6 @@
       "author": "棠花落",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "girl-collect-date",
-          "r": 14,
-          "h": 0
-        },
-        {
           "d": "2026-09-27",
           "b": "girl-collect-date",
           "r": 14,
@@ -94503,6 +94221,12 @@
         },
         {
           "d": "2026-12-25",
+          "b": "girl-collect-date",
+          "r": 14,
+          "h": 0
+        },
+        {
+          "d": "2026-12-26",
           "b": "girl-collect-date",
           "r": 14,
           "h": 0
@@ -94515,12 +94239,6 @@
       "author": "杨酒七",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "girl-collect-date",
-          "r": 15,
-          "h": 0
-        },
-        {
           "d": "2026-09-27",
           "b": "girl-collect-date",
           "r": 15,
@@ -95044,6 +94762,12 @@
         },
         {
           "d": "2026-12-25",
+          "b": "girl-collect-date",
+          "r": 15,
+          "h": 0
+        },
+        {
+          "d": "2026-12-26",
           "b": "girl-collect-date",
           "r": 15,
           "h": 0
@@ -95056,12 +94780,6 @@
       "author": "江墨甜",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "girl-collect-date",
-          "r": 18,
-          "h": 0
-        },
-        {
           "d": "2026-09-27",
           "b": "girl-collect-date",
           "r": 18,
@@ -95585,6 +95303,12 @@
         },
         {
           "d": "2026-12-25",
+          "b": "girl-collect-date",
+          "r": 18,
+          "h": 0
+        },
+        {
+          "d": "2026-12-26",
           "b": "girl-collect-date",
           "r": 18,
           "h": 0
@@ -95597,12 +95321,6 @@
       "author": "灰夫人",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "girl-collect-date",
-          "r": 19,
-          "h": 0
-        },
-        {
           "d": "2026-09-27",
           "b": "girl-collect-date",
           "r": 19,
@@ -96126,6 +95844,12 @@
         },
         {
           "d": "2026-12-25",
+          "b": "girl-collect-date",
+          "r": 19,
+          "h": 0
+        },
+        {
+          "d": "2026-12-26",
           "b": "girl-collect-date",
           "r": 19,
           "h": 0
@@ -96138,12 +95862,6 @@
       "author": "言夕",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "girl-collect-date",
-          "r": 20,
-          "h": 0
-        },
-        {
           "d": "2026-09-27",
           "b": "girl-collect-date",
           "r": 20,
@@ -96667,6 +96385,12 @@
         },
         {
           "d": "2026-12-25",
+          "b": "girl-collect-date",
+          "r": 20,
+          "h": 0
+        },
+        {
+          "d": "2026-12-26",
           "b": "girl-collect-date",
           "r": 20,
           "h": 0
@@ -96854,49 +96578,11 @@
         }
       ]
     },
-    "10374897": {
-      "title": "皇妃来自地府，百鬼退散",
-      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3459/10374897_360x480.jpg?time=1774336606",
-      "author": "月漠",
-      "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-update-date",
-          "r": 18,
-          "h": 2
-        }
-      ]
-    },
-    "11512461": {
-      "title": "一枕春深",
-      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3838/11512461_360x480.jpg?time=1776072488",
-      "author": "晨露嫣然",
-      "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-over-date",
-          "r": 19,
-          "h": 83000
-        }
-      ]
-    },
     "11820759": {
       "title": "家有玄妻，百邪不侵！",
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3941/11820759_360x480.jpg?time=1786607714",
       "author": "雪落听风",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-date",
-          "r": 15,
-          "h": 279000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-update-date",
-          "r": 11,
-          "h": 5
-        },
         {
           "d": "2026-09-27",
           "b": "girl-hot-date",
@@ -98046,18 +97732,6 @@
       "author": "我吃饱饱",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "girl-hot-date",
-          "r": 20,
-          "h": 210000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-month",
-          "r": 18,
-          "h": 7755000
-        },
-        {
           "d": "2026-09-27",
           "b": "girl-hot-date",
           "r": 19,
@@ -99142,6 +98816,18 @@
           "b": "girl-hot-month",
           "r": 19,
           "h": 5332000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-date",
+          "r": 18,
+          "h": 169000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-month",
+          "r": 19,
+          "h": 5332000
         }
       ]
     },
@@ -99150,18 +98836,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4219/12655653_360x480.jpg?time=1782883299",
       "author": "喵晓柒",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-new-date",
-          "r": 2,
-          "h": 88000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-new-month",
-          "r": 1,
-          "h": 1691000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-new-date",
@@ -99319,18 +98993,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4151/12452187_360x480.jpg?time=1786160083",
       "author": "我没偷懒",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-new-date",
-          "r": 7,
-          "h": 43000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-new-month",
-          "r": 5,
-          "h": 1355000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-new-date",
@@ -99582,6 +99244,12 @@
           "b": "boy-hot-date",
           "r": 7,
           "h": 297000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-date",
+          "r": 8,
+          "h": 285000
         }
       ]
     },
@@ -99590,12 +99258,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/863/2586173_360x480.jpg?time=1755230413",
       "author": "神笔马丁爷",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-over-month",
-          "r": 20,
-          "h": 2299000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-over-month",
@@ -99633,12 +99295,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/916/2747768_360x480.jpg?time=1790776185",
       "author": "白首不相离",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-update-date",
-          "r": 20,
-          "h": 0
-        },
         {
           "d": "2026-09-27",
           "b": "boy-update-date",
@@ -100088,6 +99744,12 @@
           "b": "boy-update-date",
           "r": 12,
           "h": 1
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-update-date",
+          "r": 14,
+          "h": 2
         }
       ]
     },
@@ -100181,12 +99843,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3892/11674809_360x480.jpg?time=1775701161",
       "author": "水山",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-update-date",
-          "r": 6,
-          "h": 0
-        },
         {
           "d": "2026-09-27",
           "b": "boy-update-date",
@@ -100654,19 +100310,12 @@
           "b": "boy-update-date",
           "r": 9,
           "h": 0
-        }
-      ]
-    },
-    "1858964": {
-      "title": "叛出家族后，转身投靠魔族女帝",
-      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/583/1748340_360x480.jpg?time=1725936663",
-      "author": "锦言公举",
-      "points": [
+        },
         {
-          "d": "2026-09-26",
-          "b": "boy-over-date",
-          "r": 14,
-          "h": 74000
+          "d": "2026-12-26",
+          "b": "boy-update-date",
+          "r": 9,
+          "h": 0
         }
       ]
     },
@@ -100675,12 +100324,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4055/12164829_360x480.jpg?time=1788204513",
       "author": "塞壬想吃鱼",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-new-month",
-          "r": 9,
-          "h": 579000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-new-month",
@@ -100700,12 +100343,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4036/12107619_360x480.jpg?time=1789371229",
       "author": "一亩草",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-new-date",
-          "r": 15,
-          "h": 27000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-new-date",
@@ -101751,6 +101388,12 @@
           "b": "boy-over-month",
           "r": 14,
           "h": 2449000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-month",
+          "r": 14,
+          "h": 2449000
         }
       ]
     },
@@ -101759,12 +101402,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/475/1424722_360x480.jpg?time=1700531982",
       "author": "毛团儿",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-over-date",
-          "r": 20,
-          "h": 79000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-over-date",
@@ -102194,18 +101831,6 @@
       "author": "唐十雾",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "girl-new-date",
-          "r": 14,
-          "h": 27000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-new-month",
-          "r": 10,
-          "h": 505000
-        },
-        {
           "d": "2026-09-27",
           "b": "girl-new-date",
           "r": 18,
@@ -102236,18 +101861,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3475/10423605_360x480.jpg?time=1788431642",
       "author": "香菜达达",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-new-date",
-          "r": 5,
-          "h": 63000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-new-month",
-          "r": 5,
-          "h": 669000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-new-date",
@@ -102454,12 +102067,6 @@
       "author": "赚钱买大屋",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "girl-new-month",
-          "r": 6,
-          "h": 605000
-        },
-        {
           "d": "2026-09-27",
           "b": "girl-new-month",
           "r": 6,
@@ -102478,18 +102085,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4152/12454263_360x480.jpg?time=1782271753",
       "author": "星语月谈",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-new-date",
-          "r": 10,
-          "h": 36000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-new-month",
-          "r": 11,
-          "h": 401000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-new-date",
@@ -102605,24 +102200,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4265/12792057_360x480.jpg?time=1784770379",
       "author": "桃三月",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-hot-date",
-          "r": 13,
-          "h": 289000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-new-date",
-          "r": 1,
-          "h": 289000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-new-month",
-          "r": 7,
-          "h": 594000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-hot-date",
@@ -103984,6 +103561,18 @@
           "b": "girl-hot-month",
           "r": 6,
           "h": 12301000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-date",
+          "r": 9,
+          "h": 294000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-month",
+          "r": 6,
+          "h": 12301000
         }
       ]
     },
@@ -104177,6 +103766,12 @@
           "b": "girl-update-date",
           "r": 11,
           "h": 4
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-update-date",
+          "r": 13,
+          "h": 2
         }
       ]
     },
@@ -104922,6 +104517,12 @@
           "b": "boy-hot-month",
           "r": 17,
           "h": 6515000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-month",
+          "r": 17,
+          "h": 6515000
         }
       ]
     },
@@ -104930,18 +104531,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4160/12479613_360x480.jpg?time=1781661204",
       "author": "明明酥",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-new-date",
-          "r": 8,
-          "h": 48000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-new-month",
-          "r": 8,
-          "h": 589000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-new-date",
@@ -105172,12 +104761,6 @@
       "author": "布偶",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "boy-new-month",
-          "r": 9,
-          "h": 433000
-        },
-        {
           "d": "2026-09-27",
           "b": "boy-new-month",
           "r": 9,
@@ -105269,12 +104852,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4034/12101058_360x480.jpg?time=1779707333",
       "author": "灼夏夏",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-new-month",
-          "r": 14,
-          "h": 385000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-new-month",
@@ -105431,6 +105008,12 @@
           "b": "boy-over-date",
           "r": 15,
           "h": 67000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-date",
+          "r": 19,
+          "h": 57000
         }
       ]
     },
@@ -105439,12 +105022,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/883/2646049_360x480.jpg?time=1778656188",
       "author": "巍巍青山",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-over-month",
-          "r": 9,
-          "h": 3415000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-over-month",
@@ -105849,18 +105426,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4215/12644022_360x480.jpg?time=1785777374",
       "author": "空酒瓶",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-new-date",
-          "r": 3,
-          "h": 84000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-new-month",
-          "r": 16,
-          "h": 362000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-new-date",
@@ -106366,18 +105931,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4110/12328977_360x480.jpg?time=1782836388",
       "author": "少尹",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-new-date",
-          "r": 17,
-          "h": 22000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-new-month",
-          "r": 19,
-          "h": 296000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-new-date",
@@ -106910,18 +106463,6 @@
       "author": "弄潮",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "boy-new-date",
-          "r": 9,
-          "h": 28000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-new-month",
-          "r": 13,
-          "h": 308000
-        },
-        {
           "d": "2026-09-27",
           "b": "boy-new-date",
           "r": 12,
@@ -107054,12 +106595,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/746/2237791_360x480.jpg?time=1747831667",
       "author": "笨笨的大笨龙",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-update-date",
-          "r": 8,
-          "h": 0
-        },
         {
           "d": "2026-09-27",
           "b": "boy-update-date",
@@ -107319,12 +106854,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/844/2530155_360x480.jpg?time=1758768998",
       "author": "封情老衲",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-update-date",
-          "r": 15,
-          "h": 2
-        },
         {
           "d": "2026-09-27",
           "b": "boy-update-date",
@@ -107858,6 +107387,12 @@
           "b": "boy-update-date",
           "r": 4,
           "h": 0
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-update-date",
+          "r": 5,
+          "h": 1
         }
       ]
     },
@@ -108063,6 +107598,12 @@
           "b": "girl-hot-date",
           "r": 14,
           "h": 230000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-date",
+          "r": 16,
+          "h": 205000
         }
       ]
     },
@@ -108071,24 +107612,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4267/12800205_360x480.jpg?time=1791941812",
       "author": "七似月",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-new-date",
-          "r": 4,
-          "h": 69000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-new-month",
-          "r": 12,
-          "h": 400000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-update-date",
-          "r": 3,
-          "h": 1
-        },
         {
           "d": "2026-09-27",
           "b": "girl-new-date",
@@ -108705,6 +108228,12 @@
           "d": "2026-12-25",
           "b": "girl-update-date",
           "r": 18,
+          "h": 1
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-update-date",
+          "r": 19,
           "h": 1
         }
       ]
@@ -109428,6 +108957,18 @@
           "b": "girl-hot-month",
           "r": 11,
           "h": 8791000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-date",
+          "r": 14,
+          "h": 232000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-month",
+          "r": 11,
+          "h": 8791000
         }
       ]
     },
@@ -109436,12 +108977,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4198/12593919_360x480.jpg?time=1782926794",
       "author": "鸿雁在云",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-update-date",
-          "r": 2,
-          "h": 1
-        },
         {
           "d": "2026-09-27",
           "b": "girl-update-date",
@@ -109648,12 +109183,6 @@
       "author": "幺三四",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "boy-new-date",
-          "r": 10,
-          "h": 27000
-        },
-        {
           "d": "2026-09-27",
           "b": "boy-new-date",
           "r": 10,
@@ -109769,12 +109298,6 @@
       "author": "青草老师",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "boy-new-date",
-          "r": 8,
-          "h": 33000
-        },
-        {
           "d": "2026-09-27",
           "b": "boy-new-date",
           "r": 8,
@@ -109889,18 +109412,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/928/2783540_360x480.jpg?time=1778655622",
       "author": "橙年岁月",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-over-date",
-          "r": 3,
-          "h": 150000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-over-month",
-          "r": 3,
-          "h": 5764000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-over-date",
@@ -110215,24 +109726,6 @@
       "author": "翰霖",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "girl-new-date",
-          "r": 20,
-          "h": 20000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-new-month",
-          "r": 17,
-          "h": 351000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-update-date",
-          "r": 7,
-          "h": 2
-        },
-        {
           "d": "2026-09-27",
           "b": "girl-new-month",
           "r": 17,
@@ -110324,12 +109817,6 @@
       "author": "下水道蚊子",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "boy-new-month",
-          "r": 18,
-          "h": 228000
-        },
-        {
           "d": "2026-09-27",
           "b": "boy-new-month",
           "r": 18,
@@ -110420,12 +109907,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4195/12583887_360x480.jpg?time=1789293329",
       "author": "木昭宁",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-new-date",
-          "r": 12,
-          "h": 33000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-new-date",
@@ -111097,6 +110578,12 @@
           "b": "girl-update-date",
           "r": 6,
           "h": 0
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-update-date",
+          "r": 7,
+          "h": 1
         }
       ]
     },
@@ -111105,12 +110592,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/822/2463092_360x480.jpg?time=1761124724",
       "author": "吃猫的鱼仔",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-over-date",
-          "r": 9,
-          "h": 94000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-over-date",
@@ -111935,18 +111416,6 @@
       "author": "无用一书生",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "boy-new-date",
-          "r": 17,
-          "h": 22000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "boy-new-month",
-          "r": 8,
-          "h": 437000
-        },
-        {
           "d": "2026-09-27",
           "b": "boy-new-month",
           "r": 8,
@@ -111995,12 +111464,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/876/2627518_360x480.jpg?time=1787649238",
       "author": "贪睡的虫儿",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-over-date",
-          "r": 7,
-          "h": 115000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-over-date",
@@ -112592,12 +112055,6 @@
       "author": "妙笔如梦来",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "boy-new-month",
-          "r": 12,
-          "h": 333000
-        },
-        {
           "d": "2026-09-27",
           "b": "boy-new-month",
           "r": 12,
@@ -112689,12 +112146,6 @@
       "author": "雨落狂流",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "boy-new-month",
-          "r": 7,
-          "h": 445000
-        },
-        {
           "d": "2026-09-27",
           "b": "boy-new-month",
           "r": 7,
@@ -112713,12 +112164,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4262/12784170_360x480.jpg?time=1788848958",
       "author": "池木",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-new-date",
-          "r": 6,
-          "h": 62000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-new-date",
@@ -113177,12 +112622,6 @@
       "author": "牛奶有点多",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "boy-new-date",
-          "r": 5,
-          "h": 65000
-        },
-        {
           "d": "2026-09-27",
           "b": "boy-new-date",
           "r": 5,
@@ -113429,12 +112868,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4311/12931542_360x480.jpg?time=1786008904",
       "author": "言龙",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-update-date",
-          "r": 14,
-          "h": 0
-        },
         {
           "d": "2026-09-27",
           "b": "boy-new-date",
@@ -113859,12 +113292,6 @@
       "author": "冉阿冉",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "girl-over-date",
-          "r": 13,
-          "h": 110000
-        },
-        {
           "d": "2026-09-27",
           "b": "girl-over-date",
           "r": 11,
@@ -114214,12 +113641,6 @@
       "author": "晨弈",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "boy-over-date",
-          "r": 19,
-          "h": 69000
-        },
-        {
           "d": "2026-09-27",
           "b": "boy-over-date",
           "r": 16,
@@ -114462,12 +113883,6 @@
       "author": "雪迦",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "girl-over-date",
-          "r": 17,
-          "h": 86000
-        },
-        {
           "d": "2026-09-27",
           "b": "girl-over-date",
           "r": 14,
@@ -114655,12 +114070,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4325/12972600_360x480.jpg?time=1785411921",
       "author": "七日一夜",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-new-date",
-          "r": 13,
-          "h": 26000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-new-date",
@@ -114927,12 +114336,6 @@
       "author": "米尼魂淡君",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "boy-new-month",
-          "r": 10,
-          "h": 346000
-        },
-        {
           "d": "2026-09-27",
           "b": "boy-new-month",
           "r": 10,
@@ -114969,12 +114372,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4199/12594795_360x480.jpg?time=1782381371",
       "author": "离原",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-new-month",
-          "r": 11,
-          "h": 339000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-new-date",
@@ -115229,12 +114626,6 @@
       "author": "菌菇汤拌饭",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "boy-over-month",
-          "r": 19,
-          "h": 2416000
-        },
-        {
           "d": "2026-09-27",
           "b": "boy-over-month",
           "r": 19,
@@ -115271,12 +114662,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4192/12573738_360x480.jpg?time=1782403831",
       "author": "老式冻梨",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-new-month",
-          "r": 13,
-          "h": 393000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-new-month",
@@ -115657,12 +115042,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4300/12897039_360x480.jpg?time=1785867415",
       "author": "凌慕雨",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-new-date",
-          "r": 11,
-          "h": 26000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-new-date",
@@ -116166,6 +115545,12 @@
           "b": "boy-update-date",
           "r": 15,
           "h": 4
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-update-date",
+          "r": 15,
+          "h": 0
         }
       ]
     },
@@ -116174,12 +115559,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/923/2766005_360x480.jpg?time=1762537689",
       "author": "大知咸咸",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-over-month",
-          "r": 17,
-          "h": 2602000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-over-date",
@@ -116523,12 +115902,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/859/2575713_360x480.jpg?time=1778641204",
       "author": "只是小脑虎",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-over-date",
-          "r": 10,
-          "h": 87000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-over-date",
@@ -117540,12 +116913,6 @@
       "author": "娮小夕",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "girl-over-date",
-          "r": 10,
-          "h": 152000
-        },
-        {
           "d": "2026-09-27",
           "b": "girl-over-date",
           "r": 10,
@@ -117673,18 +117040,6 @@
       "author": "钱饱饱",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "girl-new-date",
-          "r": 9,
-          "h": 38000
-        },
-        {
-          "d": "2026-09-26",
-          "b": "girl-new-month",
-          "r": 18,
-          "h": 319000
-        },
-        {
           "d": "2026-09-27",
           "b": "girl-new-date",
           "r": 11,
@@ -117805,12 +117160,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4260/12779493_360x480.jpg?time=1784102642",
       "author": "平安吖",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-new-date",
-          "r": 12,
-          "h": 26000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-new-date",
@@ -117944,12 +117293,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3916/11745600_360x480.jpg?time=1776230673",
       "author": "情义相许",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-update-date",
-          "r": 16,
-          "h": 0
-        },
         {
           "d": "2026-09-27",
           "b": "boy-update-date",
@@ -118408,12 +117751,6 @@
       "author": "楠楠呀",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "girl-new-date",
-          "r": 16,
-          "h": 23000
-        },
-        {
           "d": "2026-09-29",
           "b": "girl-new-month",
           "r": 17,
@@ -118492,12 +117829,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4108/12321330_360x480.jpg?time=1785999133",
       "author": "雨过阳光",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-new-date",
-          "r": 13,
-          "h": 30000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-new-date",
@@ -118611,6 +117942,12 @@
           "b": "girl-over-date",
           "r": 15,
           "h": 75000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-over-date",
+          "r": 14,
+          "h": 77000
         }
       ]
     },
@@ -118619,12 +117956,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4140/12418653_360x480.jpg?time=1781768562",
       "author": "东城芹菜",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-new-date",
-          "r": 3,
-          "h": 91000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-new-date",
@@ -119104,6 +118435,12 @@
           "b": "boy-update-date",
           "r": 3,
           "h": 1
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-update-date",
+          "r": 3,
+          "h": 0
         }
       ]
     },
@@ -119112,12 +118449,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4068/12203571_360x480.jpg?time=1786072844",
       "author": "风的形状",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-new-month",
-          "r": 14,
-          "h": 301000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-new-month",
@@ -119712,6 +119043,12 @@
           "b": "girl-update-date",
           "r": 4,
           "h": 1
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-update-date",
+          "r": 6,
+          "h": 2
         }
       ]
     },
@@ -119720,12 +119057,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/530/1587732_360x480.jpg?time=1747145161",
       "author": "炒方便面",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-update-date",
-          "r": 9,
-          "h": 0
-        },
         {
           "d": "2026-09-27",
           "b": "boy-update-date",
@@ -119884,12 +119215,6 @@
       "author": "栖延",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "boy-update-date",
-          "r": 19,
-          "h": 1
-        },
-        {
           "d": "2026-09-27",
           "b": "boy-update-date",
           "r": 18,
@@ -119932,12 +119257,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4194/12581412_360x480.jpg?time=1790499755",
       "author": "年年有鱼",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-update-date",
-          "r": 16,
-          "h": 7
-        },
         {
           "d": "2026-09-27",
           "b": "girl-update-date",
@@ -120000,12 +119319,6 @@
       "author": "我必须火",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "boy-hot-date",
-          "r": 20,
-          "h": 211000
-        },
-        {
           "d": "2026-09-28",
           "b": "boy-hot-date",
           "r": 20,
@@ -120036,12 +119349,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4299/12896292_360x480.jpg?time=1789378440",
       "author": "不吃鱼肉",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-new-date",
-          "r": 14,
-          "h": 25000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-new-date",
@@ -120506,12 +119813,6 @@
       "author": "一起抓水母",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "boy-new-date",
-          "r": 15,
-          "h": 24000
-        },
-        {
           "d": "2026-09-27",
           "b": "boy-new-date",
           "r": 18,
@@ -120584,12 +119885,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4250/12749622_360x480.jpg?time=1783665949",
       "author": "求求你让我爆吧",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-new-month",
-          "r": 15,
-          "h": 249000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-new-month",
@@ -120964,12 +120259,6 @@
       "author": "甜甜的果冻",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "boy-new-month",
-          "r": 16,
-          "h": 239000
-        },
-        {
           "d": "2026-09-27",
           "b": "boy-new-month",
           "r": 16,
@@ -121006,12 +120295,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4293/12878790_360x480.jpg?time=1784871732",
       "author": "善良的大灰狼",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-update-date",
-          "r": 17,
-          "h": 2
-        },
         {
           "d": "2026-09-27",
           "b": "boy-update-date",
@@ -121378,6 +120661,12 @@
           "b": "boy-over-date",
           "r": 12,
           "h": 73000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-date",
+          "r": 12,
+          "h": 73000
         }
       ]
     },
@@ -121386,12 +120675,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4268/12802161_360x480.jpg?time=1784460596",
       "author": "乔木鸭",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-new-date",
-          "r": 11,
-          "h": 34000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-new-date",
@@ -121628,12 +120911,6 @@
       "author": "一碧榶榶",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "girl-new-month",
-          "r": 15,
-          "h": 377000
-        },
-        {
           "d": "2026-09-27",
           "b": "girl-new-month",
           "r": 15,
@@ -121670,12 +120947,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4428/13281888_360x480.jpg?time=1788240267",
       "author": "猪菲猫",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-update-date",
-          "r": 9,
-          "h": 0
-        },
         {
           "d": "2026-09-27",
           "b": "girl-update-date",
@@ -121773,12 +121044,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4337/13008696_360x480.jpg?time=1785739600",
       "author": "文字画家",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-new-date",
-          "r": 16,
-          "h": 24000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-new-date",
@@ -122435,12 +121700,6 @@
       "author": "风水本尊",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "boy-new-date",
-          "r": 19,
-          "h": 21000
-        },
-        {
           "d": "2026-09-27",
           "b": "boy-new-date",
           "r": 19,
@@ -122454,30 +121713,11 @@
         }
       ]
     },
-    "1799410": {
-      "title": "九龙吞天诀",
-      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/504/1511953_360x480.jpg?time=1706766415",
-      "author": "太古",
-      "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-over-date",
-          "r": 20,
-          "h": 64000
-        }
-      ]
-    },
     "12658929": {
       "title": "悍妇穿边关，一手烂牌打出王炸",
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4220/12658929_360x480.jpg?time=1790648938",
       "author": "狐狸爱吃素",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-new-date",
-          "r": 7,
-          "h": 49000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-new-date",
@@ -122930,12 +122170,6 @@
       "author": "天下龟一",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "boy-new-date",
-          "r": 18,
-          "h": 22000
-        },
-        {
           "d": "2026-09-28",
           "b": "boy-new-date",
           "r": 17,
@@ -123081,12 +122315,6 @@
       "author": "肉肉爱吃肉肉",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "boy-new-month",
-          "r": 17,
-          "h": 234000
-        },
-        {
           "d": "2026-09-27",
           "b": "boy-new-month",
           "r": 17,
@@ -123123,12 +122351,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4292/12873456_360x480.jpg?time=1784706958",
       "author": "胖奇",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-new-month",
-          "r": 19,
-          "h": 218000
-        },
         {
           "d": "2026-09-27",
           "b": "boy-new-month",
@@ -123221,12 +122443,6 @@
       "author": "一码归一码",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "boy-new-month",
-          "r": 20,
-          "h": 211000
-        },
-        {
           "d": "2026-09-27",
           "b": "boy-new-month",
           "r": 20,
@@ -123245,12 +122461,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4240/12718566_360x480.jpg?time=1789657564",
       "author": "曼林儿",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-new-date",
-          "r": 18,
-          "h": 20000
-        },
         {
           "d": "2026-09-27",
           "b": "girl-new-date",
@@ -124108,6 +123318,12 @@
           "b": "girl-hot-month",
           "r": 17,
           "h": 5453000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-month",
+          "r": 17,
+          "h": 5453000
         }
       ]
     },
@@ -124166,12 +123382,6 @@
       "author": "顾小刀",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "girl-new-month",
-          "r": 20,
-          "h": 294000
-        },
-        {
           "d": "2026-09-27",
           "b": "girl-new-month",
           "r": 20,
@@ -124208,12 +123418,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4291/12871662_360x480.jpg?time=1785473995",
       "author": "南棠",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-update-date",
-          "r": 14,
-          "h": 1
-        },
         {
           "d": "2026-09-27",
           "b": "girl-update-date",
@@ -124264,12 +123468,6 @@
       "author": "轻渡尘舟",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "boy-new-date",
-          "r": 20,
-          "h": 19000
-        },
-        {
           "d": "2026-09-29",
           "b": "boy-new-date",
           "r": 19,
@@ -124288,12 +123486,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3384/10149744_360x480.jpg?time=1781328040",
       "author": "柳白飞",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "boy-update-date",
-          "r": 18,
-          "h": 16
-        },
         {
           "d": "2026-09-27",
           "b": "boy-update-date",
@@ -124326,12 +123518,6 @@
       "author": "不止诗酒",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "girl-new-date",
-          "r": 19,
-          "h": 20000
-        },
-        {
           "d": "2026-09-27",
           "b": "girl-new-date",
           "r": 20,
@@ -124351,12 +123537,6 @@
       "author": "晏清清",
       "points": [
         {
-          "d": "2026-09-26",
-          "b": "girl-update-date",
-          "r": 19,
-          "h": 2
-        },
-        {
           "d": "2026-09-27",
           "b": "girl-update-date",
           "r": 20,
@@ -124375,12 +123555,6 @@
       "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4267/12800163_360x480.jpg?time=1784514032",
       "author": "财神爷独生女",
       "points": [
-        {
-          "d": "2026-09-26",
-          "b": "girl-update-date",
-          "r": 20,
-          "h": 6
-        },
         {
           "d": "2026-09-27",
           "b": "girl-update-date",
@@ -127526,6 +126700,18 @@
           "b": "girl-over-month",
           "r": 19,
           "h": 2324000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-over-date",
+          "r": 13,
+          "h": 78000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-over-month",
+          "r": 19,
+          "h": 2324000
         }
       ]
     },
@@ -129331,6 +128517,18 @@
           "b": "girl-hot-month",
           "r": 5,
           "h": 14441000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-date",
+          "r": 4,
+          "h": 406000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-month",
+          "r": 5,
+          "h": 14441000
         }
       ]
     },
@@ -130044,6 +129242,12 @@
           "b": "boy-update-date",
           "r": 19,
           "h": 3
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-update-date",
+          "r": 20,
+          "h": 1
         }
       ]
     },
@@ -134321,6 +133525,12 @@
           "b": "boy-update-date",
           "r": 20,
           "h": 3
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-update-date",
+          "r": 19,
+          "h": 1
         }
       ]
     },
@@ -137668,6 +136878,18 @@
           "b": "girl-hot-month",
           "r": 20,
           "h": 5092000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-date",
+          "r": 13,
+          "h": 236000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-month",
+          "r": 20,
+          "h": 5092000
         }
       ]
     },
@@ -138602,6 +137824,18 @@
         },
         {
           "d": "2026-12-25",
+          "b": "girl-over-month",
+          "r": 8,
+          "h": 4599000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-over-date",
+          "r": 9,
+          "h": 97000
+        },
+        {
+          "d": "2026-12-26",
           "b": "girl-over-month",
           "r": 8,
           "h": 4599000
@@ -147097,6 +146331,18 @@
           "b": "girl-new-month",
           "r": 1,
           "h": 3371000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-new-date",
+          "r": 7,
+          "h": 62000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-new-month",
+          "r": 1,
+          "h": 3371000
         }
       ]
     },
@@ -148321,6 +147567,24 @@
           "b": "boy-over-month",
           "r": 6,
           "h": 5220000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-date",
+          "r": 5,
+          "h": 398000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-date",
+          "r": 2,
+          "h": 398000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-month",
+          "r": 6,
+          "h": 5220000
         }
       ]
     },
@@ -149514,6 +148778,12 @@
           "b": "boy-update-date",
           "r": 5,
           "h": 0
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-update-date",
+          "r": 6,
+          "h": 1
         }
       ]
     },
@@ -150591,6 +149861,12 @@
           "b": "boy-new-month",
           "r": 6,
           "h": 304000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-new-month",
+          "r": 6,
+          "h": 304000
         }
       ]
     },
@@ -150952,6 +150228,12 @@
           "b": "girl-over-month",
           "r": 13,
           "h": 3225000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-over-month",
+          "r": 13,
+          "h": 3225000
         }
       ]
     },
@@ -151306,6 +150588,12 @@
         },
         {
           "d": "2026-12-25",
+          "b": "girl-new-month",
+          "r": 9,
+          "h": 476000
+        },
+        {
+          "d": "2026-12-26",
           "b": "girl-new-month",
           "r": 9,
           "h": 476000
@@ -151779,6 +151067,12 @@
         },
         {
           "d": "2026-12-25",
+          "b": "boy-new-month",
+          "r": 10,
+          "h": 186000
+        },
+        {
+          "d": "2026-12-26",
           "b": "boy-new-month",
           "r": 10,
           "h": 186000
@@ -152539,6 +151833,30 @@
         },
         {
           "d": "2026-12-25",
+          "b": "girl-over-month",
+          "r": 4,
+          "h": 7047000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-date",
+          "r": 19,
+          "h": 166000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-month",
+          "r": 14,
+          "h": 7047000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-over-date",
+          "r": 3,
+          "h": 166000
+        },
+        {
+          "d": "2026-12-26",
           "b": "girl-over-month",
           "r": 4,
           "h": 7047000
@@ -153469,6 +152787,12 @@
           "b": "boy-new-month",
           "r": 4,
           "h": 424000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-new-month",
+          "r": 4,
+          "h": 424000
         }
       ]
     },
@@ -154299,6 +153623,24 @@
           "b": "boy-over-month",
           "r": 4,
           "h": 6109000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-month",
+          "r": 20,
+          "h": 6109000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-date",
+          "r": 5,
+          "h": 173000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-month",
+          "r": 4,
+          "h": 6109000
         }
       ]
     },
@@ -154918,6 +154260,18 @@
           "b": "boy-over-month",
           "r": 11,
           "h": 2899000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-date",
+          "r": 9,
+          "h": 83000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-month",
+          "r": 11,
+          "h": 2899000
         }
       ]
     },
@@ -155153,6 +154507,18 @@
           "b": "girl-over-month",
           "r": 10,
           "h": 4060000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-over-date",
+          "r": 8,
+          "h": 111000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-over-month",
+          "r": 10,
+          "h": 4060000
         }
       ]
     },
@@ -155385,6 +154751,18 @@
         },
         {
           "d": "2026-12-25",
+          "b": "girl-new-month",
+          "r": 8,
+          "h": 486000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-new-date",
+          "r": 19,
+          "h": 24000
+        },
+        {
+          "d": "2026-12-26",
           "b": "girl-new-month",
           "r": 8,
           "h": 486000
@@ -156141,6 +155519,12 @@
           "b": "girl-update-date",
           "r": 19,
           "h": 3
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-update-date",
+          "r": 20,
+          "h": 8
         }
       ]
     },
@@ -156518,6 +155902,18 @@
         },
         {
           "d": "2026-12-25",
+          "b": "boy-new-month",
+          "r": 8,
+          "h": 253000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-new-date",
+          "r": 12,
+          "h": 30000
+        },
+        {
+          "d": "2026-12-26",
           "b": "boy-new-month",
           "r": 8,
           "h": 253000
@@ -157436,6 +156832,18 @@
           "b": "girl-new-month",
           "r": 3,
           "h": 844000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-new-date",
+          "r": 8,
+          "h": 51000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-new-month",
+          "r": 3,
+          "h": 844000
         }
       ]
     },
@@ -158025,6 +157433,18 @@
         },
         {
           "d": "2026-12-25",
+          "b": "boy-new-month",
+          "r": 5,
+          "h": 363000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-new-date",
+          "r": 14,
+          "h": 24000
+        },
+        {
+          "d": "2026-12-26",
           "b": "boy-new-month",
           "r": 5,
           "h": 363000
@@ -158909,6 +158329,18 @@
         },
         {
           "d": "2026-12-25",
+          "b": "girl-new-month",
+          "r": 2,
+          "h": 2295000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-new-date",
+          "r": 4,
+          "h": 76000
+        },
+        {
+          "d": "2026-12-26",
           "b": "girl-new-month",
           "r": 2,
           "h": 2295000
@@ -160881,6 +160313,12 @@
           "b": "boy-new-month",
           "r": 11,
           "h": 181000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-new-month",
+          "r": 11,
+          "h": 181000
         }
       ]
     },
@@ -161216,6 +160654,12 @@
         },
         {
           "d": "2026-12-25",
+          "b": "boy-new-month",
+          "r": 16,
+          "h": 146000
+        },
+        {
+          "d": "2026-12-26",
           "b": "boy-new-month",
           "r": 16,
           "h": 146000
@@ -161750,6 +161194,12 @@
           "b": "girl-new-month",
           "r": 5,
           "h": 533000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-new-month",
+          "r": 5,
+          "h": 533000
         }
       ]
     },
@@ -162156,6 +161606,18 @@
         },
         {
           "d": "2026-12-25",
+          "b": "girl-new-month",
+          "r": 14,
+          "h": 365000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-new-date",
+          "r": 10,
+          "h": 43000
+        },
+        {
+          "d": "2026-12-26",
           "b": "girl-new-month",
           "r": 14,
           "h": 365000
@@ -162877,6 +162339,18 @@
           "b": "boy-new-month",
           "r": 1,
           "h": 822000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-new-date",
+          "r": 3,
+          "h": 129000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-new-month",
+          "r": 1,
+          "h": 822000
         }
       ]
     },
@@ -162983,6 +162457,12 @@
         },
         {
           "d": "2026-12-25",
+          "b": "boy-new-month",
+          "r": 17,
+          "h": 145000
+        },
+        {
+          "d": "2026-12-26",
           "b": "boy-new-month",
           "r": 17,
           "h": 145000
@@ -163723,6 +163203,18 @@
           "b": "boy-new-month",
           "r": 3,
           "h": 446000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-new-date",
+          "r": 8,
+          "h": 36000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-new-month",
+          "r": 3,
+          "h": 446000
         }
       ]
     },
@@ -164459,6 +163951,12 @@
           "b": "boy-new-month",
           "r": 9,
           "h": 245000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-new-month",
+          "r": 9,
+          "h": 245000
         }
       ]
     },
@@ -164626,6 +164124,12 @@
         },
         {
           "d": "2026-12-25",
+          "b": "boy-new-month",
+          "r": 15,
+          "h": 159000
+        },
+        {
+          "d": "2026-12-26",
           "b": "boy-new-month",
           "r": 15,
           "h": 159000
@@ -165211,6 +164715,18 @@
         },
         {
           "d": "2026-12-25",
+          "b": "girl-new-month",
+          "r": 7,
+          "h": 487000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-new-date",
+          "r": 11,
+          "h": 42000
+        },
+        {
+          "d": "2026-12-26",
           "b": "girl-new-month",
           "r": 7,
           "h": 487000
@@ -165938,6 +165454,24 @@
           "b": "girl-new-month",
           "r": 4,
           "h": 579000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-hot-date",
+          "r": 8,
+          "h": 324000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-new-date",
+          "r": 1,
+          "h": 324000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-new-month",
+          "r": 4,
+          "h": 579000
         }
       ]
     },
@@ -166308,6 +165842,12 @@
         },
         {
           "d": "2026-12-25",
+          "b": "girl-over-month",
+          "r": 17,
+          "h": 2733000
+        },
+        {
+          "d": "2026-12-26",
           "b": "girl-over-month",
           "r": 17,
           "h": 2733000
@@ -166913,6 +166453,18 @@
           "b": "boy-new-month",
           "r": 7,
           "h": 289000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-new-date",
+          "r": 7,
+          "h": 39000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-new-month",
+          "r": 7,
+          "h": 289000
         }
       ]
     },
@@ -167468,6 +167020,18 @@
           "b": "boy-new-month",
           "r": 2,
           "h": 569000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-new-date",
+          "r": 2,
+          "h": 137000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-new-month",
+          "r": 2,
+          "h": 569000
         }
       ]
     },
@@ -167926,6 +167490,18 @@
           "b": "girl-new-month",
           "r": 10,
           "h": 474000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-new-date",
+          "r": 5,
+          "h": 74000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-new-month",
+          "r": 10,
+          "h": 474000
         }
       ]
     },
@@ -168179,6 +167755,18 @@
           "b": "boy-new-month",
           "r": 13,
           "h": 162000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-new-date",
+          "r": 5,
+          "h": 52000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-new-month",
+          "r": 13,
+          "h": 162000
         }
       ]
     },
@@ -168255,6 +167843,12 @@
         },
         {
           "d": "2026-12-25",
+          "b": "boy-new-month",
+          "r": 14,
+          "h": 160000
+        },
+        {
+          "d": "2026-12-26",
           "b": "boy-new-month",
           "r": 14,
           "h": 160000
@@ -168840,6 +168434,24 @@
           "b": "boy-new-month",
           "r": 18,
           "h": 143000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-hot-date",
+          "r": 20,
+          "h": 205000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-new-date",
+          "r": 1,
+          "h": 205000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-new-month",
+          "r": 18,
+          "h": 143000
         }
       ]
     },
@@ -169282,6 +168894,12 @@
           "b": "girl-new-month",
           "r": 13,
           "h": 367000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-new-month",
+          "r": 13,
+          "h": 367000
         }
       ]
     },
@@ -169583,6 +169201,18 @@
           "b": "girl-update-date",
           "r": 17,
           "h": 4
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-new-month",
+          "r": 6,
+          "h": 528000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-update-date",
+          "r": 18,
+          "h": 1
         }
       ]
     },
@@ -169754,6 +169384,12 @@
           "b": "boy-new-month",
           "r": 20,
           "h": 134000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-new-month",
+          "r": 20,
+          "h": 134000
         }
       ]
     },
@@ -169885,6 +169521,12 @@
         },
         {
           "d": "2026-12-25",
+          "b": "girl-new-month",
+          "r": 15,
+          "h": 320000
+        },
+        {
+          "d": "2026-12-26",
           "b": "girl-new-month",
           "r": 15,
           "h": 320000
@@ -170210,6 +169852,18 @@
         },
         {
           "d": "2026-12-25",
+          "b": "girl-new-month",
+          "r": 11,
+          "h": 433000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-new-date",
+          "r": 3,
+          "h": 114000
+        },
+        {
+          "d": "2026-12-26",
           "b": "girl-new-month",
           "r": 11,
           "h": 433000
@@ -170606,6 +170260,18 @@
           "b": "girl-new-month",
           "r": 12,
           "h": 431000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-new-date",
+          "r": 14,
+          "h": 35000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-new-month",
+          "r": 12,
+          "h": 431000
         }
       ]
     },
@@ -170779,6 +170445,12 @@
         },
         {
           "d": "2026-12-25",
+          "b": "girl-new-month",
+          "r": 16,
+          "h": 311000
+        },
+        {
+          "d": "2026-12-26",
           "b": "girl-new-month",
           "r": 16,
           "h": 311000
@@ -171011,6 +170683,12 @@
         },
         {
           "d": "2026-12-25",
+          "b": "girl-update-date",
+          "r": 1,
+          "h": 0
+        },
+        {
+          "d": "2026-12-26",
           "b": "girl-update-date",
           "r": 1,
           "h": 0
@@ -171306,6 +170984,18 @@
         },
         {
           "d": "2026-12-25",
+          "b": "boy-over-month",
+          "r": 15,
+          "h": 2382000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-date",
+          "r": 8,
+          "h": 89000
+        },
+        {
+          "d": "2026-12-26",
           "b": "boy-over-month",
           "r": 15,
           "h": 2382000
@@ -171620,6 +171310,24 @@
           "b": "boy-update-date",
           "r": 8,
           "h": 2
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-new-date",
+          "r": 15,
+          "h": 23000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-new-month",
+          "r": 12,
+          "h": 167000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-update-date",
+          "r": 7,
+          "h": 1
         }
       ]
     },
@@ -171790,6 +171498,18 @@
           "b": "girl-update-date",
           "r": 19,
           "h": 7
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-new-date",
+          "r": 2,
+          "h": 133000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-update-date",
+          "r": 17,
+          "h": 2
         }
       ]
     },
@@ -171935,6 +171655,12 @@
           "b": "girl-new-date",
           "r": 6,
           "h": 70000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-new-date",
+          "r": 6,
+          "h": 67000
         }
       ]
     },
@@ -172156,6 +171882,18 @@
         },
         {
           "d": "2026-12-25",
+          "b": "boy-new-month",
+          "r": 19,
+          "h": 142000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-new-date",
+          "r": 10,
+          "h": 32000
+        },
+        {
+          "d": "2026-12-26",
           "b": "boy-new-month",
           "r": 19,
           "h": 142000
@@ -172474,6 +172212,12 @@
           "b": "girl-update-date",
           "r": 20,
           "h": 4
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-new-date",
+          "r": 18,
+          "h": 26000
         }
       ]
     },
@@ -172647,6 +172391,18 @@
         },
         {
           "d": "2026-12-25",
+          "b": "girl-new-month",
+          "r": 18,
+          "h": 253000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-new-date",
+          "r": 13,
+          "h": 39000
+        },
+        {
+          "d": "2026-12-26",
           "b": "girl-new-month",
           "r": 18,
           "h": 253000
@@ -172854,6 +172610,12 @@
         },
         {
           "d": "2026-12-25",
+          "b": "boy-update-date",
+          "r": 1,
+          "h": 0
+        },
+        {
+          "d": "2026-12-26",
           "b": "boy-update-date",
           "r": 1,
           "h": 0
@@ -173092,6 +172854,18 @@
           "b": "girl-over-month",
           "r": 14,
           "h": 2974000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-over-date",
+          "r": 12,
+          "h": 80000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-over-month",
+          "r": 14,
+          "h": 2974000
         }
       ]
     },
@@ -173141,6 +172915,12 @@
           "b": "boy-new-date",
           "r": 7,
           "h": 39000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-new-date",
+          "r": 6,
+          "h": 42000
         }
       ]
     },
@@ -173166,6 +172946,12 @@
           "b": "boy-new-date",
           "r": 20,
           "h": 11000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-new-date",
+          "r": 11,
+          "h": 31000
         }
       ]
     },
@@ -173252,6 +173038,12 @@
           "b": "boy-update-date",
           "r": 16,
           "h": 5
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-update-date",
+          "r": 18,
+          "h": 2
         }
       ]
     },
@@ -173373,6 +173165,12 @@
           "b": "boy-new-date",
           "r": 16,
           "h": 22000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-new-date",
+          "r": 17,
+          "h": 20000
         }
       ]
     },
@@ -173447,6 +173245,12 @@
           "b": "boy-new-date",
           "r": 11,
           "h": 28000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-new-date",
+          "r": 9,
+          "h": 32000
         }
       ]
     },
@@ -173546,6 +173350,12 @@
           "b": "girl-new-month",
           "r": 20,
           "h": 243000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-new-month",
+          "r": 20,
+          "h": 243000
         }
       ]
     },
@@ -173595,6 +173405,12 @@
           "b": "boy-new-date",
           "r": 13,
           "h": 25000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-new-date",
+          "r": 13,
+          "h": 24000
         }
       ]
     },
@@ -173838,6 +173654,18 @@
           "b": "boy-over-month",
           "r": 7,
           "h": 4494000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-date",
+          "r": 7,
+          "h": 156000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-month",
+          "r": 7,
+          "h": 4494000
         }
       ]
     },
@@ -173929,6 +173757,12 @@
           "b": "girl-update-date",
           "r": 10,
           "h": 3
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-update-date",
+          "r": 11,
+          "h": 1
         }
       ]
     },
@@ -174326,6 +174160,12 @@
           "b": "boy-new-date",
           "r": 12,
           "h": 25000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-new-date",
+          "r": 16,
+          "h": 21000
         }
       ]
     },
@@ -174417,6 +174257,12 @@
           "b": "boy-new-date",
           "r": 4,
           "h": 72000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-new-date",
+          "r": 4,
+          "h": 73000
         }
       ]
     },
@@ -174606,6 +174452,12 @@
           "b": "girl-update-date",
           "r": 9,
           "h": 1
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-update-date",
+          "r": 12,
+          "h": 3
         }
       ]
     },
@@ -174722,6 +174574,12 @@
           "b": "boy-over-date",
           "r": 16,
           "h": 60000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-date",
+          "r": 15,
+          "h": 63000
         }
       ]
     },
@@ -174844,6 +174702,12 @@
           "b": "girl-new-date",
           "r": 9,
           "h": 50000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-new-date",
+          "r": 9,
+          "h": 49000
         }
       ]
     },
@@ -174929,6 +174793,12 @@
           "b": "girl-update-date",
           "r": 3,
           "h": 1
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-update-date",
+          "r": 3,
+          "h": 0
         }
       ]
     },
@@ -174971,6 +174841,12 @@
           "d": "2026-12-25",
           "b": "boy-new-date",
           "r": 18,
+          "h": 19000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-new-date",
+          "r": 20,
           "h": 19000
         }
       ]
@@ -175051,6 +174927,12 @@
           "b": "girl-update-date",
           "r": 8,
           "h": 0
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-update-date",
+          "r": 9,
+          "h": 1
         }
       ]
     },
@@ -175154,7 +175036,7 @@
     },
     "13778145": {
       "title": "侯爷的美艳通房不安于室",
-      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4593/13778145_360x480.jpg?time=1798102352",
+      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4593/13778145_360x480.jpg?time=1798177374",
       "author": "敏小虞",
       "points": [
         {
@@ -175216,6 +175098,12 @@
           "b": "girl-update-date",
           "r": 12,
           "h": 1
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-update-date",
+          "r": 10,
+          "h": 2
         }
       ]
     },
@@ -175271,6 +175159,12 @@
           "b": "girl-new-date",
           "r": 17,
           "h": 26000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-new-date",
+          "r": 17,
+          "h": 27000
         }
       ]
     },
@@ -175320,6 +175214,12 @@
           "b": "girl-new-date",
           "r": 13,
           "h": 38000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-new-date",
+          "r": 12,
+          "h": 40000
         }
       ]
     },
@@ -175368,6 +175268,12 @@
           "d": "2026-12-25",
           "b": "girl-new-date",
           "r": 19,
+          "h": 22000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-new-date",
+          "r": 20,
           "h": 22000
         }
       ]
@@ -175499,6 +175405,12 @@
           "b": "girl-update-date",
           "r": 15,
           "h": 12
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-update-date",
+          "r": 15,
+          "h": 0
         }
       ]
     },
@@ -175593,6 +175505,12 @@
           "b": "boy-new-date",
           "r": 17,
           "h": 20000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-new-date",
+          "r": 19,
+          "h": 19000
         }
       ]
     },
@@ -175623,6 +175541,12 @@
           "d": "2026-12-25",
           "b": "boy-update-date",
           "r": 17,
+          "h": 1
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-update-date",
+          "r": 16,
           "h": 1
         }
       ]
@@ -175655,6 +175579,12 @@
           "b": "girl-new-month",
           "r": 17,
           "h": 310000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-new-month",
+          "r": 17,
+          "h": 310000
         }
       ]
     },
@@ -175683,6 +175613,12 @@
         },
         {
           "d": "2026-12-25",
+          "b": "girl-new-month",
+          "r": 19,
+          "h": 245000
+        },
+        {
+          "d": "2026-12-26",
           "b": "girl-new-month",
           "r": 19,
           "h": 245000
@@ -175736,6 +175672,12 @@
           "b": "girl-update-date",
           "r": 16,
           "h": 2
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-update-date",
+          "r": 16,
+          "h": 0
         }
       ]
     },
@@ -175762,6 +175704,57 @@
           "b": "girl-new-date",
           "r": 15,
           "h": 30000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "girl-new-date",
+          "r": 15,
+          "h": 33000
+        }
+      ]
+    },
+    "14276694": {
+      "title": "阴阳鼎：从禁地杂役到人间武神",
+      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4759/14276694_360x480.jpg?time=1796961250",
+      "author": "梦醒泪殇",
+      "points": [
+        {
+          "d": "2026-12-26",
+          "b": "boy-new-date",
+          "r": 18,
+          "h": 19000
+        }
+      ]
+    },
+    "2066841": {
+      "title": "混元书",
+      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/884/2650756_360x480.jpg?time=1759117553",
+      "author": "枫如江画",
+      "points": [
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-date",
+          "r": 16,
+          "h": 62000
+        },
+        {
+          "d": "2026-12-26",
+          "b": "boy-over-month",
+          "r": 20,
+          "h": 1967000
+        }
+      ]
+    },
+    "13597938": {
+      "title": "枕上凰",
+      "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4533/13597938_360x480.jpg?time=1797498137",
+      "author": "踏月摘星",
+      "points": [
+        {
+          "d": "2026-12-26",
+          "b": "girl-new-date",
+          "r": 16,
+          "h": 27000
         }
       ]
     }

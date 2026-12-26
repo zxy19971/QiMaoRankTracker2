@@ -1,0 +1,277 @@
+{
+  "date": "2026-12-26",
+  "board": "girl-update-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 1,
+    "dropped_count": 1,
+    "avg_heat": 1,
+    "total_heat": 34,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "宫闱宅斗",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "窃春恩",
+            "book_id": 13537935
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "守寡后重生，冷戾夫君被我驯服了",
+            "book_id": 13904949,
+            "intro": "前世，云窈出身顶级世家，样貌才情冠绝天下，有情投意合的未婚夫。\n可天下大乱，群雄逐鹿，她被父亲献给枭雄贺励骋。\n她嫌弃贺励骋是泥腿子、莽夫，沉闷不解风情，更怕他在床笫之间的体力和那些变态嗜好。\n八年夫"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "侯爷的美艳通房不安于室",
+            "book_id": 13778145,
+            "rank_change": 2
+          },
+          {
+            "title": "凤惊巢",
+            "book_id": 13597167,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "凰命错",
+            "book_id": 13123386,
+            "rank_change": -2
+          },
+          {
+            "title": "侯爷绝嗣？好孕丫鬟又又又是喜脉",
+            "book_id": 12583887,
+            "rank_change": -1
+          },
+          {
+            "title": "母凭女贵",
+            "book_id": 12800205,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "凤惊巢",
+            "book_id": 13597167,
+            "heat_change": -5
+          },
+          {
+            "title": "长兄万福",
+            "book_id": 13984338,
+            "heat_change": -1
+          },
+          {
+            "title": "凰命错",
+            "book_id": 13123386,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「宫闱宅斗」新上榜 《窃春恩》；《守寡后重生，冷戾夫君被我驯服了》 掉出榜单；《侯爷的美艳通房不安于室》上升2位领涨；《凰命错》下滑2位；《凤惊巢》热度-5。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "总裁豪门",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "她玩火",
+            "book_id": 12264417,
+            "rank_change": 8
+          },
+          {
+            "title": "离婚后她惊艳了世界",
+            "book_id": 222767,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "霍二爷，新婚请克制！",
+            "book_id": 10373634,
+            "rank_change": -1
+          },
+          {
+            "title": "婚尽，周总却对前妻念念不忘了",
+            "book_id": 13484496,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "她玩火",
+            "book_id": 12264417,
+            "heat_change": 7
+          },
+          {
+            "title": "婚尽，周总却对前妻念念不忘了",
+            "book_id": 13484496,
+            "heat_change": -3
+          },
+          {
+            "title": "离婚后她惊艳了世界",
+            "book_id": 222767,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「总裁豪门」《她玩火》上升8位领涨；《霍二爷，新婚请克制！》下滑1位；《她玩火》热度+7。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "年代重生",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "虎宝宝带妈随军，糙汉首长又又又沦陷了",
+            "book_id": 14042745,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "七零爹阵亡，三岁半的我扛起全家",
+            "book_id": 14000973,
+            "heat_change": -12
+          },
+          {
+            "title": "虎宝宝带妈随军，糙汉首长又又又沦陷了",
+            "book_id": 14042745,
+            "heat_change": -2
+          }
+        ],
+        "summary": "「年代重生」《虎宝宝带妈随军，糙汉首长又又又沦陷了》下滑1位；《七零爹阵亡，三岁半的我扛起全家》热度-12。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "现实生活",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "爹残娘病弟饿哭，六岁福宝赶山养全家",
+            "book_id": 13965717,
+            "rank_change": -3
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "爹残娘病弟饿哭，六岁福宝赶山养全家",
+            "book_id": 13965717,
+            "heat_change": 2
+          }
+        ],
+        "summary": "「现实生活」《爹残娘病弟饿哭，六岁福宝赶山养全家》下滑3位；《爹残娘病弟饿哭，六岁福宝赶山养全家》热度+2。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古代情缘",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "王妃她是引渡人",
+            "book_id": 12507633,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "王妃她是引渡人",
+            "book_id": 12507633,
+            "heat_change": -2
+          }
+        ],
+        "summary": "「古代情缘」《王妃她是引渡人》下滑2位；《王妃她是引渡人》热度-2。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "种田经商",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "摆摊开饭馆，她惊动满朝文武等开饭",
+            "book_id": 13568625,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "摆摊开饭馆，她惊动满朝文武等开饭",
+            "book_id": 13568625,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「种田经商」《摆摊开饭馆，她惊动满朝文武等开饭》下滑1位；《摆摊开饭馆，她惊动满朝文武等开饭》热度+1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "娱乐明星",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「娱乐明星」榜单结构稳定，无明显变动。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市奇幻",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "蛇君缠枕",
+            "book_id": 14258730,
+            "heat_change": -2
+          }
+        ],
+        "summary": "「都市奇幻」《蛇君缠枕》热度-2。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}
