@@ -8,16 +8,21 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "category": {
     "name": "玄幻仙侠",
     "major": "幻想言情",
-    "count": 1,
-    "total_heat": 87000,
+    "count": 2,
+    "total_heat": 159000,
     "trend": {
-      "new_count": 0,
+      "new_count": 1,
       "dropped_count": 0,
-      "new_books": [],
+      "new_books": [
+        {
+          "title": "叉腰腰，全家都是我捡来哒！",
+          "book_id": 1975352
+        }
+      ],
       "dropped_books": [],
       "top_risers": [],
       "top_fallers": [],
@@ -25,10 +30,10 @@
         {
           "title": "第一瞳术师",
           "book_id": 215243,
-          "heat_change": -1000
+          "heat_change": 4000
         }
       ],
-      "summary": "「玄幻仙侠」《第一瞳术师》热度-1000。",
+      "summary": "「玄幻仙侠」新上榜 《叉腰腰，全家都是我捡来哒！》；《第一瞳术师》热度+4000。",
       "ai_source": "rule"
     },
     "books": [
@@ -47,17 +52,46 @@
         "status": "已完结",
         "word_count_text": "397.31万字",
         "word_count": 3973100,
-        "heat": 87000,
-        "platform_trend": "drop",
+        "heat": 91000,
+        "platform_trend": "rise",
         "badge": "",
         "intro": "【已签出版】9月20日晚8:00全网预售\n《奔跑吧》《王牌对王牌》《你好种地少年》推荐，孟子义、高瀚宇、蒋敦豪在看的玄幻群像文。\n云筝，是华国隐世族地的天才瞳术师以及玄术师！\n一朝穿越，成了世人唾弃的废材！\n废材？翻手覆云间算尽天下事，一双妖异赤红色异瞳驭万兽！\n可偏偏算不了，看不穿那个尊贵雅致，风光月霁般的帝尊。\n云筝不解地问：“你图什么？”\n傲娇帝尊别扭地转过头，喃喃自语道：“不过是只图你一个罢了……”\n-\n推荐我的新书《第一召唤师》",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/73/216077_360x480.jpg?time=1638352861",
         "latest_chapter": " 第1903章  婚后番外（下）",
         "updated_at": "2025-11-11 17:12:29",
         "rank_change": 0,
-        "heat_change": -1000,
+        "heat_change": 4000,
         "is_new": false,
         "boards_count": 3,
+        "stale_update": true,
+        "category": "玄幻仙侠"
+      },
+      {
+        "rank": 18,
+        "title": "叉腰腰，全家都是我捡来哒！",
+        "book_id": 1975352,
+        "url": "https://www.qimao.com/shuku/1975352/",
+        "author": "柠檬鱼头",
+        "author_url": "https://www.qimao.com/zuozhe/%E6%9F%A0%E6%AA%AC%E9%B1%BC%E5%A4%B4_14/",
+        "major": "幻想言情",
+        "minor": "玄幻仙侠",
+        "major_id": 4,
+        "minor_id": 21,
+        "minor_url": "https://www.qimao.com/shuku/a-4-21-a-a-a-a-click-1/",
+        "status": "已完结",
+        "word_count_text": "191.29万字",
+        "word_count": 1912900,
+        "heat": 68000,
+        "platform_trend": "rise",
+        "badge": "飙升23名",
+        "intro": "【奶团+仙侠修真+团宠】没爹没娘的阿昭被人骂是野孩子。\n不想当野孩子，想拥有一个自己的家的阿昭决定捡个阿爹阿娘回家。\n就在阿昭纠结应该去哪里捡人时，嗖的一声，有个女人从天上掉了下来掉到她的身边。\n阿昭欣喜万分：“阿娘~\n后来，阿娘因为阿昭没有阿爹而伤心难过。\n阿昭就河边捡衣服遇到顺水而下昏迷不醒的男人，她高兴喊道：“阿爹！”\n她拖着阿爹往家里走，回到家门前大声喊道：“阿娘，你快来看看我捡到了阿爹~~”\n路边昏迷脸色苍白的少年，阿昭：“阿兄！”\n别人家逃出来的少女，阿昭：“阿姐~~~”\n全是她的家人，统统打包带回家。\n阿昭捡啊捡，捡到了阿娘阿爹阿兄阿姐，组成了一个幸福的“拼好家”。\n阿昭看着别人有弟弟妹妹，她非常羡慕，奶声奶气说道：“阿昭想当阿姐。”\n四人：……\n够了，别捡了。\n后来，修真界多了一个能横着走的小姑娘。\n小姑娘的阿娘是神医谷第一丹师，她爹是剑宗无上仙尊。\n她阿兄是觉醒仙根的不世天才，她阿姐是某个大宗门的团宠小师妹，阿弟是隔壁妖族的小太子。\n谁敢把阿昭惹哭，别想在修真界活着。",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/744/2230424_360x480.jpg?time=1754038888",
+        "latest_chapter": " 第699章  番外——明昭仙尊（完）",
+        "updated_at": "2026-04-28 22:12:08",
+        "rank_change": 0,
+        "heat_change": 0,
+        "is_new": true,
+        "boards_count": 1,
         "stale_update": true,
         "category": "玄幻仙侠"
       }
