@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T08:28:10",
+  "generated_at": "2026-12-28T08:43:19",
   "boards": [
     {
       "slug": "boy-hot-date",
@@ -9,7 +9,7 @@
       "type_name": "大热榜",
       "period": "date",
       "period_name": "日榜",
-      "latest_date": "2026-12-27",
+      "latest_date": "2026-12-28",
       "book_count": 20,
       "categories": [
         "东方玄幻",
@@ -29,7 +29,7 @@
       "type_name": "大热榜",
       "period": "month",
       "period_name": "月榜",
-      "latest_date": "2026-12-27",
+      "latest_date": "2026-12-28",
       "book_count": 20,
       "categories": [
         "东方玄幻",
@@ -50,7 +50,7 @@
       "type_name": "新书榜",
       "period": "date",
       "period_name": "日榜",
-      "latest_date": "2026-12-27",
+      "latest_date": "2026-12-28",
       "book_count": 20,
       "categories": [
         "东方玄幻",
@@ -72,7 +72,7 @@
       "type_name": "新书榜",
       "period": "month",
       "period_name": "月榜",
-      "latest_date": "2026-12-27",
+      "latest_date": "2026-12-28",
       "book_count": 20,
       "categories": [
         "东方玄幻",
@@ -96,7 +96,7 @@
       "type_name": "完结榜",
       "period": "date",
       "period_name": "日榜",
-      "latest_date": "2026-12-27",
+      "latest_date": "2026-12-28",
       "book_count": 20,
       "categories": [
         "东方玄幻",
@@ -118,7 +118,7 @@
       "type_name": "完结榜",
       "period": "month",
       "period_name": "月榜",
-      "latest_date": "2026-12-27",
+      "latest_date": "2026-12-28",
       "book_count": 20,
       "categories": [
         "东方玄幻",
@@ -139,7 +139,7 @@
       "type_name": "收藏榜",
       "period": "date",
       "period_name": "日榜",
-      "latest_date": "2026-12-27",
+      "latest_date": "2026-12-28",
       "book_count": 20,
       "categories": [
         "东方玄幻",
@@ -160,7 +160,7 @@
       "type_name": "更新榜",
       "period": "date",
       "period_name": "日榜",
-      "latest_date": "2026-12-27",
+      "latest_date": "2026-12-28",
       "book_count": 20,
       "categories": [
         "东方玄幻",
@@ -181,7 +181,7 @@
       "type_name": "大热榜",
       "period": "date",
       "period_name": "日榜",
-      "latest_date": "2026-12-27",
+      "latest_date": "2026-12-28",
       "book_count": 20,
       "categories": [
         "古代情缘",
@@ -199,7 +199,7 @@
       "type_name": "大热榜",
       "period": "month",
       "period_name": "月榜",
-      "latest_date": "2026-12-27",
+      "latest_date": "2026-12-28",
       "book_count": 20,
       "categories": [
         "古代情缘",
@@ -216,13 +216,14 @@
       "type_name": "新书榜",
       "period": "date",
       "period_name": "日榜",
-      "latest_date": "2026-12-27",
+      "latest_date": "2026-12-28",
       "book_count": 20,
       "categories": [
         "古代情缘",
         "宫闱宅斗",
         "年代重生",
         "总裁豪门",
+        "职场情缘",
         "都市奇幻",
         "青春校园"
       ]
@@ -235,7 +236,7 @@
       "type_name": "新书榜",
       "period": "month",
       "period_name": "月榜",
-      "latest_date": "2026-12-27",
+      "latest_date": "2026-12-28",
       "book_count": 20,
       "categories": [
         "宫闱宅斗",
@@ -254,9 +255,10 @@
       "type_name": "完结榜",
       "period": "date",
       "period_name": "日榜",
-      "latest_date": "2026-12-27",
+      "latest_date": "2026-12-28",
       "book_count": 20,
       "categories": [
+        "古代情缘",
         "宫闱宅斗",
         "年代重生",
         "总裁豪门",
@@ -272,7 +274,7 @@
       "type_name": "完结榜",
       "period": "month",
       "period_name": "月榜",
-      "latest_date": "2026-12-27",
+      "latest_date": "2026-12-28",
       "book_count": 20,
       "categories": [
         "古代情缘",
@@ -290,7 +292,7 @@
       "type_name": "收藏榜",
       "period": "date",
       "period_name": "日榜",
-      "latest_date": "2026-12-27",
+      "latest_date": "2026-12-28",
       "book_count": 20,
       "categories": [
         "古代情缘",
@@ -308,12 +310,13 @@
       "type_name": "更新榜",
       "period": "date",
       "period_name": "日榜",
-      "latest_date": "2026-12-27",
+      "latest_date": "2026-12-28",
       "book_count": 20,
       "categories": [
-        "娱乐明星",
+        "古代情缘",
         "宫闱宅斗",
         "年代重生",
+        "异世幻想",
         "总裁豪门",
         "现实生活",
         "种田经商",

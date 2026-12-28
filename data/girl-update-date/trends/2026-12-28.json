@@ -1,0 +1,276 @@
+{
+  "date": "2026-12-28",
+  "board": "girl-update-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 2,
+    "dropped_count": 2,
+    "avg_heat": 2,
+    "total_heat": 47,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "宫闱宅斗",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "母凭女贵",
+            "book_id": 12800205,
+            "intro": "前世被设计逼嫁入了安顺候府，季月如大半辈子都在替一双继子女擦屁股，给小姑子善后。\n       死后发现自己竟重回怀孕之时。\n      胎中五月便胎死腹中，死后的安安怨气丛生，以灵体跟在亲生母亲身边"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "侯爷的美艳通房不安于室",
+            "book_id": 13778145,
+            "rank_change": 3
+          },
+          {
+            "title": "守寡后重生，冷戾夫君被我驯服了",
+            "book_id": 13904949,
+            "rank_change": 3
+          },
+          {
+            "title": "凤惊巢",
+            "book_id": 13597167,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "皇叔借点功德，王妃把符画猛了",
+            "book_id": 1803283,
+            "heat_change": -6
+          },
+          {
+            "title": "侯爷的美艳通房不安于室",
+            "book_id": 13778145,
+            "heat_change": 2
+          },
+          {
+            "title": "凰宫梦",
+            "book_id": 1836527,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「宫闱宅斗」《母凭女贵》 掉出榜单；《侯爷的美艳通房不安于室》上升3位领涨；《皇叔借点功德，王妃把符画猛了》热度-6。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "总裁豪门",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "她玩火",
+            "book_id": 12264417,
+            "rank_change": 2
+          },
+          {
+            "title": "离婚后她惊艳了世界",
+            "book_id": 222767,
+            "rank_change": 1
+          },
+          {
+            "title": "霍二爷，新婚请克制！",
+            "book_id": 10373634,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "婚尽，周总却对前妻念念不忘了",
+            "book_id": 13484496,
+            "rank_change": -3
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "离婚后她惊艳了世界",
+            "book_id": 222767,
+            "heat_change": 1
+          },
+          {
+            "title": "她玩火",
+            "book_id": 12264417,
+            "heat_change": 1
+          },
+          {
+            "title": "霍二爷，新婚请克制！",
+            "book_id": 10373634,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「总裁豪门」《她玩火》上升2位领涨；《婚尽，周总却对前妻念念不忘了》下滑3位；《离婚后她惊艳了世界》热度+1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "年代重生",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "80大院：踹掉恋爱脑，被大佬宠爆",
+            "book_id": 14221515,
+            "rank_change": 5
+          },
+          {
+            "title": "虎宝宝带妈随军，糙汉首长又又又沦陷了",
+            "book_id": 14042745,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "七零爹阵亡，三岁半的我扛起全家",
+            "book_id": 14000973,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "80大院：踹掉恋爱脑，被大佬宠爆",
+            "book_id": 14221515,
+            "heat_change": 4
+          },
+          {
+            "title": "虎宝宝带妈随军，糙汉首长又又又沦陷了",
+            "book_id": 14042745,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「年代重生」《80大院：踹掉恋爱脑，被大佬宠爆》上升5位领涨；《七零爹阵亡，三岁半的我扛起全家》下滑2位；《80大院：踹掉恋爱脑，被大佬宠爆》热度+4。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "异世幻想",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "兽世万人迷：大佬们为占她一胎抢疯了",
+            "book_id": 12828771
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「异世幻想」新上榜 《兽世万人迷：大佬们为占她一胎抢疯了》。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "现实生活",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "爹残娘病弟饿哭，六岁福宝赶山养全家",
+            "book_id": 13965717,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "爹残娘病弟饿哭，六岁福宝赶山养全家",
+            "book_id": 13965717,
+            "heat_change": 2
+          }
+        ],
+        "summary": "「现实生活」《爹残娘病弟饿哭，六岁福宝赶山养全家》上升2位领涨；《爹残娘病弟饿哭，六岁福宝赶山养全家》热度+2。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "种田经商",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "摆摊开饭馆，她惊动满朝文武等开饭",
+            "book_id": 13568625,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "摆摊开饭馆，她惊动满朝文武等开饭",
+            "book_id": 13568625,
+            "heat_change": 2
+          }
+        ],
+        "summary": "「种田经商」《摆摊开饭馆，她惊动满朝文武等开饭》下滑2位；《摆摊开饭馆，她惊动满朝文武等开饭》热度+2。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古代情缘",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "王妃她是引渡人",
+            "book_id": 12507633
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「古代情缘」新上榜 《王妃她是引渡人》。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市奇幻",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "蛇君缠枕",
+            "book_id": 14258730,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "蛇君缠枕",
+            "book_id": 14258730,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「都市奇幻」《蛇君缠枕》上升1位领涨；《蛇君缠枕》热度-1。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

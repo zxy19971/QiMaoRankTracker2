@@ -1,0 +1,286 @@
+{
+  "date": "2026-12-28",
+  "board": "boy-new-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 2,
+    "dropped_count": 2,
+    "avg_heat": 54350,
+    "total_heat": 1087000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "都市生活",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "重生八零：抛弃妻女？今生我宠她们上天",
+            "book_id": 14056806
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "重生七三：断亲赶山，一枪轰出粮肉满仓",
+            "book_id": 13863054,
+            "rank_change": 3
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "高高在上不给碰，我换亲你哭什么",
+            "book_id": 13938639,
+            "heat_change": -3000
+          },
+          {
+            "title": "穿书反派，病娇女主倒贴我！",
+            "book_id": 14015511,
+            "heat_change": 2000
+          }
+        ],
+        "summary": "「都市生活」新上榜 《重生八零：抛弃妻女？今生我宠她们上天》；《重生七三：断亲赶山，一枪轰出粮肉满仓》上升3位领涨；《高高在上不给碰，我换亲你哭什么》热度-3000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "架空历史",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "让你替少爷出征，你咋君临天下了",
+            "book_id": 14139102,
+            "rank_change": 1
+          },
+          {
+            "title": "边军悍卒，只杀不渡！",
+            "book_id": 13767711,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "边关第一杀神",
+            "book_id": 13428687,
+            "rank_change": -1
+          },
+          {
+            "title": "开局发配边疆，我杀敌爆经验，君临天下",
+            "book_id": 13719996,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "让你替少爷出征，你咋君临天下了",
+            "book_id": 14139102,
+            "heat_change": 6000
+          },
+          {
+            "title": "开局发配边疆，我杀敌爆经验，君临天下",
+            "book_id": 13719996,
+            "heat_change": -2000
+          },
+          {
+            "title": "边军悍卒，只杀不渡！",
+            "book_id": 13767711,
+            "heat_change": 1000
+          }
+        ],
+        "summary": "「架空历史」《让你替少爷出征，你咋君临天下了》上升1位领涨；《边关第一杀神》下滑1位；《让你替少爷出征，你咋君临天下了》热度+6000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高武",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "我医武双绝，体内有尊神农鼎",
+            "book_id": 13674141,
+            "heat_change": 29000
+          },
+          {
+            "title": "诡异降临：离婚后无我镇命，她全家慌了",
+            "book_id": 13734438,
+            "heat_change": 15000
+          },
+          {
+            "title": "离婚后，总裁姐姐非要嫁给我",
+            "book_id": 14316009,
+            "heat_change": 10000
+          }
+        ],
+        "summary": "「都市高武」《我医武双绝，体内有尊神农鼎》热度+29000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "东方玄幻",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 2,
+        "new_books": [
+          {
+            "title": "黄土埋颈，你告诉我能修仙了？",
+            "book_id": 13398975
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "妻为夫纲三百条？真当本圣子舔狗呀！",
+            "book_id": 13455348,
+            "intro": "【美人们好香】+【猛猛重振夫威】+【我的圣体真无敌】\n陆尘魂穿玄天宗圣子，迎娶宗门第一美人儿！\n他本以为是天胡开局，岂料大婚之夜却被妻子楚灵汐拒绝亲热？\n还要约法三百条，以控夫纲！\n陆尘这才知道，楚灵"
+          },
+          {
+            "title": "阴阳鼎：从禁地杂役到人间武神",
+            "book_id": 14276694,
+            "intro": "身为圣宗杂役和魔教卧底的萧凡，一直活得卑微，没想到被圣主夫人霸王硬上弓后，竟意外激活了阴阳混沌鼎。\n此鼎可吞噬万物，强化一切，但需要海量灵石。\n面对外冷内热的圣主夫人，妖娆妩媚的离火脉主，圣洁无瑕的圣"
+          }
+        ],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "纯阳剑仙：我的老婆是女帝",
+            "book_id": 13560672,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "纯阳剑仙：我的老婆是女帝",
+            "book_id": 13560672,
+            "heat_change": -4000
+          }
+        ],
+        "summary": "「东方玄幻」新上榜 《黄土埋颈，你告诉我能修仙了？》；《妻为夫纲三百条？真当本圣子舔狗呀！》、《阴阳鼎：从禁地杂役到人间武神》 掉出榜单；《纯阳剑仙：我的老婆是女帝》下滑1位；《纯阳剑仙：我的老婆是女帝》热度-4000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "异世大陆",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "人在边荒，永远比高冷女帝高六个境界",
+            "book_id": 14133603,
+            "heat_change": -1000
+          }
+        ],
+        "summary": "「异世大陆」《人在边荒，永远比高冷女帝高六个境界》热度-1000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "虚拟网游",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "游戏入侵，从冒充原住民开始",
+            "book_id": 13735158,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "游戏入侵，从冒充原住民开始",
+            "book_id": 13735158,
+            "heat_change": 1000
+          }
+        ],
+        "summary": "「虚拟网游」《游戏入侵，从冒充原住民开始》上升1位领涨；《游戏入侵，从冒充原住民开始》热度+1000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "乡村生活",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "重生70：断亲入赘，三枪轰出万元户",
+            "book_id": 13780857,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "重生70：断亲入赘，三枪轰出万元户",
+            "book_id": 13780857,
+            "heat_change": -5000
+          }
+        ],
+        "summary": "「乡村生活」《重生70：断亲入赘，三枪轰出万元户》下滑1位；《重生70：断亲入赘，三枪轰出万元户》热度-5000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "幻想修真",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "凡人：让你看守废书楼，你却偷偷成仙了",
+            "book_id": 13437552,
+            "heat_change": -2000
+          }
+        ],
+        "summary": "「幻想修真」《凡人：让你看守废书楼，你却偷偷成仙了》热度-2000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高手",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "医武狂龙：美女总裁非我不嫁",
+            "book_id": 13716609,
+            "heat_change": -2000
+          }
+        ],
+        "summary": "「都市高手」《医武狂龙：美女总裁非我不嫁》热度-2000。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

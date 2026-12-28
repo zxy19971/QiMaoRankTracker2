@@ -8,38 +8,31 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-26",
+  "date": "2026-12-28",
   "category": {
     "name": "古代情缘",
     "major": "古代言情",
     "count": 1,
-    "total_heat": 2,
+    "total_heat": 1,
     "trend": {
-      "new_count": 0,
+      "new_count": 1,
       "dropped_count": 0,
-      "new_books": [],
+      "new_books": [
+        {
+          "title": "王妃她是引渡人",
+          "book_id": 12507633
+        }
+      ],
       "dropped_books": [],
       "top_risers": [],
-      "top_fallers": [
-        {
-          "title": "王妃她是引渡人",
-          "book_id": 12507633,
-          "rank_change": -2
-        }
-      ],
-      "heat_leaders": [
-        {
-          "title": "王妃她是引渡人",
-          "book_id": 12507633,
-          "heat_change": -2
-        }
-      ],
-      "summary": "「古代情缘」《王妃她是引渡人》下滑2位；《王妃她是引渡人》热度-2。",
+      "top_fallers": [],
+      "heat_leaders": [],
+      "summary": "「古代情缘」新上榜 《王妃她是引渡人》。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 13,
+        "rank": 20,
         "title": "王妃她是引渡人",
         "book_id": 12507633,
         "url": "https://www.qimao.com/shuku/12507633/",
@@ -51,18 +44,18 @@
         "minor_id": 216,
         "minor_url": "https://www.qimao.com/shuku/a-2-216-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "106.73万字",
-        "word_count": 1067300,
-        "heat": 2,
-        "platform_trend": "drop",
+        "word_count_text": "108.08万字",
+        "word_count": 1080800,
+        "heat": 1,
+        "platform_trend": "rise",
         "badge": "",
         "intro": "【《将军她是引渡人》姊妹篇，悬疑+爽文+甜宠】\n归杳无过往，无五感，亦无七情六欲，却有五千张不同面孔。\n她替女子化灾解难，引渡新生。\n正妻想惩治私通的丈夫和养妹？\n当众抓奸并送渣男贱女上刑场。\n失散兄妹错恋成痴，妹妹想救相思成疾的哥哥？\n斩情丝，断情念，拨乱反正各自安好。\n被凌虐却要救凶手母亲的少女？被娘家算计与男子同床，却怪她因此带来厄运的出嫁女？雌雄同体爱而不得的阴阳人……\n归杳通通接下，与之结契，借五感，塑已身，收愿力，补神魂。\n世间最美的男子，也被她收于裙下，五感是借来的，但枕边的风景是自己的……\n世人问她为何只渡女子？\n她眉目慈悲：女子万般苦楚，总该有人来渡。\n实则她若懈怠，便会天雷滚滚，外焦里嫩。\n而天雷背后，是五千忠魂的以命相护，是毁天灭地的血海深仇……",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4170/12507633_360x480.jpg?time=1784801356",
-        "latest_chapter": " 第412章  一夜五回水",
-        "updated_at": "2026-12-25 10:02:08",
-        "rank_change": -2,
-        "heat_change": -2,
-        "is_new": false,
+        "latest_chapter": " 第417章  原来她也被娘疼过",
+        "updated_at": "2026-12-27 21:22:04",
+        "rank_change": 0,
+        "heat_change": 0,
+        "is_new": true,
         "boards_count": 1,
         "stale_update": false,
         "category": "古代情缘"

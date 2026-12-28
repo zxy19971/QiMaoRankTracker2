@@ -8,7 +8,7 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "category": {
     "name": "奇门秘术",
     "major": "奇闻异事",
@@ -33,7 +33,7 @@
     },
     "books": [
       {
-        "rank": 11,
+        "rank": 10,
         "title": "天黑请点灯",
         "book_id": 1982358,
         "url": "https://www.qimao.com/shuku/1982358/",
@@ -45,15 +45,15 @@
         "minor_id": 231,
         "minor_url": "https://www.qimao.com/shuku/a-204-231-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "564.71万字",
-        "word_count": 5647100,
+        "word_count_text": "565.54万字",
+        "word_count": 5655400,
         "heat": 1,
         "platform_trend": "rise",
         "badge": "",
         "intro": "村长说，天黑，关紧门窗，点好油灯，不要相信任何屋外人的话。\n这个世界充满了邪祟和诡异。\n贫瘠之地开出的娇艳之花带着剧毒。\n恐惧和贪婪滋养出了甜美的果实。\n这是个“人吃人”的世界。\n罗彬：“巧了，我来的世界，人也吃人。”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/755/2264332_360x480.jpg?time=1753271336",
-        "latest_chapter": " 第2045章  蛊杀天师府，不杀天师观！操控全局！",
-        "updated_at": "2026-12-27 06:57:15",
+        "latest_chapter": " 第2048章  逆反之人，岂能留你？",
+        "updated_at": "2026-12-28 06:57:14",
         "rank_change": 1,
         "heat_change": 0,
         "is_new": false,

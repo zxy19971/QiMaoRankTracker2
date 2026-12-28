@@ -1,0 +1,258 @@
+{
+  "date": "2026-12-28",
+  "board": "boy-hot-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 1,
+    "dropped_count": 1,
+    "avg_heat": 342900,
+    "total_heat": 6858000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "东方玄幻",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "吞天神体",
+            "book_id": 1880008,
+            "rank_change": 4
+          },
+          {
+            "title": "葬神棺",
+            "book_id": 1761978,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "吞噬九重天",
+            "book_id": 1655967,
+            "rank_change": -2
+          },
+          {
+            "title": "极道剑尊",
+            "book_id": 219040,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "吞天神体",
+            "book_id": 1880008,
+            "heat_change": 222000
+          },
+          {
+            "title": "吞噬九重天",
+            "book_id": 1655967,
+            "heat_change": -62000
+          },
+          {
+            "title": "极道剑尊",
+            "book_id": 219040,
+            "heat_change": -14000
+          }
+        ],
+        "summary": "「东方玄幻」《吞天神体》上升4位领涨；《吞噬九重天》下滑2位；《吞天神体》热度+222000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "架空历史",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "让你当个替身，你咋君临天下",
+            "book_id": 12647139,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "夫人在上！",
+            "book_id": 12465015,
+            "rank_change": -2
+          },
+          {
+            "title": "逍遥四公子",
+            "book_id": 1809361,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "逍遥四公子",
+            "book_id": 1809361,
+            "heat_change": -20000
+          },
+          {
+            "title": "夫人在上！",
+            "book_id": 12465015,
+            "heat_change": -12000
+          },
+          {
+            "title": "让你当个替身，你咋君临天下",
+            "book_id": 12647139,
+            "heat_change": -10000
+          }
+        ],
+        "summary": "「架空历史」《让你当个替身，你咋君临天下》上升1位领涨；《夫人在上！》下滑2位；《逍遥四公子》热度-20000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高武",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "诡异降临：离婚后无我镇命，她全家慌了",
+            "book_id": 13734438,
+            "rank_change": 3
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "高武严父，永远比儿子高五个境界",
+            "book_id": 12565608,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "盖世神医",
+            "book_id": 195958,
+            "heat_change": 104000
+          },
+          {
+            "title": "诡异降临：离婚后无我镇命，她全家慌了",
+            "book_id": 13734438,
+            "heat_change": 15000
+          },
+          {
+            "title": "高武严父，永远比儿子高五个境界",
+            "book_id": 12565608,
+            "heat_change": -8000
+          }
+        ],
+        "summary": "「都市高武」《诡异降临：离婚后无我镇命，她全家慌了》上升3位领涨；《高武严父，永远比儿子高五个境界》下滑1位；《盖世神医》热度+104000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高手",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "傲世潜龙",
+            "book_id": 207105
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "舔狗反派只想苟，女主不按套路走！",
+            "book_id": 1710753,
+            "intro": "一次车祸，让我穿越到了都市爽文里当反派。\n只要苟到大结局，就能带着丰厚的报酬回到现实世界给母亲治病。\n但是！女主怎么不去围着主角转啊？天天当我一个反派的跟屁虫，是嫌我死的不够快吗？\n既然天命归我，那老"
+          }
+        ],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「都市高手」新上榜 《傲世潜龙》；《舔狗反派只想苟，女主不按套路走！》 掉出榜单。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "商战职场",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "桃花劫",
+            "book_id": 2028957,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "桃花劫",
+            "book_id": 2028957,
+            "heat_change": -3000
+          }
+        ],
+        "summary": "「商战职场」《桃花劫》下滑1位；《桃花劫》热度-3000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "幻想修真",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "聚宝仙炉",
+            "book_id": 12452187,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "聚宝仙炉",
+            "book_id": 12452187,
+            "heat_change": -16000
+          }
+        ],
+        "summary": "「幻想修真」《聚宝仙炉》下滑1位；《聚宝仙炉》热度-16000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "王朝争霸",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "大周第一武夫",
+            "book_id": 2074426,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "大周第一武夫",
+            "book_id": 2074426,
+            "heat_change": -8000
+          }
+        ],
+        "summary": "「王朝争霸」《大周第一武夫》下滑1位；《大周第一武夫》热度-8000。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

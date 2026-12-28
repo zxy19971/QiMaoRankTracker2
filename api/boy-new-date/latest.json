@@ -8,19 +8,19 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "types": [
     {
       "name": "全部",
       "url": "api/boy-new-date/latest/all.json"
     },
     {
-      "name": "架空历史",
-      "url": "api/boy-new-date/latest/%E6%9E%B6%E7%A9%BA%E5%8E%86%E5%8F%B2.json"
-    },
-    {
       "name": "都市生活",
       "url": "api/boy-new-date/latest/%E9%83%BD%E5%B8%82%E7%94%9F%E6%B4%BB.json"
+    },
+    {
+      "name": "架空历史",
+      "url": "api/boy-new-date/latest/%E6%9E%B6%E7%A9%BA%E5%8E%86%E5%8F%B2.json"
     },
     {
       "name": "都市高武",
@@ -35,12 +35,12 @@
       "url": "api/boy-new-date/latest/%E5%BC%82%E4%B8%96%E5%A4%A7%E9%99%86.json"
     },
     {
-      "name": "乡村生活",
-      "url": "api/boy-new-date/latest/%E4%B9%A1%E6%9D%91%E7%94%9F%E6%B4%BB.json"
-    },
-    {
       "name": "虚拟网游",
       "url": "api/boy-new-date/latest/%E8%99%9A%E6%8B%9F%E7%BD%91%E6%B8%B8.json"
+    },
+    {
+      "name": "乡村生活",
+      "url": "api/boy-new-date/latest/%E4%B9%A1%E6%9D%91%E7%94%9F%E6%B4%BB.json"
     },
     {
       "name": "幻想修真",
