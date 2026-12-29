@@ -8,7 +8,7 @@
     "period": "month",
     "period_name": "月榜"
   },
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "types": [
     {
       "name": "全部",
@@ -37,6 +37,10 @@
     {
       "name": "无限快穿",
       "url": "api/girl-new-month/latest/%E6%97%A0%E9%99%90%E5%BF%AB%E7%A9%BF.json"
+    },
+    {
+      "name": "都市奇幻",
+      "url": "api/girl-new-month/latest/%E9%83%BD%E5%B8%82%E5%A5%87%E5%B9%BB.json"
     }
   ]
 }

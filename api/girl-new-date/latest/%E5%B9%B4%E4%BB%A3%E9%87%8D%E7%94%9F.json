@@ -8,44 +8,43 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "category": {
     "name": "年代重生",
     "major": "现代言情",
-    "count": 2,
-    "total_heat": 353000,
+    "count": 3,
+    "total_heat": 404000,
     "trend": {
-      "new_count": 0,
-      "dropped_count": 2,
-      "new_books": [],
-      "dropped_books": [
+      "new_count": 1,
+      "dropped_count": 0,
+      "new_books": [
         {
-          "title": "重生辣妻夺灵泉，改嫁军官宠上天",
-          "book_id": 13599126,
-          "intro": "【极品火葬场+抢走灵泉搞事业+虐渣打脸+糙汉首长独宠】\n“沈霜宁，离婚后，你就是个二婚的烂货，除了我周家，谁还要你？”\n前夫周淮之自以为能拿捏深爱自己的沈霜宁，想要在全大院面前耀武扬威。\n谁曾想，沈霜"
-        },
-        {
-          "title": "七零小娇媳随军，一胎三宝甜翻家属院",
-          "book_id": 13623858,
-          "intro": "【身娇体软娇纵大小姐　×　身强体壮占有欲爆棚高冷军官】\n【军婚+年代+穿书+空间+真假千金+甜宠】\n堆金砌玉长大的段菡悦穿书了。\n穿成年代文中被人捉奸在床的假千金。\n开局天崩地狱。\n段菡悦果断和养父母"
+          "title": "重生1996，冤种大姐海钓暴富了",
+          "book_id": 13663449
         }
       ],
+      "dropped_books": [],
       "top_risers": [
         {
           "title": "六零随军：大小姐她美貌动人",
           "book_id": 13776792,
-          "rank_change": 1
+          "rank_change": 3
         }
       ],
       "top_fallers": [],
       "heat_leaders": [
+        {
+          "title": "六零随军：大小姐她美貌动人",
+          "book_id": 13776792,
+          "heat_change": 32000
+        },
         {
           "title": "八零媳妇太勾人，裴教授每天都在破防",
           "book_id": 13716891,
           "heat_change": 1000
         }
       ],
-      "summary": "「年代重生」《重生辣妻夺灵泉，改嫁军官宠上天》、《七零小娇媳随军，一胎三宝甜翻家属院》 掉出榜单；《六零随军：大小姐她美貌动人》上升1位领涨；《八零媳妇太勾人，裴教授每天都在破防》热度+1000。",
+      "summary": "「年代重生」新上榜 《重生1996，冤种大姐海钓暴富了》；《六零随军：大小姐她美貌动人》上升3位领涨；《六零随军：大小姐她美貌动人》热度+32000。",
       "ai_source": "rule"
     },
     "books": [
@@ -62,24 +61,24 @@
         "minor_id": 278,
         "minor_url": "https://www.qimao.com/shuku/a-1-278-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "34.27万字",
-        "word_count": 342700,
-        "heat": 314000,
+        "word_count_text": "34.68万字",
+        "word_count": 346800,
+        "heat": 315000,
         "platform_trend": "rise",
         "badge": "蝉联榜首",
         "intro": "裴桢一直坚定的认为，沈玉姝此女爱慕虚荣、攀附权势，不是好女人。\n但他还坚定认为，睡了他就是他的人，想和其他男人在一起，除非他死。\n沈玉姝：“知道我不是好女人，你也要娶？”\n裴桢：“权势随你用，我只有一个要求。”\n沈玉姝：“什么？”\n裴桢：“和我结婚后，必须履行夫妻义务，一周七次。”\n沈玉姝：“……”\n当初是谁骂她是女妖精，让她拿钱滚出京北？\n高冷之花逐渐发疯，恨她太美太勾人，更恨明月高悬不独照我。",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4573/13716891_360x480.jpg?time=1792767790",
-        "latest_chapter": " 第164章  装的是你呀，我的裴教授",
-        "updated_at": "2026-12-28 08:02:09",
+        "latest_chapter": " 第166章  他竟会觉着委屈",
+        "updated_at": "2026-12-29 08:02:06",
         "rank_change": 0,
         "heat_change": 1000,
         "is_new": false,
-        "boards_count": 3,
+        "boards_count": 4,
         "stale_update": false,
         "category": "年代重生"
       },
       {
-        "rank": 10,
+        "rank": 7,
         "title": "六零随军：大小姐她美貌动人",
         "book_id": 13776792,
         "url": "https://www.qimao.com/shuku/13776792/",
@@ -91,19 +90,48 @@
         "minor_id": 278,
         "minor_url": "https://www.qimao.com/shuku/a-1-278-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "30.67万字",
-        "word_count": 306700,
-        "heat": 39000,
+        "word_count_text": "31.09万字",
+        "word_count": 310900,
+        "heat": 71000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "娇软端庄美腻大小姐VS粗野痞帅糙汉军官\n温漾为求庇护千里奔赴海岛履行婚约，没成想娃娃亲对象被重生女截胡了。\n正打算无功而返，谁曾想娃娃亲的死对头对她一见钟情，又争又抢。\n“结婚吗？老子不抽烟不喝酒工作上进婚姻忠诚，唯一的缺点就是太疼媳妇。”\n原以为只是一场交易，他图她身子，她谋他庇护。\n谁知婚后他还真将她宠上了天，在这风雨飘摇的年代，护她一世周全，予她一生幸福。\n就是这糙汉，糙了点，也粗了点，她有些吃不消。",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4593/13776792_360x480.jpg?time=1792247918",
-        "latest_chapter": " 第144章  你拦我？",
-        "updated_at": "2026-12-28 00:02:16",
-        "rank_change": 1,
-        "heat_change": 0,
+        "latest_chapter": " 第146章  现在开心了？",
+        "updated_at": "2026-12-28 23:07:03",
+        "rank_change": 3,
+        "heat_change": 32000,
         "is_new": false,
         "boards_count": 2,
+        "stale_update": false,
+        "category": "年代重生"
+      },
+      {
+        "rank": 20,
+        "title": "重生1996，冤种大姐海钓暴富了",
+        "book_id": 13663449,
+        "url": "https://www.qimao.com/shuku/13663449/",
+        "author": "林溪",
+        "author_url": "https://www.qimao.com/zuozhe/%E6%9E%97%E6%BA%AA_14/",
+        "major": "现代言情",
+        "minor": "年代重生",
+        "major_id": 1,
+        "minor_id": 278,
+        "minor_url": "https://www.qimao.com/shuku/a-1-278-a-a-a-a-click-1/",
+        "status": "连载中",
+        "word_count_text": "35.65万字",
+        "word_count": 356500,
+        "heat": 18000,
+        "platform_trend": "rise",
+        "badge": "",
+        "intro": "前世当“冤种大姐”是什么体验？\n妈傍大款、爸找富婆，她刚成年就喜提“四个拖油瓶”和“青梅竹马的退婚书”。\n积劳成疾，只有一条狸花猫陪伴，最后硬生生被气死，累死。\n重生回1996年，宋玉冰悟了。\n不当冤种，如果要当，得加钱！\n开局直奔民政局，主打一个“发疯创死所有人”，逼得极品爹妈含泪签下高价抚养费。\n本以为能靠空间异能做个快乐的海钓富婆，谁知岛上空降了个退役村官。\n不仅人长得帅，处事风格和能力也很强。\n别人和稀泥，他搞整顿；别人等靠要，他搞养殖，找销售渠道。\n宋玉冰一拍大腿：这大腿……啊不，这好干部必须支持！\n于是，一个靠海钓暴富，一个带全村致富，两人硬是把海岛建设成了人间天堂。",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4555/13663449_360x480.jpg?time=1792474127",
+        "latest_chapter": " 第170章  “半人半兽”的状态",
+        "updated_at": "2026-12-28 19:38:03",
+        "rank_change": 0,
+        "heat_change": 0,
+        "is_new": true,
+        "boards_count": 1,
         "stale_update": false,
         "category": "年代重生"
       }

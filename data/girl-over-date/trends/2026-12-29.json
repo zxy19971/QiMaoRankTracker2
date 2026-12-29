@@ -1,0 +1,232 @@
+{
+  "date": "2026-12-29",
+  "board": "girl-over-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 1,
+    "dropped_count": 1,
+    "avg_heat": 111900,
+    "total_heat": 2238000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "宫闱宅斗",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "裂春风",
+            "book_id": 10024089,
+            "rank_change": 1
+          },
+          {
+            "title": "第一凤女",
+            "book_id": 1803136,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "替嫁高门后，贤德夫人捅破天",
+            "book_id": 12321330,
+            "rank_change": -2
+          },
+          {
+            "title": "随母改嫁旺新家，重生嫡女嘎嘎乱杀",
+            "book_id": 2019227,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "解春衫",
+            "book_id": 2065888,
+            "heat_change": 7000
+          },
+          {
+            "title": "第一凤女",
+            "book_id": 1803136,
+            "heat_change": 6000
+          },
+          {
+            "title": "被逼自刎，嫡女重生撕婚书覆皇朝",
+            "book_id": 2074363,
+            "heat_change": 4000
+          }
+        ],
+        "summary": "「宫闱宅斗」《裂春风》上升1位领涨；《替嫁高门后，贤德夫人捅破天》下滑2位；《解春衫》热度+7000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "总裁豪门",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "八年冷淡你提离婚，我签字你疯什么",
+            "book_id": 2067317
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "去父留子后才知，前夫爱的人竟是我",
+            "book_id": 1979346,
+            "intro": "母亲葬礼，丈夫在为初恋轰轰烈烈的过生日，夏南枝看清一切，既然他不爱，她也不要了。\n留下离婚协议书，打掉孩子，独自离开。\n五年后，拍卖场上，一身旗袍，面覆白纱的首席拍卖师惊艳全场。\n陆隽深眯起眸子，“她"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "形婚两年不同房，改嫁大佬被宠坏",
+            "book_id": 11539740,
+            "rank_change": 2
+          },
+          {
+            "title": "大佬归来，假千金她不装了",
+            "book_id": 1699328,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "六年后，我携四个幼崽炸翻前夫家",
+            "book_id": 1658048,
+            "heat_change": 10000
+          },
+          {
+            "title": "婚后上瘾",
+            "book_id": 1994117,
+            "heat_change": 6000
+          },
+          {
+            "title": "大佬归来，假千金她不装了",
+            "book_id": 1699328,
+            "heat_change": 4000
+          }
+        ],
+        "summary": "「总裁豪门」新上榜 《八年冷淡你提离婚，我签字你疯什么》；《去父留子后才知，前夫爱的人竟是我》 掉出榜单；《形婚两年不同房，改嫁大佬被宠坏》上升2位领涨；《六年后，我携四个幼崽炸翻前夫家》热度+10000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "年代重生",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "小娇媳要随军，禁欲指挥官心慌慌",
+            "book_id": 1952077,
+            "rank_change": 3
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "七零美人空间在手，首长老公宠妻无度",
+            "book_id": 12127308,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "飒美小神医虐渣忙，随军误撩首长被疯宠",
+            "book_id": 2086561,
+            "heat_change": 26000
+          },
+          {
+            "title": "小娇媳要随军，禁欲指挥官心慌慌",
+            "book_id": 1952077,
+            "heat_change": 11000
+          },
+          {
+            "title": "七零美人空间在手，首长老公宠妻无度",
+            "book_id": 12127308,
+            "heat_change": -4000
+          }
+        ],
+        "summary": "「年代重生」《小娇媳要随军，禁欲指挥官心慌慌》上升3位领涨；《七零美人空间在手，首长老公宠妻无度》下滑2位；《飒美小神医虐渣忙，随军误撩首长被疯宠》热度+26000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古代情缘",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "世子先别死，夫人有喜了",
+            "book_id": 1830570,
+            "rank_change": 3
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "世子先别死，夫人有喜了",
+            "book_id": 1830570,
+            "heat_change": 16000
+          }
+        ],
+        "summary": "「古代情缘」《世子先别死，夫人有喜了》上升3位领涨；《世子先别死，夫人有喜了》热度+16000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "玄幻仙侠",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "第一瞳术师",
+            "book_id": 215243,
+            "rank_change": -3
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "第一瞳术师",
+            "book_id": 215243,
+            "heat_change": -7000
+          }
+        ],
+        "summary": "「玄幻仙侠」《第一瞳术师》下滑3位；《第一瞳术师》热度-7000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市奇幻",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "阴当",
+            "book_id": 1979356,
+            "heat_change": 2000
+          }
+        ],
+        "summary": "「都市奇幻」《阴当》热度+2000。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

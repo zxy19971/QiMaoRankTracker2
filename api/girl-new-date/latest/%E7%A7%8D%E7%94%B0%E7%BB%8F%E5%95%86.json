@@ -8,62 +8,55 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-29",
   "category": {
     "name": "种田经商",
     "major": "古代言情",
     "count": 1,
-    "total_heat": 22000,
+    "total_heat": 18000,
     "trend": {
-      "new_count": 0,
+      "new_count": 1,
       "dropped_count": 0,
-      "new_books": [],
+      "new_books": [
+        {
+          "title": "一卦断生死，全警局求她别算了",
+          "book_id": 13829286
+        }
+      ],
       "dropped_books": [],
       "top_risers": [],
-      "top_fallers": [
-        {
-          "title": "白捡七个崽，我摆摊成了全京首富",
-          "book_id": 13540389,
-          "rank_change": -5
-        }
-      ],
-      "heat_leaders": [
-        {
-          "title": "白捡七个崽，我摆摊成了全京首富",
-          "book_id": 13540389,
-          "heat_change": -10000
-        }
-      ],
-      "summary": "「种田经商」《白捡七个崽，我摆摊成了全京首富》下滑5位；《白捡七个崽，我摆摊成了全京首富》热度-10000。",
+      "top_fallers": [],
+      "heat_leaders": [],
+      "summary": "「种田经商」新上榜 《一卦断生死，全警局求她别算了》。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 17,
-        "title": "白捡七个崽，我摆摊成了全京首富",
-        "book_id": 13540389,
-        "url": "https://www.qimao.com/shuku/13540389/",
-        "author": "幸运团团",
-        "author_url": "https://www.qimao.com/zuozhe/%E5%B9%B8%E8%BF%90%E5%9B%A2%E5%9B%A2_14/",
+        "rank": 18,
+        "title": "一卦断生死，全警局求她别算了",
+        "book_id": 13829286,
+        "url": "https://www.qimao.com/shuku/13829286/",
+        "author": "苏三梨",
+        "author_url": "https://www.qimao.com/zuozhe/%E8%8B%8F%E4%B8%89%E6%A2%A8_14/",
         "major": "古代言情",
         "minor": "种田经商",
         "major_id": 2,
         "minor_id": 16,
         "minor_url": "https://www.qimao.com/shuku/a-2-16-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "39万字",
-        "word_count": 390000,
-        "heat": 22000,
-        "platform_trend": "drop",
+        "word_count_text": "40.49万字",
+        "word_count": 404900,
+        "heat": 18000,
+        "platform_trend": "rise",
         "badge": "",
-        "intro": "孤儿院院长云蓁穿到古代，成了时家继室，不仅丧夫还有七个孩子，并觉醒了养成系统，要将这七个孩子培养成才。\n云蓁为了生计，把手艺做成盲盒赚钱，没想到一摆出去就卖疯啦，每天都有一大群人追着她买盲盒。\n绒花盲盒，香皂盲盒，香水盲盒……各种盲盒数不尽，更是卖到了京城。\n-\n人人都知，那卖盲盒的不过是个寡妇，听说还带着七个孩子。\n可她却拒绝了永平侯世子的提亲，又扇了内阁大臣谢帆一巴掌，日日被沈家嫡长孙沈钰追着跑，更有九州书院院长温远棠保驾护航……\n哼，不知哪来的底气。\n直到她的身份曝光，震惊全京城。\n什么？战功赫赫的大将军是她的大儿子？\n当今皇上最宠爱的皇妃是她二女儿？\n亦正亦邪的神医传人是她三女儿？\n才高八斗的新晋丞相是她四儿子？\n天啦噜！不要人活辣！",
-        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4514/13540389_360x480.jpg?time=1793952708",
-        "latest_chapter": " 第164章  我们把她抢回去关起来",
-        "updated_at": "2026-12-02 20:04:02",
-        "rank_change": -5,
-        "heat_change": -10000,
-        "is_new": false,
-        "boards_count": 1,
+        "intro": "【团宠+两界穿梭+玄学+爽文+破案＋发家致富】\n陆星星命格特殊，从小在道观长大。\n五岁那年，她终于被接回去。\n谁曾想，还没进门，国公府陆家就被污蔑通敌叛国，全员抄家流放！\n老国公惨死狱中，远在边疆的父母下落不明。\n陆星星跟着家人流放宁古塔，所有人都骂她是天煞孤星，害惨了全家！\n没人给她饭吃，也没人给她厚衣服。\n星星缩在墙角，以为自己要饿死了。\n没想到，手里的玉佩直接带她穿越到了现代！\n现代人都迷信？\n太好啦，算命正是她擅长的。\n支个小摊儿，钱就花花花进账了！\n只是，怎么算着算着，帽子叔叔也来了？\n叔叔天生倒霉，空有一身才华无处施展。\n正好她算得准，一个拼命往前冲抓坏人，一个小手一背掐指一算天眼通。\n两人合作就是最佳搭档，一举成为警局破案专家！\n流放的生活越过越好，失踪的爹娘也有了消息，没想到还有更大的阴谋等着她………",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4610/13829286_360x480.jpg?time=1798444817",
+        "latest_chapter": " 第200章  雪山水",
+        "updated_at": "2026-12-29 09:24:04",
+        "rank_change": 0,
+        "heat_change": 0,
+        "is_new": true,
+        "boards_count": 2,
         "stale_update": false,
         "category": "种田经商"
       }

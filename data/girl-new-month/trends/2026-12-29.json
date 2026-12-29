@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-29",
+  "board": "girl-new-month",
+  "stats": {
+    "total_books": 20,
+    "new_count": 5,
+    "dropped_count": 5,
+    "avg_heat": 456550,
+    "total_heat": 9131000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "宫闱宅斗",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 2,
+        "new_books": [
+          {
+            "title": "芙蓉帐下",
+            "book_id": 13507191
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "夺妻色",
+            "book_id": 13378512,
+            "intro": "【强取豪夺，追妻火葬场】\n罗幼徽本是教书先生的女儿，因救命之恩，嫁给了裴彦青。\n谁知婚后郎君待她疏离冷淡，新婚不过一载，却如同过了半辈子。\n宴席上，宗族来了位贵人下榻府中，意外发生。\n一夜荒唐过后，她"
+          },
+          {
+            "title": "嫡女又茶又媚，勾权臣，谋上位",
+            "book_id": 13408986,
+            "intro": "【男主蓄谋已久+女主小白兔扮狐狸】骆晚萤要订婚了，她满心欢喜去赴未婚夫的约，对方却冷脸告知她：“你像木头，我不喜欢你，喜欢的是你姐姐那样明媚动人的女子，请你成全我们。”\n骆晚萤浑浑噩噩离开，想不到意外"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "小通房又又又跑路，清冷世子疯魔了",
+            "book_id": 13481988,
+            "rank_change": 5
+          },
+          {
+            "title": "镇远侯家的寡嫂杀疯了",
+            "book_id": 13449312,
+            "rank_change": 3
+          },
+          {
+            "title": "禁庭春",
+            "book_id": 13278996,
+            "rank_change": 3
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「宫闱宅斗」新上榜 《芙蓉帐下》；《夺妻色》、《嫡女又茶又媚，勾权臣，谋上位》 掉出榜单；《小通房又又又跑路，清冷世子疯魔了》上升5位领涨。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "总裁豪门",
+      "trend": {
+        "new_count": 2,
+        "dropped_count": 2,
+        "new_books": [
+          {
+            "title": "半婚，贪欢",
+            "book_id": 13844517
+          },
+          {
+            "title": "司总，夫人携三胞胎连夜跑了",
+            "book_id": 13598028
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "婚前不熟，婚后失控",
+            "book_id": 13300485,
+            "intro": "【年龄差5岁/先婚后爱/双C】\n【敏感反骨乖乖女vs混不吝年上假浪子】\n阅读指南：\n微酸非纯甜/情绪流日常向/日久生情/HE\n-\n乔雨玫被相亲逼到走投无路，做了二十三年来最出格的事。\n直接拦下江城祁家"
+          },
+          {
+            "title": "婚尽，周总却对前妻念念不忘了",
+            "book_id": 13484496,
+            "intro": "江晚星嫁给周庭砚三年，她收敛一身光芒，为周庭砚洗手作羹汤。\n生活上妥帖照顾，工作上细心周到。\n她以为只要自己够用心，总能捂热他的心。\n然而，亲眼看到周庭砚娇养在外的女人那一刻，她终于醒悟。\n不是所有坚"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "离婚才一年，霍总他怎么跪求复婚了？",
+            "book_id": 13562400,
+            "rank_change": 5
+          },
+          {
+            "title": "霍总别跪了，你老婆在参加国宴",
+            "book_id": 13614846,
+            "rank_change": 3
+          },
+          {
+            "title": "深吻，太太要离婚，陆总失控越界",
+            "book_id": 13546641,
+            "rank_change": 3
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「总裁豪门」新上榜 《半婚，贪欢》、《司总，夫人携三胞胎连夜跑了》；《婚前不熟，婚后失控》、《婚尽，周总却对前妻念念不忘了》 掉出榜单；《离婚才一年，霍总他怎么跪求复婚了？》上升5位领涨。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "年代重生",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "七零小娇媳随军，一胎三宝甜翻家属院",
+            "book_id": 13623858
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "堂姐冒名顶替？重生九八我嘎嘎乱杀！",
+            "book_id": 13289898,
+            "intro": "原书名《重生九八，不服就干！》\n38岁的林昭在底层艰难求生，可最终重病而死。\n一觉醒来，她回到了1998年南下打工的绿皮火车上！下一站，等待她的是炼狱一般的黑工厂……\n人生重来，这一世，林昭不要活在欺"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "六零随军：大小姐她美貌动人",
+            "book_id": 13776792,
+            "rank_change": 3
+          },
+          {
+            "title": "重生辣妻夺灵泉，改嫁军官宠上天",
+            "book_id": 13599126,
+            "rank_change": 3
+          },
+          {
+            "title": "八零媳妇太勾人，裴教授每天都在破防",
+            "book_id": 13716891,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「年代重生」新上榜 《七零小娇媳随军，一胎三宝甜翻家属院》；《堂姐冒名顶替？重生九八我嘎嘎乱杀！》 掉出榜单；《六零随军：大小姐她美貌动人》上升3位领涨。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "职场情缘",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "南音无尽夏",
+            "book_id": 13913373,
+            "rank_change": 3
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「职场情缘」《南音无尽夏》上升3位领涨。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "种田经商",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "白捡七个崽，我摆摊成了全京首富",
+            "book_id": 13540389,
+            "rank_change": 3
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「种田经商」《白捡七个崽，我摆摊成了全京首富》上升3位领涨。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "无限快穿",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "貌美女配怎么成无限流boss老婆了？",
+            "book_id": 13404579,
+            "rank_change": 5
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「无限快穿」《貌美女配怎么成无限流boss老婆了？》上升5位领涨。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市奇幻",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "九尾续灯",
+            "book_id": 13570764
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「都市奇幻」新上榜 《九尾续灯》。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

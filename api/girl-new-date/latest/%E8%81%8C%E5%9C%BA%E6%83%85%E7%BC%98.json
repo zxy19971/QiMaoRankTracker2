@@ -8,35 +8,44 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "category": {
     "name": "职场情缘",
     "major": "现代言情",
-    "count": 2,
-    "total_heat": 45000,
+    "count": 1,
+    "total_heat": 18000,
     "trend": {
-      "new_count": 2,
-      "dropped_count": 0,
-      "new_books": [
-        {
-          "title": "顶头上司表面高冷，私下吻的野",
-          "book_id": 14340507
-        },
+      "new_count": 0,
+      "dropped_count": 1,
+      "new_books": [],
+      "dropped_books": [
         {
           "title": "南音无尽夏",
-          "book_id": 13913373
+          "book_id": 13913373,
+          "intro": "【蓄谋已久+先婚后爱，久别重逢，上位者低头，新加坡短篇征文】\n“明总，我有一个合作要谈吗？”\n时隔多年，他站在她面前，只说了一句：\n\"八年了，夏南音，你总算撞进我的地盘了……\"\n不是请求，是强求。\n夏"
         }
       ],
-      "dropped_books": [],
       "top_risers": [],
-      "top_fallers": [],
-      "heat_leaders": [],
-      "summary": "「职场情缘」新上榜 《顶头上司表面高冷，私下吻的野》、《南音无尽夏》。",
+      "top_fallers": [
+        {
+          "title": "顶头上司表面高冷，私下吻的野",
+          "book_id": 14340507,
+          "rank_change": -1
+        }
+      ],
+      "heat_leaders": [
+        {
+          "title": "顶头上司表面高冷，私下吻的野",
+          "book_id": 14340507,
+          "heat_change": -6000
+        }
+      ],
+      "summary": "「职场情缘」《南音无尽夏》 掉出榜单；《顶头上司表面高冷，私下吻的野》下滑1位；《顶头上司表面高冷，私下吻的野》热度-6000。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 18,
+        "rank": 19,
         "title": "顶头上司表面高冷，私下吻的野",
         "book_id": 14340507,
         "url": "https://www.qimao.com/shuku/14340507/",
@@ -48,48 +57,19 @@
         "minor_id": 11,
         "minor_url": "https://www.qimao.com/shuku/a-1-11-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "16.35万字",
-        "word_count": 163500,
-        "heat": 24000,
-        "platform_trend": "rise",
+        "word_count_text": "16.97万字",
+        "word_count": 169700,
+        "heat": 18000,
+        "platform_trend": "drop",
         "badge": "",
         "intro": "【娇软乖乖女VS清冷禁欲顶头上司】\n【甜宠/双洁/职场恋爱/上位者低头】\n毕业派对上，乖乖女阮遥喝醉，进错了闺蜜高冷小叔的房间，一夜纠缠到天亮。\n醒来后她逃之夭夭，只想当做从未发生。\n可周斯臣，不仅是顶级豪门掌权人，也是她公司最大甲方。\n翌日，素来清心寡欲的大佬，直接把人堵在办公室里。\n门外，一众高层静候。\n门内，周斯臣将人抵在墙壁，索要名分：“阮助理，你把我吃干抹净，就不负责了？”\n阮遥：“？”\n到底谁把谁吃干抹净啊？！年上男的嘴，哄人的鬼！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4781/14340507_360x480.jpg?time=1796178423",
-        "latest_chapter": " 第78章  小家伙……往哪贴贴呢？",
-        "updated_at": "2026-12-27 21:51:03",
-        "rank_change": 0,
-        "heat_change": 0,
-        "is_new": true,
+        "latest_chapter": " 第81章  阮遥就是团宠，惹不起惹不起！",
+        "updated_at": "2026-12-28 23:14:04",
+        "rank_change": -1,
+        "heat_change": -6000,
+        "is_new": false,
         "boards_count": 1,
-        "stale_update": false,
-        "category": "职场情缘"
-      },
-      {
-        "rank": 19,
-        "title": "南音无尽夏",
-        "book_id": 13913373,
-        "url": "https://www.qimao.com/shuku/13913373/",
-        "author": "星月相随",
-        "author_url": "https://www.qimao.com/zuozhe/%E6%98%9F%E6%9C%88%E7%9B%B8%E9%9A%8F_14/",
-        "major": "现代言情",
-        "minor": "职场情缘",
-        "major_id": 1,
-        "minor_id": 11,
-        "minor_url": "https://www.qimao.com/shuku/a-1-11-a-a-a-a-click-1/",
-        "status": "连载中",
-        "word_count_text": "21.12万字",
-        "word_count": 211200,
-        "heat": 21000,
-        "platform_trend": "rise",
-        "badge": "",
-        "intro": "【蓄谋已久+先婚后爱，久别重逢，上位者低头，新加坡短篇征文】\n“明总，我有一个合作要谈吗？”\n时隔多年，他站在她面前，只说了一句：\n\"八年了，夏南音，你总算撞进我的地盘了……\"\n不是请求，是强求。\n夏南音来新加坡，本以为是奔赴所爱，结果是一场彻头彻尾的背叛。\n结束六年的婚姻，一段长达八年的感情，转身时却被一场延迟八年的重逢，唤醒了新加坡的夏天。\n他是赤道的风，似暖还寒。飞了八年的蝴蝶，越过海，终落在万代兰上。",
-        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4638/13913373_360x480.jpg?time=1793069457",
-        "latest_chapter": " 第99章  弹琴",
-        "updated_at": "2026-12-28 00:04:04",
-        "rank_change": 0,
-        "heat_change": 0,
-        "is_new": true,
-        "boards_count": 2,
         "stale_update": false,
         "category": "职场情缘"
       }

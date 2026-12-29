@@ -8,49 +8,43 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "category": {
     "name": "东方玄幻",
     "major": "玄幻奇幻",
-    "count": 2,
-    "total_heat": 60000,
+    "count": 3,
+    "total_heat": 89000,
     "trend": {
       "new_count": 1,
-      "dropped_count": 2,
+      "dropped_count": 0,
       "new_books": [
         {
+          "title": "绑定道侣系统，师尊助我娶妻！",
+          "book_id": 14480598
+        }
+      ],
+      "dropped_books": [],
+      "top_risers": [
+        {
           "title": "黄土埋颈，你告诉我能修仙了？",
-          "book_id": 13398975
+          "book_id": 13398975,
+          "rank_change": 1
         }
       ],
-      "dropped_books": [
-        {
-          "title": "妻为夫纲三百条？真当本圣子舔狗呀！",
-          "book_id": 13455348,
-          "intro": "【美人们好香】+【猛猛重振夫威】+【我的圣体真无敌】\n陆尘魂穿玄天宗圣子，迎娶宗门第一美人儿！\n他本以为是天胡开局，岂料大婚之夜却被妻子楚灵汐拒绝亲热？\n还要约法三百条，以控夫纲！\n陆尘这才知道，楚灵"
-        },
-        {
-          "title": "阴阳鼎：从禁地杂役到人间武神",
-          "book_id": 14276694,
-          "intro": "身为圣宗杂役和魔教卧底的萧凡，一直活得卑微，没想到被圣主夫人霸王硬上弓后，竟意外激活了阴阳混沌鼎。\n此鼎可吞噬万物，强化一切，但需要海量灵石。\n面对外冷内热的圣主夫人，妖娆妩媚的离火脉主，圣洁无瑕的圣"
-        }
-      ],
-      "top_risers": [],
-      "top_fallers": [
-        {
-          "title": "纯阳剑仙：我的老婆是女帝",
-          "book_id": 13560672,
-          "rank_change": -1
-        }
-      ],
+      "top_fallers": [],
       "heat_leaders": [
         {
           "title": "纯阳剑仙：我的老婆是女帝",
           "book_id": 13560672,
-          "heat_change": -4000
+          "heat_change": 6000
+        },
+        {
+          "title": "黄土埋颈，你告诉我能修仙了？",
+          "book_id": 13398975,
+          "heat_change": 2000
         }
       ],
-      "summary": "「东方玄幻」新上榜 《黄土埋颈，你告诉我能修仙了？》；《妻为夫纲三百条？真当本圣子舔狗呀！》、《阴阳鼎：从禁地杂役到人间武神》 掉出榜单；《纯阳剑仙：我的老婆是女帝》下滑1位；《纯阳剑仙：我的老婆是女帝》热度-4000。",
+      "summary": "「东方玄幻」新上榜 《绑定道侣系统，师尊助我娶妻！》；《黄土埋颈，你告诉我能修仙了？》上升1位领涨；《纯阳剑仙：我的老婆是女帝》热度+6000。",
       "ai_source": "rule"
     },
     "books": [
@@ -67,24 +61,53 @@
         "minor_id": 37,
         "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "35.71万字",
-        "word_count": 357100,
-        "heat": 44000,
-        "platform_trend": "drop",
+        "word_count_text": "36.16万字",
+        "word_count": 361600,
+        "heat": 50000,
+        "platform_trend": "rise",
         "badge": "",
         "intro": "在一个月黑风高的夜晚，两名身中剧毒的绝色女帝先后钻进林烬屋子，让林烬帮她们解毒。\n林烬费尽全身精力帮她们解毒之后，她们竟都让林烬帮忙镇压对方。\n林烬很懵逼，有没有搞错？我废柴一个，哪能镇压你们这两个威震万界的绝世大佬啊？\n两名女帝各自赐予林烬惊天动地的大帝传承，让林烬迅速修炼变强。\n多年后，林烬终于修到至强，脚踏乾坤，登临万界之巅。\n两名女帝再次要求，让林烬帮忙镇压对方。\n林烬冷笑，反手就将两名女帝霸道地拥入怀中。\n帮你们镇压对方？开玩笑呢！\n俗话说，家和才能万事兴，我连诸天万界都能执掌，还掌握不了你们？\n来来来，都乖乖给为夫生孩子，生他个十个八个的，都给为夫好好相处！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4521/13560672_360x480.jpg?time=1790210139",
-        "latest_chapter": " 第170章  林烬的计划！",
-        "updated_at": "2026-12-28 00:00:11",
-        "rank_change": -1,
-        "heat_change": -4000,
+        "latest_chapter": " 第172章  驰援大苍国！",
+        "updated_at": "2026-12-29 00:01:10",
+        "rank_change": 0,
+        "heat_change": 6000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
         "category": "东方玄幻"
       },
       {
-        "rank": 20,
+        "rank": 14,
+        "title": "绑定道侣系统，师尊助我娶妻！",
+        "book_id": 14480598,
+        "url": "https://www.qimao.com/shuku/14480598/",
+        "author": "醉酒大萝卜",
+        "author_url": "https://www.qimao.com/zuozhe/%E9%86%89%E9%85%92%E5%A4%A7%E8%90%9D%E5%8D%9C_14/",
+        "major": "玄幻奇幻",
+        "minor": "东方玄幻",
+        "major_id": 202,
+        "minor_id": 37,
+        "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
+        "status": "连载中",
+        "word_count_text": "13.34万字",
+        "word_count": 133400,
+        "heat": 21000,
+        "platform_trend": "rise",
+        "badge": "",
+        "intro": "穿越修仙界，觉醒一个奇葩系统，找道侣就能变强！\n为使系统作用最大化，以此应对接下来的的劫难，慕长歌只好硬着头皮找师尊摊牌。\n师尊洛青烟：宗门九凰，任你挑选。\n大师姐碧贞锦：我，金丹大圆满，赤凰峰之主，就算天下男人死绝，也不可能跟他双修！\n第二天：元婴了，小师弟真香。\n二师姐苏清雪：我对男女之事没有兴趣。\n当晚：你……继续，不用管我。\n三师姐唐灵儿：我就算死，也不会跟他这种渣男结为道侣！\n洛青烟：好的，那让清雪先来。\n唐灵儿：不是，我就说说的，师娘您别当真啊！",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4827/14480598_360x480.jpg?time=1796382015",
+        "latest_chapter": " 第58章  贫道是正经人",
+        "updated_at": "2026-12-29 09:10:04",
+        "rank_change": 0,
+        "heat_change": 0,
+        "is_new": true,
+        "boards_count": 1,
+        "stale_update": false,
+        "category": "东方玄幻"
+      },
+      {
+        "rank": 19,
         "title": "黄土埋颈，你告诉我能修仙了？",
         "book_id": 13398975,
         "url": "https://www.qimao.com/shuku/13398975/",
@@ -96,18 +119,18 @@
         "minor_id": 37,
         "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "39.86万字",
-        "word_count": 398600,
-        "heat": 16000,
+        "word_count_text": "40.63万字",
+        "word_count": 406300,
+        "heat": 18000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "“仙子不可啊，老头子我都一百岁了！”\n孙女失踪，楚临风向宗门讨要说法，被宗门发现拥有极品灵根，奈何岁数太大，寿元无多，灵台蒙尘，反而被仙子掳走，要榨干其最后一丝价值。\n机缘巧合下，楚临风意外觉醒极品圣灵根；可吞噬世间一切灵根为已用……\n冷风吹过，楚林峰推开破败的茅草屋，看着漫山遍野的墓碑，苍老的眸中精芒一闪而逝：“这仙，老头子也要修上一修！”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4467/13398975_360x480.jpg?time=1791442264",
-        "latest_chapter": " 第184章  一路杀到边境十六城",
-        "updated_at": "2026-12-27 21:42:04",
-        "rank_change": 0,
-        "heat_change": 0,
-        "is_new": true,
+        "latest_chapter": " 第187章  援军……来了……",
+        "updated_at": "2026-12-28 21:54:05",
+        "rank_change": 1,
+        "heat_change": 2000,
+        "is_new": false,
         "boards_count": 1,
         "stale_update": false,
         "category": "东方玄幻"

@@ -1,0 +1,275 @@
+{
+  "date": "2026-12-29",
+  "board": "girl-update-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 3,
+    "dropped_count": 3,
+    "avg_heat": 3,
+    "total_heat": 71,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "宫闱宅斗",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "守寡后重生，冷戾夫君被我驯服了",
+            "book_id": 13904949,
+            "rank_change": 2
+          },
+          {
+            "title": "凰命错",
+            "book_id": 13123386,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "凤惊巢",
+            "book_id": 13597167,
+            "rank_change": -2
+          },
+          {
+            "title": "侯爷绝嗣？好孕丫鬟又又又是喜脉",
+            "book_id": 12583887,
+            "rank_change": -1
+          },
+          {
+            "title": "侯爷的美艳通房不安于室",
+            "book_id": 13778145,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "凤惊巢",
+            "book_id": 13597167,
+            "heat_change": 3
+          },
+          {
+            "title": "侯爷的美艳通房不安于室",
+            "book_id": 13778145,
+            "heat_change": -2
+          },
+          {
+            "title": "守寡后重生，冷戾夫君被我驯服了",
+            "book_id": 13904949,
+            "heat_change": -2
+          }
+        ],
+        "summary": "「宫闱宅斗」《守寡后重生，冷戾夫君被我驯服了》上升2位领涨；《凤惊巢》下滑2位；《凤惊巢》热度+3。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "年代重生",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "八零媳妇太勾人，裴教授每天都在破防",
+            "book_id": 13716891
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "80大院：踹掉恋爱脑，被大佬宠爆",
+            "book_id": 14221515,
+            "intro": "【军婚＋宠妻＋打脸＋双强】（男主跟女主相差只有五岁。）\n晏宁熬夜猝死，穿成年代文里注定凄惨的恋爱脑假千金。\n开局就是作死追男主、陷害女主，被全家厌弃。\n她直接躺平摆烂：男主不追了，风头不抢了，抱紧外语"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "七零爹阵亡，三岁半的我扛起全家",
+            "book_id": 14000973,
+            "rank_change": 7
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "虎宝宝带妈随军，糙汉首长又又又沦陷了",
+            "book_id": 14042745,
+            "rank_change": -6
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "七零爹阵亡，三岁半的我扛起全家",
+            "book_id": 14000973,
+            "heat_change": 6
+          },
+          {
+            "title": "虎宝宝带妈随军，糙汉首长又又又沦陷了",
+            "book_id": 14042745,
+            "heat_change": 3
+          }
+        ],
+        "summary": "「年代重生」新上榜 《八零媳妇太勾人，裴教授每天都在破防》；《80大院：踹掉恋爱脑，被大佬宠爆》 掉出榜单；《七零爹阵亡，三岁半的我扛起全家》上升7位领涨；《虎宝宝带妈随军，糙汉首长又又又沦陷了》下滑6位；《七零爹阵亡，三岁半的我扛起全家》热度+6。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "总裁豪门",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "婚尽，周总却对前妻念念不忘了",
+            "book_id": 13484496,
+            "intro": "江晚星嫁给周庭砚三年，她收敛一身光芒，为周庭砚洗手作羹汤。\n生活上妥帖照顾，工作上细心周到。\n她以为只要自己够用心，总能捂热他的心。\n然而，亲眼看到周庭砚娇养在外的女人那一刻，她终于醒悟。\n不是所有坚"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "霍二爷，新婚请克制！",
+            "book_id": 10373634,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "她玩火",
+            "book_id": 12264417,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "离婚后她惊艳了世界",
+            "book_id": 222767,
+            "heat_change": -1
+          },
+          {
+            "title": "她玩火",
+            "book_id": 12264417,
+            "heat_change": -1
+          },
+          {
+            "title": "霍二爷，新婚请克制！",
+            "book_id": 10373634,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「总裁豪门」《婚尽，周总却对前妻念念不忘了》 掉出榜单；《霍二爷，新婚请克制！》上升2位领涨；《她玩火》下滑1位；《离婚后她惊艳了世界》热度-1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "种田经商",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "一卦断生死，全警局求她别算了",
+            "book_id": 13829286
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "摆摊开饭馆，她惊动满朝文武等开饭",
+            "book_id": 13568625,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "摆摊开饭馆，她惊动满朝文武等开饭",
+            "book_id": 13568625,
+            "heat_change": -2
+          }
+        ],
+        "summary": "「种田经商」新上榜 《一卦断生死，全警局求她别算了》；《摆摊开饭馆，她惊动满朝文武等开饭》下滑2位；《摆摊开饭馆，她惊动满朝文武等开饭》热度-2。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古代情缘",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "新婚夜流放，飒爽太子妃种出西北大仓！",
+            "book_id": 13463133
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "王妃她是引渡人",
+            "book_id": 12507633,
+            "heat_change": 2
+          }
+        ],
+        "summary": "「古代情缘」新上榜 《新婚夜流放，飒爽太子妃种出西北大仓！》；《王妃她是引渡人》热度+2。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市奇幻",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "蛇君缠枕",
+            "book_id": 14258730,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "蛇君缠枕",
+            "book_id": 14258730,
+            "heat_change": 2
+          }
+        ],
+        "summary": "「都市奇幻」《蛇君缠枕》下滑2位；《蛇君缠枕》热度+2。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "现实生活",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "爹残娘病弟饿哭，六岁福宝赶山养全家",
+            "book_id": 13965717,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "爹残娘病弟饿哭，六岁福宝赶山养全家",
+            "book_id": 13965717,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「现实生活」《爹残娘病弟饿哭，六岁福宝赶山养全家》下滑1位；《爹残娘病弟饿哭，六岁福宝赶山养全家》热度-1。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}
