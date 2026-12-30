@@ -8,7 +8,7 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "category": {
     "name": "总裁豪门",
     "major": "现代言情",
@@ -16,57 +16,13 @@
     "total_heat": 490000,
     "trend": {
       "new_count": 0,
-      "dropped_count": 1,
+      "dropped_count": 0,
       "new_books": [],
-      "dropped_books": [
-        {
-          "title": "夏夜潮湿",
-          "book_id": 13511181,
-          "intro": "【饥渴症+糙汉+小镇出租屋】\n【成人广播剧配音师VS退伍糙汉入殓师】\n-\n武川是个退伍兵，退伍后来到南方莞城当入殓师。\n他的生活很简单，每天开着那辆破面包车，在拥挤繁闹的小镇运尸、敛尸。\n某一天，外出"
-        }
-      ],
-      "top_risers": [
-        {
-          "title": "半婚，贪欢",
-          "book_id": 13844517,
-          "rank_change": 5
-        },
-        {
-          "title": "霍总别跪了，你老婆在参加国宴",
-          "book_id": 13614846,
-          "rank_change": 1
-        },
-        {
-          "title": "离婚才一年，霍总他怎么跪求复婚了？",
-          "book_id": 13562400,
-          "rank_change": 1
-        }
-      ],
-      "top_fallers": [
-        {
-          "title": "深吻，太太要离婚，陆总失控越界",
-          "book_id": 13546641,
-          "rank_change": -1
-        }
-      ],
-      "heat_leaders": [
-        {
-          "title": "半婚，贪欢",
-          "book_id": 13844517,
-          "heat_change": 213000
-        },
-        {
-          "title": "深吻，太太要离婚，陆总失控越界",
-          "book_id": 13546641,
-          "heat_change": -3000
-        },
-        {
-          "title": "霍总别跪了，你老婆在参加国宴",
-          "book_id": 13614846,
-          "heat_change": 3000
-        }
-      ],
-      "summary": "「总裁豪门」《夏夜潮湿》 掉出榜单；《半婚，贪欢》上升5位领涨；《深吻，太太要离婚，陆总失控越界》下滑1位；《半婚，贪欢》热度+213000。",
+      "dropped_books": [],
+      "top_risers": [],
+      "top_fallers": [],
+      "heat_leaders": [],
+      "summary": "「总裁豪门」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
@@ -83,17 +39,17 @@
         "minor_id": 8,
         "minor_url": "https://www.qimao.com/shuku/a-1-8-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "29.28万字",
-        "word_count": 292800,
+        "word_count_text": "29.55万字",
+        "word_count": 295500,
         "heat": 268000,
         "platform_trend": "drop",
         "badge": "",
         "intro": "白天，她是秘书。\n夜晚，她是供他发泄的妻子。\n……\n一场交易婚姻。\n林溪活得苟延残喘。\n陆矜言犹嫌不够，竟要她割肝救他的白月光，林溪捏着自己那份诊断书，不敢置信地望着丈夫，脸上却浮起微笑，她轻声说好。\n丈夫想接白月光过来休养。\n林溪轻声说好。\n丈夫说要满足白月光遗愿办婚礼。\n林溪仍是说好，签下离婚协议，利落走人。\n丈夫的新婚贺礼是林溪的一纸诊断书。\n婚礼上，那个传闻不爱林溪的男人疯了。\n他翻遍全H城，寻到那个奄奄一息的女人，跪在她的病床前忏悔：“林溪，我们不离婚了。”\n女人嘴角浮起微笑：“陆矜言，这次是我，不要你！”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4615/13844517_360x480.jpg?time=1792745535",
-        "latest_chapter": " 第204章  原本，她该叫青禾！",
-        "updated_at": "2026-12-28 21:07:03",
-        "rank_change": 5,
-        "heat_change": 213000,
+        "latest_chapter": " 第206章  她的眼角膜是宋雪岚捐的！",
+        "updated_at": "2026-12-29 21:02:04",
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 3,
         "stale_update": false,
@@ -112,17 +68,17 @@
         "minor_id": 8,
         "minor_url": "https://www.qimao.com/shuku/a-1-8-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "38.05万字",
-        "word_count": 380500,
+        "word_count_text": "38.48万字",
+        "word_count": 384800,
         "heat": 112000,
         "platform_trend": "drop",
         "badge": "",
         "intro": "嫁给陆宴铭，沈舒然被困在了一段不见光的婚姻里，受尽冷落，整整三年。\n　　她安慰自己，陆宴铭只是生性凉薄，总有一天，她能捂热他的心。\n　　直到那次独自孕检。\n　　走廊里，她看见自己深爱的丈夫，小心翼翼护着另一个女人走进妇产科，那是她三年来从未见过的温柔。\n　　护士闲谈，说这对情侣情难自控，导致女方受伤，送来急救。\n　　顿时，沈舒然心如刀绞，眼泪无声落下，对陆宴铭的全部爱意和执念轰然崩塌，彻底死心。\n　　她果断签下离婚协议书，潇洒离去，一头扎进事业里。\n　　曾经被轻视的家庭妇女，摇身一变成为研发芯片的顶级天才，身家过亿，追求者不断。\n　　这时，向来高冷薄情的男人，红着眼把沈舒然堵在家门口，低声哀求，“老婆，我错了，我们复婚，好不好？”\n　　沈舒然冷漠的推开他，手里牵着一个小男孩。\n　　“陆先生，请自重，我已嫁人，这是我儿子。”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4516/13546641_360x480.jpg?time=1795401094",
-        "latest_chapter": " 第177章  查到了沈舒然的住址",
-        "updated_at": "2026-12-28 23:51:05",
-        "rank_change": -1,
-        "heat_change": -3000,
+        "latest_chapter": " 第179章  喜欢她很多年",
+        "updated_at": "2026-12-29 23:57:04",
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
@@ -141,17 +97,17 @@
         "minor_id": 8,
         "minor_url": "https://www.qimao.com/shuku/a-1-8-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "36.72万字",
-        "word_count": 367200,
+        "word_count_text": "36.94万字",
+        "word_count": 369400,
         "heat": 80000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "天才少女苏沫怀孕那天竟然从丈夫的资料里看到他弟妹孕两周的孕检单。\n原来霍庭琛和他的弟媳妇丁霓早就背着她怀了他们的孩子。\n苏沫终于明白，一个不爱自己的男人，他的心永远都捂不热。\n她接受上级安排，抹去了过去的身份，回到航天局参与秘密工作。\n五年后携天才幼宝盛昭昭归来，而她的身份在科研界却是个像迷一样的存在。\n霍庭琛看着这个越挖越看不透的女人，一步一步被她的美貌，才华和她身上的一切所吸引。\n直到他对她动了心，强势猛攻，苏沫却扔出一个令他作梦都没想到的重磅炸弹。\n“霍总，离了婚的前夫就像屎一样，而我对吃屎没兴趣。”\n霍庭琛黑眸微沉，打量着面前傲气迫人的科研新星，震惊过后没脸没皮的耍起了无赖。\n“老婆大人，你这块甜点，给我尝尝可好？”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4539/13614846_360x480.jpg?time=1791863978",
-        "latest_chapter": " 第161章  怎么不见庭琛",
-        "updated_at": "2026-12-29 08:27:03",
-        "rank_change": 1,
-        "heat_change": 3000,
+        "latest_chapter": " 第162章  苏沫拿什么跟她比",
+        "updated_at": "2026-12-29 10:37:03",
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
@@ -179,8 +135,8 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4521/13562400_360x480.jpg?time=1797303298",
         "latest_chapter": " 第197章  他抱了她",
         "updated_at": "2026-12-29 10:27:03",
-        "rank_change": 1,
-        "heat_change": -1000,
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,

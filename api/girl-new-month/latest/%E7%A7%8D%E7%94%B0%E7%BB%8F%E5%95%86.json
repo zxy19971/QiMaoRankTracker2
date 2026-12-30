@@ -8,7 +8,7 @@
     "period": "month",
     "period_name": "月榜"
   },
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "category": {
     "name": "种田经商",
     "major": "古代言情",
@@ -19,16 +19,10 @@
       "dropped_count": 0,
       "new_books": [],
       "dropped_books": [],
-      "top_risers": [
-        {
-          "title": "白捡七个崽，我摆摊成了全京首富",
-          "book_id": 13540389,
-          "rank_change": 3
-        }
-      ],
+      "top_risers": [],
       "top_fallers": [],
       "heat_leaders": [],
-      "summary": "「种田经商」《白捡七个崽，我摆摊成了全京首富》上升3位领涨。",
+      "summary": "「种田经商」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
@@ -54,7 +48,7 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4514/13540389_360x480.jpg?time=1793952708",
         "latest_chapter": " 第205章  风曾在此停留（完）",
         "updated_at": "2026-12-29 00:07:04",
-        "rank_change": 3,
+        "rank_change": 0,
         "heat_change": 0,
         "is_new": false,
         "boards_count": 1,

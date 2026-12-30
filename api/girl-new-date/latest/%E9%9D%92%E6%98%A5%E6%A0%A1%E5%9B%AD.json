@@ -8,7 +8,7 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "category": {
     "name": "青春校园",
     "major": "现代言情",
@@ -19,22 +19,10 @@
       "dropped_count": 0,
       "new_books": [],
       "dropped_books": [],
-      "top_risers": [
-        {
-          "title": "再哄一下就答应你",
-          "book_id": 13673397,
-          "rank_change": 2
-        }
-      ],
+      "top_risers": [],
       "top_fallers": [],
-      "heat_leaders": [
-        {
-          "title": "再哄一下就答应你",
-          "book_id": 13673397,
-          "heat_change": 2000
-        }
-      ],
-      "summary": "「青春校园」《再哄一下就答应你》上升2位领涨；《再哄一下就答应你》热度+2000。",
+      "heat_leaders": [],
+      "summary": "「青春校园」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
@@ -60,8 +48,8 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4558/13673397_360x480.jpg?time=1792713588",
         "latest_chapter": " 第160章  苏棠，你理理我嘛",
         "updated_at": "2026-12-29 10:22:03",
-        "rank_change": 2,
-        "heat_change": 2000,
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,

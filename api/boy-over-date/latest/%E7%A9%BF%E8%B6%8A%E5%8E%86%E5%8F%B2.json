@@ -8,7 +8,7 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "category": {
     "name": "穿越历史",
     "major": "历史",
@@ -19,22 +19,10 @@
       "dropped_count": 0,
       "new_books": [],
       "dropped_books": [],
-      "top_risers": [
-        {
-          "title": "我率秦军三百万，为秦续命万万年",
-          "book_id": 9464730,
-          "rank_change": 1
-        }
-      ],
+      "top_risers": [],
       "top_fallers": [],
-      "heat_leaders": [
-        {
-          "title": "我率秦军三百万，为秦续命万万年",
-          "book_id": 9464730,
-          "heat_change": 3000
-        }
-      ],
-      "summary": "「穿越历史」《我率秦军三百万，为秦续命万万年》上升1位领涨；《我率秦军三百万，为秦续命万万年》热度+3000。",
+      "heat_leaders": [],
+      "summary": "「穿越历史」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
@@ -60,8 +48,8 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/941/2821131_360x480.jpg?time=1777338598",
         "latest_chapter": " 第1134章  山海不负，感谢相逢",
         "updated_at": "2026-12-04 00:55:09",
-        "rank_change": 1,
-        "heat_change": 3000,
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 1,
         "stale_update": true,

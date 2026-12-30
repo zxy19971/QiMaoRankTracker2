@@ -8,7 +8,7 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "category": {
     "name": "架空历史",
     "major": "历史",
@@ -19,37 +19,10 @@
       "dropped_count": 0,
       "new_books": [],
       "dropped_books": [],
-      "top_risers": [
-        {
-          "title": "逍遥四公子",
-          "book_id": 1809361,
-          "rank_change": 1
-        },
-        {
-          "title": "边军悍卒",
-          "book_id": 1882754,
-          "rank_change": 1
-        }
-      ],
+      "top_risers": [],
       "top_fallers": [],
-      "heat_leaders": [
-        {
-          "title": "让你当个替身，你咋君临天下",
-          "book_id": 12647139,
-          "heat_change": 21000
-        },
-        {
-          "title": "逍遥四公子",
-          "book_id": 1809361,
-          "heat_change": 20000
-        },
-        {
-          "title": "边军悍卒",
-          "book_id": 1882754,
-          "heat_change": 8000
-        }
-      ],
-      "summary": "「架空历史」《逍遥四公子》上升1位领涨；《让你当个替身，你咋君临天下》热度+21000。",
+      "heat_leaders": [],
+      "summary": "「架空历史」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
@@ -75,8 +48,8 @@
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/520/1558519_360x480.jpg?time=1719540912",
         "latest_chapter": " 第2996章  往后余生，逍遥无拘",
         "updated_at": "2026-10-23 07:02:23",
-        "rank_change": 1,
-        "heat_change": 20000,
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 4,
         "stale_update": true,
@@ -105,7 +78,7 @@
         "latest_chapter": " 第496章  拓跋玉儿深夜在找林玄",
         "updated_at": "2026-12-29 09:07:05",
         "rank_change": 0,
-        "heat_change": 21000,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
@@ -124,17 +97,17 @@
         "minor_id": 58,
         "minor_url": "https://www.qimao.com/shuku/a-56-58-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "113.02万字",
-        "word_count": 1130200,
+        "word_count_text": "113.45万字",
+        "word_count": 1134500,
         "heat": 237000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "家道中落，陈实被卖入靖安侯府，成为一名低贱骑奴。\n别人穿越是奇遇不断，可身处封建底层的陈实却面临着各种肮脏卑劣。\n“老子见人说人话，见鬼说鬼话总能活着吧？”\n他从市井泥泞之中走出，问鼎大乾武圣！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4156/12465015_360x480.jpg?time=1794881211",
-        "latest_chapter": " 第533章  进京勤王救驾！",
-        "updated_at": "2026-12-29 08:10:09",
+        "latest_chapter": " 第535章  到达皇城！",
+        "updated_at": "2026-12-30 07:27:05",
         "rank_change": 0,
-        "heat_change": 4000,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
@@ -153,17 +126,17 @@
         "minor_id": 58,
         "minor_url": "https://www.qimao.com/shuku/a-56-58-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "451.23万字",
-        "word_count": 4512300,
+        "word_count_text": "451.65万字",
+        "word_count": 4516500,
         "heat": 231000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "大宗三年，冬。铁真族犯边，大宗王朝镇西军边城被困，战事吃紧。内有符王赵争，勾结黑巾盗起兵谋反，连下数城。\n大宗王朝顿时处在内忧外困，风雨飘摇之中。\n同年冬，林丰意外穿越至距边城八十里的胡西铺乡，岭兜子村烽火台，成为一名镇西军戍守烽火台的步弓手...\n同名有声小说全平台上线，头部主播领衔演播，欢迎收听！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/628/1882015_360x480.jpg?time=1734693389",
-        "latest_chapter": " 第2120章  满怀信心",
-        "updated_at": "2026-12-29 08:20:18",
-        "rank_change": 1,
-        "heat_change": 8000,
+        "latest_chapter": " 第2122章  背着粮食走",
+        "updated_at": "2026-12-30 08:11:16",
+        "rank_change": 0,
+        "heat_change": 0,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,

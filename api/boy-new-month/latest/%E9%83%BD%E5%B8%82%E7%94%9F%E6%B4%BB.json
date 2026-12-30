@@ -8,7 +8,7 @@
     "period": "month",
     "period_name": "月榜"
   },
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "category": {
     "name": "都市生活",
     "major": "都市",
@@ -16,19 +16,13 @@
     "total_heat": 569000,
     "trend": {
       "new_count": 0,
-      "dropped_count": 1,
+      "dropped_count": 0,
       "new_books": [],
-      "dropped_books": [
-        {
-          "title": "你捧你的干弟弟，我离我的婚",
-          "book_id": 13458249,
-          "intro": "【无绿帽+无重生+无系统+追夫火葬场+多女主】\n沈砚和总裁老婆姜澜结婚三年，为了支持妻子事业，他选择照顾家庭。\n从校园到婚姻，沈砚一直以为自己有一段完美的婚姻\n可自从妻子公司来了个练习生后，一切都变了"
-        }
-      ],
+      "dropped_books": [],
       "top_risers": [],
       "top_fallers": [],
       "heat_leaders": [],
-      "summary": "「都市生活」《你捧你的干弟弟，我离我的婚》 掉出榜单。",
+      "summary": "「都市生活」榜单结构稳定，无明显变动。",
       "ai_source": "rule"
     },
     "books": [
