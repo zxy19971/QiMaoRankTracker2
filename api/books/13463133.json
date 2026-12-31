@@ -11,8 +11,8 @@
     {
       "board": "girl-update-date",
       "board_name": "女生更新日榜",
-      "rank": 19,
-      "heat": 4
+      "rank": 12,
+      "heat": 7
     }
   ],
   "history": [
@@ -447,6 +447,12 @@
       "b": "girl-update-date",
       "r": 19,
       "h": 4
+    },
+    {
+      "d": "2026-12-31",
+      "b": "girl-update-date",
+      "r": 12,
+      "h": 7
     }
   ]
 }

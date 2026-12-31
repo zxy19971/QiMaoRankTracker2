@@ -8,26 +8,64 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "category": {
     "name": "东方玄幻",
     "major": "玄幻奇幻",
-    "count": 3,
-    "total_heat": 89000,
+    "count": 4,
+    "total_heat": 109000,
     "trend": {
-      "new_count": 0,
+      "new_count": 1,
       "dropped_count": 0,
-      "new_books": [],
+      "new_books": [
+        {
+          "title": "八十岁炼气，从照顾道友遗孀开始",
+          "book_id": 14091696
+        }
+      ],
       "dropped_books": [],
-      "top_risers": [],
-      "top_fallers": [],
-      "heat_leaders": [],
-      "summary": "「东方玄幻」榜单结构稳定，无明显变动。",
+      "top_risers": [
+        {
+          "title": "黄土埋颈，你告诉我能修仙了？",
+          "book_id": 13398975,
+          "rank_change": 4
+        },
+        {
+          "title": "绑定道侣系统，师尊助我娶妻！",
+          "book_id": 14480598,
+          "rank_change": 1
+        }
+      ],
+      "top_fallers": [
+        {
+          "title": "纯阳剑仙：我的老婆是女帝",
+          "book_id": 13560672,
+          "rank_change": -1
+        }
+      ],
+      "heat_leaders": [
+        {
+          "title": "纯阳剑仙：我的老婆是女帝",
+          "book_id": 13560672,
+          "heat_change": -4000
+        },
+        {
+          "title": "黄土埋颈，你告诉我能修仙了？",
+          "book_id": 13398975,
+          "heat_change": 3000
+        },
+        {
+          "title": "绑定道侣系统，师尊助我娶妻！",
+          "book_id": 14480598,
+          "heat_change": 1000
+        }
+      ],
+      "summary": "「东方玄幻」新上榜 《八十岁炼气，从照顾道友遗孀开始》；《黄土埋颈，你告诉我能修仙了？》上升4位领涨；《纯阳剑仙：我的老婆是女帝》下滑1位；《纯阳剑仙：我的老婆是女帝》热度-4000。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 6,
+        "rank": 7,
         "title": "纯阳剑仙：我的老婆是女帝",
         "book_id": 13560672,
         "url": "https://www.qimao.com/shuku/13560672/",
@@ -39,24 +77,24 @@
         "minor_id": 37,
         "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "36.57万字",
-        "word_count": 365700,
-        "heat": 50000,
-        "platform_trend": "rise",
+        "word_count_text": "36.98万字",
+        "word_count": 369800,
+        "heat": 46000,
+        "platform_trend": "drop",
         "badge": "",
         "intro": "在一个月黑风高的夜晚，两名身中剧毒的绝色女帝先后钻进林烬屋子，让林烬帮她们解毒。\n林烬费尽全身精力帮她们解毒之后，她们竟都让林烬帮忙镇压对方。\n林烬很懵逼，有没有搞错？我废柴一个，哪能镇压你们这两个威震万界的绝世大佬啊？\n两名女帝各自赐予林烬惊天动地的大帝传承，让林烬迅速修炼变强。\n多年后，林烬终于修到至强，脚踏乾坤，登临万界之巅。\n两名女帝再次要求，让林烬帮忙镇压对方。\n林烬冷笑，反手就将两名女帝霸道地拥入怀中。\n帮你们镇压对方？开玩笑呢！\n俗话说，家和才能万事兴，我连诸天万界都能执掌，还掌握不了你们？\n来来来，都乖乖给为夫生孩子，生他个十个八个的，都给为夫好好相处！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4521/13560672_360x480.jpg?time=1790210139",
-        "latest_chapter": " 第174章  大战爆发！",
-        "updated_at": "2026-12-30 00:08:03",
-        "rank_change": 0,
-        "heat_change": 0,
+        "latest_chapter": " 第176章  大开杀戒，屠戮武宗（下）",
+        "updated_at": "2026-12-31 00:40:05",
+        "rank_change": -1,
+        "heat_change": -4000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
         "category": "东方玄幻"
       },
       {
-        "rank": 14,
+        "rank": 13,
         "title": "绑定道侣系统，师尊助我娶妻！",
         "book_id": 14480598,
         "url": "https://www.qimao.com/shuku/14480598/",
@@ -68,24 +106,24 @@
         "minor_id": 37,
         "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "13.57万字",
-        "word_count": 135700,
-        "heat": 21000,
+        "word_count_text": "13.79万字",
+        "word_count": 137900,
+        "heat": 22000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "穿越修仙界，觉醒一个奇葩系统，找道侣就能变强！\n为使系统作用最大化，以此应对接下来的的劫难，慕长歌只好硬着头皮找师尊摊牌。\n师尊洛青烟：宗门九凰，任你挑选。\n大师姐碧贞锦：我，金丹大圆满，赤凰峰之主，就算天下男人死绝，也不可能跟他双修！\n第二天：元婴了，小师弟真香。\n二师姐苏清雪：我对男女之事没有兴趣。\n当晚：你……继续，不用管我。\n三师姐唐灵儿：我就算死，也不会跟他这种渣男结为道侣！\n洛青烟：好的，那让清雪先来。\n唐灵儿：不是，我就说说的，师娘您别当真啊！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4827/14480598_360x480.jpg?time=1796382015",
-        "latest_chapter": " 第59章  六师姐酸了！",
-        "updated_at": "2026-12-30 09:39:03",
-        "rank_change": 0,
-        "heat_change": 0,
+        "latest_chapter": " 第60章  捞了一网大鱼！",
+        "updated_at": "2026-12-30 09:41:02",
+        "rank_change": 1,
+        "heat_change": 1000,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,
         "category": "东方玄幻"
       },
       {
-        "rank": 19,
+        "rank": 15,
         "title": "黄土埋颈，你告诉我能修仙了？",
         "book_id": 13398975,
         "url": "https://www.qimao.com/shuku/13398975/",
@@ -97,18 +135,47 @@
         "minor_id": 37,
         "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "41.28万字",
-        "word_count": 412800,
-        "heat": 18000,
+        "word_count_text": "41.94万字",
+        "word_count": 419400,
+        "heat": 21000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "“仙子不可啊，老头子我都一百岁了！”\n孙女失踪，楚临风向宗门讨要说法，被宗门发现拥有极品灵根，奈何岁数太大，寿元无多，灵台蒙尘，反而被仙子掳走，要榨干其最后一丝价值。\n机缘巧合下，楚临风意外觉醒极品圣灵根；可吞噬世间一切灵根为已用……\n冷风吹过，楚林峰推开破败的茅草屋，看着漫山遍野的墓碑，苍老的眸中精芒一闪而逝：“这仙，老头子也要修上一修！”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4467/13398975_360x480.jpg?time=1791442264",
-        "latest_chapter": " 第190章  师兄，我有个问题想问你",
-        "updated_at": "2026-12-29 21:34:04",
+        "latest_chapter": " 第193章  杯酒倾天河，醉念断江流",
+        "updated_at": "2026-12-30 22:05:03",
+        "rank_change": 4,
+        "heat_change": 3000,
+        "is_new": false,
+        "boards_count": 1,
+        "stale_update": false,
+        "category": "东方玄幻"
+      },
+      {
+        "rank": 17,
+        "title": "八十岁炼气，从照顾道友遗孀开始",
+        "book_id": 14091696,
+        "url": "https://www.qimao.com/shuku/14091696/",
+        "author": "丫三羊",
+        "author_url": "https://www.qimao.com/zuozhe/%E4%B8%AB%E4%B8%89%E7%BE%8A_14/",
+        "major": "玄幻奇幻",
+        "minor": "东方玄幻",
+        "major_id": 202,
+        "minor_id": 37,
+        "minor_url": "https://www.qimao.com/shuku/a-202-37-a-a-a-a-click-1/",
+        "status": "连载中",
+        "word_count_text": "33.41万字",
+        "word_count": 334100,
+        "heat": 20000,
+        "platform_trend": "rise",
+        "badge": "",
+        "intro": "“李兄，我的道侣就托付给你了，日后多操心。”\n李天然都快老死了，身受重伤的道友突然上门托妻。\n安葬道友，意外获得阴阳造化炉，炼万物为本源，增寿续命，废丹变宝。\n炼气第一天，绝美长老就要助他修行。\n从此，事情变得一发不可收拾。\n圣女为了突破境界桎梏，来找他。\n大师姐想要领悟功法，也来找他。\n就连宗门的冷艳宗主，也在深夜叩响他的房门……\n阴阳造化炉，炼诸天神女，证长生仙道！",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4698/14091696_360x480.jpg?time=1794461890",
+        "latest_chapter": " 第79章  叶天，一剑削首！",
+        "updated_at": "2026-12-31 00:35:03",
         "rank_change": 0,
         "heat_change": 0,
-        "is_new": false,
+        "is_new": true,
         "boards_count": 1,
         "stale_update": false,
         "category": "东方玄幻"

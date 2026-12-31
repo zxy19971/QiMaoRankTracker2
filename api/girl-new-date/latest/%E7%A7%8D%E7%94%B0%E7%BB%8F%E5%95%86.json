@@ -8,26 +8,38 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "category": {
     "name": "种田经商",
     "major": "古代言情",
     "count": 1,
-    "total_heat": 18000,
+    "total_heat": 20000,
     "trend": {
       "new_count": 0,
       "dropped_count": 0,
       "new_books": [],
       "dropped_books": [],
       "top_risers": [],
-      "top_fallers": [],
-      "heat_leaders": [],
-      "summary": "「种田经商」榜单结构稳定，无明显变动。",
+      "top_fallers": [
+        {
+          "title": "一卦断生死，全警局求她别算了",
+          "book_id": 13829286,
+          "rank_change": -2
+        }
+      ],
+      "heat_leaders": [
+        {
+          "title": "一卦断生死，全警局求她别算了",
+          "book_id": 13829286,
+          "heat_change": 2000
+        }
+      ],
+      "summary": "「种田经商」《一卦断生死，全警局求她别算了》下滑2位；《一卦断生死，全警局求她别算了》热度+2000。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 18,
+        "rank": 20,
         "title": "一卦断生死，全警局求她别算了",
         "book_id": 13829286,
         "url": "https://www.qimao.com/shuku/13829286/",
@@ -39,17 +51,17 @@
         "minor_id": 16,
         "minor_url": "https://www.qimao.com/shuku/a-2-16-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "41.3万字",
-        "word_count": 413000,
-        "heat": 18000,
+        "word_count_text": "41.7万字",
+        "word_count": 417000,
+        "heat": 20000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "【团宠+两界穿梭+玄学+爽文+破案＋发家致富】\n陆星星命格特殊，从小在道观长大。\n五岁那年，她终于被接回去。\n谁曾想，还没进门，国公府陆家就被污蔑通敌叛国，全员抄家流放！\n老国公惨死狱中，远在边疆的父母下落不明。\n陆星星跟着家人流放宁古塔，所有人都骂她是天煞孤星，害惨了全家！\n没人给她饭吃，也没人给她厚衣服。\n星星缩在墙角，以为自己要饿死了。\n没想到，手里的玉佩直接带她穿越到了现代！\n现代人都迷信？\n太好啦，算命正是她擅长的。\n支个小摊儿，钱就花花花进账了！\n只是，怎么算着算着，帽子叔叔也来了？\n叔叔天生倒霉，空有一身才华无处施展。\n正好她算得准，一个拼命往前冲抓坏人，一个小手一背掐指一算天眼通。\n两人合作就是最佳搭档，一举成为警局破案专家！\n流放的生活越过越好，失踪的爹娘也有了消息，没想到还有更大的阴谋等着她………",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4610/13829286_360x480.jpg?time=1798444817",
-        "latest_chapter": " 第204章  陆叔叔出事了？",
-        "updated_at": "2026-12-30 09:18:02",
-        "rank_change": 0,
-        "heat_change": 0,
+        "latest_chapter": " 第206章  小妹妹有危险",
+        "updated_at": "2026-12-30 17:43:03",
+        "rank_change": -2,
+        "heat_change": 2000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,
