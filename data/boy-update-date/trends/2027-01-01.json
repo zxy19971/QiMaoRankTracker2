@@ -1,0 +1,208 @@
+{
+  "date": "2027-01-01",
+  "board": "boy-update-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 2,
+    "dropped_count": 2,
+    "avg_heat": 1,
+    "total_heat": 24,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "东方玄幻",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "吞天混沌经",
+            "book_id": 1780785
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "吞噬九重天",
+            "book_id": 1655967,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "吞噬九重天",
+            "book_id": 1655967,
+            "heat_change": 2
+          }
+        ],
+        "summary": "「东方玄幻」新上榜 《吞天混沌经》；《吞噬九重天》下滑2位；《吞噬九重天》热度+2。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "幻想修真",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "乾坤造化诀",
+            "book_id": 12897039
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "长生：让你延续香火，没让你量产仙帝！",
+            "book_id": 9896943,
+            "intro": "【长生家族】【苟道】\n别人建家族，靠的是打生打死抢夺资源；\n\n李长生建家族，靠的是苟和老阴比。\n\n穿越修仙界，在大限将至时，觉醒【家族兴旺系统】，只要发展家族，就能无限变强。\n\n从此修仙界的画风被李家"
+          }
+        ],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "众仙俯首",
+            "book_id": 1971590,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "众仙俯首",
+            "book_id": 1971590,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「幻想修真」新上榜 《乾坤造化诀》；《长生：让你延续香火，没让你量产仙帝！》 掉出榜单；《众仙俯首》下滑1位；《众仙俯首》热度-1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "架空历史",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "登王侯！",
+            "book_id": 14259504,
+            "intro": "穿越到大雍乱世边关，宁川成了一个恶名在外的军户小叔。\n兄长战死，寡嫂孤苦，原身竟要卖嫂逃兵役。\n宁川醒来，弃恶从善，持刀护嫂！\n村霸欺门，刀惩恶徒；官吏勒索，他另寻出路。\n惊现千斤巨力，单臂摁住惊马，"
+          }
+        ],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "北地枭雄",
+            "book_id": 14057178,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "北地枭雄",
+            "book_id": 14057178,
+            "heat_change": 2
+          }
+        ],
+        "summary": "「架空历史」《登王侯！》 掉出榜单；《北地枭雄》下滑2位；《北地枭雄》热度+2。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高手",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "美女总裁，请上车",
+            "book_id": 2091347,
+            "rank_change": -3
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "美女总裁，请上车",
+            "book_id": 2091347,
+            "heat_change": 3
+          }
+        ],
+        "summary": "「都市高手」《美女总裁，请上车》下滑3位；《美女总裁，请上车》热度+3。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高武",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "高武严父，永远比儿子高五个境界",
+            "book_id": 12565608,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「都市高武」《高武严父，永远比儿子高五个境界》上升2位领涨。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "商战职场",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "野性攀登",
+            "book_id": 13408218,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [],
+        "summary": "「商战职场」《野性攀登》下滑1位。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "奇门秘术",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「奇门秘术」榜单结构稳定，无明显变动。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "恐怖灵异",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「恐怖灵异」榜单结构稳定，无明显变动。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

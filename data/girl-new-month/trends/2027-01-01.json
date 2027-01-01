@@ -1,0 +1,178 @@
+{
+  "date": "2027-01-01",
+  "board": "girl-new-month",
+  "stats": {
+    "total_books": 20,
+    "new_count": 2,
+    "dropped_count": 2,
+    "avg_heat": 445200,
+    "total_heat": 8904000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "宫闱宅斗",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "凤惊巢",
+            "book_id": 13597167
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "芙蓉帐下",
+            "book_id": 13507191,
+            "intro": "【假端庄贵女×真隐忍权宦】\n【女非男C+兄弟背德+先欲后爱+极限拉扯+HE】\n出嫁前，沈知柠是出了名的温婉端庄。嫁入永宁侯府，更是旁人眼中循规蹈矩、恪守妇德的完美世家妇。\n成婚三载，夫君顾恒风流在外、"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "禁庭春",
+            "book_id": 13278996,
+            "rank_change": 1
+          },
+          {
+            "title": "夺凤命？重生嫡女屠尽渣渣满门",
+            "book_id": 13600971,
+            "rank_change": 1
+          },
+          {
+            "title": "小通房又又又跑路，清冷世子疯魔了",
+            "book_id": 13481988,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「宫闱宅斗」新上榜 《凤惊巢》；《芙蓉帐下》 掉出榜单；《禁庭春》上升1位领涨。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "总裁豪门",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "司总，夫人携三胞胎连夜跑了",
+            "book_id": 13598028,
+            "rank_change": 2
+          },
+          {
+            "title": "离婚才一年，霍总他怎么跪求复婚了？",
+            "book_id": 13562400,
+            "rank_change": 1
+          },
+          {
+            "title": "半婚，贪欢",
+            "book_id": 13844517,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「总裁豪门」《司总，夫人携三胞胎连夜跑了》上升2位领涨。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "年代重生",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "七零小娇媳随军，一胎三宝甜翻家属院",
+            "book_id": 13623858,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「年代重生」《七零小娇媳随军，一胎三宝甜翻家属院》上升2位领涨。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "职场情缘",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「职场情缘」榜单结构稳定，无明显变动。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "无限快穿",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "貌美女配怎么成无限流boss老婆了？",
+            "book_id": 13404579,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「无限快穿」《貌美女配怎么成无限流boss老婆了？》上升1位领涨。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市奇幻",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "九尾续灯",
+            "book_id": 13570764,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「都市奇幻」《九尾续灯》上升2位领涨。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古代情缘",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "世子妃掐指一算，全京城百无禁忌",
+            "book_id": 13539387
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「古代情缘」新上榜 《世子妃掐指一算，全京城百无禁忌》。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

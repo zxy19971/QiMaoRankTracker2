@@ -8,43 +8,48 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "category": {
     "name": "都市高武",
     "major": "都市",
     "count": 2,
-    "total_heat": 131000,
+    "total_heat": 126000,
     "trend": {
       "new_count": 0,
       "dropped_count": 0,
       "new_books": [],
       "dropped_books": [],
-      "top_risers": [
-        {
-          "title": "我在都市修了个野仙",
-          "book_id": 2078908,
-          "rank_change": 1
-        }
-      ],
-      "top_fallers": [],
-      "heat_leaders": [
-        {
-          "title": "我在都市修了个野仙",
-          "book_id": 2078908,
-          "heat_change": 3000
-        },
+      "top_risers": [],
+      "top_fallers": [
         {
           "title": "小司机的美女总裁老婆",
           "book_id": 2052700,
+          "rank_change": -1
+        },
+        {
+          "title": "我在都市修了个野仙",
+          "book_id": 2078908,
+          "rank_change": -1
+        }
+      ],
+      "heat_leaders": [
+        {
+          "title": "小司机的美女总裁老婆",
+          "book_id": 2052700,
+          "heat_change": -3000
+        },
+        {
+          "title": "我在都市修了个野仙",
+          "book_id": 2078908,
           "heat_change": -2000
         }
       ],
-      "summary": "「都市高武」《我在都市修了个野仙》上升1位领涨；《我在都市修了个野仙》热度+3000。",
+      "summary": "「都市高武」《小司机的美女总裁老婆》下滑1位；《小司机的美女总裁老婆》热度-3000。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 10,
+        "rank": 11,
         "title": "小司机的美女总裁老婆",
         "book_id": 2052700,
         "url": "https://www.qimao.com/shuku/2052700/",
@@ -58,22 +63,22 @@
         "status": "已完结",
         "word_count_text": "201.22万字",
         "word_count": 2012200,
-        "heat": 80000,
+        "heat": 77000,
         "platform_trend": "drop",
         "badge": "",
         "intro": "月薪六千的专属小司机张成做梦都没想到，老板死后，26岁的绝色老板娘就带着百亿财富嫁给了他……\n————————————————————\n新书《鉴宝：我能从文物中提取技能》，已经在七猫上传。",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/860/2577837_360x480.jpg?time=1756131016",
         "latest_chapter": " 第962章  混成圣宫，仙福永享（大结局）",
         "updated_at": "2026-04-02 18:35:10",
-        "rank_change": 0,
-        "heat_change": -2000,
+        "rank_change": -1,
+        "heat_change": -3000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": true,
         "category": "都市高武"
       },
       {
-        "rank": 19,
+        "rank": 20,
         "title": "我在都市修了个野仙",
         "book_id": 2078908,
         "url": "https://www.qimao.com/shuku/2078908/",
@@ -87,15 +92,15 @@
         "status": "已完结",
         "word_count_text": "309.56万字",
         "word_count": 3095600,
-        "heat": 51000,
-        "platform_trend": "rise",
+        "heat": 49000,
+        "platform_trend": "drop",
         "badge": "",
         "intro": "（新书：都市纯阳野仙，欢迎小伙伴们的支持）林子东遭女友背叛，侥幸得到修仙传承，他幻想中的修仙是小说中那般神挡杀神佛挡杀佛，逍遥世间，怎么到了自己这里全是美人关？",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/907/2718192_360x480.jpg?time=1770139124",
         "latest_chapter": " 第1491章  大婚（大结局）",
         "updated_at": "2026-11-30 06:12:12",
-        "rank_change": 1,
-        "heat_change": 3000,
+        "rank_change": -1,
+        "heat_change": -2000,
         "is_new": false,
         "boards_count": 1,
         "stale_update": true,

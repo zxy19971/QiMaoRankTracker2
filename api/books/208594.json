@@ -11,8 +11,8 @@
     {
       "board": "boy-over-date",
       "board_name": "男生完结日榜",
-      "rank": 13,
-      "heat": 69000
+      "rank": 14,
+      "heat": 70000
     }
   ],
   "history": [
@@ -135,6 +135,12 @@
       "b": "boy-over-date",
       "r": 13,
       "h": 69000
+    },
+    {
+      "d": "2027-01-01",
+      "b": "boy-over-date",
+      "r": 14,
+      "h": 70000
     }
   ]
 }

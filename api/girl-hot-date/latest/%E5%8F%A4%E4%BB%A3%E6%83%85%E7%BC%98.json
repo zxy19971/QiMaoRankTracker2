@@ -8,33 +8,32 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "category": {
     "name": "古代情缘",
     "major": "古代言情",
-    "count": 1,
-    "total_heat": 181000,
+    "count": 2,
+    "total_heat": 341000,
     "trend": {
-      "new_count": 0,
+      "new_count": 1,
       "dropped_count": 0,
-      "new_books": [],
-      "dropped_books": [],
-      "top_risers": [],
-      "top_fallers": [
+      "new_books": [
         {
-          "title": "嫡姐惨死？她抬棺杀疯京城！",
-          "book_id": 13021647,
-          "rank_change": -1
+          "title": "折婢骨",
+          "book_id": 12107619
         }
       ],
+      "dropped_books": [],
+      "top_risers": [],
+      "top_fallers": [],
       "heat_leaders": [
         {
           "title": "嫡姐惨死？她抬棺杀疯京城！",
           "book_id": 13021647,
-          "heat_change": -9000
+          "heat_change": -5000
         }
       ],
-      "summary": "「古代情缘」《嫡姐惨死？她抬棺杀疯京城！》下滑1位；《嫡姐惨死？她抬棺杀疯京城！》热度-9000。",
+      "summary": "「古代情缘」新上榜 《折婢骨》；《嫡姐惨死？她抬棺杀疯京城！》热度-5000。",
       "ai_source": "rule"
     },
     "books": [
@@ -51,19 +50,48 @@
         "minor_id": 216,
         "minor_url": "https://www.qimao.com/shuku/a-2-216-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "66.85万字",
-        "word_count": 668500,
-        "heat": 181000,
+        "word_count_text": "67.68万字",
+        "word_count": 676800,
+        "heat": 176000,
         "platform_trend": "drop",
         "badge": "",
         "intro": "女强爽文+打脸虐渣+复仇+马甲\n宋南枝嫡姐被人凌辱致死，婆家以七出之罪将她尸体送回将军府。\n祖母以有辱门风之名，不准嫡姐下葬！\n宋南枝教他们做人！\n镇国公世子毁背信弃义，娶平妻，辱阿姐？\n宋南枝当众废了他，让他断子绝孙。\n她手执长剑矗立于风中，“萧世子，你要好好活着，我替阿姐祝你多子多福。”\n镇国公告御状，皇上亲自拿人。\n宋南枝“皇上，您缺钱吗？”\n皇上大怒，谁人不知他是周边几国最穷的皇上？\n宋南枝这是拿刀戳他的心口。\n然而，不等他发作，宋南枝掏出一堆银票，“五百万两，买皇上睁只眼闭只眼。”\n皇上激动的手在颤抖。\n五百万两！！\n足以支撑北雁国十年的五百万两！\n这哪是传闻中的女魔头？\n分明是他的财神爷！\n宋南枝犯下滔天祸事，老夫人要将她逐出家门。\n宋南枝慵懒的斜靠在躺椅上，“祖母年纪大了，不宜掌家，日后安心养老吧！”\n有人花五百万两买摄政王一条命。\n宋南枝唇角微勾，“杀我男人？去，把下单之人送去喂狗！”\n郡主公主以权欺人。\n宋南枝婢女反手卸了对方手脚，“我家小姐身娇体弱，各位贵女还是管好自己的手，免得断手断脚，不划算。”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4341/13021647_360x480.jpg?time=1796284311",
-        "latest_chapter": " 第295章  我不替别人养孩子",
-        "updated_at": "2026-12-30 14:02:04",
-        "rank_change": -1,
-        "heat_change": -9000,
+        "latest_chapter": " 第299章  找纪夫人讨债",
+        "updated_at": "2027-01-01 00:17:04",
+        "rank_change": 0,
+        "heat_change": -5000,
         "is_new": false,
         "boards_count": 2,
+        "stale_update": false,
+        "category": "古代情缘"
+      },
+      {
+        "rank": 20,
+        "title": "折婢骨",
+        "book_id": 12107619,
+        "url": "https://www.qimao.com/shuku/12107619/",
+        "author": "一亩草",
+        "author_url": "https://www.qimao.com/zuozhe/%E4%B8%80%E4%BA%A9%E8%8D%89_14/",
+        "major": "古代言情",
+        "minor": "古代情缘",
+        "major_id": 2,
+        "minor_id": 216,
+        "minor_url": "https://www.qimao.com/shuku/a-2-216-a-a-a-a-click-1/",
+        "status": "连载中",
+        "word_count_text": "85.97万字",
+        "word_count": 859700,
+        "heat": 165000,
+        "platform_trend": "drop",
+        "badge": "",
+        "intro": "【强取豪夺+通房文学+上位者低头+带球跑+追妻火葬场】阿芙在赎身离开侯府的前一天，被侯夫人送上了的世子爷的床。三日三夜，他尝到了滋味，便不肯松手。人人都说，她得了天大的体面和恩宠。可只有阿芙自己知道，床上的谢寻有多恶劣。她盼着他能早日成婚，便能依着通房的惯例被遣散。婚事敲定，阿芙求他放她离府，谢寻皱眉道：“爷给你一个孩子傍身，莫要闹了。”他一面停了她的避子药，日日赐下雨露，一面却任由自己的未婚妻对她肆意折辱。阿芙表面隐忍，实则早已做好死遁的准备。后来，得知怀有三个月身孕的阿芙跳下了梓源河后，谢寻直接呕出一口心头血。多年之后再见阿芙，他拿出正妻之位求她回心转意，姿态低的不能再低。可阿芙早非当日阿芙，她坐拥大盛半壁财富，人称姜半城，天下男子争相攀附。那日风雪漫天，谢寻立于绵长的队伍末尾，从晨至昏，只为求见半城夫人一面。阿芙知晓后，只是淡淡一笑：“随他。”",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4036/12107619_360x480.jpg?time=1798205765",
+        "latest_chapter": " 第394章  错过",
+        "updated_at": "2026-12-31 00:02:29",
+        "rank_change": 0,
+        "heat_change": 0,
+        "is_new": true,
+        "boards_count": 1,
         "stale_update": false,
         "category": "古代情缘"
       }

@@ -8,7 +8,7 @@
     "period": "month",
     "period_name": "月榜"
   },
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "category": {
     "name": "幻想修真",
     "major": "武侠仙侠",
@@ -19,10 +19,16 @@
       "dropped_count": 0,
       "new_books": [],
       "dropped_books": [],
-      "top_risers": [],
+      "top_risers": [
+        {
+          "title": "凡人修仙：我画的宝物都能成真",
+          "book_id": 13604631,
+          "rank_change": 1
+        }
+      ],
       "top_fallers": [],
       "heat_leaders": [],
-      "summary": "「幻想修真」榜单结构稳定，无明显变动。",
+      "summary": "「幻想修真」《凡人修仙：我画的宝物都能成真》上升1位领涨。",
       "ai_source": "rule"
     },
     "books": [
@@ -39,15 +45,15 @@
         "minor_id": 225,
         "minor_url": "https://www.qimao.com/shuku/a-205-225-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "38.44万字",
-        "word_count": 384400,
+        "word_count_text": "38.84万字",
+        "word_count": 388400,
         "heat": 253000,
         "platform_trend": "rise",
         "badge": "飙升16名",
         "intro": "林砚本是云天宗的杂役弟子， 却因外门长老篡改他晋升外门弟子的名额意外获得一支破旧粗笔，自此以后，一位融合百家所长的妖孽天才就此诞生。\n\n　　丹道学识繁杂？\n\n　　我林砚有一笔可将单方药理烂熟于心！\n\n　　阵法玄妙无比？\n\n　　我林砚有一笔可令万千阵法化繁为简！\n\n　　修炼功法深奥难懂？\n\n　　我林砚有一笔可使无上道法瞬间领悟！\n\n　　……\n\n　　若干年后！\n\n　　林砚持一笔指点众生，最后在苍穹之上写下一行字：万古长夜，唯有大道永恒！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4480/13437552_360x480.jpg?time=1791804637",
-        "latest_chapter": " 第184章  天命人",
-        "updated_at": "2026-12-31 00:38:04",
+        "latest_chapter": " 第186章  大比战场：荒兽山脉",
+        "updated_at": "2027-01-01 01:08:04",
         "rank_change": 0,
         "heat_change": 0,
         "is_new": false,
@@ -56,7 +62,7 @@
         "category": "幻想修真"
       },
       {
-        "rank": 20,
+        "rank": 19,
         "title": "凡人修仙：我画的宝物都能成真",
         "book_id": 13604631,
         "url": "https://www.qimao.com/shuku/13604631/",
@@ -68,19 +74,19 @@
         "minor_id": 225,
         "minor_url": "https://www.qimao.com/shuku/a-205-225-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "39.97万字",
-        "word_count": 399700,
+        "word_count_text": "40.6万字",
+        "word_count": 406000,
         "heat": 118000,
         "platform_trend": "rise",
         "badge": "",
         "intro": "被病魔折磨了二十多年的李流尘最大的愿望只有两个，健康和长生。\n于是他带着一支捡来的神笔，穿越了。\n好消息是这里有仙人，有长生，有让他好奇的光怪陆离。坏消息是他乃是亿万中无一的空灵根，纯纯废物，天弃之人。\n正当他以为此生要碌碌无为蹉跎一世的时候，他发现他的笔画出来的任何东西都会成真！\n资质不行，资源来堆！\n灵石不够就画极品的！\n修炼丹药画九纹顶尖的！\n法宝神兵你有的，我看一眼我也有。\n顶级的修炼功法？你告诉我叫什么名字，我画本书把名字写上，功法这不就来了？\n修真界无数修炼天才哭着回家，爹，你不是说我的帝兵是天下唯一吗？\n外面有个叫李流尘的在搞批发！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4535/13604631_360x480.jpg?time=1798541960",
-        "latest_chapter": " 第186章  他就是刘索隆",
-        "updated_at": "2026-12-30 11:29:03",
-        "rank_change": 0,
+        "latest_chapter": " 第189章  是不是认错了",
+        "updated_at": "2026-12-31 11:30:04",
+        "rank_change": 1,
         "heat_change": 0,
         "is_new": false,
-        "boards_count": 1,
+        "boards_count": 2,
         "stale_update": false,
         "category": "幻想修真"
       }

@@ -8,43 +8,78 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "category": {
     "name": "古代情缘",
     "major": "古代言情",
     "count": 2,
-    "total_heat": 7,
+    "total_heat": 2,
     "trend": {
-      "new_count": 0,
-      "dropped_count": 0,
-      "new_books": [],
-      "dropped_books": [],
-      "top_risers": [
+      "new_count": 1,
+      "dropped_count": 1,
+      "new_books": [
+        {
+          "title": "诱姝色",
+          "book_id": 14288841
+        }
+      ],
+      "dropped_books": [
+        {
+          "title": "王妃她是引渡人",
+          "book_id": 12507633,
+          "intro": "【《将军她是引渡人》姊妹篇，悬疑+爽文+甜宠】\n归杳无过往，无五感，亦无七情六欲，却有五千张不同面孔。\n她替女子化灾解难，引渡新生。\n正妻想惩治私通的丈夫和养妹？\n当众抓奸并送渣男贱女上刑场。\n失散兄"
+        }
+      ],
+      "top_risers": [],
+      "top_fallers": [
         {
           "title": "新婚夜流放，飒爽太子妃种出西北大仓！",
           "book_id": 13463133,
-          "rank_change": 7
+          "rank_change": -2
         }
       ],
-      "top_fallers": [],
       "heat_leaders": [
         {
           "title": "新婚夜流放，飒爽太子妃种出西北大仓！",
           "book_id": 13463133,
-          "heat_change": 3
-        },
-        {
-          "title": "王妃她是引渡人",
-          "book_id": 12507633,
-          "heat_change": -3
+          "heat_change": -5
         }
       ],
-      "summary": "「古代情缘」《新婚夜流放，飒爽太子妃种出西北大仓！》上升7位领涨；《新婚夜流放，飒爽太子妃种出西北大仓！》热度+3。",
+      "summary": "「古代情缘」新上榜 《诱姝色》；《王妃她是引渡人》 掉出榜单；《新婚夜流放，飒爽太子妃种出西北大仓！》下滑2位；《新婚夜流放，飒爽太子妃种出西北大仓！》热度-5。",
       "ai_source": "rule"
     },
     "books": [
       {
-        "rank": 12,
+        "rank": 10,
+        "title": "诱姝色",
+        "book_id": 14288841,
+        "url": "https://www.qimao.com/shuku/14288841/",
+        "author": "木兆",
+        "author_url": "https://www.qimao.com/zuozhe/%E6%9C%A8%E5%85%86_14/",
+        "major": "古代言情",
+        "minor": "古代情缘",
+        "major_id": 2,
+        "minor_id": 216,
+        "minor_url": "https://www.qimao.com/shuku/a-2-216-a-a-a-a-click-1/",
+        "status": "连载中",
+        "word_count_text": "30.35万字",
+        "word_count": 303500,
+        "heat": 0,
+        "platform_trend": "",
+        "badge": "最新上榜",
+        "intro": "父母死后，晏姝寄人篱下，与表兄谢锦年定下婚约。\n不想谢锦年从军归来，竟带回一怀孕女子，害她沦为京都贵族的笑柄。\n晏姝坚决要同谢锦年退婚，却被谢家逼迫要她咽下这委屈。\n正当她不知该如何是好时，未婚夫的兄长、当朝最年轻的吏部尚书谢珩，突然递来橄榄枝。\n世人皆知，谢珩是连中三元的麒麟郎，清冷矜贵，不近女色。\n“你我成婚，三年后嫁娶自由。”\n晏姝心怀感激，只觉谢珩面冷心热，并非旁人口中的地狱阎罗。\n哪知成婚后……\n她不仅夜夜梦中被他逼着喊“哥哥”，大白日里，他竟也把她按在书案前，要她兑现梦里的话。\n晏姝红着眼眶：“表兄，我们不是假成亲吗……”\n“成亲便是成亲，哪有假成亲一说。”",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4763/14288841_360x480.jpg?time=1796965161",
+        "latest_chapter": " 第107章  岁岁共梦，年年与你（大结局）",
+        "updated_at": "2026-12-31 00:12:04",
+        "rank_change": 0,
+        "heat_change": 0,
+        "is_new": true,
+        "boards_count": 1,
+        "stale_update": false,
+        "category": "古代情缘"
+      },
+      {
+        "rank": 14,
         "title": "新婚夜流放，飒爽太子妃种出西北大仓！",
         "book_id": 13463133,
         "url": "https://www.qimao.com/shuku/13463133/",
@@ -56,46 +91,17 @@
         "minor_id": 216,
         "minor_url": "https://www.qimao.com/shuku/a-2-216-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "59.7万字",
-        "word_count": 597000,
-        "heat": 7,
-        "platform_trend": "rise",
+        "word_count_text": "60.51万字",
+        "word_count": 605100,
+        "heat": 2,
+        "platform_trend": "drop",
         "badge": "",
         "intro": "【替嫁流放+打脸爽文+基建+双向救赎】\n沈婉宁拿着证据去公司的路上，被车撞飞了，一睁眼，成了书中的炮灰太子妃，刚醒来就发现自己竟然被渣爹和姨娘算计，替代残废太子，新婚夜还强了短命太子！\n沈婉宁气不过，直接将渣爹一家拉来作伴，流放路上，别人饿成皮包骨，她一路上吃香喝辣，还赚得盆满钵满！\n二皇子派人暗杀，不好意思！一枪一个解决，杀进京扫荡国库，连个裤叉子都没给皇帝老儿留下！\n皇帝老儿站在西北城墙下可怜兮兮！\n“儿媳妇，我错了，你就让我入城，收我为徒吧！”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4488/13463133_360x480.jpg?time=1789452098",
-        "latest_chapter": " 第291章  看看还有没有救",
-        "updated_at": "2026-12-30 08:32:05",
-        "rank_change": 7,
-        "heat_change": 3,
-        "is_new": false,
-        "boards_count": 1,
-        "stale_update": false,
-        "category": "古代情缘"
-      },
-      {
-        "rank": 20,
-        "title": "王妃她是引渡人",
-        "book_id": 12507633,
-        "url": "https://www.qimao.com/shuku/12507633/",
-        "author": "指尖上的行走",
-        "author_url": "https://www.qimao.com/zuozhe/%E6%8C%87%E5%B0%96%E4%B8%8A%E7%9A%84%E8%A1%8C%E8%B5%B0_14/",
-        "major": "古代言情",
-        "minor": "古代情缘",
-        "major_id": 2,
-        "minor_id": 216,
-        "minor_url": "https://www.qimao.com/shuku/a-2-216-a-a-a-a-click-1/",
-        "status": "连载中",
-        "word_count_text": "110.42万字",
-        "word_count": 1104200,
-        "heat": 0,
-        "platform_trend": "",
-        "badge": "",
-        "intro": "【《将军她是引渡人》姊妹篇，悬疑+爽文+甜宠】\n归杳无过往，无五感，亦无七情六欲，却有五千张不同面孔。\n她替女子化灾解难，引渡新生。\n正妻想惩治私通的丈夫和养妹？\n当众抓奸并送渣男贱女上刑场。\n失散兄妹错恋成痴，妹妹想救相思成疾的哥哥？\n斩情丝，断情念，拨乱反正各自安好。\n被凌虐却要救凶手母亲的少女？被娘家算计与男子同床，却怪她因此带来厄运的出嫁女？雌雄同体爱而不得的阴阳人……\n归杳通通接下，与之结契，借五感，塑已身，收愿力，补神魂。\n世间最美的男子，也被她收于裙下，五感是借来的，但枕边的风景是自己的……\n世人问她为何只渡女子？\n她眉目慈悲：女子万般苦楚，总该有人来渡。\n实则她若懈怠，便会天雷滚滚，外焦里嫩。\n而天雷背后，是五千忠魂的以命相护，是毁天灭地的血海深仇……",
-        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4170/12507633_360x480.jpg?time=1784801356",
-        "latest_chapter": " 第426章  开解",
-        "updated_at": "2026-12-30 21:31:05",
-        "rank_change": 0,
-        "heat_change": -3,
+        "latest_chapter": " 第295章  那就陪他好好玩",
+        "updated_at": "2027-01-01 08:32:05",
+        "rank_change": -2,
+        "heat_change": -5,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,

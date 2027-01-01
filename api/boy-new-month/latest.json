@@ -8,7 +8,7 @@
     "period": "month",
     "period_name": "月榜"
   },
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "types": [
     {
       "name": "全部",
@@ -23,8 +23,8 @@
       "url": "api/boy-new-month/latest/%E9%83%BD%E5%B8%82%E9%AB%98%E6%AD%A6.json"
     },
     {
-      "name": "都市高手",
-      "url": "api/boy-new-month/latest/%E9%83%BD%E5%B8%82%E9%AB%98%E6%89%8B.json"
+      "name": "乡村生活",
+      "url": "api/boy-new-month/latest/%E4%B9%A1%E6%9D%91%E7%94%9F%E6%B4%BB.json"
     },
     {
       "name": "幻想修真",
@@ -47,8 +47,8 @@
       "url": "api/boy-new-month/latest/%E8%A1%8D%E7%94%9F%E5%90%8C%E4%BA%BA.json"
     },
     {
-      "name": "乡村生活",
-      "url": "api/boy-new-month/latest/%E4%B9%A1%E6%9D%91%E7%94%9F%E6%B4%BB.json"
+      "name": "都市高手",
+      "url": "api/boy-new-month/latest/%E9%83%BD%E5%B8%82%E9%AB%98%E6%89%8B.json"
     },
     {
       "name": "末世危机",
