@@ -11,8 +11,8 @@
     {
       "board": "boy-new-month",
       "board_name": "男生新书月榜",
-      "rank": 7,
-      "heat": 253000
+      "rank": 8,
+      "heat": 717000
     },
     {
       "board": "boy-new-date",
@@ -381,6 +381,18 @@
       "b": "boy-new-month",
       "r": 7,
       "h": 253000
+    },
+    {
+      "d": "2027-01-02",
+      "b": "boy-new-date",
+      "r": 10,
+      "h": 30000
+    },
+    {
+      "d": "2027-01-02",
+      "b": "boy-new-month",
+      "r": 8,
+      "h": 717000
     }
   ]
 }

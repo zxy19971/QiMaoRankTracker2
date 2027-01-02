@@ -9,67 +9,13 @@
   "word_count_text": "79.64万字",
   "latest": [
     {
-      "board": "girl-over-date",
-      "board_name": "女生完结日榜",
-      "rank": 19,
-      "heat": 65000
+      "board": "girl-over-month",
+      "board_name": "女生完结月榜",
+      "rank": 18,
+      "heat": 2096000
     }
   ],
   "history": [
-    {
-      "d": "2026-09-22",
-      "b": "girl-over-date",
-      "r": 20,
-      "h": 82000
-    },
-    {
-      "d": "2026-09-23",
-      "b": "girl-over-date",
-      "r": 16,
-      "h": 102000
-    },
-    {
-      "d": "2026-09-24",
-      "b": "girl-over-date",
-      "r": 15,
-      "h": 93000
-    },
-    {
-      "d": "2026-09-26",
-      "b": "girl-over-date",
-      "r": 17,
-      "h": 86000
-    },
-    {
-      "d": "2026-09-27",
-      "b": "girl-over-date",
-      "r": 14,
-      "h": 90000
-    },
-    {
-      "d": "2026-09-28",
-      "b": "girl-over-date",
-      "r": 15,
-      "h": 82000
-    },
-    {
-      "d": "2026-09-29",
-      "b": "girl-over-date",
-      "r": 19,
-      "h": 79000
-    },
-    {
-      "d": "2026-09-30",
-      "b": "girl-over-date",
-      "r": 20,
-      "h": 75000
-    },
-    {
-      "d": "2026-10-03",
-      "b": "girl-over-date",
-      "r": 17,
-      "h": 74000
-    },
     {
       "d": "2026-10-04",
       "b": "girl-over-date",
@@ -159,6 +105,12 @@
       "b": "girl-over-date",
       "r": 19,
       "h": 65000
+    },
+    {
+      "d": "2027-01-02",
+      "b": "girl-over-month",
+      "r": 18,
+      "h": 2096000
     }
   ]
 }

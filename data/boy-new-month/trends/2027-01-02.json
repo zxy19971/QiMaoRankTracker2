@@ -1,0 +1,318 @@
+{
+  "date": "2027-01-02",
+  "board": "boy-new-month",
+  "stats": {
+    "total_books": 20,
+    "new_count": 9,
+    "dropped_count": 9,
+    "avg_heat": 1146300,
+    "total_heat": 22926000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "架空历史",
+      "trend": {
+        "new_count": 3,
+        "dropped_count": 2,
+        "new_books": [
+          {
+            "title": "让你替少爷出征，你咋君临天下了",
+            "book_id": 14139102
+          },
+          {
+            "title": "边关暴雪，绝美青梅求拯救",
+            "book_id": 14095146
+          },
+          {
+            "title": "边军：养妻化龙，只杀不渡",
+            "book_id": 13767711
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "执弓，荡寇，扫八荒！",
+            "book_id": 13582923,
+            "intro": "永安三十一年，朝堂腐败，义军突起，天下大乱。\n赵烽穿越至此，成为一名叛军小卒。\n一睁眼便遇发饷，而饷银却是两名貌美女子。\n可红颜祸水，当日就被隔壁屯长逼迫，用五两银子买走了她们。\n此时，城外官兵围困，"
+          },
+          {
+            "title": "开局一首洛神赋，郡主把我招进府",
+            "book_id": 13749162,
+            "intro": "【文抄公+不圣母+朝堂+温馨日常+战场】\n曹宣穿越到大夏，靠着一首洛神赋，成为王府赘婿。\n可这赘婿不好当，郡主只给名分不给同房。\n于是曹宣掏出了一堆“祖传手艺”：唐诗宋词、煤火灶、曲辕犁、马蹄铁、高炉"
+          }
+        ],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "开局发配边疆，我杀敌爆经验，君临天下",
+            "book_id": 13719996,
+            "rank_change": -7
+          },
+          {
+            "title": "边关第一杀神",
+            "book_id": 13428687,
+            "rank_change": -1
+          },
+          {
+            "title": "状元，诗仙，女帝相好的！",
+            "book_id": 13767324,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "边关第一杀神",
+            "book_id": 13428687,
+            "heat_change": 775000
+          },
+          {
+            "title": "开局发配边疆，我杀敌爆经验，君临天下",
+            "book_id": 13719996,
+            "heat_change": 281000
+          },
+          {
+            "title": "状元，诗仙，女帝相好的！",
+            "book_id": 13767324,
+            "heat_change": 247000
+          }
+        ],
+        "summary": "「架空历史」新上榜 《让你替少爷出征，你咋君临天下了》、《边关暴雪，绝美青梅求拯救》、《边军：养妻化龙，只杀不渡》；《执弓，荡寇，扫八荒！》、《开局一首洛神赋，郡主把我招进府》 掉出榜单；《开局发配边疆，我杀敌爆经验，君临天下》下滑7位；《边关第一杀神》热度+775000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市生活",
+      "trend": {
+        "new_count": 3,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "穿书反派，病娇女主倒贴我！",
+            "book_id": 14015511
+          },
+          {
+            "title": "南下往事：江湖风云二十年",
+            "book_id": 13767120
+          },
+          {
+            "title": "重生七三：断亲赶山，一枪轰出粮肉满仓",
+            "book_id": 13863054
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "高高在上不给碰，我换亲你哭什么",
+            "book_id": 13938639,
+            "heat_change": 2554000
+          }
+        ],
+        "summary": "「都市生活」新上榜 《穿书反派，病娇女主倒贴我！》、《南下往事：江湖风云二十年》、《重生七三：断亲赶山，一枪轰出粮肉满仓》；《高高在上不给碰，我换亲你哭什么》热度+2554000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高武",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "离婚后，总裁姐姐非要嫁给我",
+            "book_id": 14316009
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "步步登峰：从救下美女总裁开始！",
+            "book_id": 13558608,
+            "intro": "夏凡省吃俭用凑齐彩礼首付，就等和相恋多年的女友领证成家。\n结果没等来婚期，先等来了八年感情的潦草收场，真心尽数喂了狗！\n可也就是那一夜，他的人生开了挂！\n没人知道他身上藏着什么秘密，只知道从前那个穷小"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "诡异降临：离婚后无我镇命，她全家慌了",
+            "book_id": 13734438,
+            "rank_change": 14
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "我医武双绝，体内有尊神农鼎",
+            "book_id": 13674141,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "诡异降临：离婚后无我镇命，她全家慌了",
+            "book_id": 13734438,
+            "heat_change": 5468000
+          },
+          {
+            "title": "我医武双绝，体内有尊神农鼎",
+            "book_id": 13674141,
+            "heat_change": 2151000
+          }
+        ],
+        "summary": "「都市高武」新上榜 《离婚后，总裁姐姐非要嫁给我》；《步步登峰：从救下美女总裁开始！》 掉出榜单；《诡异降临：离婚后无我镇命，她全家慌了》上升14位领涨；《我医武双绝，体内有尊神农鼎》下滑2位；《诡异降临：离婚后无我镇命，她全家慌了》热度+5468000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "幻想修真",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "凡人：让你看守废书楼，你却偷偷成仙了",
+            "book_id": 13437552,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "凡人：让你看守废书楼，你却偷偷成仙了",
+            "book_id": 13437552,
+            "heat_change": 464000
+          },
+          {
+            "title": "凡人修仙：我画的宝物都能成真",
+            "book_id": 13604631,
+            "heat_change": 260000
+          }
+        ],
+        "summary": "「幻想修真」《凡人：让你看守废书楼，你却偷偷成仙了》下滑1位；《凡人：让你看守废书楼，你却偷偷成仙了》热度+464000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "东方玄幻",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "宗门视我如弃子，我以龙脉吞诸天",
+            "book_id": 13814487,
+            "intro": "九州大陆，血脉为尊。\n楚寒身负圣龙血脉，却因屡次为底层弟子出头，沦为宗门弃子，放逐林家成为生育工具。\n恰逢林家内乱，楚寒借势崛起，一路掌至尊珠，夺青云印，吞噬诸天，执掌乾坤。\n宗门视我如弃子，我以圣龙"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "纯阳剑仙：我的老婆是女帝",
+            "book_id": 13560672,
+            "rank_change": 4
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "纯阳剑仙：我的老婆是女帝",
+            "book_id": 13560672,
+            "heat_change": 862000
+          }
+        ],
+        "summary": "「东方玄幻」《宗门视我如弃子，我以龙脉吞诸天》 掉出榜单；《纯阳剑仙：我的老婆是女帝》上升4位领涨；《纯阳剑仙：我的老婆是女帝》热度+862000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "虚拟网游",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "游戏入侵，从冒充原住民开始",
+            "book_id": 13735158,
+            "rank_change": 9
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "游戏入侵，从冒充原住民开始",
+            "book_id": 13735158,
+            "heat_change": 663000
+          }
+        ],
+        "summary": "「虚拟网游」《游戏入侵，从冒充原住民开始》上升9位领涨；《游戏入侵，从冒充原住民开始》热度+663000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古典仙侠",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "长生隐仙",
+            "book_id": 13425288,
+            "rank_change": -7
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "长生隐仙",
+            "book_id": 13425288,
+            "heat_change": 259000
+          }
+        ],
+        "summary": "「古典仙侠」《长生隐仙》下滑7位；《长生隐仙》热度+259000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "异世大陆",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "人在边荒，永远比高冷女帝高六个境界",
+            "book_id": 14133603
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「异世大陆」新上榜 《人在边荒，永远比高冷女帝高六个境界》。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "穿越历史",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "大秦悍卒，从贱奴到横扫六国！",
+            "book_id": 14030451
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「穿越历史」新上榜 《大秦悍卒，从贱奴到横扫六国！》。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

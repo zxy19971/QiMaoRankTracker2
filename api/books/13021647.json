@@ -9,16 +9,10 @@
   "word_count_text": "67.68万字",
   "latest": [
     {
-      "board": "girl-hot-date",
-      "board_name": "女生大热日榜",
-      "rank": 17,
-      "heat": 176000
-    },
-    {
       "board": "girl-hot-month",
       "board_name": "女生大热月榜",
-      "rank": 20,
-      "heat": 5092000
+      "rank": 10,
+      "heat": 8130000
     }
   ],
   "history": [
@@ -1299,6 +1293,12 @@
       "b": "girl-hot-month",
       "r": 20,
       "h": 5092000
+    },
+    {
+      "d": "2027-01-02",
+      "b": "girl-hot-month",
+      "r": 10,
+      "h": 8130000
     }
   ]
 }

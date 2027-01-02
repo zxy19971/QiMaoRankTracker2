@@ -1,0 +1,303 @@
+{
+  "date": "2027-01-02",
+  "board": "boy-over-month",
+  "stats": {
+    "total_books": 20,
+    "new_count": 3,
+    "dropped_count": 3,
+    "avg_heat": 4241750,
+    "total_heat": 84835000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "东方玄幻",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "吞天圣帝",
+            "book_id": 208594
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "炼神鼎",
+            "book_id": 1850695,
+            "rank_change": 7
+          },
+          {
+            "title": "极道剑尊",
+            "book_id": 219040,
+            "rank_change": 4
+          },
+          {
+            "title": "混元书",
+            "book_id": 2066841,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "荒古武神",
+            "book_id": 216404,
+            "rank_change": -2
+          },
+          {
+            "title": "让你当炉做鼎，你炼阴阳证大道？",
+            "book_id": 11556534,
+            "rank_change": -2
+          },
+          {
+            "title": "玲珑塔",
+            "book_id": 1754203,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "极道剑尊",
+            "book_id": 219040,
+            "heat_change": 6400000
+          },
+          {
+            "title": "让你当炉做鼎，你炼阴阳证大道？",
+            "book_id": 11556534,
+            "heat_change": -1585000
+          },
+          {
+            "title": "荒古武神",
+            "book_id": 216404,
+            "heat_change": -1314000
+          }
+        ],
+        "summary": "「东方玄幻」新上榜 《吞天圣帝》；《炼神鼎》上升7位领涨；《荒古武神》下滑2位；《极道剑尊》热度+6400000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "架空历史",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "天命纨绔",
+            "book_id": 9839805,
+            "intro": "秦遇穿越大宁王朝，却因一记猴子偷桃而得罪冷血嗜杀的女帝。\n从此，女帝成为了他挥之不去的梦魇。\n直到有一天，他意外发现了自己与女帝痛觉相通的秘密。\n秦遇“桀桀”怪笑：陛下，从今往后，攻守易势了！"
+          }
+        ],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "打到北极圈了，你让我继承皇位？",
+            "book_id": 1864493,
+            "rank_change": -3
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "打到北极圈了，你让我继承皇位？",
+            "book_id": 1864493,
+            "heat_change": -782000
+          },
+          {
+            "title": "无敌六皇子",
+            "book_id": 1747899,
+            "heat_change": -397000
+          },
+          {
+            "title": "逍遥四公子",
+            "book_id": 1809361,
+            "heat_change": -74000
+          }
+        ],
+        "summary": "「架空历史」《天命纨绔》 掉出榜单；《打到北极圈了，你让我继承皇位？》下滑3位；《打到北极圈了，你让我继承皇位？》热度-782000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高武",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "我在都市修了个野仙",
+            "book_id": 2078908
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "镇天神医",
+            "book_id": 1675640,
+            "intro": "《镇天神医》短剧已上线！够燃，够爽，够嗨皮！\n三年前，萧逸因嗜杀成性，被师父禁足不周山；\n三年后，他携九封婚书下山，寻神秘身世，找十大神器，醒掌天下权，醉卧美人膝！\n他，修仙强者，任你武力多强，都一剑"
+          }
+        ],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "小司机的美女总裁老婆",
+            "book_id": 2052700,
+            "heat_change": -909000
+          }
+        ],
+        "summary": "「都市高武」新上榜 《我在都市修了个野仙》；《镇天神医》 掉出榜单；《小司机的美女总裁老婆》热度-909000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "幻想修真",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "师叔，你的法宝太不正经了",
+            "book_id": 1867139,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "师叔，你的法宝太不正经了",
+            "book_id": 1867139,
+            "heat_change": -549000
+          }
+        ],
+        "summary": "「幻想修真」《师叔，你的法宝太不正经了》下滑1位；《师叔，你的法宝太不正经了》热度-549000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "商战职场",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "男人野性",
+            "book_id": 2023697,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "男人野性",
+            "book_id": 2023697,
+            "heat_change": 7000
+          }
+        ],
+        "summary": "「商战职场」《男人野性》下滑1位；《男人野性》热度+7000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高手",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "爷爷托梦后，我靠戒指掌控万界",
+            "book_id": 12357096,
+            "intro": "打工人的苦，林骁完整的体验了一遍，被现实压的无法喘息，女朋友的移情别恋，成了压垮他的最后一根稻草。\n爷爷托梦了。\n“不孝孙子，你终于跟那小娘们儿分手了！还不快给我烧纸！爷爷在坟头上给你留了宝贝呢！”\n"
+          }
+        ],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "妙手大仙医",
+            "book_id": 1724453,
+            "heat_change": -67000
+          }
+        ],
+        "summary": "「都市高手」《爷爷托梦后，我靠戒指掌控万界》 掉出榜单；《妙手大仙医》热度-67000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "穿越历史",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "我率秦军三百万，为秦续命万万年",
+            "book_id": 9464730
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「穿越历史」新上榜 《我率秦军三百万，为秦续命万万年》。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "奇门秘术",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "民间诡闻实录",
+            "book_id": 197091,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "民间诡闻实录",
+            "book_id": 197091,
+            "heat_change": -73000
+          }
+        ],
+        "summary": "「奇门秘术」《民间诡闻实录》上升1位领涨；《民间诡闻实录》热度-73000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "末世危机",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "全球灾变之末日游戏",
+            "book_id": 219542,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "全球灾变之末日游戏",
+            "book_id": 219542,
+            "heat_change": -440000
+          }
+        ],
+        "summary": "「末世危机」《全球灾变之末日游戏》下滑2位；《全球灾变之末日游戏》热度-440000。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

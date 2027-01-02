@@ -1,0 +1,256 @@
+{
+  "date": "2027-01-02",
+  "board": "boy-new-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 1,
+    "dropped_count": 1,
+    "avg_heat": 59200,
+    "total_heat": 1184000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "架空历史",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "边关第一杀神",
+            "book_id": 13428687,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "让你替少爷出征，你咋君临天下了",
+            "book_id": 14139102,
+            "heat_change": 8000
+          },
+          {
+            "title": "边军：养妻化龙，只杀不渡",
+            "book_id": 13767711,
+            "heat_change": 4000
+          },
+          {
+            "title": "开局发配边疆，我杀敌爆经验，君临天下",
+            "book_id": 13719996,
+            "heat_change": -1000
+          }
+        ],
+        "summary": "「架空历史」《边关第一杀神》上升1位领涨；《让你替少爷出征，你咋君临天下了》热度+8000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "东方玄幻",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "黄土埋颈，你告诉我能修仙了？",
+            "book_id": 13398975
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "纯阳剑仙：我的老婆是女帝",
+            "book_id": 13560672,
+            "heat_change": -1000
+          },
+          {
+            "title": "八十岁炼气，从照顾道友遗孀开始",
+            "book_id": 14091696,
+            "heat_change": -1000
+          },
+          {
+            "title": "绑定道侣系统，师尊助我娶妻！",
+            "book_id": 14480598,
+            "heat_change": -1000
+          }
+        ],
+        "summary": "「东方玄幻」新上榜 《黄土埋颈，你告诉我能修仙了？》；《纯阳剑仙：我的老婆是女帝》热度-1000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高武",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "我医武双绝，体内有尊神农鼎",
+            "book_id": 13674141,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "诡异降临：离婚后无我镇命，她全家慌了",
+            "book_id": 13734438,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "诡异降临：离婚后无我镇命，她全家慌了",
+            "book_id": 13734438,
+            "heat_change": -35000
+          },
+          {
+            "title": "我医武双绝，体内有尊神农鼎",
+            "book_id": 13674141,
+            "heat_change": -8000
+          },
+          {
+            "title": "离婚后，总裁姐姐非要嫁给我",
+            "book_id": 14316009,
+            "heat_change": 2000
+          }
+        ],
+        "summary": "「都市高武」《我医武双绝，体内有尊神农鼎》上升1位领涨；《诡异降临：离婚后无我镇命，她全家慌了》下滑1位；《诡异降临：离婚后无我镇命，她全家慌了》热度-35000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市生活",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "南下往事：江湖风云二十年",
+            "book_id": 13767120,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "高高在上不给碰，我换亲你哭什么",
+            "book_id": 13938639,
+            "heat_change": -6000
+          },
+          {
+            "title": "南下往事：江湖风云二十年",
+            "book_id": 13767120,
+            "heat_change": -1000
+          }
+        ],
+        "summary": "「都市生活」《南下往事：江湖风云二十年》上升1位领涨；《高高在上不给碰，我换亲你哭什么》热度-6000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "幻想修真",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "凡人修仙：我画的宝物都能成真",
+            "book_id": 13604631,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "凡人修仙：我画的宝物都能成真",
+            "book_id": 13604631,
+            "heat_change": -1000
+          }
+        ],
+        "summary": "「幻想修真」《凡人修仙：我画的宝物都能成真》下滑1位；《凡人修仙：我画的宝物都能成真》热度-1000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "异世大陆",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "人在边荒，永远比高冷女帝高六个境界",
+            "book_id": 14133603,
+            "heat_change": -3000
+          }
+        ],
+        "summary": "「异世大陆」《人在边荒，永远比高冷女帝高六个境界》热度-3000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "虚拟网游",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "游戏入侵，从冒充原住民开始",
+            "book_id": 13735158,
+            "rank_change": 2
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "游戏入侵，从冒充原住民开始",
+            "book_id": 13735158,
+            "heat_change": 1000
+          }
+        ],
+        "summary": "「虚拟网游」《游戏入侵，从冒充原住民开始》上升2位领涨；《游戏入侵，从冒充原住民开始》热度+1000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "穿越历史",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "大秦悍卒，从贱奴到横扫六国！",
+            "book_id": 14030451,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "大秦悍卒，从贱奴到横扫六国！",
+            "book_id": 14030451,
+            "heat_change": -1000
+          }
+        ],
+        "summary": "「穿越历史」《大秦悍卒，从贱奴到横扫六国！》下滑1位；《大秦悍卒，从贱奴到横扫六国！》热度-1000。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

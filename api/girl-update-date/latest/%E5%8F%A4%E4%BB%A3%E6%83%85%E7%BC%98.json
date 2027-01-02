@@ -8,44 +8,38 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "category": {
     "name": "古代情缘",
     "major": "古代言情",
-    "count": 2,
-    "total_heat": 2,
+    "count": 3,
+    "total_heat": 1,
     "trend": {
       "new_count": 1,
-      "dropped_count": 1,
+      "dropped_count": 0,
       "new_books": [
         {
-          "title": "诱姝色",
-          "book_id": 14288841
+          "title": "嫁太监",
+          "book_id": 14490525
         }
       ],
-      "dropped_books": [
-        {
-          "title": "王妃她是引渡人",
-          "book_id": 12507633,
-          "intro": "【《将军她是引渡人》姊妹篇，悬疑+爽文+甜宠】\n归杳无过往，无五感，亦无七情六欲，却有五千张不同面孔。\n她替女子化灾解难，引渡新生。\n正妻想惩治私通的丈夫和养妹？\n当众抓奸并送渣男贱女上刑场。\n失散兄"
-        }
-      ],
+      "dropped_books": [],
       "top_risers": [],
       "top_fallers": [
         {
           "title": "新婚夜流放，飒爽太子妃种出西北大仓！",
           "book_id": 13463133,
-          "rank_change": -2
+          "rank_change": -1
         }
       ],
       "heat_leaders": [
         {
           "title": "新婚夜流放，飒爽太子妃种出西北大仓！",
           "book_id": 13463133,
-          "heat_change": -5
+          "heat_change": -1
         }
       ],
-      "summary": "「古代情缘」新上榜 《诱姝色》；《王妃她是引渡人》 掉出榜单；《新婚夜流放，飒爽太子妃种出西北大仓！》下滑2位；《新婚夜流放，飒爽太子妃种出西北大仓！》热度-5。",
+      "summary": "「古代情缘」新上榜 《嫁太监》；《新婚夜流放，飒爽太子妃种出西北大仓！》下滑1位；《新婚夜流放，飒爽太子妃种出西北大仓！》热度-1。",
       "ai_source": "rule"
     },
     "books": [
@@ -66,11 +60,40 @@
         "word_count": 303500,
         "heat": 0,
         "platform_trend": "",
-        "badge": "最新上榜",
+        "badge": "",
         "intro": "父母死后，晏姝寄人篱下，与表兄谢锦年定下婚约。\n不想谢锦年从军归来，竟带回一怀孕女子，害她沦为京都贵族的笑柄。\n晏姝坚决要同谢锦年退婚，却被谢家逼迫要她咽下这委屈。\n正当她不知该如何是好时，未婚夫的兄长、当朝最年轻的吏部尚书谢珩，突然递来橄榄枝。\n世人皆知，谢珩是连中三元的麒麟郎，清冷矜贵，不近女色。\n“你我成婚，三年后嫁娶自由。”\n晏姝心怀感激，只觉谢珩面冷心热，并非旁人口中的地狱阎罗。\n哪知成婚后……\n她不仅夜夜梦中被他逼着喊“哥哥”，大白日里，他竟也把她按在书案前，要她兑现梦里的话。\n晏姝红着眼眶：“表兄，我们不是假成亲吗……”\n“成亲便是成亲，哪有假成亲一说。”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4763/14288841_360x480.jpg?time=1796965161",
         "latest_chapter": " 第107章  岁岁共梦，年年与你（大结局）",
         "updated_at": "2026-12-31 00:12:04",
+        "rank_change": 0,
+        "heat_change": 0,
+        "is_new": false,
+        "boards_count": 1,
+        "stale_update": false,
+        "category": "古代情缘"
+      },
+      {
+        "rank": 13,
+        "title": "嫁太监",
+        "book_id": 14490525,
+        "url": "https://www.qimao.com/shuku/14490525/",
+        "author": "拾山子",
+        "author_url": "https://www.qimao.com/zuozhe/%E6%8B%BE%E5%B1%B1%E5%AD%90_14/",
+        "major": "古代言情",
+        "minor": "古代情缘",
+        "major_id": 2,
+        "minor_id": 216,
+        "minor_url": "https://www.qimao.com/shuku/a-2-216-a-a-a-a-click-1/",
+        "status": "连载中",
+        "word_count_text": "13.59万字",
+        "word_count": 135900,
+        "heat": 0,
+        "platform_trend": "",
+        "badge": "",
+        "intro": "【阴湿恶鬼真太监　×　命硬心热小孤女】\n司礼监掌印蔚逢春，是全京城出了名的活阎王。\n杀人不眨眼，府里养凶虎，百姓背地里都咒他不得好死。\n乔州娘被卖进掌印府那天，谁都以为她活不过几日。\n谁知后来，虎没吃她，活阎王先栽了。\n旁人都怕他，她却在他连自己生辰都不记得时，送他一只歪歪扭扭的荷包，说往后陪他过。\n他没说好，转头却将荷包日日挂在腰间。\n可他的温柔是真的，恶也是真的。\n他纵着人给自己立生祠，又亲手将仇家逼至满门倾覆。\n乔州娘这才发现，自己从未看全过这个人，于是转身离开。\n可后来，她还是回来了。\n蔚逢春攥紧腰间那只丑荷包，看了她许久，忽然低低笑了：\n“阿乔，你既知道咱家是什么人，怎么还敢回来？”",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4831/14490525_360x480.jpg?time=1798601110",
+        "latest_chapter": " 第33章  小没良心的",
+        "updated_at": "2027-01-01 12:02:03",
         "rank_change": 0,
         "heat_change": 0,
         "is_new": true,
@@ -79,7 +102,7 @@
         "category": "古代情缘"
       },
       {
-        "rank": 14,
+        "rank": 15,
         "title": "新婚夜流放，飒爽太子妃种出西北大仓！",
         "book_id": 13463133,
         "url": "https://www.qimao.com/shuku/13463133/",
@@ -91,17 +114,17 @@
         "minor_id": 216,
         "minor_url": "https://www.qimao.com/shuku/a-2-216-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "60.51万字",
-        "word_count": 605100,
-        "heat": 2,
+        "word_count_text": "60.91万字",
+        "word_count": 609100,
+        "heat": 1,
         "platform_trend": "drop",
         "badge": "",
         "intro": "【替嫁流放+打脸爽文+基建+双向救赎】\n沈婉宁拿着证据去公司的路上，被车撞飞了，一睁眼，成了书中的炮灰太子妃，刚醒来就发现自己竟然被渣爹和姨娘算计，替代残废太子，新婚夜还强了短命太子！\n沈婉宁气不过，直接将渣爹一家拉来作伴，流放路上，别人饿成皮包骨，她一路上吃香喝辣，还赚得盆满钵满！\n二皇子派人暗杀，不好意思！一枪一个解决，杀进京扫荡国库，连个裤叉子都没给皇帝老儿留下！\n皇帝老儿站在西北城墙下可怜兮兮！\n“儿媳妇，我错了，你就让我入城，收我为徒吧！”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4488/13463133_360x480.jpg?time=1789452098",
-        "latest_chapter": " 第295章  那就陪他好好玩",
-        "updated_at": "2027-01-01 08:32:05",
-        "rank_change": -2,
-        "heat_change": -5,
+        "latest_chapter": " 第297章  让他一次玩过瘾",
+        "updated_at": "2027-01-02 08:32:05",
+        "rank_change": -1,
+        "heat_change": -1,
         "is_new": false,
         "boards_count": 1,
         "stale_update": false,

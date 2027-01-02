@@ -9,49 +9,25 @@
   "word_count_text": "213.78万字",
   "latest": [
     {
+      "board": "girl-over-month",
+      "board_name": "女生完结月榜",
+      "rank": 4,
+      "heat": 5037000
+    },
+    {
       "board": "girl-over-date",
       "board_name": "女生完结日榜",
       "rank": 5,
-      "heat": 156000
-    },
-    {
-      "board": "girl-over-month",
-      "board_name": "女生完结月榜",
-      "rank": 5,
-      "heat": 5393000
+      "heat": 145000
     },
     {
       "board": "girl-hot-month",
       "board_name": "女生大热月榜",
-      "rank": 18,
-      "heat": 5393000
+      "rank": 20,
+      "heat": 5037000
     }
   ],
   "history": [
-    {
-      "d": "2026-10-03",
-      "b": "girl-hot-date",
-      "r": 17,
-      "h": 229000
-    },
-    {
-      "d": "2026-10-03",
-      "b": "girl-hot-month",
-      "r": 14,
-      "h": 8910000
-    },
-    {
-      "d": "2026-10-03",
-      "b": "girl-over-date",
-      "r": 4,
-      "h": 229000
-    },
-    {
-      "d": "2026-10-03",
-      "b": "girl-over-month",
-      "r": 5,
-      "h": 8910000
-    },
     {
       "d": "2026-10-04",
       "b": "girl-hot-date",
@@ -2115,6 +2091,24 @@
       "b": "girl-over-month",
       "r": 5,
       "h": 5393000
+    },
+    {
+      "d": "2027-01-02",
+      "b": "girl-hot-month",
+      "r": 20,
+      "h": 5037000
+    },
+    {
+      "d": "2027-01-02",
+      "b": "girl-over-date",
+      "r": 5,
+      "h": 145000
+    },
+    {
+      "d": "2027-01-02",
+      "b": "girl-over-month",
+      "r": 4,
+      "h": 5037000
     }
   ]
 }

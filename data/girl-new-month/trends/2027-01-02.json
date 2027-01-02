@@ -1,0 +1,293 @@
+{
+  "date": "2027-01-02",
+  "board": "girl-new-month",
+  "stats": {
+    "total_books": 20,
+    "new_count": 3,
+    "dropped_count": 3,
+    "avg_heat": 1549350,
+    "total_heat": 30987000,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "宫闱宅斗",
+      "trend": {
+        "new_count": 2,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "守寡后重生，冷戾夫君被我驯服了",
+            "book_id": 13904949
+          },
+          {
+            "title": "枕上凰",
+            "book_id": 13597938
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "夺凤命？重生嫡女屠尽渣渣满门",
+            "book_id": 13600971,
+            "intro": "姜昭宁天生凤凰命，出生时却被恶意掉包。\n郡王之女一朝沦落成山野村姑。\n前世她满心欢喜回京城认祖归宗，却遭养母算计，被村里的无赖破了身子，当场被捉奸在床、身败名裂！\n回到王府后爹不疼娘不爱，全家将她视为"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "凤惊巢",
+            "book_id": 13597167,
+            "rank_change": 15
+          },
+          {
+            "title": "镇远侯家的寡嫂杀疯了",
+            "book_id": 13449312,
+            "rank_change": 4
+          },
+          {
+            "title": "禁庭春",
+            "book_id": 13278996,
+            "rank_change": 4
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "皇后令",
+            "book_id": 13424982,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "凤惊巢",
+            "book_id": 13597167,
+            "heat_change": 2018000
+          },
+          {
+            "title": "禁庭春",
+            "book_id": 13278996,
+            "heat_change": 1686000
+          },
+          {
+            "title": "镇远侯家的寡嫂杀疯了",
+            "book_id": 13449312,
+            "heat_change": 1644000
+          }
+        ],
+        "summary": "「宫闱宅斗」新上榜 《守寡后重生，冷戾夫君被我驯服了》、《枕上凰》；《夺凤命？重生嫡女屠尽渣渣满门》 掉出榜单；《凤惊巢》上升15位领涨；《皇后令》下滑2位；《凤惊巢》热度+2018000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "总裁豪门",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "半婚，贪欢",
+            "book_id": 13844517,
+            "rank_change": 7
+          },
+          {
+            "title": "深吻，太太要离婚，陆总失控越界",
+            "book_id": 13546641,
+            "rank_change": 6
+          },
+          {
+            "title": "离婚才一年，霍总他怎么跪求复婚了？",
+            "book_id": 13562400,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "只是生理性喜欢，陆总怎么沦陷了",
+            "book_id": 13424436,
+            "rank_change": -12
+          },
+          {
+            "title": "霍总别跪了，你老婆在参加国宴",
+            "book_id": 13614846,
+            "rank_change": -2
+          },
+          {
+            "title": "司总，夫人携三胞胎连夜跑了",
+            "book_id": 13598028,
+            "rank_change": -2
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "深吻，太太要离婚，陆总失控越界",
+            "book_id": 13546641,
+            "heat_change": 2988000
+          },
+          {
+            "title": "半婚，贪欢",
+            "book_id": 13844517,
+            "heat_change": 1544000
+          },
+          {
+            "title": "霍总别跪了，你老婆在参加国宴",
+            "book_id": 13614846,
+            "heat_change": 1114000
+          }
+        ],
+        "summary": "「总裁豪门」《半婚，贪欢》上升7位领涨；《只是生理性喜欢，陆总怎么沦陷了》下滑12位；《深吻，太太要离婚，陆总失控越界》热度+2988000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "年代重生",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 1,
+        "new_books": [],
+        "dropped_books": [
+          {
+            "title": "七零小娇媳随军，一胎三宝甜翻家属院",
+            "book_id": 13623858,
+            "intro": "【身娇体软娇纵大小姐　×　身强体壮占有欲爆棚高冷军官】\n【军婚+年代+穿书+空间+真假千金+甜宠】\n堆金砌玉长大的段菡悦穿书了。\n穿成年代文中被人捉奸在床的假千金。\n开局天崩地狱。\n段菡悦果断和养父母"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "八零媳妇太勾人，裴教授每天都在破防",
+            "book_id": 13716891,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "重生辣妻夺灵泉，改嫁军官宠上天",
+            "book_id": 13599126,
+            "rank_change": -15
+          },
+          {
+            "title": "六零随军：大小姐她美貌动人",
+            "book_id": 13776792,
+            "rank_change": -6
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "八零媳妇太勾人，裴教授每天都在破防",
+            "book_id": 13716891,
+            "heat_change": 5111000
+          },
+          {
+            "title": "六零随军：大小姐她美貌动人",
+            "book_id": 13776792,
+            "heat_change": 868000
+          },
+          {
+            "title": "重生辣妻夺灵泉，改嫁军官宠上天",
+            "book_id": 13599126,
+            "heat_change": -51000
+          }
+        ],
+        "summary": "「年代重生」《七零小娇媳随军，一胎三宝甜翻家属院》 掉出榜单；《八零媳妇太勾人，裴教授每天都在破防》上升1位领涨；《重生辣妻夺灵泉，改嫁军官宠上天》下滑15位；《八零媳妇太勾人，裴教授每天都在破防》热度+5111000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "古代情缘",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "世子妃掐指一算，全京城百无禁忌",
+            "book_id": 13539387,
+            "rank_change": 13
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "世子妃掐指一算，全京城百无禁忌",
+            "book_id": 13539387,
+            "heat_change": 1830000
+          }
+        ],
+        "summary": "「古代情缘」《世子妃掐指一算，全京城百无禁忌》上升13位领涨；《世子妃掐指一算，全京城百无禁忌》热度+1830000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市奇幻",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "九尾续灯",
+            "book_id": 13570764,
+            "rank_change": 5
+          }
+        ],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "九尾续灯",
+            "book_id": 13570764,
+            "heat_change": 415000
+          }
+        ],
+        "summary": "「都市奇幻」《九尾续灯》上升5位领涨；《九尾续灯》热度+415000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "职场情缘",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "南音无尽夏",
+            "book_id": 13913373,
+            "rank_change": -11
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "南音无尽夏",
+            "book_id": 13913373,
+            "heat_change": 28000
+          }
+        ],
+        "summary": "「职场情缘」《南音无尽夏》下滑11位；《南音无尽夏》热度+28000。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "青春校园",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 0,
+        "new_books": [
+          {
+            "title": "再哄一下就答应你",
+            "book_id": 13673397
+          }
+        ],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「青春校园」新上榜 《再哄一下就答应你》。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}

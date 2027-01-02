@@ -8,49 +8,48 @@
     "period": "date",
     "period_name": "日榜"
   },
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "category": {
     "name": "都市高武",
     "major": "都市",
     "count": 3,
-    "total_heat": 1633000,
+    "total_heat": 1506000,
     "trend": {
-      "new_count": 1,
-      "dropped_count": 1,
-      "new_books": [
+      "new_count": 0,
+      "dropped_count": 0,
+      "new_books": [],
+      "dropped_books": [],
+      "top_risers": [],
+      "top_fallers": [
+        {
+          "title": "诡异降临：离婚后无我镇命，她全家慌了",
+          "book_id": 13734438,
+          "rank_change": -7
+        },
         {
           "title": "我医武双绝，体内有尊神农鼎",
-          "book_id": 13674141
+          "book_id": 13674141,
+          "rank_change": -1
         }
       ],
-      "dropped_books": [
-        {
-          "title": "高武严父，永远比儿子高五个境界",
-          "book_id": 12565608,
-          "intro": "处在高武世界底层已久的王怀安意外觉醒了【望父成龙】的系统，并且获得了【自己永远比儿子高五个境界】的系统加持，\n从此以后，王怀安开始了培养儿子王腾的培养计划。\n向着儿子疯狂的砸资源，儿子越强，他越强！\n"
-        }
-      ],
-      "top_risers": [
-        {
-          "title": "诡异降临：离婚后无我镇命，她全家慌了",
-          "book_id": 13734438,
-          "rank_change": 6
-        }
-      ],
-      "top_fallers": [],
       "heat_leaders": [
-        {
-          "title": "诡异降临：离婚后无我镇命，她全家慌了",
-          "book_id": 13734438,
-          "heat_change": 26000
-        },
         {
           "title": "盖世神医",
           "book_id": 195958,
-          "heat_change": 5000
+          "heat_change": -84000
+        },
+        {
+          "title": "诡异降临：离婚后无我镇命，她全家慌了",
+          "book_id": 13734438,
+          "heat_change": -35000
+        },
+        {
+          "title": "我医武双绝，体内有尊神农鼎",
+          "book_id": 13674141,
+          "heat_change": -8000
         }
       ],
-      "summary": "「都市高武」新上榜 《我医武双绝，体内有尊神农鼎》；《高武严父，永远比儿子高五个境界》 掉出榜单；《诡异降临：离婚后无我镇命，她全家慌了》上升6位领涨；《诡异降临：离婚后无我镇命，她全家慌了》热度+26000。",
+      "summary": "「都市高武」《诡异降临：离婚后无我镇命，她全家慌了》下滑7位；《盖世神医》热度-84000。",
       "ai_source": "rule"
     },
     "books": [
@@ -67,53 +66,24 @@
         "minor_id": 219,
         "minor_url": "https://www.qimao.com/shuku/a-203-219-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "959.57万字",
-        "word_count": 9595700,
-        "heat": 1141000,
-        "platform_trend": "rise",
+        "word_count_text": "959.98万字",
+        "word_count": 9599800,
+        "heat": 1057000,
+        "platform_trend": "drop",
         "badge": "蝉联榜首",
         "intro": "任你权势滔天，任你富可敌国，在我面前不要嚣张。\n我是叶秋，能救你的命，也能要你的命！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/68/203050_360x480.jpg?time=1607394498",
-        "latest_chapter": " 第4680章  众王降临",
-        "updated_at": "2026-12-31 23:17:32",
+        "latest_chapter": " 第4682章  有人出来了！",
+        "updated_at": "2027-01-01 22:22:34",
         "rank_change": 0,
-        "heat_change": 5000,
+        "heat_change": -84000,
         "is_new": false,
         "boards_count": 3,
         "stale_update": false,
         "category": "都市高武"
       },
       {
-        "rank": 10,
-        "title": "诡异降临：离婚后无我镇命，她全家慌了",
-        "book_id": 13734438,
-        "url": "https://www.qimao.com/shuku/13734438/",
-        "author": "七绝散人",
-        "author_url": "https://www.qimao.com/zuozhe/%E4%B8%83%E7%BB%9D%E6%95%A3%E4%BA%BA_14/",
-        "major": "都市",
-        "minor": "都市高武",
-        "major_id": 203,
-        "minor_id": 219,
-        "minor_url": "https://www.qimao.com/shuku/a-203-219-a-a-a-a-click-1/",
-        "status": "连载中",
-        "word_count_text": "43.09万字",
-        "word_count": 430900,
-        "heat": 253000,
-        "platform_trend": "rise",
-        "badge": "",
-        "intro": "林轩受父亲之命，剥离自身地魂封于婚书内，为妻子秦若雪镇命三年。\n最终却被秦若雪嫌弃是个傻子，选择烧毁婚书，与他离婚，打算另寻新欢。\n婚书焚，地魂归，神智现。\n林轩走得干脆，没有一丝留恋。\n就在当晚，秦若雪在去找新欢的电梯上遭遇诡异袭击，秦家上下才知晓她离婚之事，举家惶恐！\n同时，林轩推开镇阴司尘封三年的大门，瞬间引得诸方势力震动！\n自那日开始。\n华国各地怪事频发，废弃多年的旧小学里夜里为何有唱戏声，偏远村落又为何全村人一夜之间消失无踪，翻涌江面下那双灯笼大小的眼睛又是何物之眸？\n顶流女星邀他同床驱邪，高岭之花女总裁甘愿侍奉左右，百年女鬼为仆，千年狐妖为婢。\n而林轩行事只遵循一个法则。\n镇压天下阴邪，司掌人间正义！\n在此途中，他也一点点揭开诡异降临人间的秘辛，母亲的真实身份，最终窥得镇阴司隐藏最深的秘密！",
-        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4579/13734438_360x480.jpg?time=1792047717",
-        "latest_chapter": " 第205章  友人之死",
-        "updated_at": "2027-01-01 01:21:05",
-        "rank_change": 6,
-        "heat_change": 26000,
-        "is_new": false,
-        "boards_count": 3,
-        "stale_update": false,
-        "category": "都市高武"
-      },
-      {
-        "rank": 13,
+        "rank": 14,
         "title": "我医武双绝，体内有尊神农鼎",
         "book_id": 13674141,
         "url": "https://www.qimao.com/shuku/13674141/",
@@ -125,18 +95,47 @@
         "minor_id": 219,
         "minor_url": "https://www.qimao.com/shuku/a-203-219-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "35.96万字",
-        "word_count": 359600,
-        "heat": 239000,
-        "platform_trend": "rise",
+        "word_count_text": "36.38万字",
+        "word_count": 363800,
+        "heat": 231000,
+        "platform_trend": "drop",
         "badge": "",
         "intro": "半月前，我是修罗杀神，令暗黑界闻风丧胆。\n半月后，我医武双绝，体内封印上古神农鼎，本想低调做个业务员，却引无数女神竞折腰。\n神农鼎出，万毒化引，生死人肉白骨，古医世家跪地称祖。\n神农鼎落，杀气吞天，碾碎万千强者，古武宗门俯首称臣。\n直到神农鼎第九层解封，我才发现，鼎中封印的不止是神药……",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4559/13674141_360x480.jpg?time=1791784506",
-        "latest_chapter": " 第172章  脱了暗夜毒君？S级强者之威！",
-        "updated_at": "2027-01-01 01:16:04",
-        "rank_change": 0,
-        "heat_change": 0,
-        "is_new": true,
+        "latest_chapter": " 第174章  神农炎帝传承？杀进慕氏集团！",
+        "updated_at": "2027-01-02 09:09:03",
+        "rank_change": -1,
+        "heat_change": -8000,
+        "is_new": false,
+        "boards_count": 3,
+        "stale_update": false,
+        "category": "都市高武"
+      },
+      {
+        "rank": 17,
+        "title": "诡异降临：离婚后无我镇命，她全家慌了",
+        "book_id": 13734438,
+        "url": "https://www.qimao.com/shuku/13734438/",
+        "author": "七绝散人",
+        "author_url": "https://www.qimao.com/zuozhe/%E4%B8%83%E7%BB%9D%E6%95%A3%E4%BA%BA_14/",
+        "major": "都市",
+        "minor": "都市高武",
+        "major_id": 203,
+        "minor_id": 219,
+        "minor_url": "https://www.qimao.com/shuku/a-203-219-a-a-a-a-click-1/",
+        "status": "连载中",
+        "word_count_text": "43.72万字",
+        "word_count": 437200,
+        "heat": 218000,
+        "platform_trend": "drop",
+        "badge": "",
+        "intro": "林轩受父亲之命，剥离自身地魂封于婚书内，为妻子秦若雪镇命三年。\n最终却被秦若雪嫌弃是个傻子，选择烧毁婚书，与他离婚，打算另寻新欢。\n婚书焚，地魂归，神智现。\n林轩走得干脆，没有一丝留恋。\n就在当晚，秦若雪在去找新欢的电梯上遭遇诡异袭击，秦家上下才知晓她离婚之事，举家惶恐！\n同时，林轩推开镇阴司尘封三年的大门，瞬间引得诸方势力震动！\n自那日开始。\n华国各地怪事频发，废弃多年的旧小学里夜里为何有唱戏声，偏远村落又为何全村人一夜之间消失无踪，翻涌江面下那双灯笼大小的眼睛又是何物之眸？\n顶流女星邀他同床驱邪，高岭之花女总裁甘愿侍奉左右，百年女鬼为仆，千年狐妖为婢。\n而林轩行事只遵循一个法则。\n镇压天下阴邪，司掌人间正义！\n在此途中，他也一点点揭开诡异降临人间的秘辛，母亲的真实身份，最终窥得镇阴司隐藏最深的秘密！",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/4579/13734438_360x480.jpg?time=1792047717",
+        "latest_chapter": " 第208章  出发处理阮小梨案",
+        "updated_at": "2027-01-01 23:57:05",
+        "rank_change": -7,
+        "heat_change": -35000,
+        "is_new": false,
         "boards_count": 3,
         "stale_update": false,
         "category": "都市高武"

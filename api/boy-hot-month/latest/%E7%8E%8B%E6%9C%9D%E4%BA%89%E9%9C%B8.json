@@ -8,12 +8,12 @@
     "period": "month",
     "period_name": "月榜"
   },
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "category": {
     "name": "王朝争霸",
     "major": "玄幻奇幻",
     "count": 1,
-    "total_heat": 8569000,
+    "total_heat": 8135000,
     "trend": {
       "new_count": 0,
       "dropped_count": 0,
@@ -21,8 +21,14 @@
       "dropped_books": [],
       "top_risers": [],
       "top_fallers": [],
-      "heat_leaders": [],
-      "summary": "「王朝争霸」榜单结构稳定，无明显变动。",
+      "heat_leaders": [
+        {
+          "title": "大周第一武夫",
+          "book_id": 2074426,
+          "heat_change": -434000
+        }
+      ],
+      "summary": "「王朝争霸」《大周第一武夫》热度-434000。",
       "ai_source": "rule"
     },
     "books": [
@@ -39,17 +45,17 @@
         "minor_id": 218,
         "minor_url": "https://www.qimao.com/shuku/a-202-218-a-a-a-a-click-1/",
         "status": "连载中",
-        "word_count_text": "287.61万字",
-        "word_count": 2876100,
-        "heat": 8569000,
+        "word_count_text": "288.65万字",
+        "word_count": 2886500,
+        "heat": 8135000,
         "platform_trend": "drop",
         "badge": "",
         "intro": "穿越大周，本是将军府后厨杂役的陈玄，从将军府大夫人的床上醒来。\n　　看着这弱肉强食，落魄飘摇的大周，陈玄决定将这世道变他一变！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/895/2684970_360x480.jpg?time=1778644008",
-        "latest_chapter": " 第1323章  老镖头",
-        "updated_at": "2027-01-01 00:31:11",
+        "latest_chapter": " 第1328章  灵玄宗来人",
+        "updated_at": "2027-01-01 23:57:12",
         "rank_change": 0,
-        "heat_change": 0,
+        "heat_change": -434000,
         "is_new": false,
         "boards_count": 2,
         "stale_update": false,

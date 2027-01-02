@@ -11,8 +11,14 @@
     {
       "board": "girl-new-month",
       "board_name": "女生新书月榜",
-      "rank": 6,
-      "heat": 476000
+      "rank": 17,
+      "heat": 504000
+    },
+    {
+      "board": "girl-new-date",
+      "board_name": "女生新书日榜",
+      "rank": 20,
+      "heat": 18000
     }
   ],
   "history": [
@@ -315,6 +321,18 @@
       "b": "girl-new-month",
       "r": 6,
       "h": 476000
+    },
+    {
+      "d": "2027-01-02",
+      "b": "girl-new-date",
+      "r": 20,
+      "h": 18000
+    },
+    {
+      "d": "2027-01-02",
+      "b": "girl-new-month",
+      "r": 17,
+      "h": 504000
     }
   ]
 }

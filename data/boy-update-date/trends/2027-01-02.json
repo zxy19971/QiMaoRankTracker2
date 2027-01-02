@@ -1,0 +1,246 @@
+{
+  "date": "2027-01-02",
+  "board": "boy-update-date",
+  "stats": {
+    "total_books": 20,
+    "new_count": 1,
+    "dropped_count": 1,
+    "avg_heat": 0,
+    "total_heat": 13,
+    "first_day": false
+  },
+  "categories": [
+    {
+      "name": "东方玄幻",
+      "trend": {
+        "new_count": 1,
+        "dropped_count": 1,
+        "new_books": [
+          {
+            "title": "八十岁炼气，从照顾道友遗孀开始",
+            "book_id": 14091696
+          }
+        ],
+        "dropped_books": [
+          {
+            "title": "吞天混沌经",
+            "book_id": 1780785,
+            "intro": "【热血】【无敌】【情感丰富，不喜勿入】\n万年前，妖族和魔族降临世间，\n它们力可拔山，吞云赶月，以人族为血食，\n人族可生存的区域不断减少，\n现在，天下九片大陆仅剩一域，\n人族武者用血肉筑成城墙，抵御异族"
+          }
+        ],
+        "top_risers": [
+          {
+            "title": "开局自曝系统，家族助我娶妻成仙！",
+            "book_id": 12138936,
+            "rank_change": 3
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "鸿蒙霸体诀",
+            "book_id": 1655407,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "开局自曝系统，家族助我娶妻成仙！",
+            "book_id": 12138936,
+            "heat_change": 3
+          },
+          {
+            "title": "吞噬九重天",
+            "book_id": 1655967,
+            "heat_change": -2
+          },
+          {
+            "title": "鸿蒙霸体诀",
+            "book_id": 1655407,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「东方玄幻」新上榜 《八十岁炼气，从照顾道友遗孀开始》；《吞天混沌经》 掉出榜单；《开局自曝系统，家族助我娶妻成仙！》上升3位领涨；《鸿蒙霸体诀》下滑1位；《开局自曝系统，家族助我娶妻成仙！》热度+3。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "架空历史",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
+          {
+            "title": "开局发配边疆，我杀敌爆经验，君临天下",
+            "book_id": 13719996,
+            "rank_change": 1
+          }
+        ],
+        "top_fallers": [
+          {
+            "title": "北地枭雄",
+            "book_id": 14057178,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "开局发配边疆，我杀敌爆经验，君临天下",
+            "book_id": 13719996,
+            "heat_change": 1
+          },
+          {
+            "title": "北地枭雄",
+            "book_id": 14057178,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「架空历史」《开局发配边疆，我杀敌爆经验，君临天下》上升1位领涨；《北地枭雄》下滑1位；《开局发配边疆，我杀敌爆经验，君临天下》热度+1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "幻想修真",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "乾坤造化诀",
+            "book_id": 12897039,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "乾坤造化诀",
+            "book_id": 12897039,
+            "heat_change": -9
+          },
+          {
+            "title": "众仙俯首",
+            "book_id": 1971590,
+            "heat_change": -1
+          }
+        ],
+        "summary": "「幻想修真」《乾坤造化诀》下滑1位；《乾坤造化诀》热度-9。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高手",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "SSSSSSSSSSSSS级镇狱狂龙",
+            "book_id": 2038385,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "美女总裁，请上车",
+            "book_id": 2091347,
+            "heat_change": -3
+          },
+          {
+            "title": "SSSSSSSSSSSSS级镇狱狂龙",
+            "book_id": 2038385,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「都市高手」《SSSSSSSSSSSSS级镇狱狂龙》下滑1位；《美女总裁，请上车》热度-3。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "商战职场",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "野性攀登",
+            "book_id": 13408218,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [],
+        "summary": "「商战职场」《野性攀登》下滑1位。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "奇门秘术",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "天黑请点灯",
+            "book_id": 1982358,
+            "rank_change": -1
+          }
+        ],
+        "heat_leaders": [
+          {
+            "title": "天黑请点灯",
+            "book_id": 1982358,
+            "heat_change": 1
+          }
+        ],
+        "summary": "「奇门秘术」《天黑请点灯》下滑1位；《天黑请点灯》热度+1。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "恐怖灵异",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [],
+        "summary": "「恐怖灵异」榜单结构稳定，无明显变动。",
+        "ai_source": "rule"
+      }
+    },
+    {
+      "name": "都市高武",
+      "trend": {
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
+        "heat_leaders": [
+          {
+            "title": "高武严父，永远比儿子高五个境界",
+            "book_id": 12565608,
+            "heat_change": -2
+          }
+        ],
+        "summary": "「都市高武」《高武严父，永远比儿子高五个境界》热度-2。",
+        "ai_source": "rule"
+      }
+    }
+  ]
+}
